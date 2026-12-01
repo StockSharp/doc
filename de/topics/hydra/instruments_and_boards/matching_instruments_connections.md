@@ -8,18 +8,19 @@ Dies ist auch nützlich, wenn dasselbe Instrument auf verschiedenen Handelsplät
 
 Um Instrumente und Verbindungen zuzuordnen, gehen Sie wie folgt vor:
 
-1. Wählen Sie im Menü **Marktdaten** den Eintrag **Instrumente und Verbindungen**.![Designer Instrumentzuordnung 01 00](../../../images/designer_security_mapping_01_00.png)
-2. Wählen Sie in der Verbindungsliste die erforderliche Verbindung aus.![Designer Instrumentzuordnung 01](../../../images/designer_security_mapping_01.png)
-3. Füllen Sie alle Spalten aus.
+1. Öffnen Sie in der Symbolleiste **Instrumente**. Klicken Sie im geöffneten Bereich auf **Zuordnungen**.
 
-   Beispiel:
+   ![Zuordnungen im Bereich Instrumente](../../../images/hydra_security_mappings_open.png)
 
-   APPLE-Aktieninstrument.
-   - Verbindung - **Interactive Brokers**. Klicken Sie auf die Schaltfläche ![Designer Schaltfläche Hinzufügen 00](../../../images/designer_creation_tool_00.png), danach wird eine neue Zeile hinzugefügt.
-   - Geben Sie in den Spalten **Instrumentcode** und **Handelsplatzcode** den Instrumentcode und den Handelsplatzcode an. Geben Sie in den Spalten **Instrumentcode im Adapter** und **Handelsplatzcode im Adapter** den Instrumentcode und den Handelsplatzcode so an, wie sie im externen Handelssystem angegeben sind. Klicken Sie auf **OK** ![Designer Instrumentzuordnung 01 01](../../../images/designer_security_mapping_01_01.png)
-   - Wiederholen Sie die Schritte für die Verbindungen **Interactive Brokers** und **CQG Continuum** auf die gleiche Weise.
+2. Wählen Sie den Adapter aus der Liste aus, zum Beispiel **ByBit**.
 
-   | **Interactive Brokers**                                                           | **CQG Continuum**                                                                 |
-   | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-   | ![Designer Instrumentzuordnung 01 02](../../../images/designer_security_mapping_01_02.png) | ![Designer Instrumentzuordnung 01 03](../../../images/designer_security_mapping_01_03.png) |
-4. Nun werden alle heruntergeladenen Daten, in unserem Fall für APPLE-Aktien, an einem Ort gespeichert.
+   ![Adapterauswahl für die Instrumentzuordnung](../../../images/hydra_security_mappings_selector.png)
+
+3. Klicken Sie auf **+**. Tragen Sie in **Instrumentencode** und **Börsensegmentcode** die StockSharp-Kennung ein. Geben Sie in **Code im Adapter** und **Börsensegmentcode im Adapter** die Kennung für die ausgewählte Verbindung ein. Im Beispiel wird `BTC-USD@CRYPTO` dem ByBit-Instrument `BTCUSDT@BBITLIN` zugeordnet.
+4. Klicken Sie auf **Speichern**. Wiederholen Sie den Vorgang für jede weitere Verbindung.
+
+   ![Ausgefüllte Instrumentzuordnung für ByBit](../../../images/hydra_security_mappings_example.png)
+
+Für Zuordnungen zum **Hydra-Server** öffnen Sie **Marktdaten** → **Instrumente und Verbindungen**.
+
+![Instrumentzuordnungen für den Hydra-Server](../../../images/designer_security_mapping_01_00.png)

@@ -18,7 +18,7 @@ Al hacer clic en el botón **Añadir** ![Designer botón Añadir 00](../../image
 
 ![Terminal Inicio rápido 02](../../images/terminal_quick_start_02.png)
 
-En el libro de órdenes, después de hacer clic en el botón **Configuración** ![Designer elemento gráfico 01](../../images/designer_schedule_01.png), aparece un panel donde puede especificar el **Instrumento** y la **Cartera** para las operaciones. Aquí también puede ajustar la profundidad del libro de órdenes. Para obtener más información sobre cómo trabajar con un libro de órdenes, consulte la sección [Libro de órdenes](user_interface/components/order_book.md).
+En el libro de órdenes, después de hacer clic en el botón **Configuración**, aparece un panel donde puede especificar el **Instrumento** y la **Cartera** para las operaciones. Aquí también puede ajustar la profundidad del libro de órdenes. Para obtener más información sobre cómo trabajar con un libro de órdenes, consulte la sección [Libro de órdenes](user_interface/components/order_book.md).
 
 ![Terminal Inicio rápido 03](../../images/terminal_quick_start_03.png)
 

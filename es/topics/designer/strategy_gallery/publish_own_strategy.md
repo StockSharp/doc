@@ -24,6 +24,4 @@ Al publicar actualizaciones, no es necesario introducir todos los parámetros de
 
 ![Publicación de su estrategia 02](../../../images/designer_publish_02.png)
 
-Después de hacer clic en el botón **Aceptar**, aparecerá una ventana indicando que la actualización se realizó correctamente:
-
-![Publicación de su estrategia 03](../../../images/designer_publish_03.png)
+Después de hacer clic en el botón **Aceptar**, aparecerá una ventana indicando que la actualización se realizó correctamente.

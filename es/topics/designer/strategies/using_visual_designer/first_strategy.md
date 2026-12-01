@@ -10,7 +10,9 @@ Después de hacer clic en el botón **Añadir** ![Designer Panel de circuitos 01
 
 ![Designer Creación de una estrategia 01](../../../../images/designer_creation_of_strategy_01.png)
 
-2. Para trabajar cómodamente, abra y fije los paneles **Paleta** y **Parámetros de elemento** del área **Esquemas** haciendo clic en el botón ![Designer Creación algorítmica de cubos 13](../../../../images/designer_algorithm_creation_of_elements_13.png). El resultado será una ventana del siguiente tipo.
+2. Abra **Paleta** y **Parámetros de elemento** en la pestaña del esquema. Si un panel está contraído en un borde, haga clic en su pestaña lateral y luego en la chincheta del encabezado para mantenerlo abierto.
+
+   ![Botones de fijación en los paneles del esquema](../../../../images/designer_algorithm_creation_of_elements_13.png)
 
 ![Designer Creación algorítmica de cubos 00](../../../../images/designer_algorithm_creation_of_elements_00.png)
 

@@ -10,12 +10,14 @@ The Synchronization block is designed to accumulate and synchronize data from va
 
 ## Parameters
 
-- **Interval**: Sets the time after which data must be updated or deleted. If an incoming value arrives with a time exceeding the previous value plus the interval, old data is cleared, and a new batch of data accumulation begins.
-- **Clear items**: If this option is activated, data are cleared after their accumulation for all connected incoming sockets, or data are accumulated until data from the next time interval appears.
+- **Interval** determines the time window each value belongs to. A complete group requires one value from each connected input for the same window.
+- **Clear items** clears the stored input values after a complete group is emitted. When this option is off, the latest values can be reused within the same window.
 
 ## Usage Examples
 
 1. Creating a custom index for multiple stocks, where you need to consider different time series from various data sources.
 2. Arbitrage between different markets using synchronized time data to identify temporal price differences.
+
+In this example, the block matches five-minute candles for `ETHUSDT@BNBFT` and `BTCUSDT@BNBFT`. The converters then extract the closing prices, and `a / b` sends the ETH-to-BTC ratio to the chart. An interval with a missing candle produces no point.
 
 ![Designer Sync 01](../../../../../../images/designer_sync_01.png)

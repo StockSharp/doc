@@ -1,21 +1,19 @@
 # Interfaz
 
-Después de añadir una estrategia a la carpeta **En vivo**, al hacer doble clic en la estrategia añadida se abrirá una pestaña titulada "En vivo [Nombre de la estrategia]". Al navegar a esta pestaña, la pestaña **En vivo** se abrirá automáticamente en la **Cinta**. En la pestaña **En vivo**, puede especificar el instrumento y la cartera con los que trabajará la estrategia. Al pulsar el botón **Iniciar**, se inicia la negociación en vivo para la estrategia; al pulsar el botón **Detener**, se detiene.
+Abra la copia de la estrategia en la carpeta **En vivo**. En la pestaña **En vivo** de la cinta, seleccione la **Cartera** y el **Instrumento**. Pulse **Inicio** para ejecutar la estrategia y **Detener** para terminar la ejecución.
 
-![Designer Interfaz de negociación en vivo 00](../../../images/designer_interface_live_trade_00.png)
+![Copia de negociación en Designer](../../../images/designer_interface_live_trade_00.png)
 
-La pestaña de la estrategia contiene el Diseñador de estrategias para esquemas y elementos componentes, similar al descrito en [Diseñador de estrategias](../strategies/using_visual_designer/diagram_panel.md). Además, la pestaña incluye el panel [Propiedades de negociación en vivo](../user_interface/components/live_settings.md), que de forma predeterminada está contraído y fijado al lado derecho de la pestaña.
+La pestaña de la estrategia muestra el gráfico, las órdenes, las operaciones, las posiciones y las estadísticas. Abra paneles adicionales desde el grupo de componentes. Consulte las [propiedades de negociación en vivo](../user_interface/components/live_settings.md).
 
-Añadir una estrategia a **En vivo** implica copiarla desde el código original (en el caso de usar [esquemas](../strategies/using_visual_designer.md) o [código](../strategies/using_code.md)). Por lo tanto, los cambios en el algoritmo dentro de la copia **En vivo** no afectan al original. Al iniciar la estrategia, si hay una discrepancia entre **En vivo** y el original, se mostrará una advertencia:
+Al añadir una estrategia a **En vivo**, Designer copia el [esquema](../strategies/using_visual_designer.md) o el [código](../strategies/using_code.md) original. Edite el original en la carpeta **Backtest**. Si inicia la copia de negociación después de modificar el original, Designer le pregunta si quiere actualizarla.
 
-![Designer Interfaz de negociación en vivo 01](../../../images/designer_interface_live_trade_01.png)
+![Confirmación para actualizar la copia de negociación](../../../images/designer_interface_live_trade_01.png)
 
-- **Sí** significa aplicar los cambios del original a la copia **en vivo**.
-- **No** significa ignorar la diferencia e iniciar la copia **en vivo** sin aplicar cambios.
-- **Cancelar** significa no iniciar nada.
-
-Los cambios en la copia **En vivo** deben ser mínimos, orientados a pruebas y a su posterior transferencia al original. De lo contrario, existe el riesgo de perder cambios si la copia **En vivo** se actualiza a la versión del original.
+- **Sí** aplica los cambios del original e inicia la copia actualizada.
+- **No** inicia la copia de negociación guardada.
+- **Cancelar** deja la estrategia detenida.
 
 ## Véase también
 
-[Configuración de conexión](../connections_settings.md)
+[Configuración de la conexión](../connections_settings.md)

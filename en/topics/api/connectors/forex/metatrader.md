@@ -47,9 +47,9 @@ Both connectors are used in the same way, so below is the description of the pro
 
     ![MT 5](../../../../images/mt_5.png)
 
-12. Connection to MT goes through the FIX protocol, using the [FIX protocol](../common/fix_protocol.md) connector. The program [Terminal](../../../terminal.md) was used for demonstration. Below are settings for transactional connection and market data connection (for MT5, the default port is 23001 instead of 23000):
+12. Open the connection settings in [Terminal](../../../terminal.md). Add the MetaTrader adapters for transactions and market data. Both use the [FIX protocol](../common/fix_protocol.md). The screenshots show MT4 using `127.0.0.1:23000`. The default port for MT5 is `23001`.
 
-    ![MT 6](../../../../images/mt_6.png)![MT 7](../../../../images/mt_7.png)
+    ![MetaTrader transaction connection in Terminal](../../../../images/mt_6.png)![MetaTrader market data connection in Terminal](../../../../images/mt_7.png)
 
     Similar settings need to be made in [Designer](../../../designer.md), [Hydra](../../../hydra.md), or any API programs.
 
@@ -59,9 +59,7 @@ Both connectors are used in the same way, so below is the description of the pro
     > - The script must be launched before connecting StockSharp to MetaTrader and kept running as long as this connection is needed.  
     > - To see historical candles in StockSharp, they need to be downloaded from the MetaTrader server. How to do this, read in MetaTrader's documentation.
 
-    In case of a successful connection, the example should show a list of instruments and accounts:
-
-    ![MT 8](../../../../images/mt_8.png)
+    After connecting, open the [Instruments](../../../terminal/user_interface/components/instruments.md) and [Portfolios](../../../terminal/user_interface/portfolios.md) panels to see the instruments and accounts returned by the connection.
 
 13. In case of errors, the connector logs are kept, which are available in the folder **Experts\\StockSharp\\Data\\Log**:
 

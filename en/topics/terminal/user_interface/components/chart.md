@@ -8,11 +8,11 @@ To add a new area, click the ![Designer Creation tool 00](../../../../images/des
 
 To add a new element to the chart, right-click anywhere in the chart area and select the required element; available options include candles, indicators, orders, and own trades.
 
-The upper-left corner of each chart shows all graphical elements added to the chart. If you clear the checkbox ![Designer Schedule 00](../../../../images/designer_schedule_00.png) for a graphical element, that element is also removed from the chart.
+The upper-left corner of each chart shows all graphical elements added to the chart. If you clear the checkbox for a graphical element, that element is hidden.
 
-Clicking ![Designer Schedule 01](../../../../images/designer_schedule_01.png) opens the settings for the graphic element.
+Clicking the gear icon opens the settings for the graphic element.
 
-![Designer Schedule 02](../../../../images/designer_schedule_02.png)
+![Candle series settings](../../../../images/terminal_candle_series_settings.png)
 
 ## Trading from the chart
 
@@ -37,19 +37,25 @@ The **Clipboard (as image)** button copies the chart picture so that you can pas
 
 The chart is scrolled with the **←** and **→** arrows, the **Home** and **End** keys go to the beginning and the end of the data, and **+** and **−** change the scale.
 
+The mouse wheel zooms around the pointer. Hold **Shift** while scrolling to move the time range or **Ctrl** to move the price range. Drag from an empty spot on the plot with the left mouse button to move the view on both axes.
+
+Double-click an empty spot on the plot or the time axis to show all loaded data. Double-click the price axis to fit the price range to the data in view and keep the selected time range.
+
 ![Terminal chart settings window](../../../../images/terminal_panel_graphics_02.png)
 
 In the graphical element settings, you can set the required chart style: Japanese candles, bars, box chart, cluster profile, etc.
 
-![Designer Schedule 04](../../../../images/designer_schedule_04.png)
+For the box chart and cluster profile, enable **Volume profile** when adding the candle series. A series built from trades then includes the volume at each price level.
+
+![Candle styles in Terminal](../../../../images/designer_schedule_04.png)
 
 For a box chart, candles can also be grouped; the grouping order is set in the fields: the multiplier of the 2nd timeframe and the multiplier of the 3rd timeframe.
 
-![Designer Schedule 05](../../../../images/designer_schedule_05.png)
+![Box chart grouping](../../../../images/designer_schedule_05.png)
 
 There is a toolbar above the chart, where you can select auto scroll, auto-zoom, legend modes and other general chart settings. You can also select the elements to draw on the chart: lines, levels, pointers, rectangle, text.
 
-![Designer Schedule 03](../../../../images/designer_schedule_03.png)
+![Chart drawings in Terminal](../../../../images/terminal_chart_annotations.png)
 
 ## See also
 

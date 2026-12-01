@@ -47,9 +47,9 @@
 
     ![MetaTrader 截图 5](../../../../images/mt_5.png)
 
-12. 与 MT 的连接通过 FIX 协议进行，使用 [FIX 协议](../common/fix_protocol.md) 连接器。演示使用了程序 [Terminal](../../../terminal.md)。以下是交易连接和市场数据连接的设置（对于 MT5，默认端口是 23001 而不是 23000）：
+12. 在 [Terminal](../../../terminal.md) 中打开连接设置，添加用于交易和市场数据的 MetaTrader 适配器。两者均使用 [FIX 协议](../common/fix_protocol.md)。截图中的 MT4 使用 `127.0.0.1:23000`。MT5 的默认端口为 `23001`。
 
-    ![MetaTrader 截图 6](../../../../images/mt_6.png)![MetaTrader 截图 7](../../../../images/mt_7.png)
+    ![Terminal 中的 MetaTrader 交易连接](../../../../images/mt_6.png)![Terminal 中的 MetaTrader 市场数据连接](../../../../images/mt_7.png)
 
     在 [Designer](../../../designer.md)、[Hydra](../../../hydra.md) 或任何 API 程序中也需要进行类似设置。
 
@@ -59,9 +59,7 @@
     > - 在将 StockSharp 连接到 MetaTrader 之前，必须先启动脚本，并在需要该连接期间保持脚本运行。
     > - 要在 StockSharp 中查看历史K线，需要先从 MetaTrader 服务器下载它们。具体操作请参阅 MetaTrader 文档。
 
-    如果连接成功，示例应显示交易品种和账户列表：
-
-    ![MetaTrader 截图 8](../../../../images/mt_8.png)
+    连接后，打开[交易品种](../../../terminal/user_interface/components/instruments.md)和[投资组合](../../../terminal/user_interface/portfolios.md)面板，查看连接返回的交易品种和账户。
 
 13. 如果发生错误，连接器日志将被保留，可在文件夹 **Experts\\StockSharp\\Data\\Log** 中找到：
 

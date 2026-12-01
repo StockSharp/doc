@@ -1,10 +1,10 @@
 # Gestión de riesgos
 
-En los paneles [Configuración de pruebas históricas](components/backtesting_settings.md) y [Configuración en vivo](components/live_settings.md), puede establecer la configuración de control de riesgos.
+Abra una estrategia y seleccione **Riesgos** en la pestaña [**Backtest**](components/backtesting_settings.md) o [**En vivo**](components/live_settings.md). Detenga la estrategia antes de editar sus reglas. **OK** guarda las reglas con la configuración. **Cancelar** descarta los cambios.
 
 En la ventana Riesgos, es necesario seleccionar una **Regla de riesgo**, configurar la condición de activación para la **Regla de riesgo** y la acción (cerrar posiciones, detener negociación, cancelar órdenes) que se ejecutará cuando ocurra la condición de la **Regla de riesgo**.
 
-Es posible usar varias reglas de riesgo del mismo tipo con distintas acciones. Por ejemplo, en la captura siguiente, si el volumen de la orden es 20, se ejecutan las acciones de cancelar órdenes y detener la negociación.
+Puede configurar varias reglas del mismo tipo con distintas acciones. Para cada mensaje que comprueba, la estrategia ejecuta la acción de la primera regla aplicable de la lista guardada. En el ejemplo de abajo, un volumen de orden de al menos 20 activa la primera regla, que cancela órdenes.
 
 ![Designer Regla de riesgo](../../../images/designer_risk_rule.png)
 

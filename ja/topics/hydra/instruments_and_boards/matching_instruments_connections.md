@@ -8,19 +8,19 @@
 
 銘柄と接続を照合するには、次の手順を実行します。
 
-1. **マーケットデータ** メニューで **銘柄と接続** 項目を選択します。![Designer 銘柄マッピング 01 00](../../../images/designer_security_mapping_01_00.png)
-2. 接続のリストで必要な接続を選択します。![Designer 銘柄マッピング 01](../../../images/designer_security_mapping_01.png)
-3. すべての列に入力します。
+1. ツールバーの **銘柄** を開き、銘柄パネルで **マッピング** をクリックします。
 
-   例:
+   ![銘柄パネルのマッピング](../../../images/hydra_security_mappings_open.png)
 
-   APPLE 株式銘柄。
-   - 接続 - **Interactive Brokers**。![Designer 追加ボタン 00](../../../images/designer_creation_tool_00.png) ボタンをクリックすると、新しい行が追加されます。
-   - **銘柄コード** 列と **ボードコード** 列に、銘柄コードとボードコードを指定します。**アダプター内の銘柄コード** 列と **アダプター内のボードコード** 列には、外部取引システムで指定されている銘柄コードとボードコードを指定します。**OK** をクリックします。![Designer 銘柄マッピング 01 01](../../../images/designer_security_mapping_01_01.png)
-   - **Interactive Brokers** 接続と **CQG Continuum** 接続について、同じ方法で手順を繰り返します。
+2. 一覧から **ByBit** などのアダプターを選択します。
 
-   | **Interactive Brokers**                                                           | **CQG Continuum**                                                                 |
-   | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-   | ![Designer 銘柄マッピング 01 02](../../../images/designer_security_mapping_01_02.png) | ![Designer 銘柄マッピング 01 03](../../../images/designer_security_mapping_01_03.png) |
-4. これで、ダウンロードされたすべてのデータ（この例では APPLE 株式のデータ）が 1 か所に保存されます。
+   ![銘柄マッピングのアダプター選択](../../../images/hydra_security_mappings_selector.png)
 
+3. **+** をクリックします。**銘柄コード** と **取引所ボードコード** に StockSharp の識別子を入力します。**アダプターのコード** と **アダプター内の取引所ボードコード** に選択した接続での識別子を入力します。この例では `BTC-USD@CRYPTO` を ByBit の `BTCUSDT@BBITLIN` に対応付けています。
+4. **保存** をクリックします。マッピングが必要な接続ごとに同じ手順を繰り返します。
+
+   ![ByBit の銘柄マッピングの例](../../../images/hydra_security_mappings_example.png)
+
+**Hydraサーバー** のマッピングを設定するには、**マーケットデータ** → **銘柄と接続** を開きます。
+
+![Hydraサーバーの銘柄マッピング](../../../images/designer_security_mapping_01_00.png)

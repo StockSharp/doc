@@ -1,6 +1,7 @@
 # Hedging
 
-![Designer Hedging 00](../../../../../../images/designer_hedging_00.png)
+> [!NOTE]
+> This page documents a legacy block omitted from the current Designer palette.
 
 The cube is used to hedge positions on options.
 

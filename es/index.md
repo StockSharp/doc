@@ -27,7 +27,7 @@ S# funciona con cualquier bróker, bolsa o fuente de datos compatible con los co
 
 ### Hydra
 
-![Captura de Acerca de StockSharp 2](images/stocksharptitle_1.png)
+![Ventana principal de Hydra](images/hydra_main.png)
 
 [Hydra](topics/hydra.md) descarga automáticamente datos de mercado históricos y en tiempo real:
 

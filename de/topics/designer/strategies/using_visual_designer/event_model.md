@@ -4,7 +4,7 @@ Der Ansatz zum Erstellen von Schemas im [Designer](../../../designer.md) basiert
 
 Jeder Würfel im [Designer](../../../designer.md), der einen Ausgabeparameter hat, ist ein Ereigniserzeuger. Würfel mit einem Eingabeparameter können das Ereignis abonnieren, das vom ausgehenden Parameter erzeugt wird. Ein Ereignis zu abonnieren bedeutet nichts anderes, als eine Verbindungslinie zwischen zwei Würfeln zu erstellen.
 
-Zum Beispiel erzeugt der Würfel [Orderbuch](elements/market_depths/order_book.md) ein Ereignis zur Änderung des Orderbuchs. Im Voraus ist nicht bekannt, wann eine Änderung eintritt. Wenn Sie eine Verbindungslinie zwischen dem Würfel [Orderbuch](elements/market_depths/order_book.md) und dem Würfel [Konverter](elements/converters/converter.md) erstellen, wird ein Abonnement für die Orderbuchänderung eingerichtet, damit diese anschließend mit dem Würfel [Konverter](elements/converters/converter.md) weiterverarbeitet werden kann usw.:
+Im Beispiel übergibt der Würfel [Orderbuch](elements/market_depths/order_book.md) jede Aktualisierung an den verbundenen [Konverter](elements/converters/converter.md). Der Konverter liest `Bids[4].Price` und gibt den fünften Geldkurs an die verbundenen Würfel weiter.
 
 ![Designer Ereignismodell 00](../../../../images/designer_event_model_00.png)
 

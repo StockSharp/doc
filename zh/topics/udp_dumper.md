@@ -8,7 +8,7 @@
 
 1. 首次启动时，应用程序会显示以下界面：![UDP Dumper 截图 1](../images/dumper_1.png)
 2. 添加网络数据流时，既可以手动添加，也可以从交易所配置文件中自动加载全部数据流。为此，请单击以下按钮：![UDP Dumper 截图 2](../images/dumper_2.png)
-3. 在打开的窗口中找到所需的交易所配置文件并将其打开：![UDP Dumper 截图 3](../images/dumper_3.png)
+3. 打开交易所的配置文件。在设置窗口中选择方言和频道，然后确认导入。 ![UDP Dumper 截图 3](../images/dumper_3.png)
 4. 程序会从文件中加载所有数据流及其 IP 地址和端口设置：![UDP Dumper 截图 4](../images/dumper_4.png)
 5. 选择所需的数据流，然后单击开始下载按钮：![UDP Dumper 截图 5](../images/dumper_5.png)
 6. 如果设置正确，程序将开始接收 UDP 数据报并将其写入磁盘，同时显示每个数据流已接收的字节数：![UDP Dumper 截图 6](../images/dumper_6.png)

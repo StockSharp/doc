@@ -6,6 +6,8 @@ Na estratégia, pode utilizar vários tipos diferentes de livros de ordens (ou d
 
 ![Designer Painel de profundidade de mercado](../../../../images/designer_panel_market_depth.png)
 
+A imagem mostra a fonte `Raw book` num teste histórico com os dados de BTCUSDT. O seletor também disponibiliza o livro agrupado e o livro com os níveis de preço em falta preenchidos para a mesma estratégia.
+
 ## Conteúdo recomendado
 
 [Posições](positions.md)

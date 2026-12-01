@@ -1,49 +1,28 @@
-# Exemplo de execução ao vivo
+# Executar uma estratégia no Binance Futures Demo
 
-Para executar um exemplo em **Ao vivo**, irá precisar de:
+O esquema `Sample candles` apresenta velas de cinco minutos de BTCUSDT do Binance Futures Demo. Use este exemplo para testar a ligação, iniciar a estratégia, explorar o gráfico e parar a execução.
 
-1. Terminal de teste **IB Trader Workstation (TWS) Demo** da [Interactive Brokers](../../api/connectors/stock_market/interactive_brokers.md), que pode obter no site do fabricante.
+1. Nas [definições da ligação](../connections_settings.md), adicione [Binance](../../api/connectors/crypto_exchanges/binance.md). Ative o modo de demonstração, selecione a secção Futures, introduza a chave API e o segredo da conta de demonstração e estabeleça a ligação.
+2. Na pasta **Backtest**, clique com o botão direito em `Sample candles` e escolha **Em tempo real**. O Designer abre a cópia de negociação num novo separador.
 
-2. Configurar o terminal IB TWS Demo para funcionar com o [Designer](../../designer.md). Consulte **Exemplo de definições do IB TWS** na secção [Interactive Brokers](../../api/connectors/stock_market/interactive_brokers.md).
+   ![Comando Em tempo real no menu de contexto da estratégia de exemplo](../../../images/designer_example_of_live_trading_00.png)
 
-3. Configurar a ligação ao IB TWS Demo no [Designer](../../designer.md) e ligar.
+3. No separador **Em tempo real** do friso, selecione a conta de demonstração em **Portfólio** e BTCUSDT em **Instrumento**.
 
-4. Transferir o histórico para o instrumento necessário. Por exemplo, será usado o instrumento **AAPL@NASDAQ**. A estratégia utilizará velas com um período de 5 segundos e o histórico não será necessário, mas esse histórico será suficiente para demonstrar a possibilidade.
+   ![Separador Em tempo real com BTCUSDT e o botão Iniciar](../../../images/designer_example_of_live_trading_01.png)
 
-![Designer Exemplo de negociação ao vivo 00](../../../images/designer_example_of_live_trading_00.png)
+4. Prima **Iniciar** e abra **Gráfico**. O Designer carrega as velas de cinco minutos de BTCUSDT da plataforma.
 
-5. Configurar e executar a estratégia.
+   ![Velas de cinco minutos de BTCUSDT no gráfico da estratégia](../../../images/designer_example_of_live_trading_02.png)
 
-No exemplo com a estratégia SMA serão usados os seguintes parâmetros.
+5. Rode a roda do rato sobre o gráfico para ampliar uma parte do histórico.
 
-- Instrumento **AAPL@NASDAQ**
-- Armazenamento padrão **\\Documents\\StockSharp\\Designer\\Storage**
-- Formato de armazenamento - **CSV**
-- Tipo de dados obtidos do armazenamento - **Ticks**
-- Velas com período de 5 s
-- Volume - 100
-- Dias de histórico - 2
+   ![Pormenor ampliado do gráfico da estratégia em execução](../../../images/designer_example_of_live_trading_03.png)
 
-![Designer Exemplo de negociação ao vivo 01](../../../images/designer_example_of_live_trading_01.png)
+6. Prima **Parar**. Depois de parar a estratégia, **Iniciar** fica novamente disponível.
 
-Depois de configurar todos os parâmetros necessários, inicie a negociação em tempo real da estratégia clicando no botão ![Designer Painel de circuitos 02](../../../images/designer_panel_circuits_02.png) **Iniciar**.
+   ![Estratégia de exemplo depois de parar](../../../images/designer_example_of_live_trading_04.png)
 
-Depois de clicar no botão ![Designer Painel de circuitos 02](../../../images/designer_panel_circuits_02.png) **Iniciar**, o gráfico começará a apresentar todo o histórico transferido dos 2 dias:
+## Ver também
 
-![Designer Exemplo de negociação ao vivo 02](../../../images/designer_example_of_live_trading_02.png)
-
-Depois de transferir todo o histórico do [Armazenamento de dados de mercado](../market_data_storage.md) e a tabela de negócios anónimos do terminal, a estratégia começará a negociar.
-
-Abaixo estão os gráficos do [Designer](../../designer.md) e do terminal de negociação para o mesmo período.
-
-![Designer Exemplo de negociação ao vivo 03](../../../images/designer_example_of_live_trading_03.png)
-
-Gráfico do [Designer](../../designer.md):
-
-![Designer Exemplo de negociação ao vivo 04](../../../images/designer_example_of_live_trading_04.png)
-
-Gráfico do terminal de negociação:
-
-## Consulte também
-
-[Armazenamento de dados de mercado](../market_data_storage.md)
+[Interface de negociação em tempo real](user_interface.md)

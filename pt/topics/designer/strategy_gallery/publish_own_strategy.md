@@ -24,6 +24,4 @@ Ao publicar atualizações, não é necessário introduzir novamente todos os pa
 
 ![Publicar a sua estratégia 02](../../../images/designer_publish_02.png)
 
-Depois de clicar no botão **Confirmar**, aparecerá uma janela a indicar uma atualização bem-sucedida:
-
-![Publicar a sua estratégia 03](../../../images/designer_publish_03.png)
+Depois de clicar no botão **Confirmar**, aparecerá uma janela a indicar uma atualização bem-sucedida.

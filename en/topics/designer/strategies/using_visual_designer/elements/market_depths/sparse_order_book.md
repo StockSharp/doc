@@ -4,19 +4,19 @@
 
 ![Designer Sparse order book 00](../../../../../../images/designer_sparse_orderbook_00.png)
 
-The cube is used to obtain a sparse order book for the specified instrument.
+The cube fills gaps on both sides of the order book and between the best bid and ask. The inserted levels have zero volume. With a price step of 1, the screenshot shows inserted levels at 98 and 101.
 
 ### Incoming sockets
 
-- Order book - the order book that needs to be thinned.
+- Order book – the original order book.
 
 ### Outgoing sockets
 
-- Order book - the sparse order book.
+- Order book – the order book with the missing levels filled in.
 
 ### Parameters
 
-- **Price Range** - The range of prices, with steps at which the order book will be thinned.
+- **Price range** – the step between inserted levels, in price units.
 
 ## Recommended content
 

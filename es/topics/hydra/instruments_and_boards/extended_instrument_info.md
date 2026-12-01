@@ -1,6 +1,6 @@
 # Información extendida del instrumento
 
-Las fuentes de información extendida son archivos **CSV** ubicados en la carpeta `c:\\Users\\Users\\Documents\\StockSharp\\Hydra\\Extended info\\`. Se cargan automáticamente al iniciar [Hydra](../../hydra.md).
+Al iniciarse, [Hydra](../../hydra.md) lee automáticamente la información extendida de los instrumentos de los archivos **CSV** en `StockSharp/HydraAvalonia/Extended info` dentro de la carpeta Documentos del usuario. La edición de WPF usa allí `StockSharp/Hydra/Extended info`.
 
 La información extendida puede incluir cualquier detalle adicional sobre un instrumento (por ejemplo, país, ciudad, mercado, etc.).
 

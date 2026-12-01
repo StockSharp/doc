@@ -6,6 +6,8 @@ In the strategy, you can use several different types of order books (or from dif
 
 ![Designer Panel Market Depth](../../../../images/designer_panel_market_depth.png)
 
+The screenshot shows the `Raw book` source in a backtest on BTCUSDT history. The selector also offers the grouped book and the book with missing price levels filled in for the same strategy.
+
 ## Recommended content
 
 [Positions](positions.md)

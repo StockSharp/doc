@@ -47,9 +47,9 @@ Ambos os conectores são utilizados da mesma forma, pelo que abaixo é descrito 
 
     ![Captura de tela de MetaTrader 5](../../../../images/mt_5.png)
 
-12. A ligação ao MT é feita através do protocolo FIX, utilizando o conector [Protocolo FIX](../common/fix_protocol.md). O programa [Terminal](../../../terminal.md) foi utilizado para demonstração. Abaixo encontram-se as definições para a ligação transacional e para a ligação de dados de mercado (para MT5, a porta predefinida é 23001 em vez de 23000):
+12. Abra as definições de ligação no [Terminal](../../../terminal.md). Adicione os adaptadores MetaTrader para transações e dados de mercado. Ambos usam o [protocolo FIX](../common/fix_protocol.md). As imagens mostram o MT4 com `127.0.0.1:23000`. A porta predefinida do MT5 é `23001`.
 
-    ![Captura de tela de MetaTrader 6](../../../../images/mt_6.png)![Captura de tela de MetaTrader 7](../../../../images/mt_7.png)
+    ![Ligação de transações do MetaTrader no Terminal](../../../../images/mt_6.png)![Ligação de dados de mercado do MetaTrader no Terminal](../../../../images/mt_7.png)
 
     Definições semelhantes devem ser efetuadas no [Designer](../../../designer.md), no [Hydra](../../../hydra.md) ou em quaisquer programas de API.
 
@@ -59,9 +59,7 @@ Ambos os conectores são utilizados da mesma forma, pelo que abaixo é descrito 
     > - O script deve ser iniciado antes de ligar o StockSharp ao MetaTrader e mantido em execução enquanto esta ligação for necessária.  
     > - Para ver velas históricos no StockSharp, estes têm de ser descarregados do servidor MetaTrader. Para saber como fazê-lo, leia a documentação do MetaTrader.
 
-    Em caso de ligação bem-sucedida, o exemplo deverá mostrar uma lista de instrumentos e contas:
-
-    ![Captura de tela de MetaTrader 8](../../../../images/mt_8.png)
+    Depois de ligar, abra os painéis de [instrumentos](../../../terminal/user_interface/components/instruments.md) e [carteiras](../../../terminal/user_interface/portfolios.md) para ver os instrumentos e as contas recebidos.
 
 13. Em caso de erros, são mantidos registos do conector, disponíveis na pasta **Experts\\StockSharp\\Data\\Log**:
 

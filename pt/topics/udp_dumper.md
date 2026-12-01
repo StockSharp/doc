@@ -8,7 +8,7 @@ Instale o UDPDumper através do [Instalador](installer.md).
 
 1. No primeiro arranque, a aplicação apresenta o seguinte:![Captura de ecrã de UDP Dumper 1](../images/dumper_1.png)
 2. Para adicionar fluxos de rede, adicione-os manualmente ou carregue todos os fluxos a partir dos ficheiros de configuração da bolsa. Para isso, clique no botão:![Captura de ecrã de UDP Dumper 2](../images/dumper_2.png)
-3. Na janela apresentada, deve localizar o ficheiro de configuração pretendido da bolsa e abri-lo:![Captura de ecrã de UDP Dumper 3](../images/dumper_3.png)
+3. Abra o ficheiro de configuração da bolsa. Na janela de definições, selecione o dialeto e os canais e confirme a importação. ![Captura de ecrã de UDP Dumper 3](../images/dumper_3.png)
 4. Todos os fluxos com definições de endereços IP e portas serão carregados a partir de um ficheiro:![Captura de ecrã de UDP Dumper 4](../images/dumper_4.png)
 5. Selecione os fluxos necessários e clique no botão para iniciar a transferência:![Captura de ecrã de UDP Dumper 5](../images/dumper_5.png)
 6. Se as definições estiverem corretas, o programa começará a receber datagramas UDP e a gravá-los no disco. A aplicação mostrará o número de bytes recebidos para cada fluxo:![Captura de ecrã de UDP Dumper 6](../images/dumper_6.png)

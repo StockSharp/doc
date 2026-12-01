@@ -8,11 +8,11 @@ Para añadir una nueva área, haga clic en el botón ![Designer botón Añadir 0
 
 Para añadir un nuevo elemento al gráfico, haga clic derecho en cualquier lugar del área del gráfico y seleccione el elemento requerido; las opciones disponibles incluyen velas, indicadores, órdenes y operaciones propias.
 
-La esquina superior izquierda de cada gráfico muestra todos los elementos gráficos añadidos al gráfico. Si desmarca la casilla ![Designer elemento gráfico 00](../../../../images/designer_schedule_00.png) de un elemento gráfico, ese elemento también se elimina del gráfico.
+La esquina superior izquierda de cada gráfico muestra todos los elementos gráficos añadidos al gráfico. Si desmarca la casilla de un elemento gráfico, ese elemento se oculta.
 
-Al hacer clic en ![Designer elemento gráfico 01](../../../../images/designer_schedule_01.png), se abre la configuración del elemento gráfico.
+Al hacer clic en el icono de engranaje, se abre la configuración del elemento gráfico.
 
-![Designer elemento gráfico 02](../../../../images/designer_schedule_02.png)
+![Configuración de la serie de velas](../../../../images/terminal_candle_series_settings.png)
 
 ## Negociación desde el gráfico
 
@@ -37,19 +37,25 @@ El botón **Portapapeles (como imagen)** copia la imagen del gráfico para pegar
 
 El gráfico se desplaza con las flechas **←** y **→**, las teclas **Home** y **End** van al principio y al final de los datos, y **+** y **−** cambian la escala.
 
+La rueda del ratón cambia la escala alrededor del puntero. Mantén pulsada **Mayús** al girar la rueda para desplazar el intervalo de tiempo o **Ctrl** para desplazar el rango de precios. Arrastra desde una zona libre del gráfico con el botón izquierdo para mover la vista en ambos ejes.
+
+Haz doble clic en una zona libre del gráfico o en el eje de tiempo para mostrar todos los datos cargados. Haz doble clic en el eje de precios para ajustarlo a los datos visibles y conservar el intervalo de tiempo.
+
 ![Terminal Panel de gráficos 02](../../../../images/terminal_panel_graphics_02.png)
 
 En la configuración del elemento gráfico, puede establecer el estilo de gráfico requerido: velas japonesas, barras, gráfico Box, perfil de clúster, etc.
 
-![Designer elemento gráfico 04](../../../../images/designer_schedule_04.png)
+Para usar el gráfico de caja o el perfil de clúster, activa **Perfil de volumen** al añadir la serie de velas. Al construir las velas a partir de operaciones, la serie incluirá el volumen de cada nivel de precio.
+
+![Estilos de velas en Terminal](../../../../images/designer_schedule_04.png)
 
 Para un gráfico Box, las velas también se pueden agrupar; el orden de agrupación se establece en los campos: multiplicador del segundo marco temporal y multiplicador del tercer marco temporal.
 
-![Designer elemento gráfico 05](../../../../images/designer_schedule_05.png)
+![Agrupación del gráfico de caja](../../../../images/designer_schedule_05.png)
 
 Sobre el gráfico hay una barra de herramientas donde puede seleccionar desplazamiento automático, zoom automático, modos de leyenda y otros ajustes generales del gráfico. También puede seleccionar los elementos que se dibujarán en el gráfico: líneas, niveles, punteros, rectángulo, texto.
 
-![Designer elemento gráfico 03](../../../../images/designer_schedule_03.png)
+![Dibujos en el gráfico de Terminal](../../../../images/terminal_chart_annotations.png)
 
 ## Véase también
 

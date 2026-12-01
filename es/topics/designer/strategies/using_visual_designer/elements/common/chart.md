@@ -2,9 +2,21 @@
 
 ![Designer Panel de gráficos 00](../../../../../../images/designer_panel_graphics_00.png)
 
-El cubo está diseñado para mostrar datos en el gráfico del panel [Gráfico](../../../../user_interface/components/chart.md). Cada elemento corresponde a un área del gráfico y contiene un conjunto de propiedades con las que puede definir un conjunto de ejes en el gráfico, un conjunto de elementos gráficos y los parámetros de su visualización. La adición de cualquier elemento gráfico se realiza pulsando el botón ![Designer Panel de gráficos 01](../../../../../../images/designer_panel_graphics_01.png), y la eliminación pulsando el botón ![Designer Panel de gráficos 02](../../../../../../images/designer_panel_graphics_02.png). Al añadir un elemento gráfico (serie de velas, indicador, operaciones, etc.) en la configuración, se crea un parámetro de entrada especial en el cubo, a través del cual los datos que deben mostrarse se pasarán a este cubo y, como resultado, se mostrarán en el panel [Gráfico](../../../../user_interface/components/chart.md). Al hacer clic en el botón ![Designer Panel de gráficos 03](../../../../../../images/designer_panel_graphics_03.png), se abrirán los elementos gráficos secundarios o su configuración.
+El cubo **Panel de gráfico** envía datos a un área del panel [Gráfico](../../../../user_interface/components/chart.md). Seleccione el cubo y abra **Configuraciones avanzadas**. Las series aparecen en el grupo **Elementos del gráfico**.
 
-Los ejes del área se definen en las propiedades del cubo por separado en horizontal y en vertical: en la línea de la propiedad se ve qué ejes están definidos, el botón **Editar** abre su lista y el botón **Reiniciar** quita los ejes añadidos y deja un eje predeterminado.
+Haga clic en **Añadir** (+) en la fila de velas, indicadores, órdenes u operaciones. Conecte la fuente de datos a la nueva entrada del cubo.
+
+![Añadir una serie](../../../../../../images/designer_panel_graphics_01.png)
+
+Seleccione una serie en su fila y haga clic en **Propiedades**. Haga clic en **OK** para aplicar los cambios.
+
+![Configuración de una serie del gráfico](../../../../../../images/designer_panel_graphics_03.png)
+
+Seleccione una serie y haga clic en **Eliminar** (×). Se eliminan la entrada de la serie y su conexión.
+
+![Eliminar la serie seleccionada](../../../../../../images/designer_panel_graphics_02.png)
+
+Las filas horizontal y vertical muestran cuántos ejes hay en cada dirección. Haga clic en el lápiz (**Editar**) para abrir la lista de ejes. Haga clic en la flecha circular (**Reiniciar**) para quitar los ejes adicionales y conservar el predeterminado.
 
 ![Designer Panel de gráficos 04](../../../../../../images/designer_panel_graphics_04.png)
 

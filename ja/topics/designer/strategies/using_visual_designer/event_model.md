@@ -4,7 +4,7 @@
 
 出力パラメーターを持つ各 [Designer](../../../designer.md) キューブは、イベントの生成元です。また、入力パラメーターを持つキューブは、出力パラメーターによって生成されたイベントを購読できます。イベントを購読することは、2 つのキューブ間に接続線を作成することにほかなりません。
 
-たとえば、[板情報](elements/market_depths/order_book.md) キューブはオーダーブック変更イベントを生成します。変更がいつ発生するかは事前には分かりません。[板情報](elements/market_depths/order_book.md) キューブと [コンバーター](elements/converters/converter.md) キューブの間に接続線を作成すると、[コンバーター](elements/converters/converter.md) キューブなどでさらに処理するために、オーダーブック変更に対する購読が行われます:
+この例では、[板情報](elements/market_depths/order_book.md) キューブが更新のたびに接続先の [コンバーター](elements/converters/converter.md) にデータを渡します。コンバーターは `Bids[4].Price` を読み取り、買い板の第 5 レベルの価格を出力につながるキューブへ渡します。
 
 ![Designer イベントモデル 00](../../../../images/designer_event_model_00.png)
 

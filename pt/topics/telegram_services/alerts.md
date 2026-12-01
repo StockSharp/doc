@@ -47,7 +47,7 @@ O canal que criou está agora disponível para as suas estratégias e robôs de 
 
   *No tarifário gratuito, é adicionada uma linha com menção ao site StockSharp. Nos tarifários pagos, esta linha é removida.*
 
-Se tiver vários canais de saída no Telegram e quiser encaminhar diferentes estratégias para canais separados, pode especificar os canais de cada estratégia nas definições:
+Abra as definições de uma estratégia em tempo real e selecione o canal de notificações nas definições remotas. Pode atribuir um canal do Telegram diferente a cada estratégia.
 
 ![Configurações remotas no Designer](../../images/designerremotesettings.png)
 

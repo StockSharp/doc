@@ -1,49 +1,28 @@
-# ライブ実行の例
+# Binance Futures Demo でストラテジーを実行する
 
-**ライブ** で例を実行するには、以下が必要です。
+`Sample candles` スキームは、Binance Futures Demo の BTCUSDT の5分足を表示します。この例で、接続、ストラテジーの開始、チャート操作、停止を確認できます。
 
-1. [Interactive Brokers](../../api/connectors/stock_market/interactive_brokers.md) のテスト用ターミナル **IB Trader Workstation (TWS) Demo**。これはメーカーの Web サイトから入手できます。
+1. [接続設定](../connections_settings.md)で [Binance](../../api/connectors/crypto_exchanges/binance.md) を追加します。デモモードを有効にし、Futures セクションを選択して、デモ口座の API キーとシークレットを入力して接続します。
+2. **バックテスト** フォルダーで `Sample candles` を右クリックし、**ライブ** を選択します。Designer が取引用のコピーを新しいタブで開きます。
 
-2. [Designer](../../designer.md) で動作するように IB TWS Demo ターミナルを設定します。[Interactive Brokers](../../api/connectors/stock_market/interactive_brokers.md) セクションの **IB TWS設定例** を参照してください。
+   ![サンプルストラテジーのコンテキストメニューのライブコマンド](../../../images/designer_example_of_live_trading_00.png)
 
-3. [Designer](../../designer.md) で IB TWS Demo への接続を設定し、接続します。
+3. リボンの **ライブ** タブで、**ポートフォリオ** にデモ口座を、**銘柄** に BTCUSDT を指定します。
 
-4. 必要な銘柄の履歴をダウンロードします。例では **AAPL@NASDAQ** 銘柄を使用します。ストラテジーは 5 秒の時間枠のローソク足を使用し、履歴は不要ですが、このような履歴があれば可能性を示すには十分です。
+   ![BTCUSDT とスタートボタンを表示したライブタブ](../../../images/designer_example_of_live_trading_01.png)
 
-![Designer ライブ取引の例 00](../../../images/designer_example_of_live_trading_00.png)
+4. **スタート** を押し、**チャート** を開きます。Designer が取引所から BTCUSDT の5分足を読み込みます。
 
-5. ストラテジーを設定して実行します。
+   ![ストラテジーのチャートに表示された BTCUSDT の5分足](../../../images/designer_example_of_live_trading_02.png)
 
-SMA ストラテジーを使用する例では、以下のパラメーターを使用します。
+5. チャート上でマウスホイールを回して、履歴の一部を拡大します。
 
-- **AAPL@NASDAQ** 銘柄
-- 標準ストレージ **\\Documents\\StockSharp\\Designer\\Storage**
-- ストレージ形式 - **CSV**
-- ストレージから取得するデータの種類 - **ティック**
-- 時間枠 5 s のローソク足
-- 数量 - 100
-- 履歴日数 - 2
+   ![実行中のストラテジーのチャートを拡大した状態](../../../images/designer_example_of_live_trading_03.png)
 
-![Designer ライブ取引の例 01](../../../images/designer_example_of_live_trading_01.png)
+6. **停止** を押します。ストラテジーが停止すると、**スタート** が再び使用できます。
 
-必要なすべてのパラメーターを設定したら、![Designer 回路パネル 02](../../../images/designer_panel_circuits_02.png) **開始** ボタンをクリックして、ストラテジーのライブ取引を開始します。
-
-![Designer 回路パネル 02](../../../images/designer_panel_circuits_02.png) **開始** ボタンをクリックすると、チャートにはダウンロード済みの 2 日分の履歴全体が表示され始めます。
-
-![Designer ライブ取引の例 02](../../../images/designer_example_of_live_trading_02.png)
-
-[マーケットデータストレージ](../market_data_storage.md) から履歴全体をダウンロードし、ターミナルから匿名取引のテーブルを取得すると、ストラテジーは取引を開始します。
-
-以下は、同じ時間帯についての [Designer](../../designer.md) と取引ターミナルのチャートです。
-
-![Designer ライブ取引の例 03](../../../images/designer_example_of_live_trading_03.png)
-
-[Designer](../../designer.md) のチャート:
-
-![Designer ライブ取引の例 04](../../../images/designer_example_of_live_trading_04.png)
-
-取引ターミナルのチャート:
+   ![停止後のサンプルストラテジー](../../../images/designer_example_of_live_trading_04.png)
 
 ## 関連項目
 
-[マーケットデータストレージ](../market_data_storage.md)
+[ライブ取引のインターフェイス](user_interface.md)

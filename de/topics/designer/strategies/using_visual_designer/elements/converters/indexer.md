@@ -1,6 +1,7 @@
 # Indexer
 
-![Indexer Bildschirmfoto](../../../../../../images/designer_indexer_00.png)
+> [!NOTE]
+> Diese Seite beschreibt einen Baustein aus älteren Designer-Versionen. Die aktuelle Palette führt diesen Baustein nicht mehr.
 
 Das Element wird verwendet, um ein Element aus einer Sammlung mit dem angegebenen Index abzurufen.
 

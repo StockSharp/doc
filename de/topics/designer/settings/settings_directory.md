@@ -4,9 +4,7 @@ Die folgenden Verzeichnisse sind für [Designer](../../designer.md) wichtig:
 
 1. Das Verzeichnis, in dem [Designer](../../designer.md) installiert ist. Aus diesem Ordner können Sie [Designer](../../designer.md) durch Ausführen von **Designer.exe** starten oder [Designer](../../designer.md) durch Ausführen von **Designer.Update.exe** aktualisieren. Das Löschen dieses Verzeichnisses entfernt [Designer](../../designer.md), die Einstellungen von [Designer](../../designer.md) werden jedoch nicht gelöscht.
 
-2. Das Einstellungsverzeichnis von **Designer** befindet sich unter dem Dokumentenordner des Benutzers: …\\StockSharp\\Designer\\ (zum Beispiel c:\\Users\\User\\Documents\\StockSharp\\Designer\\). Das Löschen dieses Verzeichnisses setzt alle [Designer](../../designer.md)-Einstellungen auf ihre Standardwerte zurück. **Alle erstellten Strategien, heruntergeladenen Instrumente und anderen im Einstellungsverzeichnis gespeicherten Informationen werden ZERSTÖRT.**
-
-![Designer Verzeichnis und manuelles Bearbeiten der Daten 00](../../../images/designer_directory_and_edit_data_manually_00.png)
+2. **Designer** speichert Einstellungen und Strategien im Dokumentenordner des Benutzers. Die Avalonia-Version verwendet `StockSharp/DesignerAvalonia`, die WPF-Version verwendet `StockSharp/Designer`. Fehlt der Avalonia-Ordner, legt Designer ihn an und kopiert Einstellungen und Daten aus dem WPF-Ordner, sofern dieser vorhanden ist. Beim Löschen des Avalonia-Ordners gehen die darin gespeicherten Daten verloren. Beim nächsten Start kann Designer die WPF-Daten erneut importieren.
 
 Dieses Verzeichnis enthält die folgenden Ordner und Dateien:
 

@@ -18,7 +18,7 @@ Ao clicar no botão **Adicionar** ![Designer botão Adicionar 00](../../images/d
 
 ![Terminal Início rápido 02](../../images/terminal_quick_start_02.png)
 
-No livro de ofertas, depois de clicar no botão **Definições** ![Designer elemento gráfico 01](../../images/designer_schedule_01.png), aparece um painel onde pode especificar o **Instrumento** e a **Carteira** para os negócios. Aqui também pode ajustar a profundidade do livro de ofertas. Para obter mais informações sobre como trabalhar com um livro de ofertas, consulte a secção [Livro de ofertas](user_interface/components/order_book.md).
+No livro de ofertas, depois de clicar no botão **Definições**, aparece um painel onde pode especificar o **Instrumento** e a **Carteira** para os negócios. Aqui também pode ajustar a profundidade do livro de ofertas. Para obter mais informações sobre como trabalhar com um livro de ofertas, consulte a secção [Livro de ofertas](user_interface/components/order_book.md).
 
 ![Terminal Início rápido 03](../../images/terminal_quick_start_03.png)
 

@@ -8,18 +8,19 @@
 
 要匹配交易品种与连接，请执行以下操作：
 
-1. 在 **市场数据** 菜单中选择 **交易品种和连接** 项。![Designer 交易品种映射 01 00](../../../images/designer_security_mapping_01_00.png)
-2. 在连接列表中选择所需的连接。![Designer 交易品种映射 01](../../../images/designer_security_mapping_01.png)
-3. 填写所有列。
+1. 在工具栏中打开 **交易品种**，然后在交易品种面板中点击 **映射**。
 
-   例如：
+   ![交易品种面板中的映射按钮](../../../images/hydra_security_mappings_open.png)
 
-   以 APPLE 股票为例。
-   - 连接选择 **Interactive Brokers**。单击 ![Designer 添加按钮 00](../../../images/designer_creation_tool_00.png) 按钮，随后将添加一行。
-   - 在 **交易品种代码** 和 **交易板块代码** 列中指定交易品种代码和交易板块代码。在 **适配器中的交易品种代码** 和 **适配器中的交易板块代码** 列中，按照外部交易系统中的定义填写交易品种代码和交易板块代码。单击 **确定**。![Designer 交易品种映射 01 01](../../../images/designer_security_mapping_01_01.png)
-   - 以相同方式为 **Interactive Brokers** 和 **CQG Continuum** 连接重复上述步骤。
+2. 在列表中选择适配器，例如 **ByBit**。
 
-   | **Interactive Brokers**                                                           | **CQG Continuum**                                                                 |
-   | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-   | ![Designer 交易品种映射 01 02](../../../images/designer_security_mapping_01_02.png) | ![Designer 交易品种映射 01 03](../../../images/designer_security_mapping_01_03.png) |
-4. 现在，所有下载的数据（本例中为 APPLE 股票的数据）都会保存到同一位置。
+   ![交易品种映射的适配器选择列表](../../../images/hydra_security_mappings_selector.png)
+
+3. 点击 **+**。在 **交易品种代码** 和 **交易场所代码** 列中填写 StockSharp 标识符。在 **适配器代码** 和 **适配器中的交易场所代码** 列中填写所选连接使用的标识符。示例将 `BTC-USD@CRYPTO` 映射为 ByBit 上的 `BTCUSDT@BBITLIN`。
+4. 点击 **保存**。对需要映射的其他连接重复上述步骤。
+
+   ![ByBit 交易品种映射示例](../../../images/hydra_security_mappings_example.png)
+
+如需配置 **Hydra 服务器** 的映射，请打开 **市场数据** → **交易品种和连接**。
+
+![Hydra 服务器的交易品种映射](../../../images/designer_security_mapping_01_00.png)

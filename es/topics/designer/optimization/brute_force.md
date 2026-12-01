@@ -11,7 +11,7 @@ Se abrirá una pestaña llamada Optimización + 'Nombre de la estrategia' en el 
 - Arriba a la izquierda está **Modo**: **Fuerza bruta** o **Genético**. Debajo hay pestañas: **Parámetros**, con los parámetros de la estrategia que se [iteran](optimization_parameters.md); **Genético**, con la configuración de [Genética](genetic.md); **Configuraciones**, con la configuración de la emulación y del propio optimizador, por ejemplo, cuántas ejecuciones se realizan a la vez (**Paralelo**) y cuántas iteraciones se permiten (**Iteraciones**).
 - A la derecha está **Progreso**: cuánto tiempo ha pasado, cuánto queda aproximadamente y cuántas iteraciones se han completado de las planificadas. Debajo están la pestaña **Tabla**, en la que cada fila es el resultado de probar la estrategia con parámetros únicos, y la pestaña **Gráfico**, que muestra los resultados en forma de [gráfico 3D](3d_chart.md).
 
-Configurar los parámetros para iteración produce más de 1000 iteraciones. Después de iniciar el optimizador, el progreso en la parte superior sobre los resultados mostrará datos sobre el número planificado de iteraciones, cuántas ya se han completado y cuánto tiempo se necesita aproximadamente hasta la finalización:
+El ejemplo prueba dos valores para cada uno de los dos períodos de SMA. El panel de progreso muestra las iteraciones completadas y el tiempo restante estimado. La tabla de resultados contiene una fila por combinación.
 
 ![Designer Optimización 03](../../../images/designer_optimization_03.png)
 

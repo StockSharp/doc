@@ -4,7 +4,7 @@
 
 每个具有输出参数的 [Designer](../../../designer.md) 模块都是事件生成器。具有输入参数的模块可以订阅输出参数所生成的事件。订阅事件实际上就是在两个模块之间创建一条连接线。
 
-例如，[市场深度](elements/market_depths/order_book.md) 模块会生成市场深度变化事件，无法预先知道该变化将在何时发生。在 [市场深度](elements/market_depths/order_book.md) 模块与 [转换器](elements/converters/converter.md) 模块之间创建连接线后，就订阅了市场深度变化事件，以便由 [转换器](elements/converters/converter.md) 模块进行后续处理，依此类推：
+在此示例中，[订单簿](elements/market_depths/order_book.md)模块将每次更新传给连接的[转换器](elements/converters/converter.md)。转换器读取 `Bids[4].Price`，再把买方第五档的价格传递给连接到其输出的模块。
 
 ![Designer 事件模型 00](../../../../images/designer_event_model_00.png)
 

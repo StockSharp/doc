@@ -4,9 +4,7 @@
 
 1. [Designer](../../designer.md) 的安装目录。可以在此目录中运行 **Designer.exe** 启动 [Designer](../../designer.md)，也可以运行 **Designer.Update.exe** 更新 [Designer](../../designer.md)。删除此目录会删除 [Designer](../../designer.md) 程序，但不会删除 [Designer](../../designer.md) 设置。
 
-2. **Designer** 设置目录位于用户的文档文件夹中：…\\StockSharp\\Designer\\（例如 c:\\Users\\User\\Documents\\StockSharp\\Designer\\）。删除此目录会将全部 [Designer](../../designer.md) 设置恢复为默认值，**所有已创建的策略、已下载的交易品种，以及保存在设置目录中的其他信息都将被销毁。**
-
-![Designer 目录和手动编辑数据 00](../../../images/designer_directory_and_edit_data_manually_00.png)
+2. **Designer** 将设置和策略保存在用户的“文档”文件夹中。Avalonia 版使用 `StockSharp/DesignerAvalonia`，WPF 版使用 `StockSharp/Designer`。如果 Avalonia 文件夹不存在，Designer 会创建该文件夹，并在 WPF 文件夹存在时复制其中的设置和数据。删除 Avalonia 文件夹会删除其中保存的数据。下次启动时，Designer 可以再次导入 WPF 数据。
 
 该目录包含以下文件夹和文件：
 

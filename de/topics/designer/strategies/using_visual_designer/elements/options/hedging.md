@@ -1,6 +1,7 @@
 # Absicherung
 
-![Absicherung Bildschirmfoto](../../../../../../images/designer_hedging_00.png)
+> [!NOTE]
+> Diese Seite beschreibt einen Baustein aus älteren Designer-Versionen. Die aktuelle Palette führt diesen Baustein nicht mehr.
 
 Der Würfel wird zur Absicherung von Optionspositionen verwendet.
 

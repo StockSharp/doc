@@ -6,6 +6,8 @@
 
 ![Designer 订单簿面板](../../../../images/designer_panel_market_depth.png)
 
+图中显示的是使用 BTCUSDT 历史数据回测时选择的 `Raw book` 数据源。同一策略还可以在列表中切换到分组后的订单簿，或补齐缺失价格档位后的订单簿。
+
 ## 推荐内容
 
 [持仓](positions.md)

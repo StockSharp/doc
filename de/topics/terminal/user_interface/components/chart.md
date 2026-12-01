@@ -8,11 +8,11 @@ Um einen neuen Bereich hinzuzufügen, klicken Sie auf die Schaltfläche ![Design
 
 Um dem Chart ein neues Element hinzuzufügen, klicken Sie mit der rechten Maustaste an eine beliebige Stelle im Chart-Bereich und wählen Sie das benötigte Element aus; verfügbar sind unter anderem Kerzen, Indikatoren, Orders und eigene Trades.
 
-In der oberen linken Ecke jedes Charts werden alle grafischen Elemente angezeigt, die dem Chart hinzugefügt wurden. Wenn Sie das Kontrollkästchen ![Designer Grafikelement 00](../../../../images/designer_schedule_00.png) für ein grafisches Element deaktivieren, wird dieses Element auch aus dem Chart entfernt.
+In der oberen linken Ecke jedes Charts werden alle grafischen Elemente angezeigt, die dem Chart hinzugefügt wurden. Wenn Sie das Kontrollkästchen für ein grafisches Element deaktivieren, wird dieses Element ausgeblendet.
 
-Ein Klick auf ![Designer Grafikelement 01](../../../../images/designer_schedule_01.png) öffnet die Einstellungen für das grafische Element.
+Ein Klick auf das Zahnradsymbol öffnet die Einstellungen für das grafische Element.
 
-![Designer Grafikelement 02](../../../../images/designer_schedule_02.png)
+![Einstellungen der Kerzenserie](../../../../images/terminal_candle_series_settings.png)
 
 ## Handel aus dem Chart
 
@@ -37,19 +37,25 @@ Die Schaltfläche **Zwischenablage (als Bild)** kopiert das Bild des Charts, dam
 
 Das Chart wird mit den Pfeiltasten **←** und **→** gescrollt, die Tasten **Home** und **End** springen zum Anfang und zum Ende der Daten, und **+** und **−** ändern den Maßstab.
 
+Das Mausrad zoomt um den Zeiger. Mit **Umschalt** und Mausrad verschiebst du den sichtbaren Zeitraum, mit **Strg** und Mausrad den Preisbereich. Halte die linke Maustaste auf einer freien Stelle im Chart gedrückt und ziehe, um die Ansicht auf beiden Achsen zu verschieben.
+
+Ein Doppelklick in die freie Chartfläche oder auf die Zeitachse zeigt den gesamten geladenen Zeitraum. Ein Doppelklick auf die Preisachse passt sie an die sichtbaren Daten an und behält den Zeitraum bei.
+
 ![Einstellungsfenster des Charts im Terminal](../../../../images/terminal_panel_graphics_02.png)
 
 In den Einstellungen des grafischen Elements können Sie den benötigten Chartstil festlegen: japanische Kerzen, Balken, Box-Chart, Cluster-Profil usw.
 
-![Designer Grafikelement 04](../../../../images/designer_schedule_04.png)
+Aktivieren Sie für den Box-Chart und das Cluster-Profil beim Hinzufügen der Kerzenreihe die Option **Volumenprofil**. Die aus einzelnen Trades gebildete Reihe enthält dann das Volumen je Preisstufe.
+
+![Kerzenstile in Terminal](../../../../images/designer_schedule_04.png)
 
 Bei einem Box-Chart können Kerzen zusätzlich gruppiert werden; die Gruppierungsreihenfolge wird in den Feldern für den Multiplikator des 2. Zeitrahmens und den Multiplikator des 3. Zeitrahmens festgelegt.
 
-![Designer Grafikelement 05](../../../../images/designer_schedule_05.png)
+![Gruppierung für den Box-Chart](../../../../images/designer_schedule_05.png)
 
 Über dem Chart befindet sich eine Symbolleiste, in der Sie automatisches Scrollen, automatischen Zoom, Legendenmodi und andere allgemeine Chart-Einstellungen auswählen können. Außerdem können Sie die Elemente auswählen, die im Chart gezeichnet werden sollen: Linien, Niveaus, Zeiger, Rechteck, Text.
 
-![Designer Grafikelement 03](../../../../images/designer_schedule_03.png)
+![Zeichnungen im Terminal-Chart](../../../../images/terminal_chart_annotations.png)
 
 ## Siehe auch
 

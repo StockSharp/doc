@@ -4,9 +4,7 @@ The following directories are important for [Designer](../../designer.md):
 
 1. The directory where [Designer](../../designer.md) is installed. From this folder, you can start [Designer](../../designer.md) by running **Designer.exe**, or update [Designer](../../designer.md) by running **Designer.Update.exe**. Deleting this directory removes [Designer](../../designer.md), but [Designer](../../designer.md) settings are not deleted.
 
-2. The **Designer** settings directory is located under the user's documents folder: …\\StockSharp\\Designer\\ (for example, c:\\Users\\User\\Documents\\StockSharp\\Designer\\). Deleting this directory resets all [Designer](../../designer.md) settings to their defaults. **All created strategies, downloaded instruments, and other information stored in the settings directory will be DESTROYED.**
-
-![Designer Directory and edit the data manually 00](../../../images/designer_directory_and_edit_data_manually_00.png)
+2. **Designer** stores settings and strategies in the user's Documents folder. The Avalonia edition uses `StockSharp/DesignerAvalonia` and the WPF edition uses `StockSharp/Designer`. When the Avalonia directory is missing, Designer creates it and copies settings and data from the WPF directory if available. Deleting the Avalonia directory deletes the data saved there. The next launch can import the WPF data again.
 
 This directory contains the following folders and files:
 

@@ -24,6 +24,6 @@ The code editor tab consists of **Source Code** and **Error List** panels. The *
 
 The **Error List** panel is a table with a list of errors in the code, double-clicking on a line will automatically move the cursor in the **Source Code** panel to the error location. In addition, build errors and warnings are underlined with a wavy line right in the code text.
 
-When editing the code, an icon ![Designer The creation of the cube containing the source code 03](../../../../images/designer_creation_of_element_containing_source_code_03.png) will appear in the bottom right corner of the **Error List** panel, indicating that change tracking has begun. The code compiles at the moment when the code stops changing.
+After you edit the code, the ![Designer The creation of the cube containing the source code 03](../../../../images/designer_creation_of_element_containing_source_code_03.png) icon appears in the bottom-right corner of the **Error List**. It indicates that the previous build is out of date. Designer automatically compiles the code after you pause editing. The icon disappears after a successful compilation.
 
 Running the strategy on [backtest](../../backtesting/user_interface.md), on [live](../../live_execution/getting_started.md), and other operations are similar to the strategy from diagrams.

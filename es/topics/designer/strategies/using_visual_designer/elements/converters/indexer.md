@@ -1,6 +1,7 @@
 # Indexador
 
-![Captura de Indexador](../../../../../../images/designer_indexer_00.png)
+> [!NOTE]
+> Esta página documenta un bloque de versiones anteriores que la paleta actual de Designer omite.
 
 El elemento se usa para obtener un elemento de una colección con el índice especificado.
 

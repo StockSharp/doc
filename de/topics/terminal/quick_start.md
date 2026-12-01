@@ -18,7 +18,7 @@ Durch Klicken auf die Schaltfläche **Hinzufügen** ![Designer Schaltfläche Hin
 
 ![Terminal Schnellstart 02](../../images/terminal_quick_start_02.png)
 
-Wenn Sie im Orderbuch auf die Schaltfläche **Einstellungen** ![Designer Grafikelement 01](../../images/designer_schedule_01.png) klicken, erscheint ein Panel, in dem Sie das **Instrument** und das **Portfolio** für Trades angeben können. Hier können Sie außerdem die Tiefe des Orderbuchs anpassen. Weitere Informationen zur Arbeit mit einem Orderbuch finden Sie im Abschnitt [Orderbuch](user_interface/components/order_book.md).
+Wenn Sie im Orderbuch auf die Schaltfläche **Einstellungen** klicken, erscheint ein Panel, in dem Sie das **Instrument** und das **Portfolio** für Trades angeben können. Hier können Sie außerdem die Tiefe des Orderbuchs anpassen. Weitere Informationen zur Arbeit mit einem Orderbuch finden Sie im Abschnitt [Orderbuch](user_interface/components/order_book.md).
 
 ![Terminal Schnellstart 03](../../images/terminal_quick_start_03.png)
 

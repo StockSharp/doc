@@ -32,11 +32,12 @@ Die Komponente „Orderregistrierung“ wird verwendet, um Handelsorders für ei
 
 **Bedingte Order** - eine Order mit zusätzlichen Bedingungen, die abhängig von der aktuellen Marktsituation den Zeitpunkt der Platzierung im Handelssystem bestimmen.
 
+Öffnen Sie **Zusatzbedingungen** in den Parametern des Bausteins. Das Beispiel zeigt **Take-Profit + Stop** für **QUIK LUA. Transaktionen** mit einem Stopp-Preis von 123.
+
 ![Orderregistrierung Bildschirmfoto](../../../../../../images/designer_conditional_application.png)
 
 - **Verbindung** - die Verbindung, über die die Order platziert wird.
 - **Stop-Order-Typ** - der Typ der Stop-Order.
-- **Ergebnis** - das Ergebnis der ausgeführten Stop-Order.
 - **Instrumentkennung** - die Kennung des Instruments für Stop-Orders mit Bedingungen, die sich auf ein anderes Instrument beziehen.
 - **Stop-Preis-Bedingung** - die Stop-Preis-Bedingung. Wird für Orders wie „Stop-Preis für ein anderes Instrument“ verwendet.
 - **Stop-Preis** - der Stop-Preis, der die Auslösebedingung für die Stop-Order festlegt.

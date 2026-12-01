@@ -11,7 +11,7 @@ Será aberto no espaço de trabalho um separador chamado Otimização + 'Nome da
 - No canto superior esquerdo está **Modo**: **Força bruta** ou **Genético**. Por baixo há separadores: **Parâmetros**, com os parâmetros da estratégia que são [iterados](optimization_parameters.md); **Genético**, com as definições da [Genética](genetic.md); **Configurações**, com as definições da emulação e do próprio otimizador, por exemplo, quantas execuções são feitas em simultâneo (**Paralelo**) e quantas iterações são permitidas (**Iterações**).
 - À direita está **Progresso**: quanto tempo passou, quanto falta aproximadamente e quantas iterações foram concluídas das planeadas. Por baixo estão o separador **Tabela**, em que cada linha é o resultado do teste da estratégia com parâmetros únicos, e o separador **Gráfico**, que mostra os resultados sob a forma de [gráfico 3D](3d_chart.md).
 
-A definição dos parâmetros para iteração resulta em mais de 1000 iterações. Depois de iniciar o otimizador, o progresso na parte superior, acima dos resultados, mostrará dados sobre o número planeado de iterações, quantas já foram concluídas e quanto tempo será aproximadamente necessário até à conclusão:
+O exemplo testa dois valores para cada um dos dois períodos da SMA. O painel de progresso apresenta as iterações concluídas e o tempo restante estimado. A tabela de resultados contém uma linha por combinação.
 
 ![Designer Otimização 03](../../../images/designer_optimization_03.png)
 

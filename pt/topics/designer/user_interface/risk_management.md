@@ -1,10 +1,10 @@
 # Gestão de risco
 
-Nos painéis [Definições de testes históricos](components/backtesting_settings.md) e [Definições de negociação em tempo real](components/live_settings.md), pode definir as definições de controlo de risco.
+Abra uma estratégia e selecione **Riscos** no separador [**Backtest**](components/backtesting_settings.md) ou [**Em tempo real**](components/live_settings.md). Pare a estratégia antes de editar as regras. **OK** guarda as regras com a configuração. **Cancelar** descarta as alterações.
 
 Na janela Riscos, é necessário selecionar uma **Regra de risco**, configurar a condição de acionamento da **Regra de risco** e a ação (Fechar posições, Parar negociação, Cancelar ordens) que será executada quando ocorrer a condição da **Regra de risco**.
 
-É possível usar várias regras de risco do mesmo tipo com ações diferentes. Por exemplo, na captura de ecrã abaixo, se o volume da ordem for 20, são executadas as ações de cancelar ordens e parar a negociação.
+Pode configurar várias regras do mesmo tipo com ações diferentes. Para cada mensagem verificada, a estratégia executa a ação da primeira regra aplicável na lista guardada. No exemplo abaixo, um volume da ordem de pelo menos 20 aciona a primeira regra, que cancela ordens.
 
 ![Designer Regra de risco](../../../images/designer_risk_rule.png)
 

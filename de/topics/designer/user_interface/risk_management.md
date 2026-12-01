@@ -1,10 +1,10 @@
 # Risikomanagement
 
-In den Panels [Rücktest-Einstellungen](components/backtesting_settings.md) und [Live-Einstellungen](components/live_settings.md) können Sie die Einstellungen für die Risikokontrolle festlegen.
+Öffnen Sie eine Strategie und wählen Sie auf der Registerkarte [**Backtest**](components/backtesting_settings.md) oder [**Live**](components/live_settings.md) die Schaltfläche **Risiken**. Stoppen Sie die Strategie, bevor Sie ihre Regeln bearbeiten. **OK** speichert die Regeln mit der Konfiguration. **Abbrechen** verwirft die Änderungen.
 
 Im Fenster Risiken müssen Sie eine **Risikoregel** auswählen, die Auslösebedingung für die **Risikoregel** konfigurieren und die Aktion (Positionen schließen, Handel stoppen, Aufträge stornieren) festlegen, die ausgeführt wird, wenn die Bedingung der **Risikoregel** eintritt.
 
-Es ist möglich, mehrere Risikoregeln desselben Typs mit unterschiedlichen Aktionen zu verwenden. Im folgenden Screenshot werden beispielsweise bei einem Ordervolumen von 20 die Aktionen zum Stornieren von Orders und zum Stoppen des Handels ausgeführt.
+Sie können mehrere Risikoregeln desselben Typs mit unterschiedlichen Aktionen konfigurieren. Die Strategie führt für jede geprüfte Nachricht die Aktion der ersten passenden Regel in der gespeicherten Liste aus. Im Beispiel unten greift bei einem Ordervolumen von mindestens 20 die erste Regel und storniert Orders.
 
 ![Designer Risikoregel](../../../images/designer_risk_rule.png)
 

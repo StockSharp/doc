@@ -4,9 +4,7 @@
 
 1. [Designer](../../designer.md) がインストールされているディレクトリ。このフォルダーから、**Designer.exe** を実行して [Designer](../../designer.md) を起動したり、**Designer.Update.exe** を実行して [Designer](../../designer.md) を更新したりできます。このディレクトリを削除すると [Designer](../../designer.md) は削除されますが、[Designer](../../designer.md) の設定は削除されません。
 
-2. **Designer** の設定ディレクトリは、ユーザーのドキュメントフォルダー配下にあります: …\\StockSharp\\Designer\\ (例: c:\\Users\\User\\Documents\\StockSharp\\Designer\\)。このディレクトリを削除すると、すべての [Designer](../../designer.md) 設定が既定値にリセットされます。**作成済みのすべてのストラテジー、ダウンロード済み銘柄、および設定ディレクトリに保存されているその他の情報は破棄されます。**
-
-![Designer ディレクトリとデータの手動編集 00](../../../images/designer_directory_and_edit_data_manually_00.png)
+2. **Designer** は設定とストラテジーをユーザーのドキュメントフォルダーに保存します。Avalonia 版は `StockSharp/DesignerAvalonia`、WPF 版は `StockSharp/Designer` を使用します。Avalonia のフォルダーがまだない場合、Designer はフォルダーを作成し、WPF のフォルダーがあれば設定とデータをコピーします。Avalonia のフォルダーを削除すると、そこに保存されたデータが削除されます。次回の起動時に WPF のデータが再度インポートされる場合があります。
 
 このディレクトリには、次のフォルダーとファイルが含まれます。
 

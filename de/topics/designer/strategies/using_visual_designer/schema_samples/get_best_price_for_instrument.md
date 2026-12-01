@@ -1,10 +1,12 @@
 # Besten Preis für ein Instrument abrufen
 
-Um eine Kauforder zum aktuell besten Preis für das Instrument zu registrieren, kann das folgende Schema verwendet werden:
+Diese Schaltung liest den besten Geldkurs des gewählten Instruments.
 
 ![Designer Beste Kurse für das Tool abrufen 00](../../../../../images/designer_get_best_quote_for_instrument_00.png)
 
-Für den Würfel [Variable](../elements/data_sources/variable.md) wird der Datentyp **Handelsinstrument** ausgewählt. Wenn das Instrument nicht angegeben ist, aber das Flag **Parameter** der Eigenschaftsgruppe **Allgemein** gesetzt ist, wird es aus der Strategie übernommen und an den Würfel [Orderbuch](../elements/market_depths/order_book.md) übergeben. Nachdem der Würfel [Orderbuch](../elements/market_depths/order_book.md) das aktuelle Instrument aus der Variablen erhalten hat, gibt er die Orderbuchänderungen des ausgewählten Instruments über den Ausgabeparameter weiter. Beim Empfang von Orderbuchänderungen wählt der Würfel [Konverter](../elements/converters/converter.md) daraus den aktuellen Wert des besten Kaufpreises aus.
+Der Würfel [Orderbuch](../elements/market_depths/order_book.md) empfängt Aktualisierungen für das in der Strategie gewählte Instrument, wenn sein Instrumenteneingang frei bleibt. Verbinden Sie seinen Orderbuchausgang mit einem [Konverter](../elements/converters/converter.md).
+
+Setzen Sie den Typ des Konverters auf **Orderbuch**. Öffnen Sie **Eigenschaft**, geben Sie `BestBid.Price` ein und klicken Sie auf **Anwenden**. Jede Aktualisierung mit einem Kaufangebot liefert den besten Geldkurs.
 
 ## Empfohlene Inhalte
 

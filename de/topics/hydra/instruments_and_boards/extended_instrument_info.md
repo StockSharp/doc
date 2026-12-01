@@ -1,6 +1,6 @@
 # Erweiterte Instrumentinformationen
 
-Quellen für erweiterte Informationen sind **CSV**-Dateien im Ordner `c:\\Users\\Users\\Documents\\StockSharp\\Hydra\\Extended info\\`. Sie werden beim Start von [Hydra](../../hydra.md) automatisch geladen.
+Beim Start lädt [Hydra](../../hydra.md) erweiterte Instrumenteninformationen automatisch aus **CSV**-Dateien in `StockSharp/HydraAvalonia/Extended info` im Dokumentenordner des Benutzers. Die WPF-Version verwendet dort `StockSharp/Hydra/Extended info`.
 
 Erweiterte Informationen können beliebige zusätzliche Angaben zu einem Instrument enthalten, zum Beispiel Land, Stadt, Board usw.
 

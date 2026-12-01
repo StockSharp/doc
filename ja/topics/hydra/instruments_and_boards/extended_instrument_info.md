@@ -1,6 +1,6 @@
 # 拡張銘柄情報
 
-拡張情報のソースは、`c:\\Users\\Users\\Documents\\StockSharp\\Hydra\\Extended info\\` フォルダーに配置された **CSV** ファイルです。これらは [Hydra](../../hydra.md) の起動時に自動的に読み込まれます。
+[Hydra](../../hydra.md) は起動時に、ユーザーのドキュメントフォルダー内の `StockSharp/HydraAvalonia/Extended info` にある **CSV** ファイルから銘柄の拡張情報を自動的に読み込みます。WPF 版では `StockSharp/Hydra/Extended info` を使用します。
 
 拡張情報には、銘柄に関する任意の追加詳細情報（たとえば、国、都市、取引ボードなど）を含めることができます。
 

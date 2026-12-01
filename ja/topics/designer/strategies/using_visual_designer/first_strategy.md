@@ -10,7 +10,9 @@
 
 ![Designer ストラテジーの作成 01](../../../../images/designer_creation_of_strategy_01.png)
 
-2. 作業しやすくするために、![Designer キューブのアルゴリズム作成 13](../../../../images/designer_algorithm_creation_of_elements_13.png) ボタンをクリックして、**スキーマ** 領域の **パレット** パネルと **要素パラメーター** パネルを開いてピン留めします。結果として、次のようなウィンドウになります。
+2. スキーマのタブで **パレット** と **要素パラメーター** を開きます。パネルが端に折りたたまれている場合は、側面のタブを開き、パネルの見出しにあるピンをクリックして固定します。
+
+   ![スキーマパネルの固定ボタン](../../../../images/designer_algorithm_creation_of_elements_13.png)
 
 ![Designer キューブのアルゴリズム作成 00](../../../../images/designer_algorithm_creation_of_elements_00.png)
 

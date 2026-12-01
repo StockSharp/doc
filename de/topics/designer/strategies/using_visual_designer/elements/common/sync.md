@@ -10,12 +10,14 @@ Der Block Synchronisierung dient dazu, Daten aus verschiedenen Quellen (zum Beis
 
 ## Parameter
 
-- **Intervall**: Legt die Zeit fest, nach der Daten aktualisiert oder gelöscht werden müssen. Wenn ein eingehender Wert mit einer Zeit eintrifft, die den vorherigen Wert plus Intervall überschreitet, werden alte Daten gelöscht und ein neuer Zyklus der Datensammlung beginnt.
-- **Elemente löschen**: Wenn diese Option aktiviert ist, werden Daten nach ihrer Sammlung für alle verbundenen eingehenden Anschlüssen gelöscht; andernfalls werden Daten gesammelt, bis Daten aus dem nächsten Zeitintervall erscheinen.
+- **Intervall** bestimmt, zu welchem Zeitfenster ein Wert gehört. Für eine vollständige Gruppe muss aus jedem verbundenen Eingang ein Wert für dasselbe Zeitfenster vorliegen.
+- **Elemente löschen** leert die gespeicherten Eingabewerte nach der Ausgabe einer vollständigen Gruppe. Bei deaktivierter Option können die letzten Werte innerhalb desselben Zeitfensters erneut verwendet werden.
 
 ## Verwendungsbeispiele
 
 1. Erstellen eines eigenen Index für mehrere Aktien, bei dem unterschiedliche Zeitreihen aus verschiedenen Datenquellen berücksichtigt werden müssen.
 2. Arbitrage zwischen verschiedenen Märkten mithilfe synchronisierter Zeitdaten, um zeitliche Preisunterschiede zu erkennen.
+
+Im Beispiel synchronisiert der Block die Fünf-Minuten-Kerzen von `ETHUSDT@BNBFT` und `BTCUSDT@BNBFT`. Die Konverter lesen anschließend die Schlusskurse aus. Die Formel `a / b` übergibt das Verhältnis ETH zu BTC an das Chart. Fehlt in einem Zeitfenster eine Kerze, entsteht dafür kein Punkt.
 
 ![Designer Synchronisierung 01](../../../../../../images/designer_sync_01.png)

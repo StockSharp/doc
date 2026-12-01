@@ -27,7 +27,7 @@ S# works with any broker, exchange, or data source supported by the available co
 
 ### Hydra
 
-![StockSharpTitle 1](images/stocksharptitle_1.png)
+![Hydra main window](images/hydra_main.png)
 
 [Hydra](topics/hydra.md) automatically downloads historical and real-time market data:
 

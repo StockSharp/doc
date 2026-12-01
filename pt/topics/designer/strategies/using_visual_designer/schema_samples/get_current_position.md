@@ -1,14 +1,14 @@
 # Obter posição atual
 
-Para obter o volume necessário para inverter a posição atual para a posição oposta, pode ser utilizado o esquema do exemplo da estratégia SMA:
+Este esquema calcula o volume da ordem para inverter uma posição.
 
 ![Designer Determinação da posição de volume 00](../../../../../images/designer_determination_of_volume_position_00.png)
 
-O tipo de dados **Instrumento** é selecionado para o cubo [Variável](../elements/data_sources/variable.md). Se o instrumento não for especificado, mas a opção **Parâmetros** do grupo **Geral** estiver definida, então será retirado da estratégia e depois passado para [Posição](../elements/positions/current.md).
+O cubo [Posição](../elements/positions/current.md) lê a posição do instrumento e da carteira escolhidos na estratégia quando as duas entradas ficam desconectadas. Ligue a saída à entrada `pos` dos dois cubos **Fórmula**.
 
-Para o cubo [Posição](../elements/positions/current.md), a propriedade da posição também não é especificada, mas a opção **Parâmetros** do grupo **Geral** está definida, o que significa que a posição será obtida para a carteira especificada nas definições da estratégia.
+Use `pos + 1` com a **Validação** `pos == 0`. Esse ramo fornece o volume inicial 1 quando a posição está zerada. Use `abs(pos) * 2` com a **Validação** `pos != 0` para calcular o volume necessário para inverter uma posição aberta.
 
-Depois de passar o instrumento e alterar a posição, utilizando a função matemática com um argumento (abs(pos)), é calculado o valor absoluto e é dado um sinal ao cubo de variável (2). Este cubo contém um fator de 2, para passar o valor armazenado através do parâmetro de saída, após o que, utilizando uma fórmula matemática com dois argumentos (abs(pos) \* 2), é calculado o seu produto. Em seguida, utilizando o cubo composto Operador condicional (pos \=\= 0 ? 1 : pos), é determinado o valor efetivo do volume necessário, que pode diferir do valor da posição atual multiplicado por 2. Por exemplo, no momento de início da estratégia, quando ainda não foram executadas ordens. Neste caso, o elemento Instrução condicional devolve um valor predefinido de 1. Como um parâmetro de saída só pode ser ligado uma vez ao parâmetro de entrada de outro elemento, para passar o mesmo valor entre a fórmula e o operador condicional, é adicionado um cubo **Combinação** adicional.
+Ligue as duas saídas a **Combinação** com o tipo **Valor numérico**. Apenas o ramo que satisfaz a validação emite um valor.
 
 ## Conteúdo recomendado
 

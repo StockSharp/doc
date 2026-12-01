@@ -10,7 +10,9 @@ After clicking the **Add** ![Designer Panel Circuits 01](../../../../images/desi
 
 ![Designer The creation of a strategy 01](../../../../images/designer_creation_of_strategy_01.png)
 
-2. For convenient work, open and pin the **Palette** and **Element parameters** panels of the **Schemas** area by clicking the ![Designer Algorithm creation of cubes 13](../../../../images/designer_algorithm_creation_of_elements_13.png) button. The result is a window of the following type.
+2. In the **Schema** tab, open **Palette** and **Element parameters**. If a panel is collapsed to an edge, click its side tab and then the pin in the panel header to keep it open.
+
+   ![Pins in the diagram panels](../../../../images/designer_algorithm_creation_of_elements_13.png)
 
 ![Designer Algorithm creation of cubes 00](../../../../images/designer_algorithm_creation_of_elements_00.png)
 

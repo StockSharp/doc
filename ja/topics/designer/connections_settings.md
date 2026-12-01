@@ -8,22 +8,24 @@
 
 ![Designer 接続設定 01](../../images/designer_connection_settings_01.png)
 
-3. ![Designer 接続設定 02](../../images/designer_connection_settings_02.png) ボタンをクリックすると、対応コネクターのドロップダウンリストが有効になります。選択したコネクターは領域 No. 1 に表示されます。![Designer 接続設定 03](../../images/designer_connection_settings_03.png) ボタンは選択したコネクターを削除します。領域 No. 1 の最初の列には、**接続** ![Designer 接続設定 04](../../images/designer_connection_settings_04.png) ボタンをクリックしたときにコネクターが接続されるか、接続されないか ![Designer 接続設定 05](../../images/designer_connection_settings_05.png) が表示されます。これらの値は、![Designer 接続設定 06](../../images/designer_connection_settings_06.png) ボタンと ![Designer 接続設定 07](../../images/designer_connection_settings_07.png) ボタンを使用して設定します。
+3. ![Designer 接続設定 02](../../images/designer_connection_settings_02.png) ボタンをクリックすると、対応コネクターのドロップダウンリストが有効になります。選択したコネクターは領域 No. 1 に表示されます。![Designer 接続設定 03](../../images/designer_connection_settings_03.png) ボタンは選択したコネクターを削除します。 領域 1 の最初の列で、**接続** ![Designer 接続設定 04](../../images/designer_connection_settings_04.png) をクリックしたときに起動するコネクターにチェックを入れます。
 
 **マーケットデータ** フィールドと **トランザクション** フィールドには、コネクターがマーケットデータと注文操作をサポートしているかどうかが表示されます。
 
 4. **自動接続** チェックボックスを選択すると、[Designer](../designer.md) の起動時に接続が自動的に接続されます。
 
-5. 領域 No. 2 には、選択したコネクターの設定が表示されます。![Designer 接続設定 09](../../images/designer_connection_settings_09.png) をクリックすると、選択したコネクターの調整に関するドキュメント（[API](../api.md)）へリダイレクトされます。
+5. 領域 2 には、選択したコネクターの設定が表示されます。設定項目については「[コネクターの設定](connections_settings/connectors_settings.md)」を参照してください。
 
   > [!IMPORTANT]
   > **詳細設定** は特殊な場合に必要であり、変更は推奨されません。
 
-6. **確認** ボタンをクリックすると、現在のコネクターの接続が確認されます。確認に失敗した場合は、接続に成功しなかった理由を説明するエラーウィンドウが表示されます。確認に成功した場合は、次のウィンドウが表示されます。
+6. **確認** をクリックして、選択したコネクターの接続を確認します。結果は接続設定ウィンドウの下部に表示されます。
 
 ![Designer 接続設定 10](../../images/designer_connection_settings_10.png)
 
-7. 領域 No. 3 には、コネクターによって受信または送信されるデータ型が表示されます。![Designer 接続設定 11](../../images/designer_connection_settings_11.png)\/ ![Designer 接続設定 12](../../images/designer_connection_settings_12.png) チェックボックスをクリックすると、このデータ型の送信または受信を有効化／無効化できます。
+7. 領域 3 には、コネクターが送受信できるメッセージの種類が表示されます。必要な種類のチェックボックスをオンにします。
+
+![Designer 接続設定 11](../../images/designer_connection_settings_11.png)
 
 8. **ネットワーク設定** ボタンをクリックすると、**プロキシサーバー設定** ウィンドウが開きます。
 

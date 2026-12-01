@@ -6,6 +6,8 @@ In der Strategie können Sie mehrere unterschiedliche Typen von Orderbüchern (o
 
 ![Designer Markttiefe-Panel](../../../../images/designer_panel_market_depth.png)
 
+Die Abbildung zeigt die Quelle `Raw book` während eines Tests mit historischen BTCUSDT-Daten. Für dieselbe Strategie stehen im Auswahlfeld auch das gruppierte Orderbuch und das Orderbuch mit ergänzten Preisstufen zur Verfügung.
+
 ## Empfohlene Inhalte
 
 [Positionen](positions.md)

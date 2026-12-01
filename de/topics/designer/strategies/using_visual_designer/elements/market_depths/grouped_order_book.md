@@ -4,7 +4,7 @@
 
 ![Designer Gruppiertes Orderbuch 00](../../../../../../images/designer_grouped_orderbook_00.png)
 
-Der Würfel wird verwendet, um ein gruppiertes Orderbuch zu erhalten.
+Der Würfel fasst Preisstufen auf jeder Seite des Orderbuchs zusammen und addiert ihre Volumina. Im Beispiel beträgt der Preisbereich 3. Die Kaufvolumina 1 bei 100 und 2 bei 99 erscheinen gemeinsam als Volumen 3 bei 100.
 
 ### Eingehende Anschlüsse
 

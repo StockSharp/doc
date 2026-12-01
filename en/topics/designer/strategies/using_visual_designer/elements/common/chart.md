@@ -1,10 +1,22 @@
-﻿# Chart
+# Chart
 
 ![Designer Panel graphics 00](../../../../../../images/designer_panel_graphics_00.png)
 
-The cube is designed to display data on the chart in the [Chart](../../../../user_interface/components/chart.md) panel. Each element corresponds to one area on the chart and contains a set of properties with which you can define a set of axes on the chart, a set of graphic elements and the parameters of their display. Adding any graphic element is done by pressing the ![Designer Panel graphics 01](../../../../../../images/designer_panel_graphics_01.png) button, deletion by pressing the ![Designer Panel graphics 02](../../../../../../images/designer_panel_graphics_02.png) button. When adding a graphic element (a series of candles, indicator, trades, etc.) in the settings, a special input parameter is created in the cube, through which the data to display will be passed to this cube, and as a result will be displayed in the [Chart](../../../../user_interface/components/chart.md) panel. When you click the ![Designer Panel graphics 03](../../../../../../images/designer_panel_graphics_03.png) button, the child graphic elements or their settings will be opened.
+The **Chart panel** cube sends data to one area of the [Chart](../../../../user_interface/components/chart.md) panel. Select the cube and open **Advanced settings** to find the **Chart elements** group.
 
-The axes of the area are set in the cube properties separately for the horizontal and the vertical: the property row shows which axes are set, the **Edit** button opens their list, and the **Reset** button removes the added axes and leaves one default axis.
+Click **Add** (+) in the row for candles, indicators, orders, or trades. Connect the data source to the new input on the cube.
+
+![Add a series](../../../../../../images/designer_panel_graphics_01.png)
+
+Select a series in its row and click **Properties** to change its settings. Click **OK** to apply the edits.
+
+![Settings for a chart series](../../../../../../images/designer_panel_graphics_03.png)
+
+Select a series and click **Remove** (×). This removes the series input and its connection.
+
+![Remove the selected series](../../../../../../images/designer_panel_graphics_02.png)
+
+The horizontal and vertical rows show how many axes each direction uses. Click the pencil (**Edit**) to open the axis list. Click the circular arrow (**Reset**) to remove custom axes and keep the default axis.
 
 ![Designer Panel graphics 04](../../../../../../images/designer_panel_graphics_04.png)
 

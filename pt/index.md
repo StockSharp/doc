@@ -27,7 +27,7 @@ O [Designer](topics/designer.md) é uma aplicação universal para criar estrat�
 
 ### Hydra
 
-![Captura de ecrã de Sobre o StockSharp 2](images/stocksharptitle_1.png)
+![Janela principal da Hydra](images/hydra_main.png)
 
 O [Hydra](topics/hydra.md) transfere automaticamente dados de mercado históricos e em tempo real:
 

@@ -24,6 +24,6 @@
 
 **错误列表** 面板以表格形式显示代码错误。双击某一行后，**源代码** 面板中的光标会自动移动到对应的错误位置。此外，编译错误和警告会直接在代码文本中以波浪线标出。
 
-编辑代码时，**错误列表** 面板右下角会显示 ![Designer 创建包含源代码的方块 03](../../../../images/designer_creation_of_element_containing_source_code_03.png) 图标，表示程序已开始跟踪更改。代码停止变化后会自动编译。
+编辑代码后，**错误列表**右下角会显示 ![Designer 创建包含源代码的方块 03](../../../../images/designer_creation_of_element_containing_source_code_03.png) 图标，表示上次生成的结果已过时。暂停编辑后，Designer 会自动编译代码。编译成功后，图标会消失。
 
 策略的[回测](../../backtesting/user_interface.md)、[实盘运行](../../live_execution/getting_started.md)及其他操作，与使用策略图创建的策略相同。

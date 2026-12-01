@@ -24,6 +24,4 @@ When publishing updates, it is not required to enter all parameters again. Inste
 
 ![Designer_publish_02](../../../images/designer_publish_02.png)
 
-After clicking the **OK** button, a window will appear indicating a successful update:
-
-![Designer_publish_03](../../../images/designer_publish_03.png)
+After clicking the **OK** button, a window will appear indicating a successful update.

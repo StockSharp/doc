@@ -4,9 +4,7 @@ Los siguientes directorios son importantes para [Designer](../../designer.md):
 
 1. El directorio donde está instalado [Designer](../../designer.md). Desde esta carpeta puede iniciar [Designer](../../designer.md) ejecutando **Designer.exe**, o actualizar [Designer](../../designer.md) ejecutando **Designer.Update.exe**. Eliminar este directorio elimina [Designer](../../designer.md), pero no elimina la configuración de [Designer](../../designer.md).
 
-2. El directorio de configuración de **Designer** se encuentra bajo la carpeta de documentos del usuario: …\\StockSharp\\Designer\\ (por ejemplo, c:\\Users\\User\\Documents\\StockSharp\\Designer\\). Eliminar este directorio restablece toda la configuración de [Designer](../../designer.md) a sus valores predeterminados. **Todas las estrategias creadas, instrumentos descargados y demás información almacenada en el directorio de configuración serán DESTRUIDOS.**
-
-![Designer Directorio y edición manual de datos 00](../../../images/designer_directory_and_edit_data_manually_00.png)
+2. **Designer** guarda las configuraciones y las estrategias en la carpeta Documentos del usuario. La edición de Avalonia usa `StockSharp/DesignerAvalonia` y la de WPF usa `StockSharp/Designer`. Si la carpeta de Avalonia no existe, Designer la crea y copia las configuraciones y los datos de la carpeta de WPF si está disponible. Eliminar la carpeta de Avalonia borra los datos guardados en ella. En el siguiente inicio, Designer puede volver a importar los datos de WPF.
 
 Este directorio contiene las siguientes carpetas y archivos:
 

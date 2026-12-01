@@ -47,7 +47,7 @@ The channel you've created is now available for your strategies and trading robo
 
   *In the free tariff, a line mentioning the StockSharp site is added. In paid tariffs, this line is removed.*
 
-If you have several output channels in Telegram and want to direct different strategies to separate channels, you can specify the channels for each strategy in the settings:
+Open the settings of a live strategy and choose its notification channel in the remote settings. You can give each strategy a different Telegram channel.
 
 ![Remote Settings in Designer](../../images/designerremotesettings.png)
 

@@ -2612,14 +2612,29 @@ public sealed class DocumentationValidationTests : BaseTestClass
 		foreach (var lang in GetContentLanguages())
 		{
 			var langRoot = Path.Combine(_repoRoot, lang);
+			var entries = new DirectoryEntryCache();
 
 			foreach (var file in Directory.EnumerateFiles(langRoot, "*.md", SearchOption.AllDirectories).Order(StringComparer.OrdinalIgnoreCase))
 			{
-				ValidateMarkdownFile(lang, langRoot, file, errors);
+				ValidateMarkdownFile(lang, langRoot, file, errors, entries);
 			}
 		}
 
 		AssertNoErrors(errors);
+	}
+
+	[TestMethod]
+	[DataRow("language.json")]
+	[DataRow("LANGUAGE.JSON")]
+	[DataRow("topics/../language.json")]
+	[DataRow("../language.json")]
+	[DataRow("language.json/missing")]
+	public void CachedPathLookupPreservesExactCaseAndRootBoundaries(string relativePath)
+	{
+		var root = Path.Combine(_repoRoot, DefaultLanguage);
+		var entries = new DirectoryEntryCache();
+		ResolveExistingPath(root, "language.json", entries);
+		AreEqual(ResolveExistingPath(root, relativePath), ResolveExistingPath(root, relativePath, entries));
 	}
 
 	[TestMethod]
@@ -2765,6 +2780,7 @@ public sealed class DocumentationValidationTests : BaseTestClass
 				errors.Add($"{lang}/{relative}: localized Markdown file has no matching {DefaultLanguage}/{relative} source file.");
 		}
 
+		var defaultStructures = new Dictionary<string, MarkdownStructure>(StringComparer.Ordinal);
 		foreach (var lang in GetTranslatedContentLanguages())
 		{
 			var langRoot = Path.Combine(_repoRoot, lang);
@@ -2777,7 +2793,9 @@ public sealed class DocumentationValidationTests : BaseTestClass
 				if (!File.Exists(localizedFile))
 					continue;
 
-				var expected = GetMarkdownStructure(defaultFile);
+				if (!defaultStructures.TryGetValue(defaultFile, out var expected))
+					defaultStructures.Add(defaultFile, expected = GetMarkdownStructure(defaultFile));
+
 				var actual = GetMarkdownStructure(localizedFile);
 
 				ValidateMarkdownStructure(relative, localizedFile, expected, actual, errors);
@@ -11896,7 +11914,7 @@ public sealed class DocumentationValidationTests : BaseTestClass
 			slugs[slug] = RelativeToRepo(tocPath);
 	}
 
-	private static void ValidateMarkdownFile(string lang, string langRoot, string file, List<string> errors)
+	private static void ValidateMarkdownFile(string lang, string langRoot, string file, List<string> errors, DirectoryEntryCache entries)
 	{
 		var markdown = ReadAllText(file);
 		MarkdownDocument document;
@@ -11917,7 +11935,7 @@ public sealed class DocumentationValidationTests : BaseTestClass
 		var lineStarts = GetLineStarts(markdown);
 
 		foreach (var link in document.Descendants().OfType<LinkInline>())
-			ValidateMarkdownLink(lang, file, relDir, link, lineStarts, errors);
+			ValidateMarkdownLink(lang, file, relDir, link, lineStarts, errors, entries);
 	}
 
 	private static void ValidateMarkdownLink(
@@ -11926,7 +11944,8 @@ public sealed class DocumentationValidationTests : BaseTestClass
 		string relDir,
 		LinkInline link,
 		int[] lineStarts,
-		List<string> errors)
+		List<string> errors,
+		DirectoryEntryCache entries)
 	{
 		var line = GetLineNumber(lineStarts, link.Span.Start);
 		var location = $"{RelativeToRepo(file)}:{line}";
@@ -11983,7 +12002,7 @@ public sealed class DocumentationValidationTests : BaseTestClass
 
 		if (!link.IsImage && resolved.EndsWith(".md", StringComparison.OrdinalIgnoreCase))
 		{
-			var target = ResolveMarkdownPage(lang, resolved);
+			var target = ResolveMarkdownPage(lang, resolved, entries);
 			if (!target.Exists)
 			{
 				errors.Add($"{location}: markdown link '{rawUrl}' points to missing page '{lang}/{resolved}'.");
@@ -12002,7 +12021,7 @@ public sealed class DocumentationValidationTests : BaseTestClass
 			return;
 		}
 
-		var asset = ResolveExistingPath(Path.Combine(_repoRoot, lang), resolved);
+		var asset = ResolveExistingPath(Path.Combine(_repoRoot, lang), resolved, entries);
 		if (!asset.Exists)
 		{
 			errors.Add($"{location}: local {(link.IsImage ? "image" : "asset")} '{rawUrl}' points to missing file '{lang}/{resolved}'.");
@@ -12451,9 +12470,9 @@ public sealed class DocumentationValidationTests : BaseTestClass
 		return words.Length > 0 && words.All(word => char.IsUpper(word[0]));
 	}
 
-	private static MarkdownTarget ResolveMarkdownPage(string lang, string relativePath)
+	private static MarkdownTarget ResolveMarkdownPage(string lang, string relativePath, DirectoryEntryCache entries = null)
 	{
-		var current = ResolveExistingPath(Path.Combine(_repoRoot, lang), relativePath);
+		var current = ResolveExistingPath(Path.Combine(_repoRoot, lang), relativePath, entries);
 		return new MarkdownTarget(lang, current.Exists, current.ExactCase, current.FullPath, current.ActualRelativePath);
 	}
 
@@ -14201,7 +14220,7 @@ public sealed class DocumentationValidationTests : BaseTestClass
 		return string.Join('/', segments);
 	}
 
-	private static PathResolution ResolveExistingPath(string root, string relativePath)
+	private static PathResolution ResolveExistingPath(string root, string relativePath, DirectoryEntryCache entries = null)
 	{
 		root = Path.GetFullPath(root);
 		relativePath = relativePath.Replace('\\', '/').TrimStart('/');
@@ -14233,18 +14252,19 @@ public sealed class DocumentationValidationTests : BaseTestClass
 			if (!Directory.Exists(current))
 				return new PathResolution(false, exactCase, string.Empty, string.Join('/', actualSegments.Append(segment)));
 
-			var match = Directory.EnumerateFileSystemEntries(current)
-				.Select(path => new { FullPath = path, Name = Path.GetFileName(path) })
-				.FirstOrDefault(entry => entry.Name.Equals(segment, StringComparison.OrdinalIgnoreCase));
+			var match = entries is null
+				? Directory.EnumerateFileSystemEntries(current).FirstOrDefault(path => Path.GetFileName(path).Equals(segment, StringComparison.OrdinalIgnoreCase))
+				: entries.Find(current, segment);
 
 			if (match is null)
 				return new PathResolution(false, exactCase, string.Empty, string.Join('/', actualSegments.Append(segment)));
 
-			if (!match.Name.Equals(segment, StringComparison.Ordinal))
+			var actualName = Path.GetFileName(match);
+			if (!actualName.Equals(segment, StringComparison.Ordinal))
 				exactCase = false;
 
-			current = match.FullPath;
-			actualSegments.Add(match.Name);
+			current = match;
+			actualSegments.Add(actualName);
 		}
 
 		return new PathResolution(File.Exists(current) || Directory.Exists(current), exactCase, current, string.Join('/', actualSegments));
@@ -14502,6 +14522,24 @@ public sealed class DocumentationValidationTests : BaseTestClass
 	}
 
 	private readonly record struct PathResolution(bool Exists, bool ExactCase, string FullPath, string ActualRelativePath);
+
+	private sealed class DirectoryEntryCache
+	{
+		private readonly Dictionary<string, Dictionary<string, string>> _directories = new(StringComparer.Ordinal);
+
+		public string Find(string directory, string name)
+		{
+			if (!_directories.TryGetValue(directory, out var entries))
+			{
+				entries = new(StringComparer.OrdinalIgnoreCase);
+				foreach (var path in Directory.EnumerateFileSystemEntries(directory))
+					entries.TryAdd(Path.GetFileName(path), path);
+				_directories.Add(directory, entries);
+			}
+
+			return entries.GetValueOrDefault(name);
+		}
+	}
 
 	private readonly record struct TocEntryText(string Name, string Href);
 

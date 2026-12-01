@@ -24,6 +24,6 @@ O separador do editor de código é composto pelos painéis **Código-fonte** e 
 
 O painel **Lista de erros** é uma tabela com uma lista de erros no código; um duplo clique numa linha move automaticamente o cursor no painel **Código-fonte** para a localização do erro. Além disso, os erros e avisos de compilação são sublinhados com uma linha ondulada diretamente no texto do código.
 
-Ao editar o código, aparecerá um ícone ![Designer Criação do cubo com código-fonte 03](../../../../images/designer_creation_of_element_containing_source_code_03.png) no canto inferior direito do painel **Lista de erros**, indicando que o acompanhamento de alterações começou. O código é compilado no momento em que deixa de mudar.
+Ao editar o código, o ícone ![Designer Criação do cubo com código-fonte 03](../../../../images/designer_creation_of_element_containing_source_code_03.png) aparece no canto inferior direito da **Lista de erros**. Indica que a compilação anterior está desatualizada. O Designer compila automaticamente o código após uma pausa na edição. O ícone desaparece após uma compilação bem-sucedida.
 
 Executar a estratégia em [teste histórico](../../backtesting/user_interface.md), em [modo ao vivo](../../live_execution/getting_started.md) e outras operações é semelhante ao funcionamento de uma estratégia criada a partir de diagramas.

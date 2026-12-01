@@ -2,9 +2,21 @@
 
 ![Designer Painel de gráficos 00](../../../../../../images/designer_panel_graphics_00.png)
 
-O cubo foi concebido para apresentar dados no gráfico no painel [Gráfico](../../../../user_interface/components/chart.md). Cada elemento corresponde a uma área no gráfico e contém um conjunto de propriedades com as quais pode definir um conjunto de eixos no gráfico, um conjunto de elementos gráficos e os parâmetros da sua apresentação. A adição de qualquer elemento gráfico é feita premindo o botão ![Designer Painel de gráficos 01](../../../../../../images/designer_panel_graphics_01.png), e a eliminação premindo o botão ![Designer Painel de gráficos 02](../../../../../../images/designer_panel_graphics_02.png). Ao adicionar um elemento gráfico (uma série de velas, indicador, negócios, etc.) nas definições, é criado um parâmetro de entrada especial no cubo, através do qual os dados a apresentar serão passados para este cubo e, como resultado, serão apresentados no painel [Gráfico](../../../../user_interface/components/chart.md). Ao clicar no botão ![Designer Painel de gráficos 03](../../../../../../images/designer_panel_graphics_03.png), serão abertos os elementos gráficos filhos ou as respetivas definições.
+O cubo **Painel de gráfico** envia dados para uma área do painel [Gráfico](../../../../user_interface/components/chart.md). Selecione o cubo e abra **Configurações avançadas**. As séries ficam no grupo **Elementos do gráfico**.
 
-Os eixos da área definem-se nas propriedades do cubo, separadamente na horizontal e na vertical: na linha da propriedade vê-se que eixos estão definidos, o botão **Editar** abre a sua lista e o botão **Redefinir** remove os eixos adicionados e deixa um eixo predefinido.
+Clique em **Adicionar** (+) na linha de velas, indicadores, ordens ou negócios. Conecte a fonte de dados à nova entrada do cubo.
+
+![Adicionar uma série](../../../../../../images/designer_panel_graphics_01.png)
+
+Selecione uma série na linha correspondente e clique em **Propriedades**. Clique em **OK** para aplicar as alterações.
+
+![Configurações de uma série do gráfico](../../../../../../images/designer_panel_graphics_03.png)
+
+Selecione uma série e clique em **Remover** (×). A entrada da série e sua conexão são removidas.
+
+![Remover a série selecionada](../../../../../../images/designer_panel_graphics_02.png)
+
+As linhas horizontal e vertical mostram a quantidade de eixos em cada direção. Clique no lápis (**Editar**) para abrir a lista de eixos. Clique na seta circular (**Redefinir**) para remover os eixos adicionais e manter o padrão.
 
 ![Designer Painel de gráficos 04](../../../../../../images/designer_panel_graphics_04.png)
 

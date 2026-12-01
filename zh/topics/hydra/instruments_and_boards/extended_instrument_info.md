@@ -1,6 +1,6 @@
 # 交易品种扩展信息
 
-扩展信息的数据源是位于 `c:\\Users\\Users\\Documents\\StockSharp\\Hydra\\Extended info\\` 文件夹中的 **CSV** 文件。[Hydra](../../hydra.md) 启动时会自动加载这些文件。
+[Hydra](../../hydra.md) 启动时会自动读取用户“文档”文件夹下 `StockSharp/HydraAvalonia/Extended info` 中的 **CSV** 文件，以加载交易工具的扩展信息。WPF 版使用同一文件夹下的 `StockSharp/Hydra/Extended info`。
 
 扩展信息可以包含交易品种的任意附加资料，例如国家、城市、交易板块等。
 

@@ -1,6 +1,7 @@
 # Cobertura
 
-![Captura de Cobertura](../../../../../../images/designer_hedging_00.png)
+> [!NOTE]
+> Esta página documenta un bloque de versiones anteriores que la paleta actual de Designer omite.
 
 El cubo se usa para cubrir posiciones en opciones.
 

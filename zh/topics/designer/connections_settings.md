@@ -8,22 +8,24 @@
 
 ![Designer 连接设置 01](../../images/designer_connection_settings_01.png)
 
-3. 单击 ![Designer 连接设置 02](../../images/designer_connection_settings_02.png) 按钮，会打开受支持连接器的下拉列表。所选连接器显示在区域 1 中。单击 ![Designer 连接设置 03](../../images/designer_connection_settings_03.png) 按钮可删除选中的连接器。区域 1 的第一列显示单击 **连接** ![Designer 连接设置 04](../../images/designer_connection_settings_04.png) 按钮时，该连接器是会连接，还是不会连接 ![Designer 连接设置 05](../../images/designer_connection_settings_05.png)。使用 ![Designer 连接设置 06](../../images/designer_connection_settings_06.png) 和 ![Designer 连接设置 07](../../images/designer_connection_settings_07.png) 按钮设置这些值。
+3. 单击 ![Designer 连接设置 02](../../images/designer_connection_settings_02.png) 按钮，会打开受支持连接器的下拉列表。所选连接器显示在区域 1 中。单击 ![Designer 连接设置 03](../../images/designer_connection_settings_03.png) 按钮可删除选中的连接器。 在区域 1 的第一列勾选要在单击 **连接** ![Designer 连接设置 04](../../images/designer_connection_settings_04.png) 时启动的连接器。
 
 **市场数据** 和 **交易** 字段显示连接器是否支持市场数据和订单操作。
 
 4. 选中 **自动连接** 复选框后，[Designer](../designer.md) 启动时会自动建立连接。
 
-5. 区域 2 显示所选连接器的设置。单击 ![Designer 连接设置 09](../../images/designer_connection_settings_09.png) 后，程序会打开相关文档（[API](../api.md)），其中介绍如何配置所选连接器。
+5. 区域 2 显示所选连接器的设置。有关可用选项，请参阅[连接器设置](connections_settings/connectors_settings.md)。
 
   > [!IMPORTANT]
   > **高级设置** 仅用于特殊情况，不建议修改。
 
-6. 单击 **检查** 按钮可检查当前连接器的连接。如果检查失败，会显示错误窗口并说明连接失败的原因；如果检查成功，则会显示以下窗口：
+6. 单击 **验证** 检查所选连接器。结果显示在连接设置窗口底部。
 
 ![Designer 连接设置 10](../../images/designer_connection_settings_10.png)
 
-7. 区域 3 显示连接器将接收或传输的数据类型。单击 ![Designer 连接设置 11](../../images/designer_connection_settings_11.png)\/ ![Designer 连接设置 12](../../images/designer_connection_settings_12.png) 复选框，可以为相应数据类型启用或禁用发送或接收。
+7. 区域 3 显示连接器可以发送或接收的消息类型。勾选所需的消息类型。
+
+![Designer 连接设置 11](../../images/designer_connection_settings_11.png)
 
 8. 单击 **网络设置** 按钮会打开 **代理服务器设置** 窗口：
 

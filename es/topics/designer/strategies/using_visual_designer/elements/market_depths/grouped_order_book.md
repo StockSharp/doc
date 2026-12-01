@@ -4,7 +4,7 @@
 
 ![Designer Libro de órdenes agrupado 00](../../../../../../images/designer_grouped_orderbook_00.png)
 
-El cubo se usa para obtener un libro de órdenes agrupado.
+El cubo agrupa los niveles de precio de cada lado del libro de órdenes y suma sus volúmenes. En el ejemplo, el rango de precios es 3. Las compras con volumen 1 a 100 y volumen 2 a 99 se muestran juntas con volumen 3 a 100.
 
 ### Conectores de entrada
 

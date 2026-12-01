@@ -1,47 +1,28 @@
-# 实盘运行示例
+# 在 Binance Futures Demo 上运行策略
 
-要在 **实盘** 模式下运行示例，需要完成以下准备：
+`Sample candles` 策略图显示 Binance Futures Demo 提供的 BTCUSDT 五分钟K线。通过此示例可以检查连接、启动策略、操作图表并停止策略。
 
-1. 安装 [Interactive Brokers](../../api/connectors/stock_market/interactive_brokers.md) 的测试终端 **IB Trader Workstation (TWS) Demo**。可从厂商网站获取该终端。
+1. 在[连接设置](../connections_settings.md)中添加 [Binance](../../api/connectors/crypto_exchanges/binance.md)。启用模拟模式，选择 Futures 分区，输入模拟账户的 API 密钥和密钥密码，然后连接。
+2. 在 **回测** 文件夹中右键单击 `Sample candles`，选择 **实时**。Designer 会在新选项卡中打开交易副本。
 
-2. 配置 IB TWS Demo，使其能够与 [Designer](../../designer.md) 配合使用。请参阅 [Interactive Brokers](../../api/connectors/stock_market/interactive_brokers.md) 章节中的 **IB TWS 设置示例**。
+   ![示例策略右键菜单中的实时命令](../../../images/designer_example_of_live_trading_00.png)
 
-3. 在 [Designer](../../designer.md) 中配置 IB TWS Demo 连接并建立连接。
+3. 在功能区的 **实时** 选项卡中，在 **组合** 中选择模拟账户，在 **交易品种** 中选择 BTCUSDT。
 
-4. 下载所需交易品种的历史数据。本例使用 **AAPL@NASDAQ** 交易品种。策略将使用 5 秒周期的K线；虽然并不需要这些历史数据，但下载这些数据足以演示相应功能。
+   ![实时选项卡中的 BTCUSDT 和开始按钮](../../../images/designer_example_of_live_trading_01.png)
 
-![Designer 实盘交易示例 00](../../../images/designer_example_of_live_trading_00.png)
+4. 单击 **开始** 并打开 **图表**。Designer 从交易平台加载 BTCUSDT 五分钟K线。
 
-5. 配置并启动策略。
+   ![策略图表上的 BTCUSDT 五分钟K线](../../../images/designer_example_of_live_trading_02.png)
 
-SMA 策略示例使用以下参数：
+5. 在图表上滚动鼠标滚轮，放大一段历史数据。
 
-- 交易品种 **AAPL@NASDAQ**
-- 标准存储 **\\Documents\\StockSharp\\Designer\\Storage**
-- 存储格式 \- **CSV**
-- 从存储中读取的数据类型 \- **逐笔成交**
-- 时间周期为 5 秒的K线
-- 成交量 \- 100
-- 历史数据天数 \- 2
+   ![运行策略时放大后的图表](../../../images/designer_example_of_live_trading_03.png)
 
-![Designer 实盘交易示例 01](../../../images/designer_example_of_live_trading_01.png)
+6. 单击 **停止**。策略停止后，**开始** 按钮会重新启用。
 
-设置完所有必需参数后，单击 ![Designer 线路面板 02](../../../images/designer_panel_circuits_02.png) **启动** 按钮启动策略。
+   ![已停止的示例策略](../../../images/designer_example_of_live_trading_04.png)
 
-单击 ![Designer 线路面板 02](../../../images/designer_panel_circuits_02.png) **启动** 按钮后，图表会开始显示已下载的完整两天历史数据：
+## 另请参阅
 
-![Designer 实盘交易示例 02](../../../images/designer_example_of_live_trading_02.png)
-
-从[市场数据存储](../market_data_storage.md)下载全部历史数据，并从终端接收到匿名成交表后，策略将开始交易。
-
-下图显示了 [Designer](../../designer.md) 中的成交：
-
-![Designer 实盘交易示例 03](../../../images/designer_example_of_live_trading_03.png)
-
-在 [Designer](../../designer.md) 中，策略继续在 **实盘** 模式下运行，并显示实时交易结果：
-
-![Designer 实盘交易示例 04](../../../images/designer_example_of_live_trading_04.png)
-
-## 推荐内容
-
-[市场数据存储](../market_data_storage.md)
+[实时交易界面](user_interface.md)

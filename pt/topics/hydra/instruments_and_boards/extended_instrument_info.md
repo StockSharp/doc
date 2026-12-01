@@ -1,6 +1,6 @@
 # Informações alargadas do instrumento
 
-As fontes de informações alargadas são ficheiros **CSV** localizados na pasta `c:\\Users\\Users\\Documents\\StockSharp\\Hydra\\Extended info\\`. São carregados automaticamente quando o [Hydra](../../hydra.md) inicia.
+Ao arrancar, o [Hydra](../../hydra.md) lê automaticamente informações adicionais sobre os instrumentos a partir dos ficheiros **CSV** em `StockSharp/HydraAvalonia/Extended info`, na pasta Documentos do utilizador. A edição WPF usa `StockSharp/Hydra/Extended info` na mesma pasta.
 
 As informações alargadas podem incluir quaisquer detalhes adicionais sobre um instrumento (por exemplo, país, cidade, mercado, etc.).
 

@@ -10,7 +10,9 @@
 
 ![Designer 创建策略 01](../../../../images/designer_creation_of_strategy_01.png)
 
-2. 为便于操作，需要单击 ![Designer 算法创建方块 13](../../../../images/designer_algorithm_creation_of_elements_13.png) 按钮，打开并固定 **策略图** 区域的 **元素面板** 和 **元素参数** 面板。完成后的窗口如下所示。
+2. 在策略图选项卡中打开**调色板**和**元素参数**。如果面板收起在边缘，先单击侧边选项卡，再单击面板标题栏中的图钉，使其保持打开。
+
+   ![固定策略图面板](../../../../images/designer_algorithm_creation_of_elements_13.png)
 
 ![Designer 算法创建方块 00](../../../../images/designer_algorithm_creation_of_elements_00.png)
 

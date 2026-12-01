@@ -1,49 +1,28 @@
-# Live execution sample
+# Running a strategy on Binance Futures Demo
 
-To run an example in **Live** you will need:
+The **Sample candles** diagram plots five-minute BTCUSDT candles from Binance Futures Demo. Use it to check the connection, start the strategy, explore its chart, and stop it.
 
-1. Testing terminal **IB Trader Workstation (TWS) Demo** from [Interactive Brokers](../../api/connectors/stock_market/interactive_brokers.md), you can get it on the manufacturer's website.
+1. In [Connection settings](../connections_settings.md), add [Binance](../../api/connectors/crypto_exchanges/binance.md). Enable demo mode, select the Futures section, provide the API key and secret for your demo account, and connect.
+2. In the **Backtest** folder, right-click **Sample candles** and select **Live**. Designer opens the trading copy in a new tab.
 
-2. Set the IB TWS Demo terminal for work with [Designer](../../designer.md). See the **IB TWS Setting demo** in the [Interactive Brokers](../../api/connectors/stock_market/interactive_brokers.md) section.
+   ![Live command in the Sample candles context menu](../../../images/designer_example_of_live_trading_00.png)
 
-3. Set connection to the IB TWS Demo in [Designer](../../designer.md) and connect.
+3. On the **Live** ribbon tab, select the demo account in **Portfolio** and BTCUSDT in **Security**.
 
-4. Download history for the required instrument. For example, the **AAPL@NASDAQ** instrument will be used. The strategy will use candles with a time frame of 5 seconds, and history will not be needed, but such a history will be sufficient to demonstrate the possibility.
+   ![Live ribbon with BTCUSDT selected and the Start button](../../../images/designer_example_of_live_trading_01.png)
 
-![Designer Example of Live trading 00](../../../images/designer_example_of_live_trading_00.png)
+4. Click **Start** and open **Chart**. Designer loads five-minute BTCUSDT candles from the venue.
 
-5. Set and run the strategy.
+   ![Five-minute BTCUSDT candles on the strategy chart](../../../images/designer_example_of_live_trading_02.png)
 
-The following parameters will be used in the example with the SMA strategy.
+5. Roll the mouse wheel over the chart to zoom in on part of the history.
 
-- **AAPL@NASDAQ** instrument
-- Standard storage **\\Documents\\StockSharp\\Designer\\Storage**
-- Storage format - **CSV**
-- Type of data, taken from the storage - **Ticks**
-- Candles with time-frame of 5 s
-- Volume - 100
-- History days - 2
+   ![Zoomed chart of the running strategy](../../../images/designer_example_of_live_trading_03.png)
 
-![Designer Example of Live trading 01](../../../images/designer_example_of_live_trading_01.png)
+6. Click **Stop**. Once the strategy stops, **Start** becomes available again.
 
-After setting up all the required parameters, start live trading for the strategy by clicking the ![Designer Panel Circuits 02](../../../images/designer_panel_circuits_02.png) Start button.
-
-After clicking the ![Designer Panel Circuits 02](../../../images/designer_panel_circuits_02.png) Start button, the chart will start displaying the entire downloaded history for 2 days:
-
-![Designer Example of Live trading 02](../../../images/designer_example_of_live_trading_02.png)
-
-After downloading the entire history from the [Market data storage](../market_data_storage.md) and the Table of anonymous trades from the terminal, the strategy will start trading.
-
-Below are charts from [Designer](../../designer.md) and the trading terminal for the same time period.
-
-![Designer Example of Live trading 03](../../../images/designer_example_of_live_trading_03.png)
-
-Chart from [Designer](../../designer.md):
-
-![Designer Example of Live trading 04](../../../images/designer_example_of_live_trading_04.png)
-
-Chart from the trading terminal:
+   ![Sample candles after stopping](../../../images/designer_example_of_live_trading_04.png)
 
 ## See also
 
-[Market data storage](../market_data_storage.md)
+[Live trading interface](user_interface.md)

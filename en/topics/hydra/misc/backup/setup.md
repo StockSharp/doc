@@ -13,7 +13,7 @@ The following describes how to create and configure an AWS account.
 
    Bucket is a container for storing objects in the cloud. For Bucket, you need to set a unique name, and also select a regional data center (Region) where the data is physically stored. Please note that further when configuring the backup task: 1) in the **Storage** field, you will need to enter the bucket name, 2) in the **Address** field, you need to use not the name, but the address of the regional data center, which can be found [here](https://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region). Then continue the configuration.![Aws3 CreateBucket](../../../../images/aws3_createbucket.png)![Aws 3 Create Bucket Name](../../../../images/aws3_createbucketname.png)![Aws 3 Create Bucket Name property](../../../../images/aws3_createbucketname_propert.png)
 7. Next, you need to set keys to programmatically access AWS services. To do this, go to the **Security Credentials** link in the AWS console.![Aws3 SecurityCredentials](../../../../images/aws3_securitycredentials.png)
-8. Expand the **Access Keys (Access Key ID and Secret Access Key)** header and create access keys using the ![Aws3 CreateNewAccessKey](../../../../images/aws3_createnewaccesskey.png) button.![Aws3 SecurityCredentialsCreate](../../../../images/aws3_securitycredentialscreate.png)
+8. Expand the **Access Keys (Access Key ID and Secret Access Key)** header and create access keys using the ![Aws3 CreateNewAccessKey](../../../../images/aws3_createnewaccesskey.png) button.
 
   The created keys can be saved to a file using the **Download Key File** button.
 

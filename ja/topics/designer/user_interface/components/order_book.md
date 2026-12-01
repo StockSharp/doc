@@ -6,6 +6,8 @@
 
 ![Designer 板情報パネル](../../../../images/designer_panel_market_depth.png)
 
+画面では BTCUSDT の履歴データを使ったバックテストで、ソース `Raw book` を選択しています。同じストラテジーで、グループ化した板情報や欠けていた価格レベルを補った板情報にも切り替えられます。
+
 ## 推奨コンテンツ
 
 [ポジション](positions.md)

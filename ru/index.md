@@ -58,7 +58,7 @@
 
 ### Hydra
 
-![Снимок экрана: О StockSharp 2](images/stocksharptitle_1.png)
+![Главное окно Hydra](images/hydra_main.png)
 
 [Hydra](topics/hydra.md) \- программа для автоматического скачивания исторических и реал\-тайм маркет\-данных:
 

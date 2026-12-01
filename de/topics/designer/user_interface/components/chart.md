@@ -4,21 +4,23 @@ Die Komponente **Diagramm** enthält alle Würfel **Diagrammbereich**, die in de
 
 ![Designer Grafik-Panel 04](../../../../images/designer_panel_graphics_04.png)
 
-In der oberen linken Ecke jedes Charts werden alle grafischen Elemente angezeigt, die dem Chart hinzugefügt wurden. Wenn Sie das Kontrollkästchen beim grafischen Element ![Designer Grafikelement 00](../../../../images/designer_schedule_00.png) deaktivieren, wird das Element aus dem Chart entfernt. Ein Klick auf die Schaltfläche ![Designer Grafikelement 01](../../../../images/designer_schedule_01.png) öffnet die Einstellungen für das grafische Element. Außerdem können Sie das grafische Element in den Eigenschaften des Würfels [Chart](../../strategies/using_visual_designer/elements/common/chart.md) einrichten.
+In der oberen linken Ecke jedes Charts werden alle grafischen Elemente angezeigt, die dem Chart hinzugefügt wurden. Wenn Sie das Kontrollkästchen beim grafischen Element deaktivieren, wird das Element ausgeblendet. Ein Klick auf das Zahnradsymbol öffnet die Einstellungen für das grafische Element. Außerdem können Sie das grafische Element in den Eigenschaften des Würfels [Chart](../../strategies/using_visual_designer/elements/common/chart.md) einrichten.
 
-![Designer Grafikelement 02](../../../../images/designer_schedule_02.png)
+![Einstellungen der Kerzenserie](../../../../images/designer_candle_series_settings.png)
 
 In den Einstellungen des grafischen Elements können Sie den erforderlichen Chartstil festlegen: japanische Kerzen, Balken, Box-Chart, Cluster-Profil usw.
 
-![Designer Grafikelement 04](../../../../images/designer_schedule_04.png)
+![Clusterprofil der Kerzen](../../../../images/designer_cluster_profile.png)
 
 Bei Box-Chart-Kerzen kann zusätzlich gruppiert werden; die Gruppierungsreihenfolge wird in den Feldern für den Multiplikator des 2. Zeitrahmens und den Multiplikator des 3. Zeitrahmens festgelegt.
 
-![Designer Grafikelement 05](../../../../images/designer_schedule_05.png)
+![Box-Chart mit gruppierten Kerzen](../../../../images/designer_box_chart.png)
 
 Die Schaltfläche **Zwischenablage (als Bild)** auf der Schaltflächenleiste kopiert das Bild des Charts, damit Sie es in eine Nachricht oder ein Dokument einfügen können. Ein Rechtsklick auf die Schaltflächenleiste selbst öffnet die Liste ihrer Schaltflächen: Ein deaktiviertes Kontrollkästchen blendet die Schaltfläche aus, ein aktiviertes blendet sie wieder ein; welche Schaltflächen angezeigt werden, wird zusammen mit dem Chart gespeichert. Das Einstellungsfenster des Charts, das Fadenkreuz und die Tasten zum Scrollen und Zoomen sind im Abschnitt [Chart](../../../terminal/user_interface/components/chart.md) des Terminals beschrieben.
 
 Über dem Chart befindet sich eine Symbolleiste, in der Sie automatisches Scrollen, automatischen Zoom, Legendenmodi und andere allgemeine Chart-Einstellungen auswählen können. Außerdem können Sie die Elemente auswählen, die im Chart gezeichnet werden sollen: Linien, Niveaus, Zeiger, Rechteck, Text.
+
+Nach einem Test mit historischen Daten können Sie Zeichnungen hinzufügen und verschieben. Ein Doppelklick auf eine Zeichnung öffnet ihre Einstellungen. Beim Start eines neuen Tests mit historischen Daten werden die bisherigen Zeichnungen entfernt.
 
 ![Designer Grafikelement 03](../../../../images/designer_schedule_03.png)
 

@@ -8,18 +8,19 @@ This is also useful when trading the same instrument on different trading boards
 
 To match instruments and connections you need:
 
-1. Select the **Securities and connections** item in the **Market Data** menu.![Designer Security mapping 01 00](../../../images/designer_security_mapping_01_00.png)
-2. In the list of connections, select the required connection.![Designer Security mapping 01](../../../images/designer_security_mapping_01.png)
-3. Fill in all the columns.
+1. Open **Securities** on the toolbar. In the Securities panel, click **Mappings**.
 
-   For example:
+   ![Mappings in the Securities panel](../../../images/hydra_security_mappings_open.png)
 
-   APPLE stock instrument.
-   - Connection - **Interactive Brokers**. Click on the ![Designer Creation tool 00](../../../images/designer_creation_tool_00.png) button, after which a new line will be added. 
-   - In the **Security** code and **Board code** columns, specify the instrument code and board code. In the columns **Security code in adapter** and **Board code in adapter** specify the instrument code and the board code as they are specified in the external trading system. Click **OK** ![Designer Security mapping 01 01](../../../images/designer_security_mapping_01_01.png)
-   - We repeat the steps for the **Interactive Brokers** and **CQG Continuum** connections in the same way.
+2. Select the adapter from the list, such as **ByBit**.
 
-   | **Interactive Brokers**                                                           | **CQG Continuum**                                                                 |
-   | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-   | ![Designer Security mapping 01 02](../../../images/designer_security_mapping_01_02.png) | ![Designer Security mapping 01 03](../../../images/designer_security_mapping_01_03.png) |
-4. Now all downloaded data, in our case for APPLE shares, will be saved in one place.
+   ![Adapter selector for instrument mappings](../../../images/hydra_security_mappings_selector.png)
+
+3. Click **+**. Enter the StockSharp identifier in **Security code** and **Board Code**. Enter the identifier for the selected connection in **Adapter code** and **Adapter board code**. The example maps `BTC-USD@CRYPTO` to `BTCUSDT@BBITLIN` on ByBit.
+4. Click **Save**. Repeat for every other connection that needs a mapping.
+
+   ![Completed instrument mapping for ByBit](../../../images/hydra_security_mappings_example.png)
+
+For **Hydra server** mappings, open **Market Data** → **Securities and connections**.
+
+![Instrument mappings for the Hydra server](../../../images/designer_security_mapping_01_00.png)

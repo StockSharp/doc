@@ -2,9 +2,21 @@
 
 ![Designer Grafik-Panel 00](../../../../../../images/designer_panel_graphics_00.png)
 
-Der Würfel dient dazu, Daten im Panel [Chart](../../../../user_interface/components/chart.md) auf dem Chart anzuzeigen. Jedes Element entspricht einem Bereich auf dem Chart und enthält eine Reihe von Eigenschaften, mit denen Sie Achsen, grafische Elemente und Parameter für deren Anzeige definieren können. Ein grafisches Element wird durch Klicken auf die Schaltfläche ![Designer Grafik-Panel 01](../../../../../../images/designer_panel_graphics_01.png) hinzugefügt, das Löschen erfolgt durch Klicken auf die Schaltfläche ![Designer Grafik-Panel 02](../../../../../../images/designer_panel_graphics_02.png). Wenn ein grafisches Element (eine Kerzenserie, ein Indikator, Trades usw.) in den Einstellungen hinzugefügt wird, wird im Würfel ein spezieller Eingabeparameter erstellt. Über ihn werden die anzuzeigenden Daten an diesen Würfel übergeben und dadurch im Panel [Chart](../../../../user_interface/components/chart.md) angezeigt. Wenn Sie auf die Schaltfläche ![Designer Grafik-Panel 03](../../../../../../images/designer_panel_graphics_03.png) klicken, werden untergeordnete grafische Elemente oder deren Einstellungen geöffnet.
+Der Würfel **Chartpanel** übergibt Daten an einen Bereich des Panels [Chart](../../../../user_interface/components/chart.md). Wählen Sie den Würfel aus und öffnen Sie **Erweiterte Einstellungen**. Die Reihen finden Sie unter **Chartelemente**.
 
-Die Achsen des Bereichs werden in den Eigenschaften des Würfels getrennt für die Horizontale und die Vertikale festgelegt: In der Eigenschaftszeile ist zu sehen, welche Achsen festgelegt sind, die Schaltfläche **Bearbeiten** öffnet ihre Liste, und die Schaltfläche **Zurücksetzen** entfernt die hinzugefügten Achsen und lässt eine Standardachse übrig.
+Klicken Sie in der Zeile für Kerzen, Indikatoren, Orders oder Trades auf **Hinzufügen** (+). Verbinden Sie die Datenquelle mit dem neuen Eingang des Würfels.
+
+![Eine Reihe hinzufügen](../../../../../../images/designer_panel_graphics_01.png)
+
+Wählen Sie eine Reihe in ihrer Zeile aus und klicken Sie auf **Eigenschaften**. Klicken Sie auf **OK**, um die Änderungen zu übernehmen.
+
+![Einstellungen einer Chartreihe](../../../../../../images/designer_panel_graphics_03.png)
+
+Wählen Sie eine Reihe aus und klicken Sie auf **Entfernen** (×). Der Eingang der Reihe und seine Verbindung werden entfernt.
+
+![Die ausgewählte Reihe entfernen](../../../../../../images/designer_panel_graphics_02.png)
+
+Die Zeilen für die horizontale und die vertikale Richtung zeigen die Anzahl der Achsen. Der Stift (**Bearbeiten**) öffnet die Achsenliste. Der runde Pfeil (**Zurücksetzen**) entfernt die zusätzlichen Achsen und lässt die Standardachse stehen.
 
 ![Designer Grafik-Panel 04](../../../../../../images/designer_panel_graphics_04.png)
 

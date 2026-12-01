@@ -4,9 +4,7 @@ As seguintes pastas são importantes para o [Designer](../../designer.md):
 
 1. A pasta onde o [Designer](../../designer.md) está instalado. A partir desta pasta, pode iniciar o [Designer](../../designer.md) executando **Designer.exe**, ou atualizar o [Designer](../../designer.md) executando **Designer.Update.exe**. Eliminar esta pasta remove o [Designer](../../designer.md), mas as definições do [Designer](../../designer.md) não são eliminadas.
 
-2. A pasta de definições do **Designer** está localizada na pasta de documentos do utilizador: ...\\StockSharp\\Designer\\ (por exemplo, c:\\Users\\User\\Documents\\StockSharp\\Designer\\). Eliminar esta pasta repõe todas as definições do [Designer](../../designer.md) para os valores predefinidos. **Todas as estratégias criadas, instrumentos descarregados e outras informações armazenadas na pasta de definições serão DESTRUÍDOS.**
-
-![Designer Diretório e edição manual dos dados 00](../../../images/designer_directory_and_edit_data_manually_00.png)
+2. O **Designer** guarda as definições e estratégias na pasta Documentos do utilizador. A edição Avalonia usa `StockSharp/DesignerAvalonia` e a edição WPF usa `StockSharp/Designer`. Se a pasta Avalonia não existir, o Designer cria-a e copia as definições e os dados da pasta WPF, quando disponível. Eliminar a pasta Avalonia apaga os dados nela guardados. No arranque seguinte, o Designer pode voltar a importar os dados WPF.
 
 Esta pasta contém as seguintes pastas e ficheiros:
 

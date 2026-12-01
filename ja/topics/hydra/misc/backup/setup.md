@@ -13,7 +13,7 @@
 
    Bucket は、クラウド内でオブジェクトを保存するためのコンテナーです。Bucket には一意の名前を設定し、データが物理的に保存される地域データセンター（Region）も選択する必要があります。バックアップタスクを設定する際は、以降で次の点に注意してください。1) **ストレージ** フィールドにはバケット名を入力する必要があります。2) **アドレス** フィールドには名前ではなく、地域データセンターのアドレスを使用する必要があります。このアドレスは [こちら](https://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region) で確認できます。その後、設定を続行します。![AWS S3 バケット作成](../../../../images/aws3_createbucket.png)![AWS S3 バケット名](../../../../images/aws3_createbucketname.png)![AWS S3 バケット名プロパティ](../../../../images/aws3_createbucketname_propert.png)
 7. 次に、AWS サービスへプログラムからアクセスするためのキーを設定する必要があります。これを行うには、AWS コンソールの **Security Credentials** リンクに移動します。![セットアップ のスクリーンショット 5](../../../../images/aws3_securitycredentials.png)
-8. **Access Keys (Access Key ID and Secret Access Key)** ヘッダーを展開し、![セットアップ のスクリーンショット 6](../../../../images/aws3_createnewaccesskey.png) ボタンを使用してアクセスキーを作成します。![セットアップ のスクリーンショット 7](../../../../images/aws3_securitycredentialscreate.png)
+8. **Access Keys (Access Key ID and Secret Access Key)** ヘッダーを展開し、![セットアップ のスクリーンショット 6](../../../../images/aws3_createnewaccesskey.png) ボタンを使用してアクセスキーを作成します。
 
   作成されたキーは、**Download Key File** ボタンを使用してファイルに保存できます。
 

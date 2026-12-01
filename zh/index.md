@@ -27,7 +27,7 @@ S# 可与可用连接器支持的任何经纪商、交易所或数据源配合�
 
 ### Hydra
 
-![关于 StockSharp 截图 2](images/stocksharptitle_1.png)
+![Hydra 主窗口](images/hydra_main.png)
 
 [Hydra](topics/hydra.md) 是一款用于自动下载历史及实时市场数据的应用程序：
 

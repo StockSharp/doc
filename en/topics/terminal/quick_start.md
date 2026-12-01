@@ -18,7 +18,7 @@ Clicking the **Add** ![Designer Creation tool 00](../../images/designer_creation
 
 ![Terminal Quick start 02](../../images/terminal_quick_start_02.png)
 
-In the order book, after clicking the **Settings** ![Designer Schedule 01](../../images/designer_schedule_01.png) button, a panel appears where you can specify the **Instrument** and the **Portfolio** for the trades. Here you can also adjust the order book depth. For more information on how to work with an order book, see the [Order book](user_interface/components/order_book.md) section.
+In the order book, after clicking the **Settings** button, a panel appears where you can specify the **Instrument** and the **Portfolio** for the trades. Here you can also adjust the order book depth. For more information on how to work with an order book, see the [Order book](user_interface/components/order_book.md) section.
 
 ![Terminal Quick start 03](../../images/terminal_quick_start_03.png)
 

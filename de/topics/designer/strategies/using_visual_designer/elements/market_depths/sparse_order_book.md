@@ -4,19 +4,19 @@
 
 ![Designer Ausgedünntes Orderbuch 00](../../../../../../images/designer_sparse_orderbook_00.png)
 
-Der Würfel wird verwendet, um ein ausgedünntes Orderbuch für das angegebene Instrument zu erhalten.
+Der Würfel ergänzt fehlende Preisstufen auf beiden Seiten des Orderbuchs und zwischen dem besten Kauf- und Verkaufskurs. Die eingefügten Stufen haben das Volumen null. Bei einer Schrittweite von 1 zeigt die Abbildung zusätzliche Stufen bei 98 und 101.
 
 ### Eingehende Anschlüsse
 
-- Orderbuch - das Orderbuch, das ausgedünnt werden soll.
+- Orderbuch – das ursprüngliche Orderbuch.
 
 ### Ausgehende Anschlüsse
 
-- Orderbuch - das ausgedünnte Orderbuch.
+- Orderbuch – das Orderbuch mit ergänzten Preisstufen.
 
 ### Parameter
 
-- **Preisbereich** - der Preisbereich mit Schritten, nach denen das Orderbuch ausgedünnt wird.
+- **Preisbereich** – die Schrittweite zwischen den eingefügten Stufen, angegeben in Preiseinheiten.
 
 ## Empfohlene Inhalte
 

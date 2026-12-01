@@ -8,18 +8,19 @@ Esto también es útil al negociar el mismo instrumento en distintos mercados o 
 
 Para asociar instrumentos y conexiones, siga estos pasos:
 
-1. En el menú **Datos del mercado**, seleccione la opción **Instrumentos y conexiones**.![Designer asignación de instrumentos 01 00](../../../images/designer_security_mapping_01_00.png)
-2. En la lista de conexiones, seleccione la conexión necesaria.![Designer asignación de instrumentos 01](../../../images/designer_security_mapping_01.png)
-3. Rellene todas las columnas.
+1. Abra **Instrumentos** en la barra de herramientas. En el panel de instrumentos, pulse **Asignaciones**.
 
-   Por ejemplo:
+   ![Asignaciones en el panel de instrumentos](../../../images/hydra_security_mappings_open.png)
 
-   Instrumento de acciones APPLE.
-   - Conexión - **Interactive Brokers**. Haga clic en el botón ![Designer botón Añadir 00](../../../images/designer_creation_tool_00.png), después de lo cual se añadirá una nueva línea.
-   - En las columnas **Código de instrumento** y **Código de mercado**, especifique el código del instrumento y el código del mercado. En las columnas **Código de instrumento en el adaptador** y **Código de mercado en el adaptador**, especifique el código del instrumento y el código del mercado tal como están especificados en el sistema de negociación externo. Haga clic en **Aceptar** ![Designer asignación de instrumentos 01 01](../../../images/designer_security_mapping_01_01.png)
-   - Repita los pasos para las conexiones **Interactive Brokers** y **CQG Continuum** de la misma forma.
+2. Seleccione el adaptador en la lista, por ejemplo **ByBit**.
 
-   | **Interactive Brokers**                                                           | **CQG Continuum**                                                                 |
-   | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-   | ![Designer asignación de instrumentos 01 02](../../../images/designer_security_mapping_01_02.png) | ![Designer asignación de instrumentos 01 03](../../../images/designer_security_mapping_01_03.png) |
-4. Ahora todos los datos descargados, en nuestro caso para las acciones APPLE, se guardarán en un solo lugar.
+   ![Selección de adaptador para la asignación de instrumentos](../../../images/hydra_security_mappings_selector.png)
+
+3. Pulse **+**. Escriba el identificador de StockSharp en **Código del instrumento** y **Código del mercado**. En **Código en el adaptador** y **Código de mercado en el adaptador**, indique el identificador para la conexión seleccionada. El ejemplo asigna `BTC-USD@CRYPTO` al instrumento `BTCUSDT@BBITLIN` de ByBit.
+4. Pulse **Guardar**. Repita el procedimiento para cada conexión que precise una asignación.
+
+   ![Asignación de instrumento para ByBit](../../../images/hydra_security_mappings_example.png)
+
+Para las asignaciones del **Servidor Hydra**, abra **Datos del mercado** → **Instrumentos y conexiones**.
+
+![Asignaciones de instrumentos para el Servidor Hydra](../../../images/designer_security_mapping_01_00.png)

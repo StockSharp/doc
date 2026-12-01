@@ -27,7 +27,7 @@ S# funktioniert mit jedem Broker, jeder Börse oder Datenquelle, die von den ver
 
 ### Hydra
 
-![Über StockSharp Bildschirmfoto 2](images/stocksharptitle_1.png)
+![Hauptfenster von Hydra](images/hydra_main.png)
 
 [Hydra](topics/hydra.md) lädt automatisch historische und Echtzeit-Marktdaten herunter:
 

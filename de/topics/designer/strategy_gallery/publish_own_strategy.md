@@ -24,7 +24,4 @@ Beim Veröffentlichen von Updates müssen nicht alle Parameter erneut eingegeben
 
 ![Eigene Strategie veröffentlichen 02](../../../images/designer_publish_02.png)
 
-Nach dem Klicken auf die Schaltfläche **OK** erscheint ein Fenster, das ein erfolgreiches Update meldet:
-
-![Eigene Strategie veröffentlichen 03](../../../images/designer_publish_03.png)
-
+Nach dem Klicken auf die Schaltfläche **OK** erscheint ein Fenster, das ein erfolgreiches Update meldet.

@@ -1,6 +1,7 @@
 # Indexer
 
-![Designer Indexer 00](../../../../../../images/designer_indexer_00.png)
+> [!NOTE]
+> This page documents a legacy block omitted from the current Designer palette.
 
 The element is used to get an element from a collection with the specified index. 
 

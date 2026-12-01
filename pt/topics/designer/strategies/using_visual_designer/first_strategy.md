@@ -10,7 +10,9 @@ Depois de clicar no botão **Adicionar** ![Designer Painel de circuitos 01](../.
 
 ![Designer Criação de uma estratégia 01](../../../../images/designer_creation_of_strategy_01.png)
 
-2. Para trabalhar de forma conveniente, abra e fixe os painéis **Paleta** e **Parâmetros de elemento** da área **Esquemas** clicando no botão ![Designer Criação algorítmica de cubos 13](../../../../images/designer_algorithm_creation_of_elements_13.png). O resultado é uma janela do seguinte tipo.
+2. Na aba do esquema, abra **Paleta** e **Parâmetros de elemento**. Se um painel estiver recolhido na borda, clique na guia lateral e depois no alfinete do cabeçalho para mantê-lo aberto.
+
+   ![Botões para fixar os painéis do esquema](../../../../images/designer_algorithm_creation_of_elements_13.png)
 
 ![Designer Criação algorítmica de cubos 00](../../../../images/designer_algorithm_creation_of_elements_00.png)
 

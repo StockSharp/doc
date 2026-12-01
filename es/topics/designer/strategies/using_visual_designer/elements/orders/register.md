@@ -32,11 +32,12 @@ El componente "Registro de orden" se usa para colocar órdenes de negociación p
 
 **Orden condicional** – orden con condiciones adicionales que determinan el momento de colocación en el sistema de negociación según la situación actual del mercado.
 
+Abra **Condiciones adicionales** en los parámetros del bloque. El ejemplo usa **Toma de ganancias + stop loss** para **QUIK LUA. Transacciones** con un precio stop de 123.
+
 ![Captura de Registro de orden](../../../../../../images/designer_conditional_application.png)
 
 - **Conexión** – conexión donde se colocará la orden.
 - **Tipo de orden stop** – tipo de orden stop.
-- **Resultado** – resultado de la orden stop ejecutada.
 - **Identificador de instrumento** – identificador del instrumento para órdenes stop con condiciones relacionadas con otro instrumento.
 - **Condición de precio stop** – condición de precio stop. Se usa para órdenes como "precio stop para otro instrumento".
 - **Precio stop** – precio stop que establece la condición para activar la orden stop.

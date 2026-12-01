@@ -32,11 +32,12 @@ The "Order Registration" component is used for placing trading orders for a sele
 
 **Conditional Order** – An order with additional conditions determining the timing of placement in the trading system based on the current market situation.
 
+Open **Extra conditions** in the element parameters. This example uses **Take + stop** for **QUIK LUA. Transactions** with a stop price of 123.
+
 ![Designer Conditional Application](../../../../../../images/designer_conditional_application.png)
 
 - **Connection** – The connection where the order will be placed.
 - **Stop Order Type** – The type of stop order.
-- **Result** – The outcome of the executed stop order.
 - **Instrument Identifier** – The identifier for the instrument for stop orders with conditions related to another instrument.
 - **Stop Price Condition** – The stop price condition. Used for orders like "Stop price for another instrument."
 - **Stop Price** – The stop price that sets the condition for triggering the stop order.

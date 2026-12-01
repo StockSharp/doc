@@ -8,18 +8,19 @@ Isto também é útil ao negociar o mesmo instrumento em diferentes mercados de 
 
 Para corresponder instrumentos e ligações, deve:
 
-1. No menu **Dados de mercado**, selecione a opção **Instrumentos e conexões**.![Designer mapeamento de instrumentos 01 00](../../../images/designer_security_mapping_01_00.png)
-2. Na lista de ligações, selecione a ligação necessária.![Designer mapeamento de instrumentos 01](../../../images/designer_security_mapping_01.png)
-3. Preencha todas as colunas.
+1. Abra **Instrumentos** na barra de ferramentas. No painel de instrumentos, clique em **Mapeamentos**.
 
-   Por exemplo:
+   ![Mapeamentos no painel de instrumentos](../../../images/hydra_security_mappings_open.png)
 
-   Instrumento de ações APPLE.
-   - Ligação - **Interactive Brokers**. Clique no botão ![Designer botão Adicionar 00](../../../images/designer_creation_tool_00.png), após o que será adicionada uma nova linha.
-   - Nas colunas **Código do instrumento** e **Código do mercado**, especifique o código do instrumento e o código do mercado. Nas colunas **Código do instrumento no adaptador** e **Código do mercado no adaptador**, especifique o código do instrumento e o código do mercado tal como estão especificados no sistema de negociação externo. Clique em **OK** ![Designer mapeamento de instrumentos 01 01](../../../images/designer_security_mapping_01_01.png)
-   - Repetimos os passos para as ligações **Interactive Brokers** e **CQG Continuum** da mesma forma.
+2. Selecione o adaptador na lista, por exemplo **ByBit**.
 
-   | **Interactive Brokers**                                                           | **CQG Continuum**                                                                 |
-   | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
-   | ![Designer mapeamento de instrumentos 01 02](../../../images/designer_security_mapping_01_02.png) | ![Designer mapeamento de instrumentos 01 03](../../../images/designer_security_mapping_01_03.png) |
-4. Agora, todos os dados descarregados, no nosso caso para ações APPLE, serão guardados num único local.
+   ![Seleção de adaptador para o mapeamento de instrumentos](../../../images/hydra_security_mappings_selector.png)
+
+3. Clique em **+**. Introduza o identificador StockSharp em **Código do instrumento** e **Código do mercado**. Em **Código no adaptador** e **Código do mercado no adaptador**, indique o identificador da ligação selecionada. O exemplo mapeia `BTC-USD@CRYPTO` para `BTCUSDT@BBITLIN` na ByBit.
+4. Clique em **Salvar**. Repita o procedimento para cada ligação que necessite de um mapeamento.
+
+   ![Mapeamento de instrumento para a ByBit](../../../images/hydra_security_mappings_example.png)
+
+Para os mapeamentos do **Servidor Hydra**, abra **Dados de mercado** → **Instrumentos e conexões**.
+
+![Mapeamentos de instrumentos para o Servidor Hydra](../../../images/designer_security_mapping_01_00.png)

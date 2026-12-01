@@ -18,7 +18,7 @@
 
 ![Terminal クイックスタート 02](../../images/terminal_quick_start_02.png)
 
-板情報で **設定** ![Designer グラフィック要素 01](../../images/designer_schedule_01.png) ボタンをクリックすると、取引用の **銘柄** と **ポートフォリオ** を指定できるパネルが表示されます。ここでは板の深さも調整できます。板情報の操作方法の詳細については、[板情報](user_interface/components/order_book.md)セクションを参照してください。
+板情報で **設定** ボタンをクリックすると、取引用の **銘柄** と **ポートフォリオ** を指定できるパネルが表示されます。ここでは板の深さも調整できます。板情報の操作方法の詳細については、[板情報](user_interface/components/order_book.md)セクションを参照してください。
 
 ![Terminal クイックスタート 03](../../images/terminal_quick_start_03.png)
 

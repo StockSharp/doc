@@ -4,7 +4,7 @@
 
 ![Designer Grouped order book 00](../../../../../../images/designer_grouped_orderbook_00.png)
 
-The cube is used to obtain a grouped order book. 
+The cube combines price levels on each side of the order book and sums their volumes. In the example, the price range is 3. The bids with volume 1 at 100 and volume 2 at 99 become one bid with volume 3 at 100.
 
 ### Incoming sockets
 

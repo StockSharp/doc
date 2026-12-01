@@ -47,9 +47,9 @@ Beide Connectoren werden auf die gleiche Weise verwendet. Daher wird im Folgende
 
     ![MetaTrader Bildschirmfoto 5](../../../../images/mt_5.png)
 
-12. Die Verbindung zu MT erfolgt über das FIX-Protokoll mit dem Connector [FIX-Protokoll](../common/fix_protocol.md). Zur Demonstration wurde das Programm [Terminal](../../../terminal.md) verwendet. Unten sehen Sie die Einstellungen für die Transaktionsverbindung und die Marktdatenverbindung. Für MT5 ist der Standardport 23001 statt 23000:
+12. Öffnen Sie im [Terminal](../../../terminal.md) die Verbindungseinstellungen. Fügen Sie die MetaTrader-Adapter für Transaktionen und Marktdaten hinzu. Beide verwenden das [FIX-Protokoll](../common/fix_protocol.md). Die Bilder zeigen MT4 mit `127.0.0.1:23000`. Für MT5 ist der Standardport `23001`.
 
-    ![MetaTrader Bildschirmfoto 6](../../../../images/mt_6.png)![MetaTrader Bildschirmfoto 7](../../../../images/mt_7.png)
+    ![Transaktionsverbindung in Terminal](../../../../images/mt_6.png)![Marktdatenverbindung in Terminal](../../../../images/mt_7.png)
 
     Ähnliche Einstellungen müssen im [Designer](../../../designer.md), in [Hydra](../../../hydra.md) oder beliebigen API-Programmen vorgenommen werden.
 
@@ -59,9 +59,7 @@ Beide Connectoren werden auf die gleiche Weise verwendet. Daher wird im Folgende
     > - Das Skript muss vor der Verbindung von StockSharp mit MetaTrader gestartet werden und so länge ausgeführt bleiben, wie diese Verbindung benötigt wird.
     > - Um historische Kerzen in StockSharp zu sehen, müssen sie vom MetaTrader-Server heruntergeladen werden. Wie das funktioniert, lesen Sie in der MetaTrader-Dokumentation.
 
-    Bei erfolgreicher Verbindung sollte das Beispiel eine Liste der Instrumente und Konten anzeigen:
-
-    ![MetaTrader Bildschirmfoto 8](../../../../images/mt_8.png)
+    Nach dem Verbindungsaufbau sehen Sie die empfangenen [Instrumente](../../../terminal/user_interface/components/instruments.md) und [Portfolios](../../../terminal/user_interface/portfolios.md) in den entsprechenden Fenstern.
 
 13. Bei Fehlern werden die Connector-Protokolle im Ordner **Experts\\StockSharp\\Data\\Log** gespeichert:
 

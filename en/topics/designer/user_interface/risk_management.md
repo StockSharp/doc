@@ -1,10 +1,10 @@
 # Risk Management
 
-On the [Testing Properties](components/backtesting_settings.md) and [Live Trading Properties](components/live_settings.md) panels, you can set the risk control settings.
+Open a strategy and select **Risks** on the [**Backtest**](components/backtesting_settings.md) or [**Live**](components/live_settings.md) tab. Stop the strategy before editing its rules. **OK** saves the rules with the configuration. **Cancel** discards the edits.
 
 In the Risks window, it's necessary to select a **Risk Rule**, configure the triggering condition for the **Risk Rule**, and the action (Close positions, Stop trading, Cancel orders) that will be executed when the condition for the **Risk Rule** occurs.
 
-It is possible to use multiple risk rules of the same type with different actions. For example, in the screenshot below, if the order volume is 20, then the actions to cancel orders and stop trading are executed.
+You can configure several rules of the same type with different actions. The strategy takes the action of the first matching rule in the saved list for each message it checks. In the example below, an order volume of at least 20 triggers the first rule, which cancels orders.
 
 ![Designer Risk Rule](../../../images/designer_risk_rule.png)
 

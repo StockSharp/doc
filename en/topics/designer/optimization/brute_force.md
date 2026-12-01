@@ -11,7 +11,7 @@ A tab named Optimization + 'Strategy Name' will open in the workspace. The **Opt
 - At the top left is **Mode**: **Brute Force** or **Genetic**. Below it are the tabs: **Parameters** — the strategy parameters, which are [iterated over](optimization_parameters.md); **Genetic** — settings for [genetics](genetic.md); **Settings** — settings of the emulation and of the optimizer itself, for example how many runs to execute simultaneously (**Parallel**) and how many iterations are allowed (**Iterations**).
 - On the right is **Progress**: how much time has elapsed, approximately how much is left, and how many iterations have been completed out of those planned. Below it are the **Table** tab, each row of which is the result of testing the strategy with unique parameters, and the **Chart** tab for displaying the results in the form of a [3D chart](3d_chart.md).
 
-Setting the parameters for iteration results in more than 1000 iterations. After starting the optimizer, the progress at the top above the results will show data on the planned number of iterations, how many have already been completed, and how much time is approximately needed until completion:
+The example tests two values for each of the two SMA periods. The progress panel shows the completed iterations and the estimated time remaining. The results table contains one row per combination.
 
 ![Designer Optimization 03](../../../images/designer_optimization_03.png)
 

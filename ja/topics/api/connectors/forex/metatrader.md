@@ -47,9 +47,9 @@
 
     ![MetaTrader のスクリーンショット 5](../../../../images/mt_5.png)
 
-12. MT への接続は FIX プロトコルを通じて行われ、[FIX プロトコル](../common/fix_protocol.md)コネクタを使用します。デモンストレーションには [Terminal](../../../terminal.md) プログラムを使用しました。以下は、トランザクション接続とマーケットデータ接続の設定です（MT5 の場合、既定のポートは 23000 ではなく 23001 です）。
+12. [Terminal](../../../terminal.md) で接続設定を開き、MetaTrader の取引アダプターとマーケットデータアダプターを追加します。どちらも [FIX プロトコル](../common/fix_protocol.md) を使用します。画像は `127.0.0.1:23000` を使用する MT4 の例です。MT5 の既定のポートは `23001` です。
 
-    ![MetaTrader のスクリーンショット 6](../../../../images/mt_6.png)![MetaTrader のスクリーンショット 7](../../../../images/mt_7.png)
+    ![Terminal の MetaTrader 取引接続](../../../../images/mt_6.png)![Terminal の MetaTrader マーケットデータ接続](../../../../images/mt_7.png)
 
     同様の設定を [Designer](../../../designer.md)、[Hydra](../../../hydra.md)、または任意の API プログラムで行う必要があります。
 
@@ -59,9 +59,7 @@
     > - StockSharp を MetaTrader に接続する前にスクリプトを起動し、この接続が必要な間は実行し続ける必要があります。  
     > - StockSharp で過去のローソク足を表示するには、MetaTrader サーバーからダウンロードする必要があります。方法については、MetaTrader のドキュメントを参照してください。
 
-    接続に成功した場合、例にはインストゥルメントと口座のリストが表示されるはずです。
-
-    ![MetaTrader のスクリーンショット 8](../../../../images/mt_8.png)
+    接続後、[銘柄](../../../terminal/user_interface/components/instruments.md) と [ポートフォリオ](../../../terminal/user_interface/portfolios.md) のパネルを開くと、接続から受信した銘柄と口座を確認できます。
 
 13. エラーが発生した場合、コネクタのログは保持され、**Experts\\StockSharp\\Data\\Log** フォルダーで利用できます。
 

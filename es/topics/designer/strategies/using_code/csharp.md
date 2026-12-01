@@ -24,6 +24,6 @@ La pestaña del editor de código consta de los paneles **Código fuente** y **L
 
 El panel **Lista de errores** es una tabla con la lista de errores en el código; al hacer doble clic en una fila, el cursor se moverá automáticamente en el panel **Código fuente** a la ubicación del error. Además, los errores y advertencias de compilación se subrayan con una línea ondulada directamente en el texto del código.
 
-Al editar el código, aparecerá un icono ![Designer Creación del cubo con código fuente 03](../../../../images/designer_creation_of_element_containing_source_code_03.png) en la esquina inferior derecha del panel **Lista de errores**, indicando que ha comenzado el seguimiento de cambios. El código se compila en el momento en que deja de cambiar.
+Al modificar el código, aparece el icono ![Designer Creación del cubo con código fuente 03](../../../../images/designer_creation_of_element_containing_source_code_03.png) en la esquina inferior derecha de la **Lista de errores**. Indica que la compilación anterior ha quedado desactualizada. Designer compila el código automáticamente tras una pausa en la edición. El icono desaparece al compilar correctamente.
 
 La ejecución de la estrategia en [prueba histórica](../../backtesting/user_interface.md), en [modo en vivo](../../live_execution/getting_started.md) y otras operaciones son similares a las de una estrategia creada a partir de diagramas.

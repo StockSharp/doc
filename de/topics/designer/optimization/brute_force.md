@@ -11,7 +11,7 @@ Im Arbeitsbereich wird ein Tab mit dem Namen Optimierung + 'Strategiename' geöf
 - Links oben — **Modus**: **Brute-Force** oder **Genetisch**. Darunter die Tabs: **Parameter** — die Strategieparameter, die [durchlaufen](optimization_parameters.md) werden; **Genetisch** — Einstellungen für [Genetik](genetic.md); **Einstellungen** — Einstellungen der Emulation und des Optimierers selbst, zum Beispiel wie viele Durchläufe gleichzeitig ausgeführt werden (**Parallel**) und wie viele Iterationen zulässig sind (**Iterationen**).
 - Rechts — **Fortschritt**: wie viel Zeit vergangen ist, wie viel ungefähr noch bleibt und wie viele der geplanten Iterationen ausgeführt sind. Darunter der Tab **Tabelle**, in der jede Zeile das Ergebnis des Tests der Strategie mit eindeutigen Parametern darstellt, und der Tab **Chart** zur Anzeige der Ergebnisse als [3D-Chart](3d_chart.md).
 
-Das Festlegen der Parameter für die Iteration führt zu mehr als 1000 Iterationen. Nach dem Start des Optimierers zeigt der Fortschritt oben über den Ergebnissen Daten zur geplanten Anzahl von Iterationen, zur bereits abgeschlossenen Anzahl und zur ungefähr benötigten Zeit bis zum Abschluss:
+Das Beispiel prüft je zwei Werte für die beiden SMA-Zeiträume. Im Fortschrittsbereich stehen die abgeschlossenen Iterationen und die geschätzte Restzeit. Die Ergebnistabelle enthält für jede Kombination eine Zeile.
 
 ![Designer Optimierung 03](../../../images/designer_optimization_03.png)
 

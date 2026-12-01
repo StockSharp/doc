@@ -10,7 +10,9 @@ Nach dem Klicken auf die Schaltfläche **Hinzufügen** ![Designer Schaltungs-Pan
 
 ![Designer Erstellung einer Strategie 01](../../../../images/designer_creation_of_strategy_01.png)
 
-2. Öffnen und fixieren Sie für komfortables Arbeiten die Panels **Elemente-Palette** und **Elementparameter** des Bereichs **Schemata**, indem Sie auf die Schaltfläche ![Designer Algorithmische Erstellung von Würfeln 13](../../../../images/designer_algorithm_creation_of_elements_13.png) klicken. Das Ergebnis ist ein Fenster der folgenden Art.
+2. Öffnen Sie im Tab **Schema** die Panels **Palette** und **Elementparameter**. Wenn ein Panel am Rand eingeklappt ist, klicken Sie auf seinen seitlichen Tab und dann auf die Stecknadel in der Titelleiste, damit es geöffnet bleibt.
+
+   ![Stecknadeln in den Diagrammpanels](../../../../images/designer_algorithm_creation_of_elements_13.png)
 
 ![Designer Algorithmische Erstellung von Würfeln 00](../../../../images/designer_algorithm_creation_of_elements_00.png)
 

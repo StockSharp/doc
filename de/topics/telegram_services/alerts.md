@@ -47,7 +47,7 @@ Der von Ihnen erstellte Kanal ist nun für Ihre Strategien und Handelsroboter ve
 
   *Im kostenlosen Tarif wird eine Zeile mit Hinweis auf die StockSharp-Website hinzugefügt. In kostenpflichtigen Tarifen wird diese Zeile entfernt.*
 
-Wenn Sie mehrere Ausgabekanäle in Telegram haben und verschiedene Strategien auf separate Kanäle leiten möchten, können Sie die Kanäle für jede Strategie in den Einstellungen angeben:
+Öffnen Sie die Einstellungen einer Live-Strategie und wählen Sie den Benachrichtigungskanal in den Fernsteuerungseinstellungen. Sie können jeder Strategie einen eigenen Telegram-Kanal zuweisen.
 
 ![Remote-Einstellungen im Designer](../../images/designerremotesettings.png)
 

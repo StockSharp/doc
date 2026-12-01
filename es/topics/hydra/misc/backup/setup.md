@@ -13,7 +13,7 @@ A continuación se describe cómo crear y configurar una cuenta de AWS.
 
    Bucket es un contenedor para almacenar objetos en la nube. Para el Bucket debe establecer un nombre único y seleccionar un centro de datos regional (Region) donde se almacenarán físicamente los datos. Tenga en cuenta que más adelante, al configurar la tarea de copia de seguridad: 1) en el campo **Almacenamiento** deberá introducir el nombre del bucket, 2) en el campo **Dirección** debe usar no el nombre, sino la dirección del centro de datos regional, que puede encontrarse [aquí](https://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region). Después continúe la configuración.![AWS S3 crear bucket](../../../../images/aws3_createbucket.png)![AWS S3 nombre del bucket](../../../../images/aws3_createbucketname.png)![AWS S3 propiedad del nombre del bucket](../../../../images/aws3_createbucketname_propert.png)
 7. Después debe configurar claves para acceder programáticamente a los servicios de AWS. Para ello, vaya al enlace **Security Credentials** en la consola de AWS.![Captura de Configuración 5](../../../../images/aws3_securitycredentials.png)
-8. Despliegue el encabezado **Access Keys (Access Key ID and Secret Access Key)** y cree claves de acceso con el botón ![Captura de Configuración 6](../../../../images/aws3_createnewaccesskey.png).![Captura de Configuración 7](../../../../images/aws3_securitycredentialscreate.png)
+8. Despliegue el encabezado **Access Keys (Access Key ID and Secret Access Key)** y cree claves de acceso con el botón ![Captura de Configuración 6](../../../../images/aws3_createnewaccesskey.png).
 
   Las claves creadas se pueden guardar en un archivo con el botón **Download Key File**.
 

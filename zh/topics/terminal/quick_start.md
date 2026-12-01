@@ -18,7 +18,7 @@
 
 ![Terminal 快速入门 02](../../images/terminal_quick_start_02.png)
 
-在订单簿中单击 **设置** 按钮 ![Designer 图形元素 01](../../images/designer_schedule_01.png)，会出现一个设置面板，可以在其中指定用于交易的 **交易品种** 和 **投资组合**，也可以调整订单簿深度。有关订单簿操作的详细信息，请参阅[订单簿](user_interface/components/order_book.md)。
+在订单簿中单击 **设置** 按钮，会出现一个设置面板，可以在其中指定用于交易的 **交易品种** 和 **投资组合**，也可以调整订单簿深度。有关订单簿操作的详细信息，请参阅[订单簿](user_interface/components/order_book.md)。
 
 ![Terminal 快速入门 03](../../images/terminal_quick_start_03.png)
 

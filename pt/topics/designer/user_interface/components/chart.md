@@ -4,21 +4,23 @@ O componente **Gráfico** contém todos os cubos **Painel do gráfico** que est�
 
 ![Designer Painel de gráficos 04](../../../../images/designer_panel_graphics_04.png)
 
-O canto superior esquerdo de cada gráfico mostra todos os elementos gráficos adicionados ao gráfico. Se desmarcar a caixa de verificação no elemento gráfico ![Designer elemento gráfico 00](../../../../images/designer_schedule_00.png), o elemento será removido do gráfico. Clicar no botão ![Designer elemento gráfico 01](../../../../images/designer_schedule_01.png) abrirá as definições do elemento gráfico. Também pode configurar o elemento gráfico nas propriedades do cubo [Gráfico](../../strategies/using_visual_designer/elements/common/chart.md).
+O canto superior esquerdo de cada gráfico mostra todos os elementos gráficos adicionados ao gráfico. Se desmarcar a caixa de verificação no elemento gráfico, o elemento fica oculto. Clicar no ícone de engrenagem abrirá as definições do elemento gráfico. Também pode configurar o elemento gráfico nas propriedades do cubo [Gráfico](../../strategies/using_visual_designer/elements/common/chart.md).
 
-![Designer elemento gráfico 02](../../../../images/designer_schedule_02.png)
+![Configurações da série de velas](../../../../images/designer_candle_series_settings.png)
 
 Nas definições do elemento gráfico, pode definir o estilo de gráfico pretendido: velas japonesas, barras, gráfico Box, perfil de cluster, etc.
 
-![Designer elemento gráfico 04](../../../../images/designer_schedule_04.png)
+![Perfil de clusters das velas](../../../../images/designer_cluster_profile.png)
 
 Para um gráfico Box, as velas podem ser adicionalmente agrupadas; a ordem de agrupamento é definida nos campos: multiplicador do 2.º período, multiplicador do 3.º período.
 
-![Designer elemento gráfico 05](../../../../images/designer_schedule_05.png)
+![Gráfico de caixas com velas agrupadas](../../../../images/designer_box_chart.png)
 
 O botão **Área de transferência (como imagem)** da barra de botões copia a imagem do gráfico para a colar numa mensagem ou num documento. Um clique direito na própria barra de botões abre a lista dos seus botões: a caixa desmarcada oculta o botão e a marcada volta a mostrá-lo; os botões mostrados são guardados juntamente com o gráfico. A janela de definições do gráfico, a cruz e as teclas de deslocamento e de escala são descritas na secção [Gráfico](../../../terminal/user_interface/components/chart.md) do Terminal.
 
 Existe uma barra de ferramentas acima do gráfico, onde pode selecionar deslocamento automático, zoom automático, modos de legenda e outras definições gerais do gráfico. Também pode selecionar os elementos a desenhar no gráfico: linhas, níveis, ponteiros, rectângulo, texto.
+
+Após a conclusão de um teste histórico, pode adicionar e mover desenhos no gráfico. Faça duplo clique num desenho para abrir as suas definições. Ao iniciar um novo teste histórico, os desenhos anteriores são eliminados.
 
 ![Designer elemento gráfico 03](../../../../images/designer_schedule_03.png)
 

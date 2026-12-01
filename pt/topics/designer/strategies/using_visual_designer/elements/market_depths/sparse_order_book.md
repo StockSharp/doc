@@ -4,19 +4,19 @@
 
 ![Designer Livro de ordens esparso 00](../../../../../../images/designer_sparse_orderbook_00.png)
 
-O cubo é usado para obter um livro de ordens esparso para o instrumento especificado.
+O cubo preenche as lacunas nos dois lados do livro de ordens e entre os melhores preços de compra e de venda. Os níveis inseridos têm volume zero. Com um passo de 1, a imagem mostra níveis acrescentados a 98 e 101.
 
 ### Conectores de entrada
 
-- Livro de ordens - o livro de ordens que tem de ser rarefeito.
+- Livro de ordens – o livro de ordens original.
 
 ### Conectores de saída
 
-- Livro de ordens - o livro de ordens esparso.
+- Livro de ordens – o livro de ordens com os níveis em falta preenchidos.
 
 ### Parâmetros
 
-- **Intervalo de preços** - o intervalo de preços, com os passos nos quais o livro de ordens será rarefeito.
+- **Intervalo de preços** – o passo entre os níveis inseridos, em unidades de preço.
 
 ## Conteúdo recomendado
 

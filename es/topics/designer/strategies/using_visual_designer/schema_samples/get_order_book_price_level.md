@@ -1,10 +1,12 @@
 # Obtener nivel de precio del libro de órdenes
 
-Para obtener la línea de compra requerida del libro de órdenes, puede usarse el siguiente esquema:
+Este esquema lee el precio del quinto nivel de compra.
 
 ![Designer modelo de eventos 00](../../../../../images/designer_event_model_00.png)
 
-Para el cubo [Variable](../elements/data_sources/variable.md), se selecciona el tipo de dato **Instrumento**. Si el instrumento no se especifica, pero se establece la bandera **Parámetros** del grupo de propiedades **Común**, se tomará de la estrategia. Para el cubo [Convertidor](../elements/converters/converter.md), se seleccionan el tipo de datos y el campo correspondiente de la colección de cubos para Bids de compra. El cubo indexador obtiene el elemento requerido de la colección de mejores precios de compra. Para obtener cierto valor de precio o volumen en un nivel, puede usar el cubo [Convertidor](../elements/converters/converter.md).
+Conecte la salida de [Libro de órdenes](../elements/market_depths/order_book.md) a un [Convertidor](../elements/converters/converter.md) de tipo **Libro de órdenes**.
+
+Abra **Propiedad**, escriba `Bids[4].Price` y haga clic en **Aplicar**. Los índices empiezan por 0, de modo que el índice 4 selecciona el quinto nivel de compra. Para obtener su volumen, use `Bids[4].Volume`. Si falta ese nivel, el convertidor no emite ningún valor.
 
 ## Contenido recomendado
 

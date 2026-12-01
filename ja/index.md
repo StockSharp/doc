@@ -27,7 +27,7 @@ S# は、利用可能なコネクタでサポートされている任意のブ�
 
 ### Hydra
 
-![StockSharp について のスクリーンショット 2](images/stocksharptitle_1.png)
+![Hydra のメインウィンドウ](images/hydra_main.png)
 
 [Hydra](topics/hydra.md) は、過去およびリアルタイムのマーケットデータを自動的にダウンロードします:
 
