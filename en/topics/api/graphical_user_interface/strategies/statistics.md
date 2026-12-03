@@ -2,7 +2,7 @@
 
 [StrategiesStatisticsPanel](xref:StockSharp.Xaml.StrategiesStatisticsPanel) - is a table to display parameters and statistics of the strategies.
 
-![GUI StrategiesStatisticsPanel](../../../../images/gui_strategiesstatisticspanel.png)
+![GUI StrategiesStatisticsPanel](../../../../images/gui-strategies-statistics-panel.png)
 
 **Main properties and methods**
 

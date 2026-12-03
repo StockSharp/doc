@@ -1,6 +1,6 @@
 # Estrategia P&L
 
-![Captura de Estrategia P&L](../../../../../../images/designer_strategypnldiagramelement_00.png)
+![Captura de Estrategia P&L](../../../../../../images/designer-strategypnldiagramelement-00.png)
 
 El elemento proporciona información de P\/L de la estrategia.
 

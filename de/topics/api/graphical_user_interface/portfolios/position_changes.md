@@ -1,6 +1,6 @@
 # Positionsänderungen
 
-![Bildschirmfoto: Tabelle der Positionsänderungen](../../../../images/gui_positionchangegrid.png)
+![Bildschirmfoto: Tabelle der Positionsänderungen](../../../../images/gui-position-change-grid.png)
 
 [PositionChangeGrid](xref:StockSharp.Xaml.PositionChangeGrid) - eine Tabelle für [PositionChangeMessage](xref:StockSharp.Messages.PositionChangeMessage)\-Meldungen. Anders als die Portfoliotabelle zeigt sie nicht den aktuellen Stand, sondern den Änderungsstrom: Jede Zeile ist eine eigene Meldung mit den geänderten Werten.
 

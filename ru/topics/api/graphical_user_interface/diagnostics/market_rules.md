@@ -1,6 +1,6 @@
 # Активные правила
 
-![Снимок экрана: таблица активных правил](../../../../images/gui_marketrulegrid.png)
+![Снимок экрана: таблица активных правил](../../../../images/gui-market-rule-grid.png)
 
 [MarketRuleGrid](xref:StockSharp.Xaml.MarketRuleGrid) - таблица правил [IMarketRule](xref:StockSharp.Algo.IMarketRule), созданных стратегией или коннектором. Показывает имя правила, признак приостановки и признак активности.
 

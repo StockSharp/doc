@@ -2,7 +2,7 @@
 
 Für die grafische Darstellung von Kerzen können Sie die spezielle Komponente [Chart](xref:StockSharp.Xaml.Charting.Chart) verwenden (siehe [Komponenten für die Chart-Erstellung](../graphical_user_interface/charts.md)), die Kerzen wie folgt darstellt:
 
-![Beispiel Kerzenchart](../../../images/sample_candleschart.png)
+![Beispiel Kerzenchart](../../../images/sample-candles-chart.png)
 
 ## Grundlegender Ansatz zur Anzeige von Kerzen
 

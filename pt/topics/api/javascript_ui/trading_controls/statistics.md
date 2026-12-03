@@ -2,7 +2,7 @@
 
 `StatisticsWidget` é uma tabela com os parâmetros estatísticos da estratégia: lucro, drawdown, número de negócios, latências. O painel é apenas de leitura: uma linha por parâmetro, com as linhas agrupadas pela área a que o parâmetro pertence.
 
-![Painel de estatísticas da execução com os indicadores agrupados](../../../../images/javascript_controls_statistics.png)
+![Painel de estatísticas da execução com os indicadores agrupados](../../../../images/javascript-controls-statistics.png)
 
 ## Criação e atualização
 

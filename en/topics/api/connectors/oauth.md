@@ -25,7 +25,7 @@ There are two implementation options for [ICredentialsProvider](xref:StockSharp.
 
 2. [TokenCredentialsProvider](xref:StockSharp.Configuration.TokenCredentialsProvider) - passes the token directly from the code. No secret file is required on the machine. The token is obtained from [https://stocksharp.com/en/profile/](https://stocksharp.com/en/profile/):
 
-   ![Profile](../../../images/profile.png)
+   ![Profile](../../../images/stocksharp-account-profile.png)
 
 There are two implementation options for [IOAuthProvider](xref:Ecng.Net.IOAuthProvider):
 
@@ -33,4 +33,4 @@ There are two implementation options for [IOAuthProvider](xref:Ecng.Net.IOAuthPr
 
 2. [OAuthProvider](xref:StockSharp.Studio.Controls.OAuthProvider) - for WPF applications where an authorization window needs to be displayed:
 
-   ![OAuth Start](../../../images/oauth_start.png)
+   ![OAuth Start](../../../images/oauth-start.png)

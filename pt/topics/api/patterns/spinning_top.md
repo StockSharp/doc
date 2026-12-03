@@ -9,7 +9,7 @@ Pião é um padrão de velas caracterizado por um corpo pequeno da vela e sombra
 - Indica equilíbrio entre compradores e vendedores.
 - Reflete indecisão do mercado e uma potencial mudança de tendência.
 
-![Padrão pião](../../../images/spinningtop.png)
+![Padrão pião](../../../images/candle-pattern-spinning-top.png)
 
 ### Interpretação
 

@@ -1,6 +1,6 @@
 # 代码编辑器
 
-![屏幕截图: 带语法高亮的代码编辑器](../../../../images/gui_codepanel.png)
+![屏幕截图: 带语法高亮的代码编辑器](../../../../images/gui-code-panel.png)
 
 [CodePanel](xref:StockSharp.Xaml.CodeEditor.CodePanel) - 带语法高亮、行号、自动完成和编译工具栏的源代码编辑器。凡是在应用内部编辑代码的场景都会用到它：策略、指标和脚本。
 

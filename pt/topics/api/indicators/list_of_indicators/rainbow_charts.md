@@ -30,7 +30,7 @@ Onde:
 - i - número da linha (de 0 a n-1)
 - step - passo de aumento do período (normalmente 1)
 
-![Gráfico do indicador RC](../../../../images/indicator_rainbow_charts.png)
+![Gráfico do indicador RC](../../../../images/indicator-rainbow-charts.png)
 
 ## Ver também
 

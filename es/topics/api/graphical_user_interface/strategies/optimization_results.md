@@ -1,6 +1,6 @@
 # Resultados de optimización
 
-![Captura de pantalla: resultados de optimización](../../../../images/gui_optimizationresultspanel.png)
+![Captura de pantalla: resultados de optimización](../../../../images/gui-optimization-results-panel.png)
 
 [OptimizationResultsPanel](xref:StockSharp.Xaml.Charting.OptimizationResultsPanel) \- tres maneras de leer los resultados de la búsqueda por fuerza bruta, reunidas en un solo control:
 

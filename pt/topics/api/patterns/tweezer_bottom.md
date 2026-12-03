@@ -11,7 +11,7 @@ Fundo em pinça é um padrão de velas de reversão altista composto por duas ve
 - Ambas as velas têm mínimos iguais ou muito próximos.
 - Forma-se numa tendência descendente.
 
-![Padrão fundo em pinça](../../../images/tweezerbottompattern.png)
+![Padrão fundo em pinça](../../../images/candle-pattern-tweezer-bottom.png)
 
 ### Interpretação
 

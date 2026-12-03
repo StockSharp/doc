@@ -1,6 +1,6 @@
 # Subscriptions
 
-![Screenshot: table of subscriptions grouped by sessions](../../../../images/gui_subscriptionpanel.png)
+![Screenshot: table of subscriptions grouped by sessions](../../../../images/gui-subscription-panel.png)
 
 [SubscriptionPanel](xref:StockSharp.Xaml.SubscriptionPanel) - a table of active subscriptions grouped by sessions. For every subscription it shows the data type, the message count, the time of the last message, the error count and the amount of transferred data.
 

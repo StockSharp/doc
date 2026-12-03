@@ -17,21 +17,21 @@ Im Beispiel mit der SMA-Strategie werden die folgenden Parameter verwendet:
 
 Die Strategie selbst bildet auf Fünf-Minuten-Kerzen zwei gleitende Durchschnitte — **SMA 10** und **SMA 80** — und handelt mit dem Volumen, das der Würfel **Vol = 1** im Schema vorgibt.
 
-![Designer Rücktestbeispiel 00](../../../images/designer_example_of_backtesting_00.png)
+![Designer Rücktestbeispiel 00](../../../images/designer-example-of-backtesting-00.png)
 
-Nachdem alle erforderlichen Parameter eingerichtet wurden, starten Sie den Strategietest durch Klicken auf die Schaltfläche ![Designer Rücktest-Oberfläche 01](../../../images/designer_interface_backtesting_01.png).
+Nachdem alle erforderlichen Parameter eingerichtet wurden, starten Sie den Strategietest durch Klicken auf die Schaltfläche ![Designer Rücktest-Oberfläche 01](../../../images/designer-interface-backtesting-01.png).
 
 Während oder nach dem Test können Sie Charts und Tabellen mit Testinformationen anzeigen.
 
-![Designer Rücktestbeispiel 02](../../../images/designer_example_of_backtesting_02.png)
+![Designer Rücktestbeispiel 02](../../../images/designer-example-of-backtesting-02.png)
 
 Das Diagramm zeigt, dass die Ausführungen wie von der Strategie vorgesehen an den Schnittpunkten der gleitenden Durchschnitte stattfinden.
 
-![Designer Rücktestbeispiel 03](../../../images/designer_example_of_backtesting_03.png)
+![Designer Rücktestbeispiel 03](../../../images/designer-example-of-backtesting-03.png)
 
 Im **Positionsdiagramm** ist zu sehen, dass die Position der Strategie zwischen 0 und 1 wechselt: Die Strategie kauft, wenn der kurze Durchschnitt den langen von unten nach oben kreuzt, und schließt die Position bei der umgekehrten Kreuzung.
 
-![Designer Rücktestbeispiel 04](../../../images/designer_example_of_backtesting_04.png)
+![Designer Rücktestbeispiel 04](../../../images/designer-example-of-backtesting-04.png)
 
 Das Diagramm **P&L** zeigt, wie sich Gewinn und Verlust der Strategie während des Tests verändert haben, und außerdem die Provision.
 

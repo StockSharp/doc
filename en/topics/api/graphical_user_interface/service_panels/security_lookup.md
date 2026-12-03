@@ -1,6 +1,6 @@
 # Security lookup
 
-![Screenshot: security lookup panel](../../../../images/gui_securitylookuppanel.png)
+![Screenshot: security lookup panel](../../../../images/gui-security-lookup-panel.png)
 
 [SecurityLookupPanel](xref:StockSharp.Xaml.SecurityLookupPanel) - a security lookup panel. The code or a part of it is typed in the search box, and behind the extra filter button is a [Security](xref:StockSharp.BusinessEntities.Security) editor where the type, board, currency and expiration date are set.
 

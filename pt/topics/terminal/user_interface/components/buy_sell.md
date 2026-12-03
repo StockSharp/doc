@@ -1,8 +1,8 @@
 # Compra/Venda
 
-O componente **Compra/Venda** é um grupo de tickets. Cada ticket mostra os melhores preços de um instrumento e regista ordens sobre ele na carteira selecionada. Um ticket adiciona-se com o botão ![Designer botão Adicionar 00](../../../../images/designer_creation_tool_00.png); na primeira ligação, o painel cria sozinho tickets para os primeiros instrumentos do mercado.
+O componente **Compra/Venda** é um grupo de tickets. Cada ticket mostra os melhores preços de um instrumento e regista ordens sobre ele na carteira selecionada. Um ticket adiciona-se com o botão ![Designer botão Adicionar 00](../../../../images/designer-creation-tool-00.png); na primeira ligação, o painel cria sozinho tickets para os primeiros instrumentos do mercado.
 
-![Terminal Compra Venda 00](../../../../images/terminal_buy_sell_00.png)
+![Terminal Compra Venda 00](../../../../images/terminal-buy-sell-00.png)
 
 ## Definições do ticket
 
@@ -12,7 +12,7 @@ O botão com a roda dentada por baixo do ticket abre as suas definições: **Ins
 - **Ordens de mercado**: **Comprar**, **Vender**, **Fechar posição** e **Reverter posição** ao mercado;
 - **Cancelar tudo**: um botão que cancela todas as ordens do instrumento do ticket.
 
-![Terminal Compra Venda 01](../../../../images/terminal_buy_sell_01.png)
+![Terminal Compra Venda 01](../../../../images/terminal-buy-sell-01.png)
 
 O instrumento do ticket pode ser alterado arrastando para o ticket uma linha de [Instrumentos](instruments.md); se for arrastada uma linha de [Posições](positions.md), o ticket fica com o seu instrumento e a sua carteira.
 

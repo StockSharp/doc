@@ -75,7 +75,7 @@ Momentum of Moving Average can be interpreted as follows:
    - Shorter periods for Length and MomentumPeriod make MOMA more sensitive, but also more prone to false signals
    - Longer periods make MOMA smoother but may lead to lagging signals
 
-![indicator_momentum_of_moving_average](../../../../images/indicator_momentum_of_moving_average.png)
+![indicator_momentum_of_moving_average](../../../../images/indicator-momentum-of-moving-average.png)
 
 ## See Also
 

@@ -2,7 +2,7 @@
 
 对于所有[S#](../../../../api.md) 产品，连接的图形化配置在[连接设置窗口](../../../graphical_user_interface/connection_settings_window.md) 上进行：
 
-![API GUI 设置 IQFeed](../../../../../images/api_gui_settings_iqfeed.png)
+![API GUI 设置 IQFeed](../../../../../images/api-connector-iqfeed-settings.png)
 
 - **Level1 服务器** - 用于获取 Level1 数据的地址。
 - **Level2 服务器** - 获取 Level2 数据的地址。

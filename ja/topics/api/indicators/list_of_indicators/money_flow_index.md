@@ -5,7 +5,7 @@
 
 インジケーターを使用するには、[MoneyFlowIndex](xref:StockSharp.Algo.Indicators.MoneyFlowIndex) クラスを使用します。
 
-![マネーフロー指数のチャート](../../../../images/indicatormoneyflowindex.png)
+![マネーフロー指数のチャート](../../../../images/indicator-money-flow-index.png)
 
 ## 関連項目
 

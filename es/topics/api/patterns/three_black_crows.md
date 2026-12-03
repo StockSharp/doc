@@ -10,7 +10,7 @@ Tres cuervos negros es un potente patrón de velas de reversión bajista compues
 - Las tres velas tienen cuerpos relativamente largos y sombras cortas.
 - Se forma en una tendencia alcista.
 
-![Patrón de tres cuervos negros](../../../images/threeblackcrowspattern.png)
+![Patrón de tres cuervos negros](../../../images/candle-pattern-three-black-crows.png)
 
 ### Interpretación
 

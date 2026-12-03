@@ -5,7 +5,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed on the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings BitMax](../../../../../images/api_gui_settings_bitmax.png)
+![API GUI Settings BitMax](../../../../../images/api-connector-bitmax-settings.png)
 
 - **Key** - Key.
 - **Secret** - Secret.

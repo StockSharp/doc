@@ -10,7 +10,7 @@ Hängender Mann ist ein bärisches Umkehr-Candlestick-Muster, das in einem Aufw�
 - Kein oberer Schatten oder nur ein sehr kurzer (TS == 0).
 - Entsteht in einem Aufwärtstrend.
 
-![Hanging-Man-Muster](../../../images/hangingmanpattern.png)
+![Hanging-Man-Muster](../../../images/candle-pattern-hanging-man.png)
 
 ### Interpretation
 

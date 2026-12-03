@@ -9,7 +9,7 @@ Black Candle (bearish candle) is a classic candlestick pattern that forms when t
 - Indicates the predominance of sellers over buyers.
 - The size of the candle body shows the strength of the bearish movement.
 
-![Black Candle Pattern](../../../images/blackcandlepattern.png)
+![Black Candle Pattern](../../../images/candle-pattern-black-candle.png)
 
 ### Interpretation
 

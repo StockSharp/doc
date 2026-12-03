@@ -9,7 +9,7 @@
 ```chart-demo footprint
 ```
 
-![足迹图](../../../../images/chart_footprint.png)
+![足迹图](../../../../images/chart-footprint.png)
 
 ## 设置
 

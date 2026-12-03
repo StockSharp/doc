@@ -1,6 +1,6 @@
 # String concat
 
-![Designer String Concat 00](../../../../../../images/designer_string_concat_00.png)
+![Designer String Concat 00](../../../../../../images/designer-string-concat-00.png)
 
 The cube concatenates several incoming values into a single text string according to
 a template with placeholders in curly braces. Each placeholder name adds an input

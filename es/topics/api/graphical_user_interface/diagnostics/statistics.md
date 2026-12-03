@@ -1,6 +1,6 @@
 # Estadísticas de la estrategia
 
-![Captura de pantalla: tabla de parámetros estadísticos](../../../../images/gui_statisticparametergrid.png)
+![Captura de pantalla: tabla de parámetros estadísticos](../../../../images/gui-statistic-parameter-grid.png)
 
 [StatisticParameterGrid](xref:StockSharp.Xaml.StatisticParameterGrid) - tabla de parámetros estadísticos [IStatisticParameter](xref:StockSharp.Algo.Statistics.IStatisticParameter) de una sola estrategia. Los parámetros están agrupados por categorías (operaciones, órdenes, rentabilidad, drawdown) y en cada fila figuran el nombre, el valor actual y la descripción.
 

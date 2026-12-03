@@ -23,7 +23,7 @@ A median filter sorts the prices inside the moving window and selects the middle
 - Crossovers between price and the median can be treated as trend-change signals.
 - Combine the median with other filters to extract trends while keeping important price jumps.
 
-![indicator_median](../../../../images/indicator_median.png)
+![indicator_median](../../../../images/indicator-median.png)
 
 ## See also
 

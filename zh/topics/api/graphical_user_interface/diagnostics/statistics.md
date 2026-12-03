@@ -1,6 +1,6 @@
 # 策略统计
 
-![屏幕截图: 统计参数表格](../../../../images/gui_statisticparametergrid.png)
+![屏幕截图: 统计参数表格](../../../../images/gui-statistic-parameter-grid.png)
 
 [StatisticParameterGrid](xref:StockSharp.Xaml.StatisticParameterGrid) - 单个策略的统计参数 [IStatisticParameter](xref:StockSharp.Algo.Statistics.IStatisticParameter) 表格。参数按类别分组（成交、订单、收益、回撤），每一行显示名称、当前值和说明。
 

@@ -2,7 +2,7 @@
 
 `SurfaceWidget` muestra los resultados de una búsqueda de parámetros como un paisaje tridimensional: una métrica sobre dos ejes discretos, donde el valor de la métrica determina tanto la altura como el color. El control acepta los mismos datos que el [mapa de calor de optimización](optimization_heatmap.md), por lo que un mismo conjunto de resultados puede presentarse como mapa plano, como superficie o de ambas formas a la vez.
 
-![Superficie de optimización: el resultado como paisaje sobre dos parámetros](../../../../images/javascript_controls_optimization_surface.png)
+![Superficie de optimización: el resultado como paisaje sobre dos parámetros](../../../../images/javascript-controls-optimization-surface.png)
 
 ## Creación y actualización
 

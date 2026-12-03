@@ -67,7 +67,7 @@ Donchian Channels can be used in various ways:
 5. **Counter-Trend Strategies**:
    - Some traders use opposite signals, expecting the price to return to the middle line after reaching the channel edges
 
-![indicator_donchian_channels](../../../../images/indicator_donchian_channels.png)
+![indicator_donchian_channels](../../../../images/indicator-donchian-channels.png)
 
 ## See Also
 

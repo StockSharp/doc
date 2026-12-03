@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[DirectionalIndex](xref:StockSharp.Algo.Indicators.DirectionalIndex) クラスを使用する必要があります。
 
-![DMI のチャート](../../../../images/indicatordirectionalindex.png)
+![DMI のチャート](../../../../images/indicator-directional-index.png)
 
 ## 推奨コンテンツ
 

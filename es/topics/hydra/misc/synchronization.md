@@ -2,7 +2,7 @@
 
 Menú **Importar \=\> Sincronizar...**.
 
-![Captura de Sincronización](../../../images/hydra_sync.png)
+![Captura de Sincronización](../../../images/hydra-sync.png)
 
 Permite recuperar los instrumentos desde los archivos descargados.
 

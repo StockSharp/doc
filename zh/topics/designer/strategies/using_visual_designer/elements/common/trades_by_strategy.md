@@ -1,6 +1,6 @@
 # 策略成交
 
-![Designer 事务策略 00](../../../../../../images/designer_trades_strategy_00.png)
+![Designer 事务策略 00](../../../../../../images/designer-trades-strategy-00.png)
 
 该模块用于获取策略的全部成交。
 

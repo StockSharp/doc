@@ -11,7 +11,7 @@
 
 ### Designer
 
-![Снимок экрана: О StockSharp 1](images/stocksharptitle_0.png)
+![Снимок экрана: О StockSharp 1](images/stocksharp-overview.png)
 
 [Designer](topics/designer.md) \- универсальная программа для создания торговых роботов и стратегий:
 
@@ -29,7 +29,7 @@
 
 [Terminal](topics/terminal.md) \- бесплатный торговый терминал. Основным преимуществом которого является одновременное подключение ко множеству торговых площадок, включая те, где нет собственного терминала.
 
-![Терминал: главное окно 00](images/terminal_main_00.png)
+![Терминал: главное окно 00](images/terminal-main-window.png)
 
 Преимущества и возможности Terminal:
 
@@ -58,7 +58,7 @@
 
 ### Hydra
 
-![Главное окно Hydra](images/hydra_main.png)
+![Главное окно Hydra](images/hydra-main-window.png)
 
 [Hydra](topics/hydra.md) \- программа для автоматического скачивания исторических и реал\-тайм маркет\-данных:
 

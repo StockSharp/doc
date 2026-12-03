@@ -9,7 +9,7 @@
 - 第三根K线是黑色（看跌），开盘价高于收盘价，实体较大（（O > C）&&（B > pB * 2）），并且收盘价深深位于第一根K线的实体之内。
 - 处于上升趋势的形态。
 
-![晚星形态](../../../images/eveningstarpattern.png)
+![晚星形态](../../../images/candle-pattern-evening-star.png)
 
 ### 解释
 

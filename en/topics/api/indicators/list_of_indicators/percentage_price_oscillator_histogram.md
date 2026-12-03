@@ -27,7 +27,7 @@ Values above zero highlight bullish pressure, while those below zero reflect bea
 - **Momentum surges.** Rapid growth of positive bars suggests strengthening bullish momentum; shrinking bars hint at weakening strength and a possible reversal.
 - **Divergences.** Divergence between price action and the histogram can alert traders to potential trend exhaustion before it becomes visible on price charts.
 
-![indicator_percentage_price_oscillator_histogram](../../../../images/indicator_percentage_price_oscillator_histogram.png)
+![indicator_percentage_price_oscillator_histogram](../../../../images/indicator-percentage-price-oscillator-histogram.png)
 
 ## See Also
 

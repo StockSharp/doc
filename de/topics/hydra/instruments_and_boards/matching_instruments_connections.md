@@ -10,17 +10,17 @@ Um Instrumente und Verbindungen zuzuordnen, gehen Sie wie folgt vor:
 
 1. Öffnen Sie in der Symbolleiste **Instrumente**. Klicken Sie im geöffneten Bereich auf **Zuordnungen**.
 
-   ![Zuordnungen im Bereich Instrumente](../../../images/hydra_security_mappings_open.png)
+   ![Zuordnungen im Bereich Instrumente](../../../images/hydra-security-mappings-open.png)
 
 2. Wählen Sie den Adapter aus der Liste aus, zum Beispiel **ByBit**.
 
-   ![Adapterauswahl für die Instrumentzuordnung](../../../images/hydra_security_mappings_selector.png)
+   ![Adapterauswahl für die Instrumentzuordnung](../../../images/hydra-security-mappings-selector.png)
 
 3. Klicken Sie auf **+**. Tragen Sie in **Instrumentencode** und **Börsensegmentcode** die StockSharp-Kennung ein. Geben Sie in **Code im Adapter** und **Börsensegmentcode im Adapter** die Kennung für die ausgewählte Verbindung ein. Im Beispiel wird `BTC-USD@CRYPTO` dem ByBit-Instrument `BTCUSDT@BBITLIN` zugeordnet.
 4. Klicken Sie auf **Speichern**. Wiederholen Sie den Vorgang für jede weitere Verbindung.
 
-   ![Ausgefüllte Instrumentzuordnung für ByBit](../../../images/hydra_security_mappings_example.png)
+   ![Ausgefüllte Instrumentzuordnung für ByBit](../../../images/hydra-security-mappings-example.png)
 
 Für Zuordnungen zum **Hydra-Server** öffnen Sie **Marktdaten** → **Instrumente und Verbindungen**.
 
-![Instrumentzuordnungen für den Hydra-Server](../../../images/designer_security_mapping_01_00.png)
+![Instrumentzuordnungen für den Hydra-Server](../../../images/designer-security-mapping-01-00.png)

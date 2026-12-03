@@ -2,7 +2,7 @@
 
 `SurfaceWidget` zeigt die Ergebnisse eines Parameterdurchlaufs als dreidimensionale Landschaft: eine Kennzahl über zwei diskreten Achsen, wobei der Wert der Kennzahl sowohl die Höhe als auch die Farbe bestimmt. Das Steuerelement nimmt dieselben Daten entgegen wie die [Optimierungs-Heatmap](optimization_heatmap.md), deshalb lässt sich ein Ergebnissatz als flache Karte, als Fläche oder als beides zugleich anzeigen.
 
-![Optimierungsfläche: das Ergebnis als Landschaft über zwei Parameter](../../../../images/javascript_controls_optimization_surface.png)
+![Optimierungsfläche: das Ergebnis als Landschaft über zwei Parameter](../../../../images/javascript-controls-optimization-surface.png)
 
 ## Erstellen und aktualisieren
 

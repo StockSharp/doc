@@ -10,8 +10,8 @@
 
 要选择所需的扩展信息，请执行以下操作：
 
-1. 在 **交易品种** 面板上单击 **扩展信息** 按钮。![交易品种扩展信息 截图 1](../../../images/hydra_extensioninfo_securities.png)
-2. 在随后显示的窗口中，选择所需 CSV 文件的路径。![交易品种扩展信息 截图 2](../../../images/hydra_extensioninfo_window.png)
+1. 在 **交易品种** 面板上单击 **扩展信息** 按钮。![交易品种扩展信息 截图 1](../../../images/hydra-extended-instrument-info-securities.png)
+2. 在随后显示的窗口中，选择所需 CSV 文件的路径。![交易品种扩展信息 截图 2](../../../images/hydra-extended-instrument-info-window.png)
 
 下面是扩展信息 **CSV** 文件的示例。各值以分号分隔：第一行是属性名称，第二行是属性类型，之后每一行是交易品种标识符及其属性值：
 

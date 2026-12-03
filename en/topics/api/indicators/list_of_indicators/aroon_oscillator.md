@@ -35,7 +35,7 @@ The further the value moves away from zero, the stronger the directional move.
 The oscillator is frequently analysed together with the base [Aroon](aroon.md) indicator to observe both absolute levels and their
 difference.
 
-![indicator_aroon_oscillator](../../../../images/indicator_aroon_oscillator.png)
+![indicator_aroon_oscillator](../../../../images/indicator-aroon-oscillator.png)
 
 ## See also
 

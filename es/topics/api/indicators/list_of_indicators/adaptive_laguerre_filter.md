@@ -39,7 +39,7 @@ donde:
 - precio(t) - precio actual
 - L0, L1, L2, L3 - valores de filtro intermedios
 
-![Gráfico del indicador ALF](../../../../images/indicator_adaptive_laguerre_filter.png)
+![Gráfico del indicador ALF](../../../../images/indicator-adaptive-laguerre-filter.png)
 
 ## Véase también
 

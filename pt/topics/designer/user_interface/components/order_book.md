@@ -4,7 +4,7 @@ O componente **Livro de ordens** é uma tabela de ordens limitadas de compra e v
 
 Na estratégia, pode utilizar vários tipos diferentes de livros de ordens (ou de diferentes instrumentos) em simultâneo e apresentá-los em diferentes painéis.
 
-![Designer Painel de profundidade de mercado](../../../../images/designer_panel_market_depth.png)
+![Designer Painel de profundidade de mercado](../../../../images/designer-panel-market-depth.png)
 
 A imagem mostra a fonte `Raw book` num teste histórico com os dados de BTCUSDT. O seletor também disponibiliza o livro agrupado e o livro com os níveis de preço em falta preenchidos para a mesma estratégia.
 

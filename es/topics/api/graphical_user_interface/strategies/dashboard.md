@@ -1,6 +1,6 @@
 # Monitor de estrategias
 
-![Captura de pantalla: monitor de estrategias en ejecución](../../../../images/gui_strategiesdashboard.png)
+![Captura de pantalla: monitor de estrategias en ejecución](../../../../images/gui-strategies-dashboard.png)
 
 [StrategiesDashboard](xref:StockSharp.Xaml.StrategiesDashboard) - una tabla de estrategias en ejecución simultánea. Una fila muestra el instrumento, la cartera, el estado, la posición, el beneficio, el número de órdenes y operaciones y los botones de control.
 

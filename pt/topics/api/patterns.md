@@ -16,13 +16,13 @@ Os padrões são convencionalmente divididos em:
 
 O [Designer](../designer.md) tem padrões de velas predefinidos integrados que podem ser utilizados na sua estratégia de negociação. Os padrões são chamados através do cubo [indicador](../designer/strategies/using_visual_designer/elements/common/indicator.md), com a seleção subsequente do valor correspondente. O próprio padrão é selecionado na lista pendente na janela à direita.
 
-![Padrões comuns](../../images/indicatorpatterncommon00.png)
+![Padrões comuns](../../images/indicator-pattern-overview-00.png)
 
-Também é possível editar os padrões existentes e adicionar os seus próprios padrões personalizados. Para isso, tem de clicar no botão ![Designer botão Editar](../../images/designer_creating_repository_of_historical_data_01.png), após o que será apresentada a janela de edição de padrões.
+Também é possível editar os padrões existentes e adicionar os seus próprios padrões personalizados. Para isso, tem de clicar no botão ![Designer botão Editar](../../images/designer-creating-repository-of-historical-data-01.png), após o que será apresentada a janela de edição de padrões.
 
-![Captura de ecrã de Padrões](../../images/indicatorpatterncommon01.png)
+![Captura de ecrã de Padrões](../../images/indicator-pattern-overview-01.png)
 
-Para criar o seu próprio padrão, clique no botão ![Designer botão Mais](../../images/designer_panel_circuits_01_button.png) na parte superior da janela. Clicar no botão ![Designer botão Eliminar](../../images/designer_delete_button.png) elimina o padrão.
+Para criar o seu próprio padrão, clique no botão ![Designer botão Mais](../../images/designer-panel-circuits-01-button.png) na parte superior da janela. Clicar no botão ![Designer botão Eliminar](../../images/designer-delete-button.png) elimina o padrão.
 
 ### No Terminal
 
@@ -89,7 +89,7 @@ Ao utilizar [ExpressionCandlePattern](xref:StockSharp.Algo.Candles.Patterns.Expr
 
 ## Padrões Standard
 
-Para criar rapidamente padrões com base nos existentes, pode utilizar a secção na parte inferior da janela do editor de padrões. Clicar no botão ![Designer botão Mais](../../images/designer_panel_circuits_01_button.png) na parte inferior da janela adiciona à janela de edição a lógica do padrão selecionado na lista pendente oposta. O botão ![Designer botão Eliminar](../../images/designer_delete_button.png) na parte inferior da janela elimina a linha selecionada na janela de edição.
+Para criar rapidamente padrões com base nos existentes, pode utilizar a secção na parte inferior da janela do editor de padrões. Clicar no botão ![Designer botão Mais](../../images/designer-panel-circuits-01-button.png) na parte inferior da janela adiciona à janela de edição a lógica do padrão selecionado na lista pendente oposta. O botão ![Designer botão Eliminar](../../images/designer-delete-button.png) na parte inferior da janela elimina a linha selecionada na janela de edição.
 
 ## Funcionalidades Avançadas
 

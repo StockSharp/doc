@@ -4,7 +4,7 @@
 
 Ниже приведен пример использования этого компонента. Полный код примера находится в Samples\/Testing\/SampleHistoryTesting.
 
-![Снимок экрана: График эквити](../../../../images/gui_equitycurvechart.png)
+![Снимок экрана: График эквити](../../../../images/gui-equity-curve-chart.png)
 
 ## Пример построения графика EquityCurveChart
 

@@ -2,7 +2,7 @@
 
 此策略图读取买方第五档的价格。
 
-![Designer 事件模型 00](../../../../../images/designer_event_model_00.png)
+![Designer 事件模型 00](../../../../../images/designer-event-model-00.png)
 
 将[订单簿](../elements/market_depths/order_book.md)输出连接到**订单簿**类型的[转换器](../elements/converters/converter.md)。
 

@@ -2,7 +2,7 @@
 
 对于所有[S#](../../../../api.md) 产品，连接的图形化配置在[连接设置窗口](../../../graphical_user_interface/connection_settings_window.md) 上进行：
 
-![API GUI 设置 Alpaca](../../../../../images/api_gui_settings_alpaca.png)
+![API GUI 设置 Alpaca](../../../../../images/api-connector-alpaca-settings.png)
 
 - **访问密钥** - API 密钥。
 - **密钥** - API 私钥。

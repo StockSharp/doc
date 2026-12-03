@@ -4,4 +4,4 @@ Para obtener los datos históricos del instrumento, seleccione el instrumento re
 
 Cuando termine la descarga, junto al botón **Inicio** aparecerá su resultado: **Hecho**, **Operación cancelada** o **Fallido** con la causa del error.
 
-![Designer Inicio rápido 02](../../../images/designer_quick_start_02.png)
+![Designer Inicio rápido 02](../../../images/designer-quick-start-02.png)

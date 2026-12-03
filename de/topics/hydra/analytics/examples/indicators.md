@@ -2,7 +2,7 @@
 
 Das Skript "Indikator" demonstriert die Arbeit mit technischen Analyseindikatoren innerhalb der StockSharp-Plattform. Es ermöglicht Benutzern, historische Daten zu laden, verschiedene Indikatoren darauf anzuwenden und die Ergebnisse in einem Chart anzuzeigen. Dieser Ansatz unterstützt die Analyse von Markttrends und fundierte Handelsentscheidungen.
 
-![Indikatoren](../../../../images/hydra_analytics_indicator.png)
+![Indikatoren](../../../../images/hydra-analytics-indicator.png)
 
 ## Funktionen
 

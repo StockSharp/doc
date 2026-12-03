@@ -2,11 +2,11 @@
 
 Die Registerkarte **Emulation** lässt eine Strategie auf historischen Daten laufen. Eine Verbindung ist dafür nicht nötig: Jeder Durchlauf liest die Historie über einen eigenen Emulationskonnektor von der Festplatte.
 
-![Emulation Bildschirmfoto](../../../images/shell_emulation_00.png)
+![Emulation Bildschirmfoto](../../../images/shell-emulation-00.png)
 
 Der Bereich ist genauso aufgebaut wie [Echtzeit](real_time.md): oben die Tabelle **Strategien** mit Schaltflächen, links das Panel der ausgewählten Strategie, rechts die Registerkarten mit allem, was der Durchlauf hervorgebracht hat. Die Unterschiede sind zwei Registerkarten im Panel der Strategie und die Registerkarte **Optimierung** unter den Ergebnissen.
 
-![Shell-Emulation: Einstellungen des Durchlaufs](../../../images/shell_backtest_settings_00.png)
+![Shell-Emulation: Einstellungen des Durchlaufs](../../../images/shell-backtest-settings-00.png)
 
 ## Parameter des Durchlaufs
 
@@ -32,7 +32,7 @@ Wenn die Parameter falsch ausgefüllt sind — kein Pfad angegeben, das Ende des
 
 Die Schaltfläche **Start** beginnt den Durchlauf, der Balken unter der Überschrift des Panels zeigt, wie viel bereits durchlaufen ist. Der Durchlauf endet von selbst, wenn die Historie endet; die Schaltfläche **Abbrechen** stoppt ihn vorzeitig.
 
-![Shell-Emulation: Ergebnis des Durchlaufs](../../../images/shell_backtest_run_00.png)
+![Shell-Emulation: Ergebnis des Durchlaufs](../../../images/shell-backtest-run-00.png)
 
 Während des Durchlaufs und nach seinem Ende ist in der Strategietabelle dasselbe zu sehen wie im Handel: Zustand, Position, Anzahl der Orders und Trades, Gewinn und Verlust.
 
@@ -53,11 +53,11 @@ Rechts befinden sich die Registerkarten, zwischen denen alles umgeschaltet wird,
 
 Das Chart zeigt die Kerzen des Instruments, auf dem der Durchlauf stattfand, und die Markierungen der Trades der Strategie darauf.
 
-![Shell-Emulation: Chart](../../../images/shell_backtest_chart_00.png)
+![Shell-Emulation: Chart](../../../images/shell-backtest-chart-00.png)
 
 ### Statistik
 
-![Shell-Emulation: Statistik](../../../images/shell_backtest_statistics_00.png)
+![Shell-Emulation: Statistik](../../../images/shell-backtest-statistics-00.png)
 
 Die Statistik ist in Abschnitte gegliedert — Gewinn und Verlust, Trades, Orders, Latenzen. Unter anderem zeigt sie den Nettogewinn, den maximalen Drawdown in Geld und in Prozent, die Anzahl der gewinnbringenden und verlustbringenden Trades, den durchschnittlichen Gewinn pro Trade, den Profitfaktor und die Kennzahlen nach Sharpe, Sortino, Calmar und Sterling.
 
@@ -67,17 +67,17 @@ Die Anzahl der Trades in der Statistik ist kleiner als in der Strategietabelle: 
 
 Die Equity-Kurve zeigt, wie sich das Ergebnis der Strategie während des Durchlaufs verändert hat.
 
-![Shell-Emulation: Gewinn und Verlust](../../../images/shell_backtest_equity_00.png)
+![Shell-Emulation: Gewinn und Verlust](../../../images/shell-backtest-equity-00.png)
 
 ### Aufträge und Trades
 
 Auf der Registerkarte **Aufträge** steht alles, was die Strategie platziert hat: Zeit, Richtung, Typ, Volumen, Preis und Zustand jeder Order.
 
-![Shell-Emulation: Aufträge](../../../images/shell_backtest_orders_00.png)
+![Shell-Emulation: Aufträge](../../../images/shell-backtest-orders-00.png)
 
 Auf der Registerkarte **Eigene Trades** steht, was von diesen Orders ausgeführt wurde.
 
-![Shell-Emulation: Trades](../../../images/shell_backtest_trades_00.png)
+![Shell-Emulation: Trades](../../../images/shell-backtest-trades-00.png)
 
 ## Siehe auch
 

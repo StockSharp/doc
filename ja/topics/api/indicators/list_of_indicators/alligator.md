@@ -15,7 +15,7 @@
 
 値はクラシックなインジケーター用のものであり、設定では常に独自のパラメーターを指定できます。
 
-![Alligator のチャート](../../../../images/indicatoralligator.png)
+![Alligator のチャート](../../../../images/indicator-alligator.png)
 
 ## 関連項目
 

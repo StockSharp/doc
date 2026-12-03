@@ -8,11 +8,11 @@ Na prática, a ligação à fonte ocorre através do [Hydra](../../hydra.md), ao
 
 Para ativar o modo de servidor do [Hydra](../../hydra.md), no menu **Servidor** selecione a opção **Modo de servidor**.
 
-![servidor Hydra menu](../../../images/hydra_server_menu.png)
+![servidor Hydra menu](../../../images/hydra-server-menu.png)
 
 Depois disso, no mesmo menu, selecione a opção **Configurações de rede**: abre-se a janela de definições do modo de servidor.
 
-![servidor Hydra](../../../images/hydra_server.png)
+![servidor Hydra](../../../images/hydra-server.png)
 
 **Servidor Hydra**
 
@@ -40,7 +40,7 @@ Depois disso, no mesmo menu, selecione a opção **Configurações de rede**: ab
 
 Se definir **Autorização** como algo diferente de **Anónimo** e ativar o **Modo de servidor**, no menu **Servidor** fica disponível a opção **Usuários**, que abre a janela **Utilizadores**.
 
-![Captura de ecrã de Definições](../../../images/hydra_users.png)
+![Captura de ecrã de Definições](../../../images/hydra-users.png)
 
 No lado esquerdo da janela está a lista de utilizadores: **Adicionar** cria um novo, **Excluir** remove o selecionado e **Salvar** grava as alterações. À direita estão o e-mail e a palavra-passe do utilizador selecionado, os endereços a partir dos quais pode ligar-se e os seus direitos: cada um é assinalado com uma caixa, e **Selecionar tudo** e **Desmarcar todos** assinalam ou desmarcam todos de uma só vez.
 

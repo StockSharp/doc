@@ -2,7 +2,7 @@
 
 [CommissionWindow](xref:StockSharp.Xaml.CommissionWindow) \- Специальное окно для настройки правил взимания комиссии. 
 
-![Снимок экрана: Окно настройки комиссии](../../../images/api_comissionwindow.png)
+![Снимок экрана: Окно настройки комиссии](../../../images/api-commission-settings-window.png)
 
 Ниже приведен пример вызова окна настройки правил взимания комиссии. В метод необходимо передать [ICommissionManager](xref:StockSharp.Algo.Commissions.ICommissionManager) используемого подключения, например [Connector.CommissionManager](xref:StockSharp.Algo.Connector.CommissionManager).
 

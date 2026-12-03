@@ -2,7 +2,7 @@
 
 **約定** コンポーネントは約定のテーブルであり、ストラテジーのすべての約定に関する完全な情報を表示します。
 
-![Designer トランザクション 00](../../../../images/designer_trades_00.png)
+![Designer トランザクション 00](../../../../images/designer-trades-00.png)
 
 ## 推奨コンテンツ
 

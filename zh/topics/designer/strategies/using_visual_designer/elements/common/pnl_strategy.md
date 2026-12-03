@@ -1,6 +1,6 @@
 # 策略盈亏
 
-![策略盈亏 截图](../../../../../../images/designer_strategypnldiagramelement_00.png)
+![策略盈亏 截图](../../../../../../images/designer-strategypnldiagramelement-00.png)
 
 该元素提供策略的 P\/L 信息。
 

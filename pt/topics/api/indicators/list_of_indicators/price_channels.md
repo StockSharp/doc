@@ -4,7 +4,7 @@ O indicador **Canais de preço (PC)** apresenta os limites superior e inferior d
 
 Para usar o indicador, deve usar a classe [PriceChannels](xref:StockSharp.Algo.Indicators.PriceChannels).
 
-![Gráfico do indicador canais de preço](../../../../images/indicatorpricechannels.png)
+![Gráfico do indicador canais de preço](../../../../images/indicator-price-channels.png)
 
 ## Conteúdo recomendado
 

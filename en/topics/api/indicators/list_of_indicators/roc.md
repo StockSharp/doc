@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [RateOfChange](xref:StockSharp.Algo.Indicators.RateOfChange) class. 
 
-![IndicatorRateOfChange](../../../../images/indicatorrateofchange.png)
+![IndicatorRateOfChange](../../../../images/indicator-rate-of-change.png)
 
 ## Recommended content
 

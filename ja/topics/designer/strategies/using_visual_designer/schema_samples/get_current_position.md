@@ -2,7 +2,7 @@
 
 このスキーマはポジションを反転させるための注文数量を計算します。
 
-![Designer 出来高ポジションの判定 00](../../../../../images/designer_determination_of_volume_position_00.png)
+![Designer 出来高ポジションの判定 00](../../../../../images/designer-determination-of-volume-position-00.png)
 
 入力を二つとも接続しない場合、[ポジション](../elements/positions/current.md) キューブはストラテジーで選択した銘柄とポートフォリオのポジションを読み取ります。その出力を二つの **式** キューブの `pos` 入力につなぎます。
 

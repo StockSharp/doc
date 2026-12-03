@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [SimpleMovingAverage](xref:StockSharp.Algo.Indicators.SimpleMovingAverage) class. 
 
-![IndicatorSimpleMovingAverage](../../../../images/indicatorsimplemovingaverage.png)
+![IndicatorSimpleMovingAverage](../../../../images/indicator-simple-moving-average.png)
 
 ## Recommended content
 

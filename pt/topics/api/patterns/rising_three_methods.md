@@ -11,7 +11,7 @@ Três métodos ascendentes é um padrão de continuação de tendência altista 
 - A quinta vela rompe o máximo da primeira vela e fecha mais acima.
 - Forma-se numa tendência ascendente.
 
-![Padrão três métodos de alta](../../../images/risingthreemethodspattern.png)
+![Padrão três métodos de alta](../../../images/candle-pattern-rising-three-methods.png)
 
 ### Interpretação
 

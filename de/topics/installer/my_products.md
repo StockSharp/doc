@@ -4,7 +4,7 @@ Die Seite **Meine Produkte** wird mit der gleichnamigen Registerkarte oben im Fe
 
 Die Seite brauchen diejenigen, die selbst Produkte im [Store](https://stocksharp.com/de/store/) veröffentlichen — Roboter, Indikatoren, Konnektoren. Ein Käufer braucht sie nicht: Installieren und Aktualisieren sind in den Abschnitten [Apps installieren und entfernen](install_and_remove_apps.md) und [Apps aktualisieren](update_apps.md) beschrieben.
 
-![Installer: Seite Meine Produkte](../../images/installer_my_products.png)
+![Installer: Seite Meine Produkte](../../images/installer-my-products.png)
 
 ## Produktkarte
 

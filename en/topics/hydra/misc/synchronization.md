@@ -2,7 +2,7 @@
 
 Menu **Import \=\> Synchronize**.
 
-![hydra sync](../../../images/hydra_sync.png)
+![hydra sync](../../../images/hydra-sync.png)
 
 It allows you to recover the instruments from downloaded files.
 

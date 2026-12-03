@@ -2,7 +2,7 @@
 
 `TradingLayer` es la capa de estado de negociación del gráfico, independiente del bróker: almacena de forma normalizada las órdenes, las posiciones, las operaciones y la cotización, y entrega hacia fuera las acciones del usuario como intenciones (`TradingIntent`). La capa no envía nada por sí misma —no tiene transporte, ni cuenta, ni reintentos—, y la comunicación con el bróker queda a cargo del anfitrión.
 
-![Líneas de órdenes, posición y órdenes de protección sobre el gráfico](../../../../images/javascript_charts_trading.png)
+![Líneas de órdenes, posición y órdenes de protección sobre el gráfico](../../../../images/javascript-charts-trading.png)
 
 ## Conexión
 

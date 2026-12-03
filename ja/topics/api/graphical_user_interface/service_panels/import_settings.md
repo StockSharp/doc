@@ -1,6 +1,6 @@
 # インポート設定
 
-![スクリーンショット: ファイルインポート設定のパネル](../../../../images/gui_importsettingspanel.png)
+![スクリーンショット: ファイルインポート設定のパネル](../../../../images/gui-import-settings-panel.png)
 
 [ImportSettingsPanel](xref:StockSharp.Xaml.ImportSettingsPanel) - テキストファイルからのデータ取り込みを設定するパネルです。区切り文字、日付と時刻の書式、文字コード、そして何より列の構成と順序を指定します。
 

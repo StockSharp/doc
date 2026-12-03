@@ -2,9 +2,9 @@
 
 The **Chart** component allows you to draw candles and indicators for the selected instrument. 
 
-![Terminal Panel graphics 00](../../../../images/terminal_panel_graphics_00.png)
+![Terminal Panel graphics 00](../../../../images/terminal-panel-graphics-00.png)
 
-To add a new area, click the ![Designer Creation tool 00](../../../../images/designer_creation_tool_00.png) button. 
+To add a new area, click the ![Designer Creation tool 00](../../../../images/designer-creation-tool-00.png) button.
 
 To add a new element to the chart, right-click anywhere in the chart area and select the required element; available options include candles, indicators, orders, and own trades.
 
@@ -12,7 +12,7 @@ The upper-left corner of each chart shows all graphical elements added to the ch
 
 Clicking the gear icon opens the settings for the graphic element.
 
-![Candle series settings](../../../../images/terminal_candle_series_settings.png)
+![Candle series settings](../../../../images/terminal-candle-series-settings.png)
 
 ## Trading from the chart
 
@@ -22,7 +22,7 @@ You can place, move and cancel orders from the chart. First, turn on the **Place
 - Your active orders are drawn on the chart as lines at their prices. A line can be grabbed and dragged to another price — the order will be moved; the cross at the line cancels the order. The **Cancel orders** button cancels all orders of the chart.
 - The **Show quick orders panel** button displays a panel over the chart with the **Sell** button at the best bid and the **Buy** button at the best ask, the spread between them and the order volume. The panel can be dragged anywhere on the chart.
 
-![Terminal Panel graphics 01](../../../../images/terminal_panel_graphics_01.png)
+![Terminal Panel graphics 01](../../../../images/terminal-panel-graphics-01.png)
 
 > [!WARNING]
 > Orders from the chart are sent to the venue immediately, without confirmation.
@@ -41,21 +41,21 @@ The mouse wheel zooms around the pointer. Hold **Shift** while scrolling to move
 
 Double-click an empty spot on the plot or the time axis to show all loaded data. Double-click the price axis to fit the price range to the data in view and keep the selected time range.
 
-![Terminal chart settings window](../../../../images/terminal_panel_graphics_02.png)
+![Terminal chart settings window](../../../../images/terminal-panel-graphics-02.png)
 
 In the graphical element settings, you can set the required chart style: Japanese candles, bars, box chart, cluster profile, etc.
 
 For the box chart and cluster profile, enable **Volume profile** when adding the candle series. A series built from trades then includes the volume at each price level.
 
-![Candle styles in Terminal](../../../../images/designer_schedule_04.png)
+![Candle styles in Terminal](../../../../images/designer-schedule-04.png)
 
 For a box chart, candles can also be grouped; the grouping order is set in the fields: the multiplier of the 2nd timeframe and the multiplier of the 3rd timeframe.
 
-![Box chart grouping](../../../../images/designer_schedule_05.png)
+![Box chart grouping](../../../../images/designer-schedule-05.png)
 
 There is a toolbar above the chart, where you can select auto scroll, auto-zoom, legend modes and other general chart settings. You can also select the elements to draw on the chart: lines, levels, pointers, rectangle, text.
 
-![Chart drawings in Terminal](../../../../images/terminal_chart_annotations.png)
+![Chart drawings in Terminal](../../../../images/terminal-chart-annotations.png)
 
 ## See also
 

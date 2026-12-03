@@ -15,7 +15,7 @@ Zusätzlich enthält [S#](../../api.md) zwei Diagrammtypen für die Volumenanaly
 
 Die folgende Abbildung zeigt die Hauptelemente der grafischen Komponente.
 
-![Diagramme Bildschirmfoto](../../../images/gui_chartelements.png)
+![Diagramme Bildschirmfoto](../../../images/gui-chart-elements.png)
 
 ## Elemente der grafischen Komponente
 

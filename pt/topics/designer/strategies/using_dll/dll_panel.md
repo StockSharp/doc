@@ -2,7 +2,7 @@
 
 O painel DLL apresenta as metainformações de um assembly .NET:
 
-![Painel DLL](../../../../images/designer_panel_dll_00.png)
+![Painel DLL](../../../../images/designer-panel-dll-00.png)
 
 No painel, pode ver a hora de modificação do ficheiro, a sua versão e o caminho. A hora de modificação é a forma mais simples de determinar que versão do assembly está a ser usada pelo **Designer**.
 

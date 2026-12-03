@@ -2,7 +2,7 @@
 
 Verbindungseigenschaften, die für alle Quellen gemeinsam gelten.
 
-![Hydra Verbindungsparameter-Einstellungen](../../../images/hydra_settings_connectionparams.png)
+![Hydra Verbindungsparameter-Einstellungen](../../../images/hydra-settings-connectionparams.png)
 
 **Allgemein**
 

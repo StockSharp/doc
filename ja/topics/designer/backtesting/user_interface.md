@@ -2,11 +2,11 @@
 
 履歴データでテストを実行するには、履歴データでテストするスキーマを持つストラテジーを選択する必要があります。ストラテジーは、ストラテジーフォルダー内の [スキーマ](../user_interface/schemas.md) パネルで、対象のストラテジーをダブルクリックして選択します。ストラテジーを選択すると、ワークスペースにストラテジーの新しいタブが表示され、このタブに切り替えると、リボンの **バックテスト** タブが自動的に開きます。
 
-![Designer バックテスト画面 00](../../../images/designer_interface_backtesting_00.png)
+![Designer バックテスト画面 00](../../../images/designer-interface-backtesting-00.png)
 
 **バックテスト** タブの **共通** グループでは、テスト期間（**から** と **まで**）、**銘柄**、マーケットデータのストレージ（**ストレージ**）、およびその保存形式（**フォーマット**）を設定します。**クラウド** チェックボックスをオンにすると、テストはこのコンピューターではなく StockSharp のクラウドで実行されます。
 
-テスト用ストラテジーは、**スタート** ボタン ![Designer バックテスト画面 01](../../../images/designer_interface_backtesting_01.png) をクリックして開始します。テスト用ストラテジーを開始すると、テストを一時停止する **一時停止** ![Designer バックテスト画面 02](../../../images/designer_interface_backtesting_02.png) ボタンと、テストを完全に停止する **停止** ![Designer バックテスト画面 03](../../../images/designer_interface_backtesting_03.png) ボタンがアクティブになります。ストラテジーを編集する際には、最後の操作を取り消す **元に戻す** (Ctrl+Z) ![Designer バックテスト画面 04](../../../images/designer_interface_backtesting_04.png)、取り消した操作を戻す **やり直し** (Ctrl+Y) ![Designer バックテスト画面 05](../../../images/designer_interface_backtesting_05.png)、スキーマを完全に更新する **更新** (Ctrl+R) ![Designer バックテスト画面 06](../../../images/designer_interface_backtesting_06.png) ボタンが便利です。
+テスト用ストラテジーは、**スタート** ボタン ![Designer バックテスト画面 01](../../../images/designer-interface-backtesting-01.png) をクリックして開始します。テスト用ストラテジーを開始すると、テストを一時停止する **一時停止** ![Designer バックテスト画面 02](../../../images/designer-interface-backtesting-02.png) ボタンと、テストを完全に停止する **停止** ![Designer バックテスト画面 03](../../../images/designer-interface-backtesting-03.png) ボタンがアクティブになります。ストラテジーを編集する際には、最後の操作を取り消す **元に戻す** (Ctrl+Z) ![Designer バックテスト画面 04](../../../images/designer-interface-backtesting-04.png)、取り消した操作を戻す **やり直し** (Ctrl+Y) ![Designer バックテスト画面 05](../../../images/designer-interface-backtesting-05.png)、スキーマを完全に更新する **更新** (Ctrl+R) ![Designer バックテスト画面 06](../../../images/designer-interface-backtesting-06.png) ボタンが便利です。
 
 タブのその他のボタン:
 

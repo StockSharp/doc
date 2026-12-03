@@ -67,7 +67,7 @@ The Forecast Oscillator is interpreted as follows:
    - If FOSC moves in the same direction as price, this confirms the strength of the current trend
    - If FOSC moves in the opposite direction to price, this may indicate a weakening of the current trend
 
-![indicator_forecast_oscillator](../../../../images/indicator_forecast_oscillator.png)
+![indicator_forecast_oscillator](../../../../images/indicator-forecast-oscillator.png)
 
 ## See Also
 

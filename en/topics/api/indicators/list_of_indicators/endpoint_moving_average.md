@@ -67,7 +67,7 @@ The Endpoint Moving Average is interpreted similarly to other moving averages, b
    - Due to its increased sensitivity, EPMA may generate more false signals during sideways consolidation periods
    - It is recommended to use additional filters or confirmations from other indicators to improve signal reliability
 
-![indicator_endpoint_moving_average](../../../../images/indicator_endpoint_moving_average.png)
+![indicator_endpoint_moving_average](../../../../images/indicator-endpoint-moving-average.png)
 
 ## See Also
 

@@ -1,6 +1,6 @@
 # 运行时间表
 
-![屏幕截图: 板块运行时间表编辑器](../../../../images/gui_workingtimecontrol.png)
+![屏幕截图: 板块运行时间表编辑器](../../../../images/gui-working-time-control.png)
 
 [WorkingTimeControl](xref:StockSharp.Xaml.WorkingTimeControl) - [WorkingTime](xref:StockSharp.Messages.WorkingTime) 时间表的编辑器。用于设置时间表的有效期间、按星期几划分的营业时间，以及节假日和调休等特殊日期。
 

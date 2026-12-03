@@ -1,6 +1,6 @@
 # 编译错误
 
-![屏幕截图: 编译错误表格](../../../../images/gui_errorsgrid.png)
+![屏幕截图: 编译错误表格](../../../../images/gui-errors-grid.png)
 
 [ErrorsGrid](xref:StockSharp.Xaml.Code.ErrorsGrid) - 编译错误表格。对每条 [CompilationError](xref:Ecng.Compilation.CompilationError) 记录显示类型（错误、警告、消息）、行号、行内位置和文本。
 

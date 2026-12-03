@@ -1,6 +1,6 @@
 # Tick Trades
 
-![GUI TradeGrid](../../../../images/gui_tradegrid.png)
+![GUI TradeGrid](../../../../images/gui-trade-grid.png)
 
 [TradeGrid](xref:StockSharp.Xaml.TradeGrid) - a trade table.
 

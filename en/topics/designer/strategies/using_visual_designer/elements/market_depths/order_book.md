@@ -1,6 +1,6 @@
 # Order book
 
-![Designer Order Book 00](../../../../../../images/designer_orderbook_00.png)
+![Designer Order Book 00](../../../../../../images/designer-order-book-00.png)
 
 The cube is used to get the order book by the specified instrument.
 

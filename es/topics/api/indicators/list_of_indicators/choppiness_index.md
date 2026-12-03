@@ -61,7 +61,7 @@ donde:
   - 30-60: "entrecortamiento" moderado (estado de transición)
   - Por debajo de 30: "entrecortamiento" bajo (tendencia fuerte)
 
-![Gráfico del indicador CHOP](../../../../images/indicator_choppiness_index.png)
+![Gráfico del indicador CHOP](../../../../images/indicator-choppiness-index.png)
 
 ## Véase también
 

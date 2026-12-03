@@ -2,7 +2,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed in the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings Upbit](../../../../../images/api_gui_settings_upbit.png)
+![API GUI Settings Upbit](../../../../../images/api-connector-upbit-settings.png)
 
 - **Key** - Key.
 - **Secret** - Secret.

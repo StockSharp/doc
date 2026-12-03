@@ -71,7 +71,7 @@ A transformação de Fisher de Ehlers pode ser interpretada da seguinte forma:
 
 A transformação de Fisher de Ehlers difere de muitos outros osciladores porque pode atingir valores extremos e permanecer aí durante algum tempo sem necessariamente reverter imediatamente. Isto torna-a útil para identificar movimentos de tendência fortes.
 
-![Gráfico do indicador EFT](../../../../images/indicator_ehlers_fisher_transform.png)
+![Gráfico do indicador EFT](../../../../images/indicator-ehlers-fisher-transform.png)
 
 ## Ver também
 

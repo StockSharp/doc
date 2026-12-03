@@ -76,7 +76,7 @@ The Market Meanness Index can be interpreted as follows:
    - Long-term MMI helps determine the market's primary state
    - Short-term MMI helps choose an appropriate strategy for current conditions
 
-![indicator_market_meanness_index](../../../../images/indicator_market_meanness_index.png)
+![indicator_market_meanness_index](../../../../images/indicator-market-meanness-index.png)
 
 ## See Also
 

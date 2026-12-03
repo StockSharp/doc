@@ -4,7 +4,7 @@
 
 策略可以同时使用多种不同类型的市场深度，也可以使用不同交易品种的市场深度，并将其显示在不同面板中。
 
-![Designer 订单簿面板](../../../../images/designer_panel_market_depth.png)
+![Designer 订单簿面板](../../../../images/designer-panel-market-depth.png)
 
 图中显示的是使用 BTCUSDT 历史数据回测时选择的 `Raw book` 数据源。同一策略还可以在列表中切换到分组后的订单簿，或补齐缺失价格档位后的订单簿。
 

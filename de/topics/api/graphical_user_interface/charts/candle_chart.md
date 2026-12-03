@@ -4,7 +4,7 @@
 
 Unten sehen Sie ein Beispiel für den Aufbau eines Diagramms mit der Komponente [Chart](xref:StockSharp.Xaml.Charting.Chart). Das Beispiel basiert auf Samples/02_Candles/01_Realtime mit einigen Änderungen.
 
-![Kerzendiagramm Bildschirmfoto](../../../../images/gui_chartsample.png)
+![Kerzendiagramm Bildschirmfoto](../../../../images/gui-chart-sample.png)
 
 ## Beispiel für den Aufbau eines Diagramms mit Chart
 

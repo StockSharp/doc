@@ -11,7 +11,7 @@ S# funciona con cualquier bróker, bolsa o fuente de datos compatible con los co
 
 ### Designer
 
-![Captura de Acerca de StockSharp 1](images/stocksharptitle_0.png)
+![Captura de Acerca de StockSharp 1](images/stocksharp-overview.png)
 
 [Designer](topics/designer.md) es una aplicación universal para crear estrategias de negociación algorítmica:
 
@@ -27,7 +27,7 @@ S# funciona con cualquier bróker, bolsa o fuente de datos compatible con los co
 
 ### Hydra
 
-![Ventana principal de Hydra](images/hydra_main.png)
+![Ventana principal de Hydra](images/hydra-main-window.png)
 
 [Hydra](topics/hydra.md) descarga automáticamente datos de mercado históricos y en tiempo real:
 
@@ -43,7 +43,7 @@ S# funciona con cualquier bróker, bolsa o fuente de datos compatible con los co
 
 ### Terminal
 
-![Terminal vista principal 00](images/terminal_main_00.png)
+![Terminal vista principal 00](images/terminal-main-window.png)
 
 [Terminal](topics/terminal.md) es una aplicación de negociación y gráficos (terminal de negociación):
 

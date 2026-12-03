@@ -17,21 +17,21 @@ No exemplo com a estratégia SMA são usados os seguintes parâmetros:
 
 A própria estratégia constrói duas médias móveis sobre velas de cinco minutos — **SMA 10** e **SMA 80** — e negoceia com o volume definido pelo cubo **Vol = 1** do esquema.
 
-![Designer Exemplo de testes históricos 00](../../../images/designer_example_of_backtesting_00.png)
+![Designer Exemplo de testes históricos 00](../../../images/designer-example-of-backtesting-00.png)
 
-Depois de configurar todos os parâmetros necessários, inicie o teste da estratégia clicando no botão ![Designer Interface de testes históricos 01](../../../images/designer_interface_backtesting_01.png).
+Depois de configurar todos os parâmetros necessários, inicie o teste da estratégia clicando no botão ![Designer Interface de testes históricos 01](../../../images/designer-interface-backtesting-01.png).
 
 Durante ou após o teste, pode ver gráficos e tabelas com a informação do teste.
 
-![Designer Exemplo de testes históricos 02](../../../images/designer_example_of_backtesting_02.png)
+![Designer Exemplo de testes históricos 02](../../../images/designer-example-of-backtesting-02.png)
 
 O gráfico mostra que os negócios ocorrem no cruzamento das médias móveis, conforme previsto pela estratégia.
 
-![Designer Exemplo de testes históricos 03](../../../images/designer_example_of_backtesting_03.png)
+![Designer Exemplo de testes históricos 03](../../../images/designer-example-of-backtesting-03.png)
 
 No gráfico **Posições (gráfico)** vê-se que a posição da estratégia alterna entre 0 e 1: a estratégia compra quando a média curta cruza a longa de baixo para cima e fecha a posição no cruzamento inverso.
 
-![Designer Exemplo de testes históricos 04](../../../images/designer_example_of_backtesting_04.png)
+![Designer Exemplo de testes históricos 04](../../../images/designer-example-of-backtesting-04.png)
 
 O gráfico **P\/L** mostra como variaram os lucros e as perdas da estratégia durante o teste, bem como a comissão.
 

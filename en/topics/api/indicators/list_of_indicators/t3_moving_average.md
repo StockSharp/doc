@@ -49,7 +49,7 @@ The T3 Moving Average calculation is performed in several steps:
 
 When VolumeFactor = 0, T3 becomes equivalent to EMA3 (triple EMA). When VolumeFactor = 1, T3 is maximally smoothed.
 
-![IndicatorT3MovingAverage](../../../../images/indicator_t3_moving_average.png)
+![IndicatorT3MovingAverage](../../../../images/indicator-t3-moving-average.png)
 
 ## See Also
 

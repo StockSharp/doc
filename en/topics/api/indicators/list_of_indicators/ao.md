@@ -17,7 +17,7 @@ SMA — simple moving average
 
 The values are taken for the classic indicator, and in the settings, it is always possible to specify your own parameters.
 
-![IndicatorAwesomeOscillator](../../../../images/indicatorawesomeoscillator.png)
+![IndicatorAwesomeOscillator](../../../../images/indicator-awesome-oscillator.png)
 
 ## See Also
 

@@ -90,7 +90,7 @@ The Momentum Pinball indicator can be interpreted as follows:
    - MP is often used in combination with trend indicators
    - For example, moving averages can be used to determine trend direction, while MP can be used for entry and exit points
 
-![indicator_momentum_pinball](../../../../images/indicator_momentum_pinball.png)
+![indicator_momentum_pinball](../../../../images/indicator-momentum-pinball.png)
 
 ## See Also
 

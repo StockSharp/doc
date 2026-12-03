@@ -4,11 +4,11 @@
 
 Светлая тема:
 
-![темы API GUI 01](../../../images/api_gui_thems_01.png)
+![темы API GUI 01](../../../images/api-gui-light-theme.png)
 
 Тёмная тема:
 
-![темы API GUI 02](../../../images/api_gui_thems_02.png)
+![темы API GUI 02](../../../images/api-gui-dark-theme.png)
 
 Для установки темы достаточно одной строчки:
 

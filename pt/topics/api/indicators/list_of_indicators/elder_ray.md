@@ -30,7 +30,7 @@ Os Raios de Elder herdam as definições de [ExponentialMovingAverage](xref:Stoc
 As decisões de negociação são tomadas analisando a EMA e ambos os osciladores simultaneamente. Por exemplo, aparece uma oportunidade de compra quando
 a EMA está a subir, a força vendedora recupera de um novo mínimo e a força compradora rompe acima de zero.
 
-![Gráfico do indicador Raios de Elder](../../../../images/indicator_elder_ray.png)
+![Gráfico do indicador Raios de Elder](../../../../images/indicator-elder-ray.png)
 
 ## Ver também
 

@@ -1,6 +1,6 @@
 # Modificar posición
 
-![Designer Modificar posición 00](../../../../../../images/designer_position_modify_00.png)
+![Designer Modificar posición 00](../../../../../../images/designer-position-modify-00.png)
 
 El componente "Modificar posición" se usa para cambiar una posición de negociación según condiciones especificadas.
 

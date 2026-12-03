@@ -1,6 +1,6 @@
 # Code-Editor
 
-![Bildschirmfoto: Code-Editor mit Syntaxhervorhebung](../../../../images/gui_codepanel.png)
+![Bildschirmfoto: Code-Editor mit Syntaxhervorhebung](../../../../images/gui-code-panel.png)
 
 [CodePanel](xref:StockSharp.Xaml.CodeEditor.CodePanel) - ein Quelltexteditor mit Syntaxhervorhebung, Zeilennummern, Vervollständigung und einer Symbolleiste für die Kompilierung. Er wird überall dort eingesetzt, wo Code direkt in der Anwendung bearbeitet wird \- in Strategien, Indikatoren und Skripten.
 

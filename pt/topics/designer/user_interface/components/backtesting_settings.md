@@ -2,7 +2,7 @@
 
 As definições da emulação abrem-se com o botão **Emulador** do separador **Backtest** do friso, quando está aberta uma estratégia para teste no histórico ou para otimização. Ao selecionar uma propriedade, aparece a sua descrição detalhada na parte inferior da janela. As propriedades estão agrupadas:
 
-![Designer Propriedades de emulação 00](../../../../images/designer_properties_emulation_00.png)
+![Designer Propriedades de emulação 00](../../../../images/designer-properties-emulation-00.png)
 
 **Backtest**
 

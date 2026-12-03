@@ -4,7 +4,7 @@ In the **Risks** panel, you can set risk control settings. The panel is opened w
 
 To add a **Risk-rule**, select its type in the list under the table and click the **Add rule** button. The rule appears in the table, and its settings appear on the right: the trigger condition for the **Risk-rule** and the action (Close positions, Stop trading, Cancel orders), which will be executed when the condition is triggered. The description of the selected rule is shown under the settings. The **Delete rule** button deletes the selected rules.
 
-![Terminal Risk Rule](../../../images/terminal_risk_rule.png)
+![Terminal Risk Rule](../../../images/terminal-risk-rule.png)
 
 The rules are checked by the Terminal connection — on the orders, trades and portfolio data that pass through it. The set of rules is saved between program launches.
 

@@ -4,7 +4,7 @@ Unter der Titelleiste des Fensters von [Terminal](../../terminal.md) befindet si
 
 In der Titelleiste des Fensters, neben den Schaltflächen zum Minimieren und Schließen, befinden sich die Schaltflächen zum Wechseln des Designs, zur Hilfe, **Ein Problem melden** und **Kontaktieren Sie uns**.
 
-![Leiste des Hauptmenüs im Terminal](../../../images/terminal_main_menu_00.png)
+![Leiste des Hauptmenüs im Terminal](../../../images/terminal-main-menu-00.png)
 
 ## Menüeinträge
 
@@ -14,7 +14,7 @@ In der Titelleiste des Fensters, neben den Schaltflächen zum Minimieren und Sch
 - **Tools** — **Erstellung eines neuen Instruments**, **Neues Indexinstrument** aus mehreren Instrumenten und **Kontinuierliches Instrument** aus Futures mit verschiedenen Laufzeiten; das erstellte Instrument erscheint sofort in den [Instrumenten](components/instruments.md) des geöffneten Bereichs.
 - **Hilfe** — **Dokumentation**, **Fehlerbericht**, Kontakt zum StockSharp-Team und das Fenster **Über das Programm**.
 
-![Einträge des Hauptmenüs im Terminal](../../../images/terminal_main_menu_01.png)
+![Einträge des Hauptmenüs im Terminal](../../../images/terminal-main-menu-01.png)
 
 ## Tastenkürzel
 

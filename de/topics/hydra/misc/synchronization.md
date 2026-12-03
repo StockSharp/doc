@@ -2,7 +2,7 @@
 
 Menü **Importieren \=\> Synchronisieren**.
 
-![Synchronisierung Bildschirmfoto](../../../images/hydra_sync.png)
+![Synchronisierung Bildschirmfoto](../../../images/hydra-sync.png)
 
 Damit können Sie Instrumente aus heruntergeladenen Dateien wiederherstellen.
 

@@ -4,7 +4,7 @@
 
 Para utilizar el indicador, debe utilizar la clase [VariableMovingAverage](xref:StockSharp.Algo.Indicators.VariableMovingAverage).
 
-![Gráfico del indicador media móvil variable](../../../../images/indicatorvariablemovingaverage.png)
+![Gráfico del indicador media móvil variable](../../../../images/indicator-variable-moving-average.png)
 
 ## Contenido recomendado
 

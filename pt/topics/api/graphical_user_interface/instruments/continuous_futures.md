@@ -2,7 +2,7 @@
 
 [ContinuousSecurityWindow](xref:StockSharp.Xaml.ContinuousSecurityWindow) - é um editor visual para criar instrumentos *contínuos* ([ContinuousSecurity](xref:StockSharp.Algo.ContinuousSecurity)). Consulte [Futuros contínuos](../../instruments/continuous_futures.md).
 
-![Captura de ecrã de Futuros contínuos](../../../../images/gui_continuoussecuritywindow.png)
+![Captura de ecrã de Futuros contínuos](../../../../images/gui-continuous-security-window.png)
 
 Este componente inclui:
 

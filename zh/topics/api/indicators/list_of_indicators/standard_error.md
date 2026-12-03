@@ -4,7 +4,7 @@
 
 要使用该指标，必须使用 [StandardError](xref:StockSharp.Algo.Indicators.StandardError) 类。
 
-![标准误差 指标图表](../../../../images/indicatorstandarderror.png)
+![标准误差 指标图表](../../../../images/indicator-standard-error.png)
 
 ## 推荐内容
 

@@ -1,6 +1,6 @@
 # Painel de negociação rápida
 
-![Captura de tela: painel de negociação rápida](../../../../images/gui_quickorderpanel.png)
+![Captura de tela: painel de negociação rápida](../../../../images/gui-quick-order-panel.png)
 
 [QuickOrderPanel](xref:StockSharp.Xaml.QuickOrderPanel) - um painel compacto para registrar ordens com um clique. Mostra os melhores preços de compra e venda, o spread e o volume da ordem; ao clicar em um lado a ordem é formada imediatamente.
 

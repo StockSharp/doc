@@ -5,7 +5,7 @@
 
 Для всех продуктов [S\#](../../../../api.md) графическая настройка подключения выполняется в экранной форме [Окно настройки подключений](../../../graphical_user_interface/connection_settings_window.md):
 
-![Настройки GUI API WEX (BTC-e)](../../../../../images/api_gui_settings_wex.png)
+![Настройки GUI API WEX (BTC-e)](../../../../../images/api-connector-wex-settings.png)
 
 - **Ключ** \- Ключ. 
 - **Секрет** \- Секрет. 

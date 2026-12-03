@@ -1,6 +1,6 @@
 # コンパイルエラー
 
-![スクリーンショット: コンパイルエラーのテーブル](../../../../images/gui_errorsgrid.png)
+![スクリーンショット: コンパイルエラーのテーブル](../../../../images/gui-errors-grid.png)
 
 [ErrorsGrid](xref:StockSharp.Xaml.Code.ErrorsGrid) - コンパイルエラーのテーブルです。各 [CompilationError](xref:Ecng.Compilation.CompilationError) について種別 (エラー、警告、メッセージ)、行、行内の位置、本文を表示します。
 

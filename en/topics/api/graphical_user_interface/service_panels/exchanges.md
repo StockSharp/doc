@@ -1,6 +1,6 @@
 # Exchanges
 
-![Screenshot: exchange reference](../../../../images/gui_exchangespanel.png)
+![Screenshot: exchange reference](../../../../images/gui-exchanges-panel.png)
 
 [ExchangesPanel](xref:StockSharp.Xaml.ExchangesPanel) - an exchange reference. It shows the list of [Exchange](xref:StockSharp.BusinessEntities.Exchange) items with the name and the country and allows adding your own exchanges.
 

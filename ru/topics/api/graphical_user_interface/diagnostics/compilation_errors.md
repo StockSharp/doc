@@ -1,6 +1,6 @@
 # Ошибки компиляции
 
-![Снимок экрана: таблица ошибок компиляции](../../../../images/gui_errorsgrid.png)
+![Снимок экрана: таблица ошибок компиляции](../../../../images/gui-errors-grid.png)
 
 [ErrorsGrid](xref:StockSharp.Xaml.Code.ErrorsGrid) - таблица ошибок компиляции. Для каждой записи [CompilationError](xref:Ecng.Compilation.CompilationError) показывает тип (ошибка, предупреждение, сообщение), строку, позицию в строке и текст.
 

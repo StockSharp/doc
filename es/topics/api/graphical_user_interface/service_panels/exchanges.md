@@ -1,6 +1,6 @@
 # Bolsas
 
-![Captura de pantalla: catálogo de bolsas](../../../../images/gui_exchangespanel.png)
+![Captura de pantalla: catálogo de bolsas](../../../../images/gui-exchanges-panel.png)
 
 [ExchangesPanel](xref:StockSharp.Xaml.ExchangesPanel) - un catálogo de bolsas. Muestra la lista de [Exchange](xref:StockSharp.BusinessEntities.Exchange) con el nombre y el país y permite añadir bolsas propias.
 

@@ -1,6 +1,6 @@
 # Working schedule
 
-![Screenshot: editor of the board working schedule](../../../../images/gui_workingtimecontrol.png)
+![Screenshot: editor of the board working schedule](../../../../images/gui-working-time-control.png)
 
 [WorkingTimeControl](xref:StockSharp.Xaml.WorkingTimeControl) - an editor of the [WorkingTime](xref:StockSharp.Messages.WorkingTime) schedule. It defines the periods the schedule is valid for, the working hours per day of week and the special days \- holidays and moved days.
 

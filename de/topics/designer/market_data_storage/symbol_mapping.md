@@ -4,13 +4,13 @@ Dasselbe Instrument kann in verschiedenen Handelssystemen unterschiedlich heiße
 
 ## Codezuordnung
 
-Die Schaltfläche **Codezuordnung** im Marktdaten-Panel öffnet das Fenster **Instrumentencodes <\-> Adaptercodes**. In der Liste über der Tabelle wird die Verbindung ausgewählt, die Schaltfläche ![Designer Schaltfläche Hinzufügen 00](../../../images/designer_creation_tool_00.png) fügt eine Zeile hinzu, und die Schaltfläche zum Löschen entfernt die markierte. In den Spalten **Instrumentencode** und **Börsensegmentcode** wird das Instrument so angegeben, wie es im **Designer** heißt, und in den Spalten **Code im Adapter** und **Börsensegmentcode im Adapter** so, wie es die ausgewählte Verbindung nennt.
+Die Schaltfläche **Codezuordnung** im Marktdaten-Panel öffnet das Fenster **Instrumentencodes <\-> Adaptercodes**. In der Liste über der Tabelle wird die Verbindung ausgewählt, die Schaltfläche ![Designer Schaltfläche Hinzufügen 00](../../../images/designer-creation-tool-00.png) fügt eine Zeile hinzu, und die Schaltfläche zum Löschen entfernt die markierte. In den Spalten **Instrumentencode** und **Börsensegmentcode** wird das Instrument so angegeben, wie es im **Designer** heißt, und in den Spalten **Code im Adapter** und **Börsensegmentcode im Adapter** so, wie es die ausgewählte Verbindung nennt.
 
 ## Instrumente und Verbindungen
 
 Der Eintrag **Instrumente und Verbindungen** in der Dropdown-Liste der Schaltfläche **Verbinden** auf der Registerkarte **Allgemein** öffnet ein Fenster, in dem für ein Instrument und einen Datentyp die Verbindung gewählt wird, über die diese Daten bezogen werden. Die Schaltfläche **Hinzufügen** fügt eine Zeile hinzu, in der die Spalten **Instrument**, **Datentyp** und **Verbindung** ausgefüllt werden; die Schaltfläche **Löschen** entfernt die markierte Zeile.
 
-![Designer Instrumentzuordnung 01](../../../images/designer_security_mapping_01.png)
+![Designer Instrumentzuordnung 01](../../../images/designer-security-mapping-01.png)
 
 ## Portfolios und Verbindungen
 

@@ -1,6 +1,6 @@
 # Optimization parameters
 
-![Screenshot: editor of optimization parameters](../../../../images/gui_optimizationparameterspanel.png)
+![Screenshot: editor of optimization parameters](../../../../images/gui-optimization-parameters-panel.png)
 
 [OptimizationParametersPanel](xref:StockSharp.Xaml.OptimizationParametersPanel) \- an editor of the parameters the sweep goes over. One row \- one strategy parameter: the check box includes it into the sweep, then come the bounds and the step or the list of values, and under the table \- the total: how many runs the current set gives.
 

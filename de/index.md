@@ -11,7 +11,7 @@ S# funktioniert mit jedem Broker, jeder Börse oder Datenquelle, die von den ver
 
 ### Designer
 
-![Über StockSharp Bildschirmfoto 1](images/stocksharptitle_0.png)
+![Über StockSharp Bildschirmfoto 1](images/stocksharp-overview.png)
 
 [Designer](topics/designer.md) ist eine universelle Anwendung zur Erstellung algorithmischer Handelsstrategien:
 
@@ -27,7 +27,7 @@ S# funktioniert mit jedem Broker, jeder Börse oder Datenquelle, die von den ver
 
 ### Hydra
 
-![Hauptfenster von Hydra](images/hydra_main.png)
+![Hauptfenster von Hydra](images/hydra-main-window.png)
 
 [Hydra](topics/hydra.md) lädt automatisch historische und Echtzeit-Marktdaten herunter:
 
@@ -43,7 +43,7 @@ S# funktioniert mit jedem Broker, jeder Börse oder Datenquelle, die von den ver
 
 ### Terminal
 
-![Terminal Hauptansicht 00](images/terminal_main_00.png)
+![Terminal Hauptansicht 00](images/terminal-main-window.png)
 
 [Terminal](topics/terminal.md) ist eine Handels- und Charting-Anwendung (Handelsterminal):
 

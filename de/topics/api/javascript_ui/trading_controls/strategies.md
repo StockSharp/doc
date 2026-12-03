@@ -2,7 +2,7 @@
 
 `StrategiesWidget` zeigt die Liste der laufenden Strategien an: eine Zeile je Strategie mit ihrem Zustand, dem Handelsmodus, der Position, den Auftrags- und Trade-Zählern, dem Gewinn und den Steuerschaltflächen. Die Kennung des Steuerelements ist `strategies` (`ControlTypes.Strategies`), ebenfalls verfügbar über die statische Eigenschaft `StrategiesWidget.TYPE`.
 
-![Strategieliste mit Zustand, Position, PnL und Ertragskurve](../../../../images/javascript_controls_strategies.png)
+![Strategieliste mit Zustand, Position, PnL und Ertragskurve](../../../../images/javascript-controls-strategies.png)
 
 ## Erstellen und aktualisieren
 

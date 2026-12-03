@@ -4,7 +4,7 @@
 
 窗口标题栏中最小化和关闭按钮的旁边，有切换界面主题、帮助、**报告问题** 和 **联系我们** 按钮。
 
-![Terminal 主菜单 00](../../../images/terminal_main_menu_00.png)
+![Terminal 主菜单 00](../../../images/terminal-main-menu-00.png)
 
 ## 菜单项
 
@@ -14,7 +14,7 @@
 - **工具** — **创建新交易品种**、由多个交易品种组成的 **新建指数合约**，以及由不同期限期货组成的 **连续交易品种**；创建的交易品种会立即显示在当前打开区域的[交易品种](components/instruments.md)中。
 - **帮助** — **文档**、**错误报告**、联系 StockSharp 团队以及 **关于程序** 窗口。
 
-![Terminal 主菜单 01](../../../images/terminal_main_menu_01.png)
+![Terminal 主菜单 01](../../../images/terminal-main-menu-01.png)
 
 ## 快捷键
 

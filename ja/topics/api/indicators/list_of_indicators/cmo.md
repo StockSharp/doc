@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[ChandeMomentumOscillator](xref:StockSharp.Algo.Indicators.ChandeMomentumOscillator) クラスを使用する必要があります。
 
-![CMO のチャート](../../../../images/indicatorchandemomentumoscillator.png)
+![CMO のチャート](../../../../images/indicator-chande-momentum-oscillator.png)
 
 ## 推奨コンテンツ
 

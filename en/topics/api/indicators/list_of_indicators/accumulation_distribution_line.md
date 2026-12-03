@@ -34,7 +34,7 @@ Where:
 
 If (High - Low) is equal to zero, CLV is set to zero.
 
-![IndicatorAccumulationDistributionLine](../../../../images/indicator_accumulation_distribution_line.png)
+![IndicatorAccumulationDistributionLine](../../../../images/indicator-accumulation-distribution-line.png)
 
 ## See Also
 

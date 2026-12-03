@@ -78,7 +78,7 @@ The Pretty Good Oscillator can be interpreted as follows:
    - Extreme PGO values can be used as signals to take profits
    - For example, exit long positions when PGO exceeds +2, and short positions when PGO falls below -2
 
-![indicator_pretty_good_oscillator](../../../../images/indicator_pretty_good_oscillator.png)
+![indicator_pretty_good_oscillator](../../../../images/indicator-pretty-good-oscillator.png)
 
 ## See Also
 

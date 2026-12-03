@@ -2,11 +2,11 @@
 
 O separador **Emulação** executa a estratégia em dados históricos. Para isso não é necessária ligação: cada execução lê o histórico do disco através do seu próprio conector de emulação.
 
-![Shell emulação 00](../../../images/shell_emulation_00.png)
+![Shell emulação 00](../../../images/shell-emulation-00.png)
 
 A área está organizada da mesma forma que [Tempo real](real_time.md): em cima, a tabela **Estratégias** com os botões; à esquerda, o painel da estratégia selecionada; à direita, separadores com tudo o que a execução produziu. As diferenças são dois separadores no painel da estratégia e o separador **Otimização** entre os resultados.
 
-![Shell emulação: definições da execução](../../../images/shell_backtest_settings_00.png)
+![Shell emulação: definições da execução](../../../images/shell-backtest-settings-00.png)
 
 ## Parâmetros da execução
 
@@ -32,7 +32,7 @@ Se os parâmetros estiverem mal preenchidos (o caminho não está indicado, o fi
 
 O botão **Iniciar** começa a execução, e a barra por baixo do título do painel mostra quanto foi percorrido. A execução termina sozinha quando o histórico acaba; o botão **Cancelar** para-a antes do tempo.
 
-![Shell emulação: resultado da execução](../../../images/shell_backtest_run_00.png)
+![Shell emulação: resultado da execução](../../../images/shell-backtest-run-00.png)
 
 Durante a execução e depois dela, a tabela de estratégias mostra o mesmo que na negociação: estado, posição, número de ordens e negócios, lucros e perdas.
 
@@ -53,11 +53,11 @@ Durante a execução e depois dela, a tabela de estratégias mostra o mesmo que 
 
 No gráfico estão as velas do instrumento com o qual foi feita a execução e as marcas dos negócios da estratégia sobre elas.
 
-![Shell emulação: gráfico](../../../images/shell_backtest_chart_00.png)
+![Shell emulação: gráfico](../../../images/shell-backtest-chart-00.png)
 
 ### Estatísticas
 
-![Shell emulação: estatísticas](../../../images/shell_backtest_statistics_00.png)
+![Shell emulação: estatísticas](../../../images/shell-backtest-statistics-00.png)
 
 As estatísticas estão agrupadas por secções: lucros e perdas, negócios, ordens, latências. Entre outras coisas, mostram o lucro líquido, o rebaixamento máximo em dinheiro e em percentagem, o número de negócios lucrativos e com perdas, o lucro médio por negócio, o fator de lucro e os rácios de Sharpe, Sortino, Calmar e Sterling.
 
@@ -67,17 +67,17 @@ O número de negócios nas estatísticas é menor do que na tabela de estratégi
 
 A curva de rendibilidade mostra como variou o resultado da estratégia durante a execução.
 
-![Shell emulação: lucro e prejuízo](../../../images/shell_backtest_equity_00.png)
+![Shell emulação: lucro e prejuízo](../../../images/shell-backtest-equity-00.png)
 
 ### Ordens e negócios
 
 No separador **Ordens** está tudo o que a estratégia registou: hora, direção, tipo, volume, preço e estado de cada ordem.
 
-![Shell emulação: ordens](../../../images/shell_backtest_orders_00.png)
+![Shell emulação: ordens](../../../images/shell-backtest-orders-00.png)
 
 No separador **Meus negócios**, o que foi executado dessas ordens.
 
-![Shell emulação: negócios](../../../images/shell_backtest_trades_00.png)
+![Shell emulação: negócios](../../../images/shell-backtest-trades-00.png)
 
 ## Conteúdo recomendado
 

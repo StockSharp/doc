@@ -11,7 +11,7 @@ Engolfo altista é um poderoso padrão de velas de reversão altista composto po
 - O corpo da segunda vela engloba completamente o corpo da primeira vela.
 - Forma-se numa tendência descendente.
 
-![Padrão de engolfo de alta](../../../images/bullishengulfingpattern.png)
+![Padrão de engolfo de alta](../../../images/candle-pattern-bullish-engulfing.png)
 
 ### Interpretação
 

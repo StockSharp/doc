@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[SimpleMovingAverage](xref:StockSharp.Algo.Indicators.SimpleMovingAverage) クラスを使用する必要があります。
 
-![SMA のチャート](../../../../images/indicatorsimplemovingaverage.png)
+![SMA のチャート](../../../../images/indicator-simple-moving-average.png)
 
 ## 推奨コンテンツ
 

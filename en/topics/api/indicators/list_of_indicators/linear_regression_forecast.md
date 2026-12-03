@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [LinearRegressionForecast](xref:StockSharp.Algo.Indicators.LinearRegressionForecast) class.
 
-![IndicatorLinearRegressionForecast](../../../../images/indicatorlinearregressionforecast.png)
+![IndicatorLinearRegressionForecast](../../../../images/indicator-linear-regression-forecast.png)
 
 ## Recommended content
 

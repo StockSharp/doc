@@ -2,7 +2,7 @@
 
 To work with the **Sterling** connector, you need to use the local **Sterling Trader Pro** terminal, which is installed directly on the computer from which the connection will be made. To connect to **Sterling Trader Pro**, you need to specify the **Login** and **Password**.
 
-![Sterling login](../../../../../images/sterling_login.png)
+![Sterling login](../../../../../images/sterling-login.png)
 
 **Sterling Trader Pro, Login, Password** and server address are provided by the broker. To get API access it is recommended to contact the broker.
 

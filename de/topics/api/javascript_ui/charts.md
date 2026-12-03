@@ -2,7 +2,7 @@
 
 [StockSharp JS Handels-Charts](https://github.com/StockSharp/JS-Charts) ist eine eigenständige, abhängigkeitsfreie Charting-Bibliothek für den Browser. Sie wird auf npm als [@stocksharp/chart](https://www.npmjs.com/package/@stocksharp/chart) veröffentlicht und liefert die `sschart`-Canvas-Engine, die im StockSharp-Web-Terminal verwendet wird. Eine funktionierende Version ist in der [Live-Demo](https://stocksharp.github.io/JS-Charts/demo/) verfügbar.
 
-![StockSharp JavaScript-Handels-Chart](../../../images/javascript_charts.jpg)
+![StockSharp JavaScript-Handels-Chart](../../../images/javascript-charts.jpg)
 
 Anders als die Windows-Komponenten aus `StockSharp.Xaml.Charting` läuft diese Bibliothek im Browser und zeichnet direkt auf ein HTML-`canvas`. Die Engine wird über das globale `SSChart`-Objekt (aus `dist/sschart.js`) bereitgestellt und kann auch als ECMAScript-Module aus dem npm-Paket importiert werden (`import { createChart, CandlestickSeries } from '@stocksharp/chart'`).
 

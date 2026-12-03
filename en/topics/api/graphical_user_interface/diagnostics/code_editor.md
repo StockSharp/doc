@@ -1,6 +1,6 @@
 # Code editor
 
-![Screenshot: code editor with syntax highlighting](../../../../images/gui_codepanel.png)
+![Screenshot: code editor with syntax highlighting](../../../../images/gui-code-panel.png)
 
 [CodePanel](xref:StockSharp.Xaml.CodeEditor.CodePanel) - a source code editor with syntax highlighting, line numbers, completion and a compilation toolbar. It is used everywhere code is edited inside the application \- in strategies, indicators and scripts.
 

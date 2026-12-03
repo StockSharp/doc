@@ -1,6 +1,6 @@
 # Concatenación de cadenas
 
-![Captura de Concatenación de cadenas](../../../../../../images/designer_string_concat_00.png)
+![Captura de Concatenación de cadenas](../../../../../../images/designer-string-concat-00.png)
 
 El cubo concatena varios valores entrantes en una sola cadena de texto según
 una plantilla con marcadores de posición entre llaves. Cada nombre de marcador añade un conector de entrada

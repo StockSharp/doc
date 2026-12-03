@@ -2,7 +2,7 @@
 
 `LogMonitorWidget` shows the operation log: a tree of sources on the left, and on the right a table of messages for the selected source and its whole subtree. A message is stored once and carries the identifier of the source that wrote it, and the number of stored rows is capped.
 
-![Log with the source tree, level filter and message table](../../../../images/javascript_controls_log_monitor.png)
+![Log with the source tree, level filter and message table](../../../../images/javascript-controls-log-monitor.png)
 
 ## Creating and updating
 

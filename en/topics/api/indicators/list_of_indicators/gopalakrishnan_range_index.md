@@ -64,7 +64,7 @@ The Gopalakrishnan Range Index can be interpreted as follows:
    - During high volatility periods, trend indicator signals may be more reliable
    - During low volatility periods, oscillator signals may be more effective
 
-![indicator_gopalakrishnan_range_index](../../../../images/indicator_gopalakrishnan_range_index.png)
+![indicator_gopalakrishnan_range_index](../../../../images/indicator-gopalakrishnan-range-index.png)
 
 ## See Also
 

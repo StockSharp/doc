@@ -1,8 +1,8 @@
 # 稀疏市场深度
 
-![Designer 稀疏订单簿 01](../../../../../../images/designer_sparse_orderbook_01.png)
+![Designer 稀疏订单簿 01](../../../../../../images/designer-sparse-order-book-01.png)
 
-![Designer 稀疏订单簿 00](../../../../../../images/designer_sparse_orderbook_00.png)
+![Designer 稀疏订单簿 00](../../../../../../images/designer-sparse-order-book-00.png)
 
 该模块补齐买盘和卖盘中的空档，也补齐最优买价和最优卖价之间的空档。新增档位的数量为零。图中使用步长 1，显示了新增的 98 和 101 两个档位。
 

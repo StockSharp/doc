@@ -4,13 +4,13 @@ The same instrument in different trading systems can be called differently, and 
 
 ## Codes mapping
 
-The **Codes mapping** button on the market data panel opens the **Security codes <\-> Adapters codes** window. The list above the table selects a connection, the ![Designer Creation tool 00](../../../images/designer_creation_tool_00.png) button adds a row, and the delete button removes the selected one. The **Security code** and **Board Code** columns specify the instrument as it is named in **Designer**, and the **Adapter code** and **Adapter board code** columns specify how the selected connection names it.
+The **Codes mapping** button on the market data panel opens the **Security codes <\-> Adapters codes** window. The list above the table selects a connection, the ![Designer Creation tool 00](../../../images/designer-creation-tool-00.png) button adds a row, and the delete button removes the selected one. The **Security code** and **Board Code** columns specify the instrument as it is named in **Designer**, and the **Adapter code** and **Adapter board code** columns specify how the selected connection names it.
 
 ## Securities and connections
 
 The **Securities and connections** item of the drop-down list of the **Connect** button on the **Common** tab opens a window in which, for an instrument and a data type, you select the connection through which this data is received. The **Add** button adds a row in which the **Security**, **Data Type** and **Connection** columns are filled in; the **Delete** button removes the selected row.
 
-![Designer Security mapping 01](../../../images/designer_security_mapping_01.png)
+![Designer Security mapping 01](../../../images/designer-security-mapping-01.png)
 
 ## Portfolios and connections
 

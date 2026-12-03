@@ -4,13 +4,13 @@
 
 要手动检查可用更新，请单击窗口左上角带圆形箭头的按钮。
 
-![强制更新安装程序](../../images/force_update_installer.png)
+![强制更新安装程序](../../images/installer-force-update.png)
 
 如果程序有可用更新，[安装程序](../installer.md) 会显示相应通知。
 
 随后单击更新按钮。
 
-![更新安装程序](../../images/updat_installer.png)
+![更新安装程序](../../images/installer-update-app.png)
 
 单击程序窗口中的 **“X”** 不会退出 [安装程序](../installer.md)，必须通过系统托盘中的工具栏菜单将其关闭。
 

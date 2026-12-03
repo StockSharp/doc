@@ -2,7 +2,7 @@
 
 `LogMonitorWidget` muestra el registro de actividad: a la izquierda, el árbol de fuentes; a la derecha, la tabla de mensajes de la fuente seleccionada y de todo su subárbol. Cada mensaje se almacena una sola vez y lleva el identificador de la fuente que lo escribió, y el número de filas conservadas está limitado.
 
-![Registro con el árbol de fuentes, el filtro de niveles y la tabla de mensajes](../../../../images/javascript_controls_log_monitor.png)
+![Registro con el árbol de fuentes, el filtro de niveles y la tabla de mensajes](../../../../images/javascript-controls-log-monitor.png)
 
 ## Creación y actualización
 

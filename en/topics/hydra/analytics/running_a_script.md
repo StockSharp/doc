@@ -2,7 +2,7 @@
 
 To create a new analytics script, open the **Analytics** tab on the left panel, select the script language and a template for a quick start, and click **Add**. The script opens in a separate tab:
 
-![hydra_analytics_main_00](../../../images/hydra_analytics_main_00.png)
+![hydra_analytics_main_00](../../../images/hydra-analytics-main-00.png)
 
 The screenshot presents the main interface of this feature, consisting of several key components:
 
@@ -18,10 +18,10 @@ When setting parameters:
 
 - **Instrument** can be set from one to several instruments depending on the script's logic.
 
-![hydra_analytics_main_01](../../../images/hydra_analytics_main_01.png)
+![hydra_analytics_main_01](../../../images/hydra-analytics-main-01.png)
 
 - The date range.
 - The storage from which to retrieve data.
 - The script's working time frame, if it uses one.
 
-Clicking the ![hydra analytics compile](../../../images/hydra_analytics_compile.png) button compiles and runs the script, and the results of its execution open in a new tab.
+Clicking the ![hydra analytics compile](../../../images/hydra-analytics-compile.png) button compiles and runs the script, and the results of its execution open in a new tab.

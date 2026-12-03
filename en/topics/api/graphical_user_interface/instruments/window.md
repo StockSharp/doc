@@ -4,7 +4,7 @@ The [SecurityCreateWindow](xref:StockSharp.Xaml.SecurityCreateWindow) component 
 
 Below is the appearance of the component and the code snippet with its use. 
 
-![Gui SecurityCreateWindow](../../../../images/gui_securitycreatewindow.png)
+![Gui SecurityCreateWindow](../../../../images/gui-security-creation-window.png)
 
 ```cs
 private void Button_Click(object sender, RoutedEventArgs e)

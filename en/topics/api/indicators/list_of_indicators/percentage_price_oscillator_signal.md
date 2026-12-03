@@ -34,7 +34,7 @@ Signal = EMA(PPO, SignalPeriod)
 - **Trend confirmation.** Holding above the signal line confirms an uptrend, while staying below supports a downtrend.
 - **Divergences.** Divergence between price action and the PPO line while it interacts with the signal line can anticipate reversals.
 
-![indicator_percentage_price_oscillator_signal](../../../../images/indicator_percentage_price_oscillator_signal.png)
+![indicator_percentage_price_oscillator_signal](../../../../images/indicator-percentage-price-oscillator-signal.png)
 
 ## See Also
 

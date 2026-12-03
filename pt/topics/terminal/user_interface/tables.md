@@ -14,7 +14,7 @@ Um clique direito nas linhas da tabela abre o menu:
 - **Buscar colunas...**: janela na qual as colunas são mostradas e ocultadas;
 - **Redefinir**: devolver a tabela ao seu aspeto original.
 
-![Terminal menu da tabela 00](../../../images/terminal_tables_00.png)
+![Terminal menu da tabela 00](../../../images/terminal-tables-00.png)
 
 ## Menu da coluna
 
@@ -29,7 +29,7 @@ Um clique direito no cabeçalho de uma coluna abre o menu dessa coluna:
 - **Congelar à esquerda**, **Congelar à direita**, **Descongelar**: uma coluna congelada fica no lugar ao deslocar a tabela na horizontal;
 - **Redefinir** a coluna ou toda a tabela.
 
-![Terminal menu da coluna 00](../../../images/terminal_tables_01.png)
+![Terminal menu da coluna 00](../../../images/terminal-tables-01.png)
 
 O aspeto da tabela (que colunas são mostradas, a sua ordem e a sua largura) é guardado juntamente com a disposição da janela.
 

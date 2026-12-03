@@ -1,6 +1,6 @@
 # Reglas de gestión de riesgos
 
-![Captura de pantalla: tabla de reglas de gestión de riesgos](../../../../images/gui_riskpanel.png)
+![Captura de pantalla: tabla de reglas de gestión de riesgos](../../../../images/gui-risk-panel.png)
 
 [RiskPanel](xref:StockSharp.Xaml.RiskPanel) - una tabla de reglas de gestión de riesgos. Permite añadir, eliminar y configurar reglas [IRiskRule](xref:StockSharp.Algo.Risk.IRiskRule): cada regla tiene una condición de activación y una acción.
 

@@ -30,7 +30,7 @@ AFI aims to determine how much trading volume "approves" the price movement.
 
 Positive AFI values indicate a strong upward trend, while negative values suggest a downward trend. Values close to zero may indicate the absence of a pronounced trend.
 
-![indicator_approval_flow_index](../../../../images/indicator_approval_flow_index.png)
+![indicator_approval_flow_index](../../../../images/indicator-approval-flow-index.png)
 
 ## See Also
 

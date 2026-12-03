@@ -2,7 +2,7 @@
 
 A página **Registros** abre-se com o separador com o mesmo nome na parte superior da janela do [Installer](../installer.md).
 
-![instalador: registos](../../images/installer_logs.png)
+![instalador: registos](../../images/installer-logs.png)
 
 Aqui o [Installer](../installer.md) escreve o que fez: a que servidor se dirigiu, que pacotes transferiu, onde instalou e onde parou. É o primeiro sítio para onde olhar se a instalação ou a atualização terminou com um erro.
 

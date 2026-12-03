@@ -2,7 +2,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed on the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings ITCH](../../../../../images/api_gui_settings_itch.png)
+![API GUI Settings ITCH](../../../../../images/api-connector-itch-settings.png)
 
 - **Main** - The main UDP group.
 - **Duplicate** - Duplicate UDP group.

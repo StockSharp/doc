@@ -81,4 +81,4 @@
    		throw new ArgumentOutOfRangeException();
    }
    ```
-7. 示例工作的结果。![示例日志](../../../images/sample_logging.png)
+7. 示例工作的结果。![示例日志](../../../images/sample-logging.png)

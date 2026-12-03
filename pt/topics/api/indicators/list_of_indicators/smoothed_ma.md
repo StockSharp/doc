@@ -4,7 +4,7 @@
 
 Para utilizar o indicador, deve usar a classe [SmoothedMovingAverage](xref:StockSharp.Algo.Indicators.SmoothedMovingAverage). 
 
-![Gráfico do indicador média móvel suavizada](../../../../images/indicatorsmoothedmovingaverage.png)
+![Gráfico do indicador média móvel suavizada](../../../../images/indicator-smoothed-moving-average.png)
 
 ## Conteúdo recomendado
 

@@ -5,7 +5,7 @@
 
 Для всех продуктов [S\#](../../../../api.md) графическая настройка подключения выполняется в экранной форме [Окно настройки подключений](../../../graphical_user_interface/connection_settings_window.md):
 
-![Настройки GUI API ZBCOM](../../../../../images/api_gui_settings_zbcom.png)
+![Настройки GUI API ZBCOM](../../../../../images/api-connector-zbcom-settings.png)
 
 - **Ключ** \- Ключ. 
 - **Секрет** \- Секрет. 

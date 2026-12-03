@@ -4,19 +4,19 @@
 
 テーブルの上には 2 つのボタンがあります。**キャンセル** は選択した注文を取り消し、**すべての注文をキャンセルする** はすべてのアクティブな注文を取り消します。その横には、テーブルに表示する注文（すべて、アクティブ、約定済み、拒否）を選択するリストがあります。
 
-![Terminal 注文 00](../../../../images/terminal_orders_00.png)
+![Terminal 注文 00](../../../../images/terminal-orders-00.png)
 
 注文上でマウスを右クリックすると、新しい注文の登録、選択した注文のキャンセルまたは変更を行えるパネルが表示されます。
 
-![Terminal クイックスタート 04](../../../../images/terminal_quick_start_04.png)
+![Terminal クイックスタート 04](../../../../images/terminal-quick-start-04.png)
 
 **注文登録** ボタンをクリックすると、ウィンドウが表示されます。新しい注文を登録するには、内容を入力して **送信** をクリックします。
 
-![Terminal 注文パネル 01](../../../../images/terminal_orderpanel_01.png)
+![Terminal 注文パネル 01](../../../../images/terminal-order-panel-01.png)
 
 **注文変更** ボタンをクリックすると、ウィンドウが表示されます。注文を変更するには、必要な変更を行い、**送信** をクリックします。
 
-![Terminal 注文パネル 02](../../../../images/terminal_orderpanel_02.png)
+![Terminal 注文パネル 02](../../../../images/terminal-order-panel-02.png)
 
 ## 推奨コンテンツ
 

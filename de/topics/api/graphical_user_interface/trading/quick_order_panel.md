@@ -1,6 +1,6 @@
 # Schnellhandelspanel
 
-![Bildschirmfoto: Panel für den Schnellhandel](../../../../images/gui_quickorderpanel.png)
+![Bildschirmfoto: Panel für den Schnellhandel](../../../../images/gui-quick-order-panel.png)
 
 [QuickOrderPanel](xref:StockSharp.Xaml.QuickOrderPanel) - ein kompaktes Panel für Orders mit einem Klick. Es zeigt die besten Kauf\- und Verkaufspreise, den Spread und das Ordervolumen; ein Klick auf eine Seite erzeugt sofort eine Order.
 

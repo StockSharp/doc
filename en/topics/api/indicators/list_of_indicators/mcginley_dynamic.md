@@ -72,7 +72,7 @@ McGinley Dynamic can be interpreted similarly to other moving averages, but with
    - Smaller Length values (e.g., 8-12) make MGD more sensitive to price changes and suit short-term trading
    - Larger Length values (e.g., 20-50) make MGD smoother and suit long-term trading
 
-![indicator_mcginley_dynamic](../../../../images/indicator_mcginley_dynamic.png)
+![indicator_mcginley_dynamic](../../../../images/indicator-mcginley-dynamic.png)
 
 ## See Also
 

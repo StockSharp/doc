@@ -1,6 +1,6 @@
 # Учётные записи и права
 
-![Снимок экрана: таблица учётных записей и их прав](../../../../images/gui_permissioncredentialspanel.png)
+![Снимок экрана: таблица учётных записей и их прав](../../../../images/gui-permission-credentials-panel.png)
 
 [PermissionCredentialsPanel](xref:StockSharp.Xaml.PermissionCredentialsPanel) - таблица учётных записей сервера с правами доступа. Для каждой записи отмечается, какие операции разрешены: загрузка данных, редактирование, выставление заявок, управление сервером.
 

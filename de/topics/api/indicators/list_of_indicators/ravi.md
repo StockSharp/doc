@@ -4,7 +4,7 @@
 
 Um den Indikator verwenden zu können, müssen Sie die Klasse [RangeActionVerificationIndex](xref:StockSharp.Algo.Indicators.RangeActionVerificationIndex) verwenden.
 
-![RAVI Diagramm](../../../../images/indicatorrangeactionverificationindex.png)
+![RAVI Diagramm](../../../../images/indicator-range-action-verification-index.png)
 
 ## Empfohlene Inhalte
 

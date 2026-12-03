@@ -1,6 +1,6 @@
 # Transaktionen und Trades
 
-![Bildschirmfoto: Tabelle der Ausführungsmeldungen](../../../../images/gui_executiongrid.png)
+![Bildschirmfoto: Tabelle der Ausführungsmeldungen](../../../../images/gui-execution-grid.png)
 
 [ExecutionGrid](xref:StockSharp.Xaml.ExecutionGrid) - eine universelle Tabelle für [ExecutionMessage](xref:StockSharp.Messages.ExecutionMessage)\-Meldungen. Ein Steuerelement zeigt Ticks, Orderprotokoll und eigene Transaktionen \- die Datenart bestimmt [ExecutionMessage.DataTypeEx](xref:StockSharp.Messages.ExecutionMessage.DataTypeEx).
 

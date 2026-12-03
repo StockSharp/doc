@@ -36,7 +36,7 @@ FDI is computed by comparing the total price path length with the overall high-l
 - **FDI around 1.5** – random walk; trend strength is neutral.
 - **FDI closer to 2** – choppy or sideways market.
 
-![indicator_fractal_dimension](../../../../images/indicator_fractal_dimension.png)
+![indicator_fractal_dimension](../../../../images/indicator-fractal-dimension.png)
 
 ## See Also
 

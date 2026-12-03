@@ -1,6 +1,6 @@
 # リスク管理ルール
 
-![スクリーンショット: リスク管理ルールのテーブル](../../../../images/gui_riskpanel.png)
+![スクリーンショット: リスク管理ルールのテーブル](../../../../images/gui-risk-panel.png)
 
 [RiskPanel](xref:StockSharp.Xaml.RiskPanel) - リスク管理ルールのテーブルです。[IRiskRule](xref:StockSharp.Algo.Risk.IRiskRule) ルールの追加・削除・設定ができ、各ルールには発動条件とアクションを指定します。
 

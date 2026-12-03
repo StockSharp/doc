@@ -2,7 +2,7 @@
 
 `OptimizationHeatmapWidget` dibuja una métrica en función de dos parámetros: los valores del primero se disponen en horizontal y los del segundo en vertical, y en la intersección hay una celda coloreada según lo que dio ese juego de parámetros. El control no sabe nada sobre la optimización en sí —el mapa de una métrica sobre dos ejes es el mismo, sea como sea que se hayan calculado los pares—, por lo que el anfitrión transmite los pares junto con los nombres de los ejes y de la métrica.
 
-![Mapa de calor de optimización sobre dos parámetros](../../../../images/javascript_controls_optimization_heatmap.png)
+![Mapa de calor de optimización sobre dos parámetros](../../../../images/javascript-controls-optimization-heatmap.png)
 
 ## Creación y actualización
 

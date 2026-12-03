@@ -97,7 +97,7 @@ private void UnsubscribeFromCandles()
 }
 ```
 
-![指标图表](../../../images/indicators_chart.png)
+![指标图表](../../../images/indicators-chart.png)
 
 ## 使用多个指标的示例
 

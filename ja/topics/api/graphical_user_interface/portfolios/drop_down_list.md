@@ -2,7 +2,7 @@
 
 [PortfolioComboBox](xref:StockSharp.Xaml.PortfolioComboBox) は、ポートフォリオ選択用のコンボボックスです。
 
-![ドロップダウンリスト のスクリーンショット](../../../../images/gui_portfoliocombobox.png)
+![ドロップダウンリスト のスクリーンショット](../../../../images/gui-portfolio-combo-box.png)
 
 **主なプロパティ**
 

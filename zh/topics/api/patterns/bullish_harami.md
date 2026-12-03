@@ -9,7 +9,7 @@
 - 第二根K线的实体完全包含在第一根K线的实体内（开盘价 > 前收盘价）且（收盘价 < 前开盘价）。
 - 处于下降趋势的形态。
 
-![看涨孕线形态](../../../images/bullishharamipattern.png)
+![看涨孕线形态](../../../images/candle-pattern-bullish-harami.png)
 
 ### 解释
 

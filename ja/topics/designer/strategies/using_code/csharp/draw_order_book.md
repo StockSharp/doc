@@ -38,8 +38,8 @@ Do ハンドラー内では、板情報を描画用に送信する [DrawOrderBoo
 
 4. [板情報](../../../user_interface/components/order_book.md) パネルを開き、ソース一覧から `Book from C#` を選びます。
 
-  ![Designer ソースコード板情報 00](../../../../../images/designer_source_code_orderbook_00.png)
+  ![Designer ソースコード板情報 00](../../../../../images/designer-source-code-order-book-00.png)
 
 5. テスト用にストラテジーを起動すると、板情報にデータが入力されます。
 
-  ![Designer ソースコード板情報 01](../../../../../images/designer_source_code_orderbook_01.png)
+  ![Designer ソースコード板情報 01](../../../../../images/designer-source-code-order-book-01.png)

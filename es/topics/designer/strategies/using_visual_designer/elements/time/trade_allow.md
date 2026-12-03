@@ -1,6 +1,6 @@
 # Negociación permitida
 
-![Captura de Negociación permitida](../../../../../../images/designer_tradealloweddiagramelement_00.png)
+![Captura de Negociación permitida](../../../../../../images/designer-tradealloweddiagramelement-00.png)
 
 Este bloque se usa para comprobar si actualmente se permite operar. Se comprueban las siguientes condiciones:
 

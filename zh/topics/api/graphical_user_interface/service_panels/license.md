@@ -1,6 +1,6 @@
 # 许可证
 
-![屏幕截图: 已安装许可证面板](../../../../images/gui_licensepanel.png)
+![屏幕截图: 已安装许可证面板](../../../../images/gui-license-panel.png)
 
 [LicensePanel](xref:StockSharp.Xaml.LicensePanel) - 已安装许可证的面板。在上方列表中选择许可证后，下方显示它的编号、颁发对象、颁发与到期日期、剩余天数和支持的操作系统，右侧列出它允许使用的功能。
 

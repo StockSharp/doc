@@ -1,8 +1,8 @@
 # 分组市场深度
 
-![Designer 分组订单簿 01](../../../../../../images/designer_grouped_orderbook_01.png)
+![Designer 分组订单簿 01](../../../../../../images/designer-grouped-order-book-01.png)
 
-![Designer 分组订单簿 00](../../../../../../images/designer_grouped_orderbook_00.png)
+![Designer 分组订单簿 00](../../../../../../images/designer-grouped-order-book-00.png)
 
 该模块分别合并买盘和卖盘的价格档位，并累加数量。示例中的价格区间为 3。价格 100 的买盘数量 1 与价格 99 的买盘数量 2 合并为价格 100、数量 3 的买盘档位。
 

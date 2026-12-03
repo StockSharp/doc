@@ -2,7 +2,7 @@
 
 策略及其组成元素的主要设计工作在 **策略图** 面板中完成，用户通过组合模块和连接线构建策略。策略图面板由 **元素面板**、**设计器** 和 **元素参数** 三个面板组成。
 
-![Designer Designer 方案、策略和组件元素 00](../../../../images/designer_designer_schemes_strategies_and_component_elements_00.png)
+![Designer Designer 方案、策略和组件元素 00](../../../../images/designer-designer-schemes-strategies-and-component-elements-00.png)
 
 ## 元素面板
 
@@ -10,7 +10,7 @@
 
 元素面板上方的搜索框可以按名称、描述和类别名称查找模块。按 **Enter** 键会将选中的模块放到 **Designer** 面板上；如果未选中任何模块，则放置第一个找到的模块。
 
-![Designer 元素面板搜索 00](../../../../images/designer_palette_search_00.png)
+![Designer 元素面板搜索 00](../../../../images/designer-palette-search-00.png)
 
 ## Designer 面板
 
@@ -34,13 +34,13 @@
 
 策略图面板上带对勾的按钮（提示为 **通过生成并编译代码来验证图式**）可以在不运行策略的情况下检查策略图。如果策略图有错误，错误文本会以红色显示在 **Designer** 面板上方；调试器的错误也显示在那里。
 
-![Designer 策略图检查 00](../../../../images/designer_check_scheme_00.png)
+![Designer 策略图检查 00](../../../../images/designer-check-scheme-00.png)
 
 ## 元素参数面板
 
 **元素参数** 面板显示 **Designer** 面板中当前选中模块的参数。选中的模块会以边框突出显示。
 
-![Designer 属性面板 00 (1)](../../../../images/designer_properties_panel_00.png)
+![Designer 属性面板 00 (1)](../../../../images/designer-properties-panel-00.png)
 
 **元素参数** 面板支持两种显示模式：*基本设置* 和 *高级设置*。
 
@@ -50,7 +50,7 @@
 
 *高级设置* 模式会显示该模块所有可修改和配置的属性。
 
-![Designer 属性面板 00 (2)](../../../../images/designer_properties_panel_01.png)
+![Designer 属性面板 00 (2)](../../../../images/designer-properties-panel-01.png)
 
 所有模块都包含一组预定义属性，这些属性会在 *高级设置* 模式中显示：
 

@@ -81,4 +81,4 @@ In previous topics, objects embedded in the [S#](../../api.md) classes were sour
    		throw new ArgumentOutOfRangeException();
    }
    ```
-7. The result of the example work.![sample logging](../../../images/sample_logging.png)
+7. The result of the example work.![sample logging](../../../images/sample-logging.png)

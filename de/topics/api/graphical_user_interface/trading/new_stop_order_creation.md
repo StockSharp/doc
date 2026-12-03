@@ -2,7 +2,7 @@
 
 [OrderConditionalWindow](xref:StockSharp.Xaml.OrderConditionalWindow) - das Fenster zum Erstellen eines bedingten Auftrags.
 
-![Erstellen eines neuen Stop-Auftrags – Bildschirmfoto](../../../../images/gui_orderconditionalwindow.png)
+![Erstellen eines neuen Stop-Auftrags – Bildschirmfoto](../../../../images/gui-conditional-order-window.png)
 
 **Wichtigste Eigenschaften**
 

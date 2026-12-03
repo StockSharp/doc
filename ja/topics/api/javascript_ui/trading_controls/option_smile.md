@@ -2,7 +2,7 @@
 
 `OptionSmileWidget` は、オプション 1 シリーズのボラティリティスマイルを描画します。権利行使価格ごとのコールとプットのインプライドボラティリティを、同じスケール上に 2 本の線として表示します。グラフの描画には、peer 依存関係として宣言されている `@stocksharp/chart` パッケージのエンジンを使います。
 
-![オプションチェーンの権利行使価格ごとのボラティリティスマイル](../../../../images/javascript_controls_option_smile.png)
+![オプションチェーンの権利行使価格ごとのボラティリティスマイル](../../../../images/javascript-controls-option-smile.png)
 
 ## 作成と更新
 

@@ -2,7 +2,7 @@
 
 The **Common** tab shows what has come from the connection: portfolios, positions, orders, own trades and securities.
 
-![Shell Common 00](../../../images/shell_common_00.png)
+![Shell Common 00](../../../images/shell-common-00.png)
 
 The area is made of separate panels. Any of them can be dragged by its header to another place, the area can be split vertically or horizontally, and a panel can be undocked into a separate window and docked back. The layout is saved with the **Save layout...** button on the command bar and restored at the next start.
 

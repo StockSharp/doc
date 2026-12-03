@@ -2,7 +2,7 @@
 
 Para simplificar a monitorização, pode utilizar o componente especial [Monitor](xref:StockSharp.Xaml.Monitor). Consulte também [Componentes visuais de registo](../graphical_user_interface/logging.md).
 
-![painel de registo GUI](../../../images/gui_logcontrol.png)
+![painel de registo GUI](../../../images/gui-log-control.png)
 
 Esta janela permite apresentar mensagens de todos os [ILogSource](xref:Ecng.Logging.ILogSource):
 

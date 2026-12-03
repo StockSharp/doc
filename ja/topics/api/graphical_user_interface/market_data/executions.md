@@ -1,6 +1,6 @@
 # トランザクションと約定
 
-![スクリーンショット: 約定メッセージのテーブル](../../../../images/gui_executiongrid.png)
+![スクリーンショット: 約定メッセージのテーブル](../../../../images/gui-execution-grid.png)
 
 [ExecutionGrid](xref:StockSharp.Xaml.ExecutionGrid) - [ExecutionMessage](xref:StockSharp.Messages.ExecutionMessage) メッセージ用の汎用テーブルです。1 つのコントロールでティック、オーダーログ、自己トランザクションを表示し、データ種別は [ExecutionMessage.DataTypeEx](xref:StockSharp.Messages.ExecutionMessage.DataTypeEx) で決まります。
 

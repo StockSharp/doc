@@ -2,7 +2,7 @@
 
 `OptionDeskWidget` muestra una serie de la cadena de opciones: a la izquierda las call, a la derecha, en espejo, las put, y entre ambas el strike y el valor intrínseco. El volumen, el interés abierto y las volatilidades no se presentan solo como números, sino también como barras, de modo que la cadena se lee por su forma y no únicamente por los valores.
 
-![Tablero de opciones con los lados call y put alrededor de los strikes](../../../../images/javascript_controls_option_desk.png)
+![Tablero de opciones con los lados call y put alrededor de los strikes](../../../../images/javascript-controls-option-desk.png)
 
 ## Creación y actualización
 

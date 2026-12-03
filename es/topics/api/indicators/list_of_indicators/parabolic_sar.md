@@ -20,7 +20,7 @@ El factor de aceleración es un coeficiente flotante, caracterizado por valores 
 
 El factor toma un valor mínimo igual a un paso en el punto de reversión, y tan pronto como el precio alcanza un nuevo valor extremo según la tendencia (alta o baja), el factor aumenta en un paso. Cuando el factor alcanza su valor máximo, se detiene su crecimiento.
 
-![Gráfico del indicador SAR parabólico](../../../../images/indicatorparabolicsar.png)
+![Gráfico del indicador SAR parabólico](../../../../images/indicator-parabolic-sar.png)
 
 ## Véase también
 

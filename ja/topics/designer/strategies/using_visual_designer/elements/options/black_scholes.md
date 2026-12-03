@@ -1,6 +1,6 @@
 # ブラック・ショールズ
 
-![Designer の Black-Scholes オプションモデルブロック](../../../../../../images/designer_black_scholes_00.png)
+![Designer の Black-Scholes オプションモデルブロック](../../../../../../images/designer-black-scholes-00.png)
 
 このブロックは、オプション価格モデルを作成するために使用します。
 

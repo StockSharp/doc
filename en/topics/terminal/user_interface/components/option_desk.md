@@ -2,7 +2,7 @@
 
 The **Option desk** component is a table of the main parameters of options for the underlying instrument: a table row is a strike, the call parameters are on the left, and the put parameters are on the right.
 
-![Terminal option desk 00](../../../../images/terminal_option_desk_00.png)
+![Terminal option desk 00](../../../../images/terminal-option-desk-00.png)
 
 ## Option filter
 

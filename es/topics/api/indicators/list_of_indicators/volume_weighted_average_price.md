@@ -4,7 +4,7 @@
 
 Para utilizar el indicador, debe utilizar la clase [VolumeWeightedAveragePrice](xref:StockSharp.Algo.Indicators.VolumeWeightedAveragePrice).
 
-![Gráfico del indicador VWAP](../../../../images/indicatorvwap.png)
+![Gráfico del indicador VWAP](../../../../images/indicator-vwap.png)
 
 ## Contenido recomendado
 

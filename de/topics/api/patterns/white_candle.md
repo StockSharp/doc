@@ -9,7 +9,7 @@ Weiße Kerze (bullische Kerze) ist ein klassisches Candlestick-Muster, das entst
 - Weist auf die Dominanz von Käufern gegenüber Verkäufern hin.
 - Die Größe des Kerzenkörpers zeigt die Stärke der bullischen Bewegung.
 
-![Weißes Kerzenmuster](../../../images/whitecandlepattern.png)
+![Weißes Kerzenmuster](../../../images/candle-pattern-white-candle.png)
 
 ### Interpretation
 

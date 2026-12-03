@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [NickRypockTrailingReverse](xref:StockSharp.Algo.Indicators.NickRypockTrailingReverse) class. 
 
-![IndicatorNickRypockTrailingReverse](../../../../images/indicatornickrypocktrailingreverse.png)
+![IndicatorNickRypockTrailingReverse](../../../../images/indicator-nick-rypock-trailing-reverse.png)
 
 ## Recommended content
 

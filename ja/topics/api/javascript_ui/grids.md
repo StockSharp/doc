@@ -2,7 +2,7 @@
 
 [StockSharp JS Grids](https://github.com/StockSharp/JS-Grids) は、表形式データを表示するためのブラウザーコンポーネント集です。パッケージは [@stocksharp/grids](https://www.npmjs.com/package/@stocksharp/grids) として npm に公開されており、実行時の外部依存関係はありません。TypeScript からも、ブラウザーから直接でも利用できます。
 
-![フィルター、選択行、固定集計行を備えた StockSharp 取引ジャーナル](../../../images/javascript_grids_blotter.jpg)
+![フィルター、選択行、固定集計行を備えた StockSharp 取引ジャーナル](../../../images/javascript-grids-blotter.jpg)
 
 完成版は[オンラインデモ](https://stocksharp.github.io/JS-Grids/demo/)で確認できます。ヘッダーによる行の並べ替え、列のドラッグと非表示化、フィルターとグループ化による表示の変更、実際の `.xlsx` ファイルへのエクスポートを試せます。
 

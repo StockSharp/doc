@@ -9,7 +9,7 @@ Morgenstern ist ein bullisches Umkehr-Candlestick-Muster aus drei Kerzen, das in
 - Die dritte Kerze ist weiß (bullisch), mit Eröffnungskurs unterhalb des Schlusskurses (O < C), und schließt tief innerhalb des Körpers der ersten Kerze.
 - Entsteht in einem Abwärtstrend.
 
-![Morning-Star-Muster](../../../images/morningstarpattern.png)
+![Morning-Star-Muster](../../../images/candle-pattern-morning-star.png)
 
 ### Interpretation
 

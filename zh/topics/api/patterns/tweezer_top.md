@@ -10,7 +10,7 @@
 - 第二根K线的实体显著大于第一根K线的实体 (B > (pB * 3))。
 - 处于上升趋势的形态。
 
-![镊子顶部形态](../../../images/tweezertoppattern.png)
+![镊子顶部形态](../../../images/candle-pattern-tweezer-top.png)
 
 ### 解释
 

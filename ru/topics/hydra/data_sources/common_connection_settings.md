@@ -2,7 +2,7 @@
 
 Свойства подключения, общие для всех источников.
 
-![Hydra параметры подключения](../../../images/hydra_settings_connectionparams.png)
+![Hydra параметры подключения](../../../images/hydra-settings-connectionparams.png)
 
 **Основные**
 

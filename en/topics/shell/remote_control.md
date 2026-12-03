@@ -6,7 +6,7 @@
 
 The command bar of the main window has the **Remotely** switch.
 
-![Shell main window title](../../images/shell_title_00.png)
+![Shell main window title](../../images/shell-title-00.png)
 
 While it is off, [Shell](../shell.md) connects nowhere and does not appear on the website. The enabled state is remembered and restored at the next start of the program.
 

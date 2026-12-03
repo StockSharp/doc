@@ -2,9 +2,9 @@
 
 El componente **Gráfico** permite dibujar velas e indicadores para el instrumento seleccionado.
 
-![Terminal Panel de gráficos 00](../../../../images/terminal_panel_graphics_00.png)
+![Terminal Panel de gráficos 00](../../../../images/terminal-panel-graphics-00.png)
 
-Para añadir una nueva área, haga clic en el botón ![Designer botón Añadir 00](../../../../images/designer_creation_tool_00.png).
+Para añadir una nueva área, haga clic en el botón ![Designer botón Añadir 00](../../../../images/designer-creation-tool-00.png).
 
 Para añadir un nuevo elemento al gráfico, haga clic derecho en cualquier lugar del área del gráfico y seleccione el elemento requerido; las opciones disponibles incluyen velas, indicadores, órdenes y operaciones propias.
 
@@ -12,7 +12,7 @@ La esquina superior izquierda de cada gráfico muestra todos los elementos gráf
 
 Al hacer clic en el icono de engranaje, se abre la configuración del elemento gráfico.
 
-![Configuración de la serie de velas](../../../../images/terminal_candle_series_settings.png)
+![Configuración de la serie de velas](../../../../images/terminal-candle-series-settings.png)
 
 ## Negociación desde el gráfico
 
@@ -22,7 +22,7 @@ Desde el gráfico se pueden registrar, mover y cancelar órdenes. Primero se act
 - Las órdenes activas propias se dibujan en el gráfico como líneas en sus precios. Una línea se puede arrastrar a otro precio y la orden se moverá; la cruz junto a la línea cancela la orden. El botón **Cancelar órdenes** cancela todas las órdenes del gráfico.
 - El botón **Mostrar el panel de entrada de órdenes rápidas** muestra sobre el gráfico un panel con los botones **Vender** al mejor precio de compra y **Comprar** al mejor precio de venta, el spread entre ellos y el volumen de la orden. El panel se puede arrastrar a cualquier lugar del gráfico.
 
-![Terminal Panel de gráficos 01](../../../../images/terminal_panel_graphics_01.png)
+![Terminal Panel de gráficos 01](../../../../images/terminal-panel-graphics-01.png)
 
 > [!WARNING]
 > Las órdenes desde el gráfico se envían al mercado de inmediato, sin confirmación.
@@ -41,21 +41,21 @@ La rueda del ratón cambia la escala alrededor del puntero. Mantén pulsada **Ma
 
 Haz doble clic en una zona libre del gráfico o en el eje de tiempo para mostrar todos los datos cargados. Haz doble clic en el eje de precios para ajustarlo a los datos visibles y conservar el intervalo de tiempo.
 
-![Terminal Panel de gráficos 02](../../../../images/terminal_panel_graphics_02.png)
+![Terminal Panel de gráficos 02](../../../../images/terminal-panel-graphics-02.png)
 
 En la configuración del elemento gráfico, puede establecer el estilo de gráfico requerido: velas japonesas, barras, gráfico Box, perfil de clúster, etc.
 
 Para usar el gráfico de caja o el perfil de clúster, activa **Perfil de volumen** al añadir la serie de velas. Al construir las velas a partir de operaciones, la serie incluirá el volumen de cada nivel de precio.
 
-![Estilos de velas en Terminal](../../../../images/designer_schedule_04.png)
+![Estilos de velas en Terminal](../../../../images/designer-schedule-04.png)
 
 Para un gráfico Box, las velas también se pueden agrupar; el orden de agrupación se establece en los campos: multiplicador del segundo marco temporal y multiplicador del tercer marco temporal.
 
-![Agrupación del gráfico de caja](../../../../images/designer_schedule_05.png)
+![Agrupación del gráfico de caja](../../../../images/designer-schedule-05.png)
 
 Sobre el gráfico hay una barra de herramientas donde puede seleccionar desplazamiento automático, zoom automático, modos de leyenda y otros ajustes generales del gráfico. También puede seleccionar los elementos que se dibujarán en el gráfico: líneas, niveles, punteros, rectángulo, texto.
 
-![Dibujos en el gráfico de Terminal](../../../../images/terminal_chart_annotations.png)
+![Dibujos en el gráfico de Terminal](../../../../images/terminal-chart-annotations.png)
 
 ## Véase también
 

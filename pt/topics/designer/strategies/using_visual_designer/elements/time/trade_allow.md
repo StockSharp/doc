@@ -1,6 +1,6 @@
 # A negociação é permitida
 
-![Captura de ecrã de A negociação é permitida](../../../../../../images/designer_tradealloweddiagramelement_00.png)
+![Captura de ecrã de A negociação é permitida](../../../../../../images/designer-tradealloweddiagramelement-00.png)
 
 Este bloco é utilizado para verificar se a negociação é atualmente permitida. São verificadas as seguintes condições:
 

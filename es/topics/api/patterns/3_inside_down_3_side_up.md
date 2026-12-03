@@ -18,7 +18,7 @@ La versión alcista del patrón es alcista, indicando que el movimiento bajista 
 3. La segunda vela es blanca (alcista) con un cuerpo pequeño, que abre y cierra dentro del cuerpo de la primera vela.
 4. La tercera vela es blanca (alcista), que cierra por encima del cierre de la segunda vela.
 
-![Captura de Patrón Tres interiores bajistas y Tres interiores alcistas 1](../../../images/indicatorpattern3iu.png)
+![Captura de Patrón Tres interiores bajistas y Tres interiores alcistas 1](../../../images/indicator-pattern-three-inside-up.png)
 
 ### Tres interiores bajistas
 
@@ -31,7 +31,7 @@ La versión bajista del patrón es bajista. Muestra que el movimiento alcista de
 
 Estos patrones son esencialmente patrones harami seguidos por una vela de confirmación, que muchos operadores esperan en el caso de haramis.
 
-![Captura de Patrón Tres interiores bajistas y Tres interiores alcistas 2](../../../images/indicatorpattern3id.png)
+![Captura de Patrón Tres interiores bajistas y Tres interiores alcistas 2](../../../images/indicator-pattern-three-inside-down.png)
 
 ## Véase también
 

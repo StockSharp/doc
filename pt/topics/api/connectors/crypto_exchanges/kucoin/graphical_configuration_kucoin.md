@@ -2,7 +2,7 @@
 
 Para todos os produtos [S#](../../../../api.md), a configuração gráfica da ligação é realizada na [Janela de definições de ligação](../../../graphical_user_interface/connection_settings_window.md):
 
-![Configurações da API GUI Kucoin](../../../../../images/api_gui_settings_kucoin.png)
+![Configurações da API GUI Kucoin](../../../../../images/api-connector-kucoin-settings.png)
 
 - **chave** - Key.
 - **segredo** - segredo da API.

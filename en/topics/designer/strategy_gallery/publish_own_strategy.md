@@ -2,13 +2,13 @@
 
 You can publish your strategy by clicking on the strategy with the left mouse button on the [Schemes](../user_interface/schemas.md) panel and selecting **Publish**:
 
-![Designer_publish_00](../../../images/designer_publish_00.png)
+![Designer_publish_00](../../../images/designer-publish-00.png)
 
 After clicking the **Publish** button, a window will open with the choice of export type. For more details, see the section [Exporting Strategies](../export_import/export.md).
 
 After choosing the export type, the [Installer](../../installer.md) program is activated with the publishing parameters ([Installer](../../installer.md) must be launched in advance):
 
-![Designer_publish_01](../../../images/designer_publish_01.png)
+![Designer_publish_01](../../../images/designer-publish-01.png)
 
 Fields that must be filled in:
 
@@ -22,6 +22,6 @@ After clicking the **Save** button, the strategy will be sent to the StockSharp 
 
 When publishing updates, it is not required to enter all parameters again. Instead of entering product parameters, a window will appear for entering a note for the update:
 
-![Designer_publish_02](../../../images/designer_publish_02.png)
+![Designer_publish_02](../../../images/designer-publish-02.png)
 
 After clicking the **OK** button, a window will appear indicating a successful update.

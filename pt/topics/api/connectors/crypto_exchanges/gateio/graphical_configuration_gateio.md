@@ -2,7 +2,7 @@
 
 Para todos os produtos [S#](../../../../api.md), a configuração gráfica da ligação é realizada na [Janela de definições de ligação](../../../graphical_user_interface/connection_settings_window.md):
 
-![Configurações da API GUI Gate.io](../../../../../images/api_gui_settings_gateio.png)
+![Configurações da API GUI Gate.io](../../../../../images/api-connector-gateio-settings.png)
 
 - **chave** - Key.
 - **segredo** - segredo da API.

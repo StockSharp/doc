@@ -9,7 +9,7 @@ Footprint-график раскрывает каждый бар, показыв�
 ```chart-demo footprint
 ```
 
-![Footprint-график](../../../../images/chart_footprint.png)
+![Footprint-график](../../../../images/chart-footprint.png)
 
 ## Настройка
 

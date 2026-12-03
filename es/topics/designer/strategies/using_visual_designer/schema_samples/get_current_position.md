@@ -2,7 +2,7 @@
 
 Este esquema calcula el volumen de la orden para invertir una posición.
 
-![Designer Determinación de la posición de volumen 00](../../../../../images/designer_determination_of_volume_position_00.png)
+![Designer Determinación de la posición de volumen 00](../../../../../images/designer-determination-of-volume-position-00.png)
 
 El cubo [Posición](../elements/positions/current.md) lee la posición del instrumento y la cartera seleccionados en la estrategia si ambas entradas quedan sin conectar. Conecte su salida a la entrada `pos` de los dos cubos **Fórmula**.
 

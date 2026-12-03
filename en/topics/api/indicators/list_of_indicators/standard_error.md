@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [StandardError](xref:StockSharp.Algo.Indicators.StandardError) class. 
 
-![IndicatorStandardError](../../../../images/indicatorstandarderror.png)
+![IndicatorStandardError](../../../../images/indicator-standard-error.png)
 
 ## Recommended content
 

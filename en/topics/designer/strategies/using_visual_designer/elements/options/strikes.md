@@ -1,6 +1,6 @@
 # Strikes
 
-![Designer Derivatives 00](../../../../../../images/designer_derivatives_00.png)
+![Designer Derivatives 00](../../../../../../images/designer-derivatives-00.png)
 
 The cube is used to obtain a list of options by a specified filter.
 

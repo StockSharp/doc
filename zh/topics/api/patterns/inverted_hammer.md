@@ -10,7 +10,7 @@
 - 没有下影线或下影线很短。
 - 处于下降趋势的形态。
 
-![倒锤线形态](../../../images/invertedhammer.png)
+![倒锤线形态](../../../images/candle-pattern-inverted-hammer.png)
 
 ### 解释
 

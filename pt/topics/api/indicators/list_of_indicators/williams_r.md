@@ -17,7 +17,7 @@ MIN(LOW(i - n)) - o mínimo mais baixo dos últimos n períodos.
 
 O valor de n é definido como parâmetro do indicador.
 
-![Gráfico do indicador %R](../../../../images/indicatorwilliamsr.png)
+![Gráfico do indicador %R](../../../../images/indicator-williams-r.png)
 
 ## Ver também
 

@@ -1,6 +1,6 @@
 # Basket
 
-![Designer Black Basket 00](../../../../../../images/designer_black_basket_00.png)
+![Designer Black Basket 00](../../../../../../images/designer-black-basket-00.png)
 
 This block is used to create an option pricing model.
 
@@ -22,7 +22,7 @@ Parameters
 
 - **Black Model** - a flag indicating whether to create a Black-Scholes model.
 
-![Designer Black Basket 01](../../../../../../images/designer_black_basket_01.png)
+![Designer Black Basket 01](../../../../../../images/designer-black-basket-01.png)
 
 ## See Also
 

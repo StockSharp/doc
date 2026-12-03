@@ -11,7 +11,7 @@ Steigende Drei-Methoden-Formation ist ein bullisches Trendfortsetzungsmuster aus
 - Die fünfte Kerze durchbricht das Hoch der ersten Kerze und schließt höher.
 - Entsteht in einem Aufwärtstrend.
 
-![Rising-Three-Methods-Muster](../../../images/risingthreemethodspattern.png)
+![Rising-Three-Methods-Muster](../../../images/candle-pattern-rising-three-methods.png)
 
 ### Interpretation
 

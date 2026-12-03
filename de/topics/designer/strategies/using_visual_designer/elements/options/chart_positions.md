@@ -1,6 +1,6 @@
 # Positionschart
 
-![Designer Positionsgrafikoptionen 00](../../../../../../images/designer_graph_options_positions_00.png)
+![Designer Positionsgrafikoptionen 00](../../../../../../images/designer-graph-options-positions-00.png)
 
 Der Würfel wird verwendet, um das **Diagramm der Optionspositionen** anzuzeigen.
 
@@ -13,9 +13,9 @@ Eingehende Anschlüsse
 - **Modell** - das Berechnungsmodell (zum Beispiel Black-Scholes).
 - **Preis des Basiswerts** - der Preis des Basiswerts.
 
-![Designer Positionsgrafikoptionen 01](../../../../../../images/designer_graph_options_positions_01.png)
+![Designer Positionsgrafikoptionen 01](../../../../../../images/designer-graph-options-positions-01.png)
 
-![Designer Positionsgrafikoptionen 02](../../../../../../images/designer_graph_options_positions_02.png)
+![Designer Positionsgrafikoptionen 02](../../../../../../images/designer-graph-options-positions-02.png)
 
 ## Empfohlene Inhalte
 

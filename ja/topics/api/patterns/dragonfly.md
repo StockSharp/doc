@@ -9,7 +9,7 @@
 - 長い下ヒゲ。
 - ハンマー に似ているが、中立的な実体（同時線）を持つ。
 
-![トンボ パターン](../../../images/dragonflypattern.png)
+![トンボ パターン](../../../images/candle-pattern-dragonfly.png)
 
 ### 解釈
 

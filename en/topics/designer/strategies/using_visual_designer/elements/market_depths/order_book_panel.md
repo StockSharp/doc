@@ -1,6 +1,6 @@
 # Order Book Panel
 
-![Designer Order Book Panel](../../../../../../images/designer_orderbook_panel.png)
+![Designer Order Book Panel](../../../../../../images/designer-order-book-panel.png)
 
 The cube is designed to display the order book in a specialized graphical component [Order Book](../../../../user_interface/components/order_book.md).
 

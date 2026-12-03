@@ -2,7 +2,7 @@
 
 `SurfaceWidget` は、パラメーター探索の結果を三次元の地形として表示します。2 つの離散的な軸の上に 1 つの指標が乗り、指標の値が高さと色の両方を決めます。このコントロールは[最適化ヒートマップ](optimization_heatmap.md)と同じデータを受け取るため、1 つの結果セットを平面のマップとして、サーフェスとして、あるいはその両方で同時に表示できます。
 
-![最適化サーフェス: 2 つのパラメーターによる地形としての結果](../../../../images/javascript_controls_optimization_surface.png)
+![最適化サーフェス: 2 つのパラメーターによる地形としての結果](../../../../images/javascript-controls-optimization-surface.png)
 
 ## 作成と更新
 

@@ -9,7 +9,7 @@ Libellen-Doji ist ein Candlestick-Muster, das durch gleiche Eröffnungs- und Sch
 - Langer unterer Schatten.
 - Ähnlich wie ein Hammer, jedoch mit neutralem Körper (Doji).
 
-![Libellen-Doji-Muster](../../../images/dragonflypattern.png)
+![Libellen-Doji-Muster](../../../images/candle-pattern-dragonfly.png)
 
 ### Interpretation
 

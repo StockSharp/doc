@@ -2,7 +2,7 @@
 
 Der Hauptprozess zum Entwerfen einer Strategie und ihrer Komponentenelemente findet im Panel **Schema** statt, indem Blöcke kombiniert und mit Linien verbunden werden. Das Panel Schema besteht aus den Panels **Elemente-Palette**, **Designer** und **Elementparameter**.
 
-![Designer Designer-Schemata, Strategien und Komponentenelemente 00](../../../../images/designer_designer_schemes_strategies_and_component_elements_00.png)
+![Designer Designer-Schemata, Strategien und Komponentenelemente 00](../../../../images/designer-designer-schemes-strategies-and-component-elements-00.png)
 
 ## Palette-Panel
 
@@ -10,7 +10,7 @@ Das Panel **Elemente-Palette** enthält Blöcke, aus denen Strategien erstellt w
 
 Die Suchzeile über der Palette findet einen Block nach seinem Namen, nach seiner Beschreibung und nach dem Namen seiner Kategorie. Die Taste **Enter** legt den ausgewählten Block auf das Panel **Designer** oder, wenn nichts ausgewählt ist, den ersten gefundenen.
 
-![Designer Suche in der Palette 00](../../../../images/designer_palette_search_00.png)
+![Designer Suche in der Palette 00](../../../../images/designer-palette-search-00.png)
 
 ## Designer-Panel
 
@@ -34,13 +34,13 @@ Der Maßstab des Schemas wird mit dem Schieberegler **Skala** unter dem Panel od
 
 Die Schaltfläche mit dem Häkchen auf der Leiste des Schemas, deren Tooltip **Das Diagramm prüfen, indem sein Code generiert und kompiliert wird** lautet, prüft das Schema, ohne die Strategie zu starten. Wenn das Schema einen Fehler enthält, wird sein Text rot über dem Panel **Designer** angezeigt; dort erscheinen auch die Fehler des Debuggers.
 
-![Designer Prüfung des Schemas 00](../../../../images/designer_check_scheme_00.png)
+![Designer Prüfung des Schemas 00](../../../../images/designer-check-scheme-00.png)
 
 ## Panel Elementparameter
 
 Das Panel **Elementparameter** zeigt die Parameter des auf dem Panel **Designer** ausgewählten Blocks an. Der ausgewählte Block wird mit einem Rahmen hervorgehoben.
 
-![Designer Eigenschaften-Panel 00 (1)](../../../../images/designer_properties_panel_00.png)
+![Designer Eigenschaften-Panel 00 (1)](../../../../images/designer-properties-panel-00.png)
 
 Das Panel **Elementparameter** kann in zwei Modi angezeigt werden: *Basiseinstellungen* und *Erweiterte Einstellungen*.
 
@@ -50,7 +50,7 @@ Im Modus *Basiseinstellungen* werden nur die wichtigsten Eigenschaften des Block
 
 Im Modus *Erweiterte Einstellungen* werden alle änderbaren und konfigurierbaren Eigenschaften des Blocks angezeigt.
 
-![Designer Eigenschaften-Panel 00 (2)](../../../../images/designer_properties_panel_01.png)
+![Designer Eigenschaften-Panel 00 (2)](../../../../images/designer-properties-panel-01.png)
 
 Alle Blöcke enthalten einen Satz vordefinierter Eigenschaften, die im Modus *Erweiterte Einstellungen* sichtbar werden:
 

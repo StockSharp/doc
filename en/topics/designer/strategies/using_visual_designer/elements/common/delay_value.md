@@ -1,6 +1,6 @@
 # Value Delay
 
-![Designer Delay 00](../../../../../../images/designer_delay_00.png)
+![Designer Delay 00](../../../../../../images/designer-delay-00.png)
 
 This component is used to delay the transmission of a value for a specified number of iterations.
 
@@ -17,7 +17,7 @@ This component is used to delay the transmission of a value for a specified numb
 
 - **Duration** - Specifies the delay duration in iterations.
 
-![Designer Delay 01](../../../../../../images/designer_delay_01.png)
+![Designer Delay 01](../../../../../../images/designer-delay-01.png)
 
 ## See Also
 

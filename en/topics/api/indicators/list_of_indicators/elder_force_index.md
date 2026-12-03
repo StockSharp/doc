@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [ElderForceIndex](xref:StockSharp.Algo.Indicators.ElderForceIndex) class.
 
-![IndicatorElderForceIndex](../../../../images/indicatorelderforceindex.png)
+![IndicatorElderForceIndex](../../../../images/indicator-elder-force-index.png)
 
 ## Recommended content
 

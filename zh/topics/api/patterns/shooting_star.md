@@ -10,7 +10,7 @@
 - 没有下影线或下影线非常短（BS == 0）。
 - 处于上升趋势的形态。
 
-![流星图案](../../../images/shootingstarpattern.png)
+![流星图案](../../../images/candle-pattern-shooting-star.png)
 
 ### 解释
 

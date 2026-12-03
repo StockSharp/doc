@@ -5,23 +5,23 @@
 1. В [настройках подключения](../connections_settings.md) добавьте [Binance](../../api/connectors/crypto_exchanges/binance.md). Включите деморежим, выберите раздел Futures, укажите ключ и секрет демосчёта и подключитесь.
 2. В папке **Бэктест** щёлкните правой кнопкой по схеме **Sample candles** и выберите **Торговля**. Designer откроет вкладку торговой копии.
 
-   ![Команда «Торговля» в меню схемы Sample candles](../../../images/designer_example_of_live_trading_00.png)
+   ![Команда «Торговля» в меню схемы Sample candles](../../../images/designer-example-of-live-trading-00.png)
 
 3. На вкладке **Торговля** выберите демосчёт в поле **Портфель** и BTCUSDT в поле **Инструмент**.
 
-   ![Вкладка «Торговля» с выбранным BTCUSDT и кнопкой «Старт»](../../../images/designer_example_of_live_trading_01.png)
+   ![Вкладка «Торговля» с выбранным BTCUSDT и кнопкой «Старт»](../../../images/designer-example-of-live-trading-01.png)
 
 4. Нажмите **Старт** и откройте **График**. Designer загрузит пятиминутные свечи BTCUSDT с площадки.
 
-   ![Пятиминутные свечи BTCUSDT на графике стратегии](../../../images/designer_example_of_live_trading_02.png)
+   ![Пятиминутные свечи BTCUSDT на графике стратегии](../../../images/designer-example-of-live-trading-02.png)
 
 5. Прокрутите колесо мыши над графиком, чтобы приблизить выбранный участок истории.
 
-   ![Приближение участка графика работающей стратегии](../../../images/designer_example_of_live_trading_03.png)
+   ![Приближение участка графика работающей стратегии](../../../images/designer-example-of-live-trading-03.png)
 
 6. Нажмите **Остановить**. После остановки снова станет доступна кнопка **Старт**.
 
-   ![Остановленная стратегия Sample candles](../../../images/designer_example_of_live_trading_04.png)
+   ![Остановленная стратегия Sample candles](../../../images/designer-example-of-live-trading-04.png)
 
 ## См. также
 

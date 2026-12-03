@@ -2,7 +2,7 @@
 
 [AlertSettingsWindow](xref:StockSharp.Alerts.AlertSettingsWindow) - A special window for configuring risk control. 
 
-![API GUI RiskWindow](../../../images/api_gui_riskwindow.png)
+![API GUI RiskWindow](../../../images/api-gui-risk-window.png)
 
 The following is an example of the code to call the risk control settings window for the strategy. 
 

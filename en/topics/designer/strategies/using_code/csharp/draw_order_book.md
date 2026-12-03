@@ -38,8 +38,8 @@ In the Do handler, a call is made to the [DrawOrderBook](xref:StockSharp.Algo.St
 
 4. Open the [Order Book](../../../user_interface/components/order_book.md) panel and select `Book from C#` in the source list.
 
-  ![Designer_Source_Code_OrderBook_00](../../../../../images/designer_source_code_orderbook_00.png)
+  ![Designer_Source_Code_OrderBook_00](../../../../../images/designer-source-code-order-book-00.png)
 
 5. After launching the strategy for testing, the order book will be filled with data:
 
-  ![Designer_Source_Code_OrderBook_01](../../../../../images/designer_source_code_orderbook_01.png)
+  ![Designer_Source_Code_OrderBook_01](../../../../../images/designer-source-code-order-book-01.png)

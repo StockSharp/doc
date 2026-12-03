@@ -9,7 +9,7 @@ Bullish Harami is a reversal candlestick pattern consisting of two candles that 
 - The body of the second candle is completely contained within the body of the first candle (O > pC) and (C < pO).
 - Forms in a downtrend.
 
-![Bullish Harami Pattern](../../../images/bullishharamipattern.png)
+![Bullish Harami Pattern](../../../images/candle-pattern-bullish-harami.png)
 
 ### Interpretation
 

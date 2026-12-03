@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [RelativeStrengthIndex](xref:StockSharp.Algo.Indicators.RelativeStrengthIndex) class. 
 
-![IndicatorRelativeStrengthIndex](../../../../images/indicatorrelativestrengthindex.png)
+![IndicatorRelativeStrengthIndex](../../../../images/indicator-relative-strength-index.png)
 
 ## Recommended content
 

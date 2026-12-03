@@ -4,7 +4,7 @@
 
 要使用该指标，您必须使用 [RelativeStrengthIndex](xref:StockSharp.Algo.Indicators.RelativeStrengthIndex) 类。
 
-![相对强弱指数 指标图表](../../../../images/indicatorrelativestrengthindex.png)
+![相对强弱指数 指标图表](../../../../images/indicator-relative-strength-index.png)
 
 ## 推荐内容
 

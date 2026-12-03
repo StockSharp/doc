@@ -4,7 +4,7 @@ Die Aufgabe exportiert Börsendaten in verschiedene Formate: Excel, xml, sql, bi
 
 Die Aufgabe wird mit der Schaltfläche **Tools** hinzugefügt: Markieren Sie im geöffneten Fenster den Eintrag **Export (Auto)** und klicken Sie auf die Schaltfläche **Ausgewählte hinzufügen**. Die Einstellungen der Aufgabe sind auf Registerkarten verteilt, und der Link **Erweiterte Einstellungen** zeigt sie alle in einer Liste.
 
-![Hydra Aufgaben Export](../../../images/hydra_tasks_export.png)
+![Hydra Aufgaben Export](../../../images/hydra-tasks-export.png)
 
 **Export (Auto)**
 
@@ -25,7 +25,7 @@ Die Aufgabe wird mit der Schaltfläche **Tools** hinzugefügt: Markieren Sie im 
 
 Das Verbindungsfenster wird mit der Lupenschaltfläche im Feld **Verbindung** geöffnet, und die Schaltfläche **+** darin fügt eine neue Verbindung hinzu:
 
-![Automatischer Export Bildschirmfoto](../../../images/hydra_tasks_connstring.png)
+![Automatischer Export Bildschirmfoto](../../../images/hydra-tasks-connstring.png)
 
 - **Provider** - Provider-Einstellungen.
 - **Server** - Serveradresse oder Pfad zur Datenbank.
@@ -53,7 +53,7 @@ Das Verbindungsfenster wird mit der Lupenschaltfläche im Feld **Verbindung** ge
 - **Format** - Datenformat: BIN\/CSV.
 - **Max. Fehler** - maximale Anzahl von Fehlern, bei deren Erreichen die Aufgabe gestoppt wird. Standardmäßig 0, die Anzahl der Fehler wird ignoriert.
 - **Kopfzeile** - Aufgabentitel.
-- **Arbeitszeiten** - der Zeitplan der Aufgabe. ![Hydra Aufgaben Sicherung](../../../images/hydra_tasks_backup_desk.png)
+- **Arbeitszeiten** - der Zeitplan der Aufgabe. ![Hydra Aufgaben Sicherung](../../../images/hydra-tasks-backup-desk.png)
 
 **Protokollierung**
 
@@ -62,10 +62,10 @@ Das Verbindungsfenster wird mit der Lupenschaltfläche im Feld **Verbindung** ge
 Betrachten wir ein Beispiel für den automatischen Export:
 
 1. Wählen Sie mit der Schaltfläche **+** über der Tabelle ein Instrument aus.
-2. Richten Sie die Marktdaten ein, die exportiert werden müssen.![Hydra Aufgaben Export 00](../../../images/hydra_tasks_export_00.png)
-3. Legen Sie den Exportzeitraum fest. Wenn das Herunterladen von Marktdaten in Echtzeit konfiguriert ist, können Sie das Enddatum des Zeitraums weglassen. In diesem Fall werden die Daten gemäß dem Arbeitsintervall (Datenaktualisierung) in Echtzeit exportiert. ![Hydra Aufgaben Export 01](../../../images/hydra_tasks_export_01.png)
+2. Richten Sie die Marktdaten ein, die exportiert werden müssen.![Hydra Aufgaben Export 00](../../../images/hydra-tasks-export-00.png)
+3. Legen Sie den Exportzeitraum fest. Wenn das Herunterladen von Marktdaten in Echtzeit konfiguriert ist, können Sie das Enddatum des Zeitraums weglassen. In diesem Fall werden die Daten gemäß dem Arbeitsintervall (Datenaktualisierung) in Echtzeit exportiert. ![Hydra Aufgaben Export 01](../../../images/hydra-tasks-export-01.png)
 4. Richten Sie Verzeichnisse, Ausführungsintervall, Datentyp und Datenformat ein.
-5. Aktivieren Sie die Aufgabe mit dem Schalter **Aktiviert** und starten Sie den Export mit der Schaltfläche **Start**.![Hydra Aufgaben Export 02](../../../images/hydra_tasks_export_02.png)
+5. Aktivieren Sie die Aufgabe mit dem Schalter **Aktiviert** und starten Sie den Export mit der Schaltfläche **Start**.![Hydra Aufgaben Export 02](../../../images/hydra-tasks-export-02.png)
 
 Sehen wir uns die exportierten Daten an. Die Ticks von SBER@MICEX für den 1. und 2. April, exportiert in den Typ **Txt** mit der Standardvorlage für Ticks, liegen in der Datei `trades_SBER@MICEX_2025_04_01_2025_04_02.csv` und beginnen so:
 

@@ -30,7 +30,7 @@ Elder Ray inherits the settings of [ExponentialMovingAverage](xref:StockSharp.Al
 Trading decisions are made by analysing the EMA and both oscillators simultaneously. For example, a buying opportunity appears when
 the EMA is rising, Bear Power recovers from a fresh low, and Bull Power breaks above zero.
 
-![indicator_elder_ray](../../../../images/indicator_elder_ray.png)
+![indicator_elder_ray](../../../../images/indicator-elder-ray.png)
 
 ## See also
 

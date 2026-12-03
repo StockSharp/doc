@@ -4,4 +4,4 @@
 
 To use the indicator, you must use the [ZigZag](xref:StockSharp.Algo.Indicators.ZigZag) class. 
 
-![IndicatorZigZag](../../../../images/indicatorzigzag.png)
+![IndicatorZigZag](../../../../images/indicator-zigzag.png)

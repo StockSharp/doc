@@ -2,7 +2,7 @@
 
 Die Emulationseinstellungen werden mit der Schaltfläche **Emulator** auf der Registerkarte **Backtest** des Menübands geöffnet, wenn eine Strategie zum Test auf historischen Daten oder zur Optimierung geöffnet ist. Wenn Sie eine Eigenschaft auswählen, erscheint unten im Fenster ihre ausführliche Beschreibung. Die Eigenschaften sind gruppiert:
 
-![Designer Emulationseigenschaften 00](../../../../images/designer_properties_emulation_00.png)
+![Designer Emulationseigenschaften 00](../../../../images/designer-properties-emulation-00.png)
 
 **Backtest**
 

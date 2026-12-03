@@ -4,13 +4,13 @@ O mesmo instrumento pode ter nomes diferentes em diferentes sistemas de negocia�
 
 ## Mapeamento de códigos
 
-O botão **Mapeamento de códigos** do painel de dados de mercado abre a janela **Códigos de instrumentos <\-> Códigos nos adaptadores**. Na lista por cima da tabela seleciona-se a ligação, o botão ![Designer botão Adicionar 00](../../../images/designer_creation_tool_00.png) adiciona uma linha e o botão de eliminar remove a selecionada. Nas colunas **Código do instrumento** e **Código do mercado** indica-se o instrumento tal como se chama no **Designer**, e nas colunas **Código no adaptador** e **Código do mercado no adaptador**, tal como lhe chama a ligação selecionada.
+O botão **Mapeamento de códigos** do painel de dados de mercado abre a janela **Códigos de instrumentos <\-> Códigos nos adaptadores**. Na lista por cima da tabela seleciona-se a ligação, o botão ![Designer botão Adicionar 00](../../../images/designer-creation-tool-00.png) adiciona uma linha e o botão de eliminar remove a selecionada. Nas colunas **Código do instrumento** e **Código do mercado** indica-se o instrumento tal como se chama no **Designer**, e nas colunas **Código no adaptador** e **Código do mercado no adaptador**, tal como lhe chama a ligação selecionada.
 
 ## Instrumentos e conexões
 
 A opção **Instrumentos e conexões** da lista pendente do botão **Conectar** do separador **Comum** abre uma janela na qual, para um instrumento e um tipo de dados, se escolhe a ligação através da qual esses dados são recebidos. O botão **Adicionar** adiciona uma linha na qual se preenchem as colunas **Instrumento**, **Tipo de dados** e **Conexão**; o botão **Excluir** remove a linha selecionada.
 
-![Designer mapeamento de instrumentos 01](../../../images/designer_security_mapping_01.png)
+![Designer mapeamento de instrumentos 01](../../../images/designer-security-mapping-01.png)
 
 ## Portfólios e Conexões
 

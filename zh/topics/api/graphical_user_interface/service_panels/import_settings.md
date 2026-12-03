@@ -1,6 +1,6 @@
 # 导入设置
 
-![屏幕截图: 文件导入设置面板](../../../../images/gui_importsettingspanel.png)
+![屏幕截图: 文件导入设置面板](../../../../images/gui-import-settings-panel.png)
 
 [ImportSettingsPanel](xref:StockSharp.Xaml.ImportSettingsPanel) - 用于配置从文本文件导入数据的面板。设置分隔符、日期时间格式、编码，最重要的是列的组成与顺序。
 

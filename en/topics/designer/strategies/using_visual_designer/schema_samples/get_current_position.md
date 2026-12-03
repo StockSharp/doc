@@ -2,7 +2,7 @@
 
 This scheme calculates the order volume for reversing a position.
 
-![Designer Determination of the volume position 00](../../../../../images/designer_determination_of_volume_position_00.png)
+![Designer Determination of the volume position 00](../../../../../images/designer-determination-of-volume-position-00.png)
 
 The [Position](../elements/positions/current.md) cube reads the position for the instrument and portfolio selected in the strategy when both inputs are left unconnected. Connect its output to the `pos` input of both **Formula** cubes.
 

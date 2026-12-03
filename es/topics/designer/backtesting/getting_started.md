@@ -17,21 +17,21 @@ En el ejemplo con la estrategia SMA se usan los siguientes parámetros:
 
 La propia estrategia construye dos medias móviles sobre velas de cinco minutos — **SMA 10** y **SMA 80** — y opera con el volumen que fija el cubo **Vol = 1** del esquema.
 
-![Designer Ejemplo de pruebas históricas 00](../../../images/designer_example_of_backtesting_00.png)
+![Designer Ejemplo de pruebas históricas 00](../../../images/designer-example-of-backtesting-00.png)
 
-Después de configurar todos los parámetros requeridos, inicie la prueba de la estrategia haciendo clic en el botón ![Designer Interfaz de pruebas históricas 01](../../../images/designer_interface_backtesting_01.png).
+Después de configurar todos los parámetros requeridos, inicie la prueba de la estrategia haciendo clic en el botón ![Designer Interfaz de pruebas históricas 01](../../../images/designer-interface-backtesting-01.png).
 
 Durante la prueba o después de ella, puede ver gráficos y tablas con la información de la prueba.
 
-![Designer Ejemplo de pruebas históricas 02](../../../images/designer_example_of_backtesting_02.png)
+![Designer Ejemplo de pruebas históricas 02](../../../images/designer-example-of-backtesting-02.png)
 
 El gráfico muestra que las operaciones se realizan en la intersección de las medias móviles, tal como está previsto por la estrategia.
 
-![Designer Ejemplo de pruebas históricas 03](../../../images/designer_example_of_backtesting_03.png)
+![Designer Ejemplo de pruebas históricas 03](../../../images/designer-example-of-backtesting-03.png)
 
 En el **Gráfico de posiciones** se ve que la posición de la estrategia pasa entre 0 y 1: la estrategia compra cuando la media corta cruza la larga de abajo hacia arriba y cierra la posición en el cruce inverso.
 
-![Designer Ejemplo de pruebas históricas 04](../../../images/designer_example_of_backtesting_04.png)
+![Designer Ejemplo de pruebas históricas 04](../../../images/designer-example-of-backtesting-04.png)
 
 El gráfico **P\/L** muestra cómo cambiaron las ganancias y pérdidas de la estrategia durante la prueba, así como la comisión.
 

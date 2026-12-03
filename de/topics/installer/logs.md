@@ -2,7 +2,7 @@
 
 Die Seite **Protokolle** wird mit der gleichnamigen Registerkarte oben im Fenster des [Installer](../installer.md) geöffnet.
 
-![Installer: Seite Protokolle](../../images/installer_logs.png)
+![Installer: Seite Protokolle](../../images/installer-logs.png)
 
 Hier schreibt der [Installer](../installer.md), was er getan hat: an welchen Server er sich gewandt hat, welche Pakete er heruntergeladen hat, wohin er sie installiert hat und wo er angehalten hat. Das ist die erste Stelle, an der Sie nachsehen sollten, wenn eine Installation oder ein Update mit einem Fehler geendet hat.
 

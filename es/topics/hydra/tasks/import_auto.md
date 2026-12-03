@@ -4,11 +4,11 @@ La tarea realiza la importación automática de datos bursátiles desde archivos
 
 La tarea se añade con el botón **Herramientas**: en la ventana que se abre, hay que marcar el elemento **Importación (automática)** y pulsar el botón **Agregar seleccionados**. El enlace **Configuraciones avanzadas** muestra toda la configuración de la tarea en una sola lista.
 
-![Captura de Importación automática 1](../../../images/hydra_tasks_import.png)
+![Captura de Importación automática 1](../../../images/hydra-tasks-import.png)
 
 Qué importar y desde dónde se define en la línea **Configuración**. El botón de la lupa de esta línea abre una ventana en la que, además de esa misma configuración, las columnas del archivo se asocian con los campos de S#, igual que en la pestaña [Importación](../importing.md):
 
-![Captura de Importación automática 2](../../../images/hydra_tasks_proper_import.png)
+![Captura de Importación automática 2](../../../images/hydra-tasks-proper-import.png)
 
 **Configuración**
 
@@ -33,7 +33,7 @@ Qué importar y desde dónde se define en la línea **Configuración**. El botó
 - **Formato** - formato de los datos convertidos: BIN\/CSV.
 - **Máx. errores** - número máximo de errores tras el cual la tarea se detendrá. De forma predeterminada, 0: se ignora el número de errores.
 - **Encabezado** - título de la tarea.
-- **Horario de trabajo** - horario de trabajo de la tarea. ![Hydra tareas de copia de seguridad](../../../images/hydra_tasks_backup_desk.png)
+- **Horario de trabajo** - horario de trabajo de la tarea. ![Hydra tareas de copia de seguridad](../../../images/hydra-tasks-backup-desk.png)
 
 **Registro**
 
@@ -44,4 +44,4 @@ Consideremos un ejemplo de importación automática de ticks. En el archivo `tic
 1. Con el botón de la lupa de la línea **Configuración** abrimos la ventana de configuración de la importación.
 2. Seleccionamos el tipo de datos **Ticks** e indicamos la ruta al archivo en el campo **Nombre de archivo**.
 3. Añadimos a los campos de S# el campo **Tiempo**: los campos obligatorios (instrumento, mercado, fecha, precio y volumen) ya están en el orden en que van las columnas en el archivo, y la hora se añade a continuación. Pulsamos **OK**.
-4. Habilitamos la tarea con el interruptor **Habilitado** e iniciamos la importación con el botón **Inicio**. ![Captura de Importación automática 3](../../../images/hydra_tasks_import_run.png)
+4. Habilitamos la tarea con el interruptor **Habilitado** e iniciamos la importación con el botón **Inicio**. ![Captura de Importación automática 3](../../../images/hydra-tasks-import-run.png)

@@ -2,11 +2,11 @@
 
 La pestaña **Emulación** ejecuta la estrategia sobre datos históricos. Para ello no hace falta conexión: cada ejecución lee el historial del disco a través de su propio conector de emulación.
 
-![Shell emulación 00](../../../images/shell_emulation_00.png)
+![Shell emulación 00](../../../images/shell-emulation-00.png)
 
 El área está organizada igual que [Tiempo real](real_time.md): arriba, la tabla **Estrategias** con los botones; a la izquierda, el panel de la estrategia seleccionada; a la derecha, pestañas con todo lo que ha producido la ejecución. Las diferencias son dos pestañas en el panel de la estrategia y la pestaña **Optimización** entre los resultados.
 
-![Shell emulación: configuración de la ejecución](../../../images/shell_backtest_settings_00.png)
+![Shell emulación: configuración de la ejecución](../../../images/shell-backtest-settings-00.png)
 
 ## Parámetros de la ejecución
 
@@ -32,7 +32,7 @@ Si los parámetros están mal rellenados (no se indica la ruta, el fin del perí
 
 El botón **Iniciar** comienza la ejecución, y la barra situada bajo el título del panel muestra cuánto se ha recorrido. La ejecución termina sola cuando se acaba el historial; el botón **Cancelar** la detiene antes.
 
-![Shell emulación: resultado de la ejecución](../../../images/shell_backtest_run_00.png)
+![Shell emulación: resultado de la ejecución](../../../images/shell-backtest-run-00.png)
 
 Durante la ejecución y después de ella, la tabla de estrategias muestra lo mismo que en la negociación: estado, posición, número de órdenes y operaciones, ganancias y pérdidas.
 
@@ -53,11 +53,11 @@ A la derecha están las pestañas entre las que se reparte todo lo que ha produc
 
 En el gráfico están las velas del instrumento con el que se ha hecho la ejecución y las marcas de las operaciones de la estrategia sobre ellas.
 
-![Shell emulación: gráfico](../../../images/shell_backtest_chart_00.png)
+![Shell emulación: gráfico](../../../images/shell-backtest-chart-00.png)
 
 ### Estadísticas
 
-![Shell emulación: estadísticas](../../../images/shell_backtest_statistics_00.png)
+![Shell emulación: estadísticas](../../../images/shell-backtest-statistics-00.png)
 
 Las estadísticas están agrupadas por secciones: ganancias y pérdidas, operaciones, órdenes, latencias. Entre otras cosas, muestran el beneficio neto, la reducción máxima en dinero y en porcentaje, el número de operaciones rentables y con pérdidas, el beneficio medio por operación, el factor de beneficio y los ratios de Sharpe, Sortino, Calmar y Sterling.
 
@@ -67,17 +67,17 @@ El número de operaciones de las estadísticas es menor que el de la tabla de es
 
 La curva de rentabilidad muestra cómo ha cambiado el resultado de la estrategia durante la ejecución.
 
-![Shell emulación: P/L](../../../images/shell_backtest_equity_00.png)
+![Shell emulación: P/L](../../../images/shell-backtest-equity-00.png)
 
 ### Órdenes y operaciones
 
 En la pestaña **Órdenes** está todo lo que ha registrado la estrategia: hora, dirección, tipo, volumen, precio y estado de cada orden.
 
-![Shell emulación: órdenes](../../../images/shell_backtest_orders_00.png)
+![Shell emulación: órdenes](../../../images/shell-backtest-orders-00.png)
 
 En la pestaña **Mis operaciones**, lo que se ha ejecutado de esas órdenes.
 
-![Shell emulación: operaciones](../../../images/shell_backtest_trades_00.png)
+![Shell emulación: operaciones](../../../images/shell-backtest-trades-00.png)
 
 ## Contenido recomendado
 

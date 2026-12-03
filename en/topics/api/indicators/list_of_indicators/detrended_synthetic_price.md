@@ -68,7 +68,7 @@ The DSP indicator oscillates around the zero line and can be interpreted as foll
 5. **Pattern Formation**:
    - Technical patterns (head and shoulders, double bottom, etc.) can form on the DSP chart, potentially providing additional trading signals
 
-![indicator_detrended_synthetic_price](../../../../images/indicator_detrended_synthetic_price.png)
+![indicator_detrended_synthetic_price](../../../../images/indicator-detrended-synthetic-price.png)
 
 ## See Also
 

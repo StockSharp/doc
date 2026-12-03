@@ -4,11 +4,11 @@ S# のグラフィカルコンポーネントはすべて、ライトとダー�
 
 ライトテーマ:
 
-![API GUI テーマ 01](../../../images/api_gui_thems_01.png)
+![API GUI テーマ 01](../../../images/api-gui-light-theme.png)
 
 ダークテーマ:
 
-![API GUI テーマ 02](../../../images/api_gui_thems_02.png)
+![API GUI テーマ 02](../../../images/api-gui-dark-theme.png)
 
 テーマを設定するには 1 行書くだけで十分です:
 

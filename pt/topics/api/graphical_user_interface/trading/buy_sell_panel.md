@@ -2,7 +2,7 @@
 
 [BuySellPanel](xref:StockSharp.Xaml.BuySellPanel) - Um painel especial que permite registar rapidamente uma ordem aos melhores preços.
 
-![Captura de ecrã de Painel Comprar/Vender](../../../../images/api_gui_buysell.png)
+![Captura de ecrã de Painel Comprar/Vender](../../../../images/api-gui-buy-sell.png)
 
 Abaixo está um exemplo do código para adicionar o [BuySellPanel](xref:StockSharp.Xaml.BuySellPanel).
 

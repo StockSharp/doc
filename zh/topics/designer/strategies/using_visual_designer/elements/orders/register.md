@@ -1,6 +1,6 @@
 # 注册订单
 
-![Designer 开仓 00](../../../../../../images/designer_position_opening_00.png)
+![Designer 开仓 00](../../../../../../images/designer-position-opening-00.png)
 
 “订单注册”组件用于为所选交易品种提交交易订单。
 
@@ -34,7 +34,7 @@
 
 在模块参数中打开**额外条件**。示例使用 **QUIK LUA。事务**的**设置盈利和止损**，止损价为 123。
 
-![注册订单 截图](../../../../../../images/designer_conditional_application.png)
+![注册订单 截图](../../../../../../images/designer-conditional-application.png)
 
 - **连接** – 用于提交订单的连接。
 - **止损订单类型** – 止损订单的类型。

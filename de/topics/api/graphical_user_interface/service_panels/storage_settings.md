@@ -1,6 +1,6 @@
 # Speichereinstellungen
 
-![Bildschirmfoto: Panel der Einstellungen für den Datenspeicher](../../../../images/gui_storagesettingspanel.png)
+![Bildschirmfoto: Panel der Einstellungen für den Datenspeicher](../../../../images/gui-storage-settings-panel.png)
 
 [StorageSettingsPanel](xref:StockSharp.Xaml.StorageSettingsPanel) - ein Panel zur Auswahl des Marktdatenspeichers. Es wechselt zwischen einem lokalen Ordner und einem entfernten Server und setzt die Parameter der gewählten Variante.
 

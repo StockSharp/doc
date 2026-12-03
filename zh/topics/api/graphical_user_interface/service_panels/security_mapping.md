@@ -1,6 +1,6 @@
 # 标的代码映射
 
-![屏幕截图: 标的代码映射表](../../../../images/gui_securitymappingpanel.png)
+![屏幕截图: 标的代码映射表](../../../../images/gui-security-mapping-panel.png)
 
 [SecurityMappingPanel](xref:StockSharp.Xaml.SecurityMappingPanel) - 系统内标的代码与特定连接器中代码之间的对应表。它解决了一个常见问题：同一份合约在不同数据提供方那里名称各不相同。
 

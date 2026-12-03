@@ -10,7 +10,7 @@
   - **对话框** — 显示程序自身未处理的错误窗口。如果取消勾选，此类错误只会写入日志。
 - **通知** — 报告哪些订单和连接事件、采用何种方式报告，以及用于此类消息的 Telegram 频道。详细信息请参阅[通知](../notifications.md)。
 
-![Terminal 通用设置 00](../../../images/terminal_common_settings_00.png)
+![Terminal 通用设置 00](../../../images/terminal-common-settings-00.png)
 
 单击 **好的** 后，界面主题会立即更改。语言和时区在重新启动后生效，因此 Terminal 会询问是否立即重新启动。
 

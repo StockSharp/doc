@@ -2,7 +2,7 @@
 
 To import instruments, select the **Import \=\> Securities** item of the application main menu.
 
-![hydra import securities](../../../images/hydra_import_securities.png)
+![hydra import securities](../../../images/hydra-import-securities.png)
 
 ## Import process.
 
@@ -25,8 +25,8 @@ To import instruments, select the **Import \=\> Securities** item of the applica
    - For the {PriceStep} field, select the **Nominal** field from the **S# field** window and assign it the value 2.
    - For the {SecurityType} field, select the **Type** field from the **S# field** window - the security type (stock, currency, futures, etc.). We assign it the value 3.
    - For the {VolumeStep} field, select the **Min volume (base)** field from the **S# field** window - the base or minimum security volume. We assign it the value 4
-   - The field setting window will look like this:![hydra import prop securitiy](../../../images/hydra_import_prop_securitiy.png)
+   - The field setting window will look like this:![hydra import prop securitiy](../../../images/hydra-import-prop-security.png)
 
    The user can configure a large number of properties for the downloaded data. Based on the imported file template, you need to specify the property and assign it the required number in the sequence.
-3. To preview the data, click the **Preview** button.![hydra import preview securitiy](../../../images/hydra_import_preview_securitiy.png)
+3. To preview the data, click the **Preview** button.![hydra import preview securitiy](../../../images/hydra-import-preview-security.png)
 4. Click the **Import** button.

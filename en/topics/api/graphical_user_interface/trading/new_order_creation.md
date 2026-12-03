@@ -2,7 +2,7 @@
 
 [OrderWindow](xref:StockSharp.Xaml.OrderWindow) - window for creating an order. 
 
-![GUI OrderWindow](../../../../images/gui_orderwindow.png)
+![GUI OrderWindow](../../../../images/gui-order-window.png)
 
 If the connection supports registering a conditional order (stop-loss, take-profit), then in this window you can register a conditional order with advanced conditions by setting the **Advanced conditions** flag.
 

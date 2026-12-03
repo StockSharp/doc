@@ -63,7 +63,7 @@ DZRSI is interpreted similarly to traditional RSI, but with consideration of dyn
    - Crossing from bottom to top can be viewed as a bullish signal
    - Crossing from top to bottom can be viewed as a bearish signal
 
-![indicator_dynamic_zones_rsi](../../../../images/indicator_dynamic_zones_rsi.png)
+![indicator_dynamic_zones_rsi](../../../../images/indicator-dynamic-zones-rsi.png)
 
 ## See Also
 

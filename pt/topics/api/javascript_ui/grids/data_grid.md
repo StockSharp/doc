@@ -127,7 +127,7 @@ grid.groupBy(null);
 
 ## Menu de contexto e caixa de diálogo do filtro
 
-![Menu de contexto de DataGrid com ordenação, filtragem, agrupamento e ações da aplicação](../../../../images/javascript_grids_context_menu.jpg)
+![Menu de contexto de DataGrid com ordenação, filtragem, agrupamento e ações da aplicação](../../../../images/javascript-grids-context-menu.jpg)
 
 Com `contextMenu: true`, o `GridContextMenu` incorporado oferece ordenação, agrupamento, filtragem por valor, ocultação e reposição de colunas, cópia de célula ou linha e exportação `.xlsx`. O objeto `contextMenu` permite alterar as classes CSS, as legendas e a lista de ações:
 
@@ -155,7 +155,7 @@ contextMenu: {
 
 Os campos de `labels` são parciais: as legendas não indicadas conservam os valores ingleses predefinidos. Para uma interface totalmente portuguesa, a aplicação deve fornecer todas as legendas visíveis de `GridMenuLabels` e `GridFilterDialogLabels`.
 
-![Caixa de diálogo do filtro avançado de DataGrid com a lista de valores da coluna](../../../../images/javascript_grids_filter_dialog.jpg)
+![Caixa de diálogo do filtro avançado de DataGrid com a lista de valores da coluna](../../../../images/javascript-grids-filter-dialog.jpg)
 
 `GridFilterDialog` é aberto a partir do menu ou através do método `openFilterDialog(key, x, y)`. Ao contrário da linha de filtro rápido, permite selecionar o operador e o respetivo operando. Para o filtro `set`, a caixa de diálogo apresenta a lista de valores que estão realmente presentes. Em cada momento, não pode estar aberto na página mais de um menu de contexto e uma caixa de diálogo incorporados.
 
@@ -194,7 +194,7 @@ As linhas fixas de `pinnedRows()` são lidas novamente em cada apresentação e 
 
 ## Localização e destruição da instância
 
-![A mesma tabela DataGrid com cabeçalhos, menu e grupos em chinês](../../../../images/javascript_grids_chinese.jpg)
+![A mesma tabela DataGrid com cabeçalhos, menu e grupos em chinês](../../../../images/javascript-grids-chinese.jpg)
 
 O pacote não traduz automaticamente os cabeçalhos e os valores. A aplicação fornece `header`, `emptyText`, `text`, `groupHeader`, bem como as legendas do menu e da caixa de diálogo já localizados. O estado guarda as chaves e os valores originais, pelo que pode ser transferido para uma nova instância depois da mudança de idioma.
 

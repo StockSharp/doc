@@ -4,7 +4,7 @@ O componente [SecurityCreateWindow](xref:StockSharp.Xaml.SecurityCreateWindow) �
 
 Abaixo é apresentado o aspeto do componente e um excerto de código com a sua utilização.
 
-![Captura de ecrã de Janela](../../../../images/gui_securitycreatewindow.png)
+![Captura de ecrã de Janela](../../../../images/gui-security-creation-window.png)
 
 ```cs
 private void Button_Click(object sender, RoutedEventArgs e)

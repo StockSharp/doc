@@ -4,7 +4,7 @@ The task exports exchange data into various formats: Excel, xml, sql, bin, Json 
 
 The task is added with the **Tools** button: in the window that opens, mark the **Export (auto)** item and click the **Add selected** button. The task settings are divided into tabs, and the **Advanced settings** link shows all of them as one list.
 
-![hydra tasks export](../../../images/hydra_tasks_export.png)
+![hydra tasks export](../../../images/hydra-tasks-export.png)
 
 **Export (auto)**
 
@@ -25,7 +25,7 @@ The task is added with the **Tools** button: in the window that opens, mark the 
 
 The connection window is opened with the magnifier button in the **Connection** field, and the **+** button in it adds a new connection:
 
-![hydra tasks connstring](../../../images/hydra_tasks_connstring.png)
+![hydra tasks connstring](../../../images/hydra-tasks-connstring.png)
 
 - **Provider** - provider settings.
 - **Server** - server address or path to database.
@@ -53,7 +53,7 @@ The connection window is opened with the magnifier button in the **Connection** 
 - **Format** - data format: BIN\/CSV.
 - **Max. errors** - the maximum number of errors, upon which the task will be stopped. By default, 0 - the number of errors is ignored.
 - **Header** - task title.
-- **Working hours** - the work schedule of the task. ![hydra tasks backup desk](../../../images/hydra_tasks_backup_desk.png)
+- **Working hours** - the work schedule of the task. ![hydra tasks backup desk](../../../images/hydra-tasks-backup-desk.png)
 
 **Logging**
 
@@ -62,10 +62,10 @@ The connection window is opened with the magnifier button in the **Connection** 
 Let's consider an example of automatic export:
 
 1. Select a security with the **+** button above the table.
-2. Set up the market data that needs to be exported.![hydra tasks export 00](../../../images/hydra_tasks_export_00.png)
-3. Set the export period. If the download of market data in real time is configured, then you can omit the end date of period. In this case, the data will be exported in real time, according to the work interval (data update). ![hydra tasks export 01](../../../images/hydra_tasks_export_01.png)
+2. Set up the market data that needs to be exported.![hydra tasks export 00](../../../images/hydra-tasks-export-00.png)
+3. Set the export period. If the download of market data in real time is configured, then you can omit the end date of period. In this case, the data will be exported in real time, according to the work interval (data update). ![hydra tasks export 01](../../../images/hydra-tasks-export-01.png)
 4. Setting up directories. Operation interval. Data type. Data format.
-5. Enable the task with the **Enabled** switch and start the export with the **Start** button.![hydra tasks export 02](../../../images/hydra_tasks_export_02.png)
+5. Enable the task with the **Enabled** switch and start the export with the **Start** button.![hydra tasks export 02](../../../images/hydra-tasks-export-02.png)
 
 Let's view the exported data. The SBER@MICEX ticks for April 1 and 2, exported to the **Txt** type with the default tick template, are in the `trades_SBER@MICEX_2025_04_01_2025_04_02.csv` file and begin like this:
 

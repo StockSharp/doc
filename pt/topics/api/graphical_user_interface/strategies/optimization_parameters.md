@@ -1,6 +1,6 @@
 # Parâmetros de otimização
 
-![Captura de tela: editor de parâmetros de otimização](../../../../images/gui_optimizationparameterspanel.png)
+![Captura de tela: editor de parâmetros de otimização](../../../../images/gui-optimization-parameters-panel.png)
 
 [OptimizationParametersPanel](xref:StockSharp.Xaml.OptimizationParametersPanel) \- o editor dos parâmetros pelos quais corre o varrimento. Uma linha \- um parâmetro da estratégia: a caixa de seleção inclui-o no varrimento, a seguir vêm os limites e o passo ou a lista de valores e, sob a tabela, fica o total: quantas execuções o conjunto atual produz.
 

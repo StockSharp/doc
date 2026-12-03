@@ -1,6 +1,6 @@
 # Optimierungsergebnisse
 
-![Bildschirmfoto: Ergebnisse der Optimierung](../../../../images/gui_optimizationresultspanel.png)
+![Bildschirmfoto: Ergebnisse der Optimierung](../../../../images/gui-optimization-results-panel.png)
 
 [OptimizationResultsPanel](xref:StockSharp.Xaml.Charting.OptimizationResultsPanel) \- drei Arten, die Ergebnisse eines Durchlaufs zu lesen, in einem Steuerelement vereint:
 

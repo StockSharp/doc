@@ -1,6 +1,6 @@
 # Indicator
 
-![Designer Indicator 00](../../../../../../images/designer_indicator_00.png)
+![Designer Indicator 00](../../../../../../images/designer-indicator-00.png)
 
 This block is used for calculating indicator values.
 
@@ -18,7 +18,7 @@ This block is used for calculating indicator values.
 - **Final** - pass only [final values](../../../../../api/indicators.md) of the indicator.
 - **Formed** - pass only values when the indicator is fully [formed](../../../../../api/indicators.md).
 
-![Designer Indicator 01](../../../../../../images/designer_indicator_01.png)
+![Designer Indicator 01](../../../../../../images/designer-indicator-01.png)
 
 ## See Also
 

@@ -2,7 +2,7 @@
 
 Die Seite **Lizenzen** wird mit der gleichnamigen Registerkarte oben im Fenster des [Installer](../installer.md) geöffnet und ist nach der Anmeldung beim Konto verfügbar.
 
-![Installer: Seite Lizenzen](../../images/installer_licenses.png)
+![Installer: Seite Lizenzen](../../images/installer-licenses.png)
 
 Hier ist zu sehen, welche Lizenz diesem Konto ausgestellt wurde und wozu sie berechtigt.
 

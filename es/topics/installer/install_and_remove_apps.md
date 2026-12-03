@@ -6,7 +6,7 @@ Todo lo que [Installer](../installer.md) hace con los programas se hace en la pe
 
 La lista está dividida en dos partes: **Instalado**, lo que ya está en este equipo, y **Disponible**, lo que se puede instalar. Si una parte no contiene nada, en su lugar aparece **Vacío**.
 
-![instalador: catálogo](../../images/choose_installer.png)
+![instalador: catálogo](../../images/installer-select-app.png)
 
 Para encontrar lo que necesita, sirven:
 
@@ -34,15 +34,15 @@ A la derecha de cada fila hay un conjunto de botones, de los que se elige uno. C
 
 Un producto no instalado tiene una sola opción, instalarlo:
 
-![instalador: instalación marcada](../../images/download_installer.png)
+![instalador: instalación marcada](../../images/installer-download.png)
 
 Uno instalado, la reparación:
 
-![instalador: reparación marcada](../../images/repair_installer.png)
+![instalador: reparación marcada](../../images/installer-repair-app.png)
 
 y la eliminación:
 
-![instalador: eliminación marcada](../../images/del_installer.png)
+![instalador: eliminación marcada](../../images/installer-remove-app.png)
 
 El botón **Continuar** de la esquina inferior derecha se activa en cuanto se marca al menos una acción. Se pueden marcar varios productos a la vez, por ejemplo, actualizar uno y eliminar otro. Cuando todo esté marcado, pulse **Continuar** en la esquina inferior derecha.
 
@@ -51,7 +51,7 @@ El botón **Continuar** de la esquina inferior derecha se activa en cuanto se ma
 A continuación, en lugar de la lista, la ventana muestra un asistente de tres pasos.
 
 1. **Aplicaciones**: qué se va a hacer exactamente. Revise la lista y pulse **Continuar**.
-2. **Parámetros de instalación** ![instalador: parámetros](../../images/direction_installer.png)
+2. **Parámetros de instalación** ![instalador: parámetros](../../images/installer-installation-directory.png)
 
    Cada acción tiene aquí su propia configuración:
 

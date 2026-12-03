@@ -1,6 +1,6 @@
 # Buy\/Sell panel set
 
-![Screenshot: set of quick trading panels](../../../../images/gui_buysellgrid.png)
+![Screenshot: set of quick trading panels](../../../../images/gui-buy-sell-grid.png)
 
 [BuySellGrid](xref:StockSharp.Xaml.BuySellGrid) - a container of several [BuySellPanel](xref:StockSharp.Xaml.BuySellPanel) panels \- one per security. It allows trading several securities from a single screen.
 

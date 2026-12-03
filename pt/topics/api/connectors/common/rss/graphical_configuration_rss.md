@@ -2,7 +2,7 @@
 
 Para todos os produtos [S#](../../../../api.md), a configuração gráfica da conexão é realizada na [Janela de configurações de conexão](../../../graphical_user_interface/connection_settings_window.md):
 
-![Configurações da API GUI RSS](../../../../../images/api_gui_settings_rss.png)
+![Configurações da API GUI RSS](../../../../../images/api-connector-rss-settings.png)
 
 - **endereço** - Endereço da fonte RSS.
 - **Formato de datas** - Formato de datas. Necessário se o formato do stream RSS for diferente de `ddd, dd MMM yyyy HH:mm:ss zzzz`.

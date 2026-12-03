@@ -7,7 +7,7 @@ Bearish Candle is a candlestick pattern characterized by a closing price lower t
 - Opening price is higher than closing price (O > C).
 - Indicates bearish pressure in the market.
 
-![Bearish Candle Pattern](../../../images/bearishcandlepattern.png)
+![Bearish Candle Pattern](../../../images/candle-pattern-bearish-candle.png)
 
 ### Interpretation
 

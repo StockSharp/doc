@@ -4,7 +4,7 @@
 
 使用该指标时，您必须使用 [OptimalTracking](xref:StockSharp.Algo.Indicators.OptimalTracking) 类。
 
-![最优跟踪 指标图表](../../../../images/indicatoroptimaltracking.png)
+![最优跟踪 指标图表](../../../../images/indicator-optimal-tracking.png)
 
 ## 推荐内容
 

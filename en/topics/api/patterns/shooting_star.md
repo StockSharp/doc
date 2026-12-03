@@ -10,7 +10,7 @@ Shooting Star is a bearish reversal candlestick pattern that forms in an uptrend
 - No lower shadow or a very short one (BS == 0).
 - Forms in an uptrend.
 
-![Shooting Star Pattern](../../../images/shootingstarpattern.png)
+![Shooting Star Pattern](../../../images/candle-pattern-shooting-star.png)
 
 ### Interpretation
 

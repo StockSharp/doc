@@ -4,7 +4,7 @@ Similar to creating a [cube from a scheme](../../using_visual_designer/composite
 
 To create a cube from code, you need to create it in the **Own elements** folder:
 
-![Designer_Source_Code_Elem_00](../../../../../images/designer_source_code_elem_00.png)
+![Designer_Source_Code_Elem_00](../../../../../images/designer-source-code-elem-00.png)
 
 In the example below, the cube inherits from the [DiagramExternalElement](xref:StockSharp.Diagram.DiagramExternalElement) class and looks as follows:
 
@@ -209,7 +209,7 @@ If you uncomment the property, the **Process** method will be called whenever at
 
 To add the resulting cube to the scheme, you need to select the created cube in the palette under the **Own elements** section:
 
-![Designer_Source_Code_Elem_01](../../../../../images/designer_source_code_elem_01.png)
+![Designer_Source_Code_Elem_01](../../../../../images/designer-source-code-elem-01.png)
 
 > [!WARNING] 
 > Cubes from Python code cannot be used in strategies created in Python code. They can only be used in strategies created [from cubes](../../using_visual_designer.md).

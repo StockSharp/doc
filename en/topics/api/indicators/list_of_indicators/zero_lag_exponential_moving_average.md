@@ -46,7 +46,7 @@ ZLEMA calculation is based on eliminating lag through forecasting and includes t
 
 The result is a moving average that follows the price much closer than an ordinary EMA with the same period while maintaining the smoothing effect.
 
-![IndicatorZeroLagExponentialMovingAverage](../../../../images/indicator_zero_lag_exponential_moving_average.png)
+![IndicatorZeroLagExponentialMovingAverage](../../../../images/indicator-zero-lag-exponential-moving-average.png)
 
 ## See Also
 

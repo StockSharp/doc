@@ -1,6 +1,6 @@
 # 交易板块
 
-![屏幕截图: 交易板块目录](../../../../images/gui_exchangeboardspanel.png)
+![屏幕截图: 交易板块目录](../../../../images/gui-exchange-boards-panel.png)
 
 [ExchangeBoardsPanel](xref:StockSharp.Xaml.ExchangeBoardsPanel) - [ExchangeBoard](xref:StockSharp.BusinessEntities.ExchangeBoard) 交易板块目录。每个板块都要设置代码、所属交易所、时区和运行时间表。
 

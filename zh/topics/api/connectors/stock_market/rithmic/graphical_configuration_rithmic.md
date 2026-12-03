@@ -2,7 +2,7 @@
 
 对于所有 [S#](../../../../api.md) 产品，连接的图形化配置在 [连接设置窗口](../../../graphical_user_interface/connection_settings_window.md) 上进行：
 
-![API GUI 设置 Rithmic](../../../../../images/api_gui_settings_rithmic.png)
+![API GUI 设置 Rithmic](../../../../../images/api-connector-rithmic-settings.png)
 
 - **登录名** \- 登录。
 - **密码** \- 密码。

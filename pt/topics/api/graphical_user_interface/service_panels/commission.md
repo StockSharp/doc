@@ -1,6 +1,6 @@
 # Regras de comissão
 
-![Captura de tela: tabela de regras de comissão](../../../../images/gui_commissionpanel.png)
+![Captura de tela: tabela de regras de comissão](../../../../images/gui-commission-panel.png)
 
 [CommissionPanel](xref:StockSharp.Xaml.CommissionPanel) - uma tabela de regras de comissão. Cada linha é uma regra [ICommissionRule](xref:StockSharp.Algo.Commissions.ICommissionRule): por negócio, por volume, por giro ou um percentual do valor.
 

@@ -1,6 +1,6 @@
 # Assinaturas
 
-![Captura de tela: tabela de assinaturas agrupadas por sessões](../../../../images/gui_subscriptionpanel.png)
+![Captura de tela: tabela de assinaturas agrupadas por sessões](../../../../images/gui-subscription-panel.png)
 
 [SubscriptionPanel](xref:StockSharp.Xaml.SubscriptionPanel) - uma tabela de assinaturas ativas agrupada por sessões. Para cada assinatura mostra o tipo de dados, a quantidade de mensagens, a hora da última mensagem, a quantidade de erros e o volume de dados transferidos.
 

@@ -87,7 +87,7 @@ The Mass Index is interpreted as follows:
    - Standard parameters (9 for EMA, 25 for summation) work well on most timeframes
    - Reducing periods can create faster signals but may increase false signals
 
-![indicator_mass_index](../../../../images/indicator_mass_index.png)
+![indicator_mass_index](../../../../images/indicator-mass-index.png)
 
 ## See Also
 

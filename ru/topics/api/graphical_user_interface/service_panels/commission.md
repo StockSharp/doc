@@ -1,6 +1,6 @@
 # Правила комиссии
 
-![Снимок экрана: таблица правил комиссии](../../../../images/gui_commissionpanel.png)
+![Снимок экрана: таблица правил комиссии](../../../../images/gui-commission-panel.png)
 
 [CommissionPanel](xref:StockSharp.Xaml.CommissionPanel) - таблица правил комиссии. Каждая строка \- правило [ICommissionRule](xref:StockSharp.Algo.Commissions.ICommissionRule): за сделку, за объём, за оборот, процент от суммы.
 

@@ -74,7 +74,7 @@ The Elder Impulse System is interpreted as follows:
    - A sequence of red candles confirms a downward trend
    - Color alternation indicates a sideways trend or uncertainty
 
-![indicator_elder_impulse_system](../../../../images/indicator_elder_impulse_system.png)
+![indicator_elder_impulse_system](../../../../images/indicator-elder-impulse-system.png)
 
 ## See Also
 

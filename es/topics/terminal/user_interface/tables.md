@@ -14,7 +14,7 @@ Un clic derecho en las filas de la tabla abre el menú:
 - **Buscar columnas...**: ventana en la que se muestran y ocultan las columnas;
 - **Reiniciar**: devolver la tabla a su aspecto original.
 
-![Terminal menú de la tabla 00](../../../images/terminal_tables_00.png)
+![Terminal menú de la tabla 00](../../../images/terminal-tables-00.png)
 
 ## Menú de la columna
 
@@ -29,7 +29,7 @@ Un clic derecho en el encabezado de una columna abre el menú de esa columna:
 - **Inmovilizar a la izquierda**, **Inmovilizar a la derecha**, **Movilizar**: una columna inmovilizada se queda en su sitio al desplazar la tabla horizontalmente;
 - **Reiniciar** la columna o toda la tabla.
 
-![Terminal menú de la columna 00](../../../images/terminal_tables_01.png)
+![Terminal menú de la columna 00](../../../images/terminal-tables-01.png)
 
 El aspecto de la tabla (qué columnas se muestran, su orden y su ancho) se guarda junto con la disposición de la ventana.
 

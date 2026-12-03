@@ -4,4 +4,4 @@
 
 このインジケーターを使用するには、[RelativeVigorIndex](xref:StockSharp.Algo.Indicators.RelativeVigorIndex) クラスを使用する必要があります。
 
-![RVI のチャート](../../../../images/indicatorrelativevigorindex.png)
+![RVI のチャート](../../../../images/indicator-relative-vigor-index.png)

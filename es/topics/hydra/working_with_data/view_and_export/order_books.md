@@ -1,8 +1,8 @@
 # Libros de órdenes
 
-En la ventana que aparece, seleccione los instrumentos, el intervalo de tiempo requerido y haga clic en el botón ![Hydra botón Buscar](../../../../images/hydra_find.png):
+En la ventana que aparece, seleccione los instrumentos, el intervalo de tiempo requerido y haga clic en el botón ![Hydra botón Buscar](../../../../images/hydra-find.png):
 
-![Hydra exportar profundidad](../../../../images/hydra_export_depth.png)
+![Hydra exportar profundidad](../../../../images/hydra-export-depth.png)
 
 El control deslizante elige cuál de los libros de órdenes cargados se muestra. Cuando llega al último libro de órdenes cargado, se cargan los siguientes.
 

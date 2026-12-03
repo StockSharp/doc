@@ -1,6 +1,6 @@
 # Black-Scholes
 
-![Bloco do modelo de opções Black-Scholes no Designer](../../../../../../images/designer_black_scholes_00.png)
+![Bloco do modelo de opções Black-Scholes no Designer](../../../../../../images/designer-black-scholes-00.png)
 
 Este bloco é usado para criar um modelo de precificação de opções.
 

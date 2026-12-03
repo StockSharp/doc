@@ -1,6 +1,6 @@
 # クイック注文パネル
 
-![スクリーンショット: クイック注文パネル](../../../../images/gui_quickorderpanel.png)
+![スクリーンショット: クイック注文パネル](../../../../images/gui-quick-order-panel.png)
 
 [QuickOrderPanel](xref:StockSharp.Xaml.QuickOrderPanel) - ワンクリックで発注できるコンパクトなパネルです。最良買値・最良売値、スプレッド、注文数量を表示し、いずれかのサイドを押すとすぐに注文が作成されます。
 

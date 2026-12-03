@@ -1,6 +1,6 @@
 # String format
 
-![Designer String Format 00](../../../../../../images/designer_string_format_00.png)
+![Designer String Format 00](../../../../../../images/designer-string-format-00.png)
 
 The cube converts an incoming value of any type into a text string. The
 conversion is performed according to a template with placeholders in curly

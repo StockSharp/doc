@@ -9,7 +9,7 @@
 - 表示买方相对于卖方的占优势。
 - K线实体的大小显示了多头走势的强度。
 
-![白色K线案](../../../images/whitecandlepattern.png)
+![白色K线案](../../../images/candle-pattern-white-candle.png)
 
 ### 解释
 

@@ -15,7 +15,7 @@ Além disso, [S#](../../api.md) inclui dois tipos de gráficos para análise de 
 
 A figura seguinte mostra os principais elementos do componente gráfico.
 
-![Captura de ecrã de Gráficos](../../../images/gui_chartelements.png)
+![Captura de ecrã de Gráficos](../../../images/gui-chart-elements.png)
 
 ## Elementos do componente gráfico
 

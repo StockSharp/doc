@@ -11,7 +11,7 @@ Tres métodos ascendentes es un patrón alcista de continuación de tendencia co
 - La quinta vela rompe el máximo de la primera vela y cierra más arriba.
 - Se forma en una tendencia alcista.
 
-![Patrón de tres métodos ascendentes](../../../images/risingthreemethodspattern.png)
+![Patrón de tres métodos ascendentes](../../../images/candle-pattern-rising-three-methods.png)
 
 ### Interpretación
 

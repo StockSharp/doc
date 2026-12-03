@@ -1,8 +1,8 @@
 # Новости в виде сообщений
 
-![Снимок экрана: таблица новостных сообщений](../../../../images/gui_newsmessagegrid.png)
+![Снимок экрана: таблица новостных сообщений](../../../../images/gui-news-message-grid.png)
 
-![Снимок экрана: панель новостей с текстом выбранной новости](../../../../images/gui_newsmessagepanel.png)
+![Снимок экрана: панель новостей с текстом выбранной новости](../../../../images/gui-news-message-panel.png)
 
 [NewsMessageGrid](xref:StockSharp.Xaml.NewsMessageGrid) - таблица новостей, работающая с сообщениями [NewsMessage](xref:StockSharp.Messages.NewsMessage), а не с бизнес-сущностями. Показывает время, источник, идентификатор, заголовок и ссылку на полный текст.
 

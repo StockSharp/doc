@@ -2,7 +2,7 @@
 
 Este esquema lê o melhor preço de compra do instrumento selecionado.
 
-![Designer Obter as melhores cotações para a ferramenta 00](../../../../../images/designer_get_best_quote_for_instrument_00.png)
+![Designer Obter as melhores cotações para a ferramenta 00](../../../../../images/designer-get-best-quote-for-instrument-00.png)
 
 O cubo [Livro de ofertas](../elements/market_depths/order_book.md) recebe atualizações do instrumento escolhido na estratégia quando a entrada do instrumento fica desconectada. Ligue sua saída a um [Conversor](../elements/converters/converter.md).
 

@@ -2,7 +2,7 @@
 
 The **Logs** page is opened with the tab of the same name at the top of the [Installer](../installer.md) window.
 
-![Installer: logs](../../images/installer_logs.png)
+![Installer: logs](../../images/installer-logs.png)
 
 Here [Installer](../installer.md) writes what it was doing: which server it contacted, which packages it downloaded, where it installed them and where it stopped. This is the first place to look if an installation or an update has ended with an error.
 

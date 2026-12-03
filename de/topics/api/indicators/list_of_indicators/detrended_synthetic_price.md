@@ -68,7 +68,7 @@ Der DSP-Indikator schwingt um die Nulllinie und kann wie folgt interpretiert wer
 5. **Musterbildung**:
    - Auf dem DSP-Chart können sich technische Muster (Kopf-Schulter-Muster, Doppelboden usw.) bilden, die möglicherweise zusätzliche Handelssignale liefern
 
-![DSP Diagramm](../../../../images/indicator_detrended_synthetic_price.png)
+![DSP Diagramm](../../../../images/indicator-detrended-synthetic-price.png)
 
 ## Siehe auch
 

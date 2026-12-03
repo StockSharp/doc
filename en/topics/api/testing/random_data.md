@@ -30,4 +30,4 @@ For these and for many other scenarios of the exchange work, which is impossible
    });
    _connector.SubscribeMarketDepth(new TrendMarketDepthGenerator(_connector.GetSecurityId(security)) { GenerateDepthOnEachTrade = false });
    ```
-2. The result of the example work is as follows: ![sampleemulationtest](../../../images/sample_emulation_test.png)
+2. The result of the example work is as follows: ![sampleemulationtest](../../../images/sample-emulation-test.png)

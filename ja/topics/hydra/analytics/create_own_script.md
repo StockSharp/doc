@@ -101,4 +101,4 @@ namespace StockSharp.Algo.Analytics
 
 ## 実行結果
 
-![スクリプトの作成](../../../images/hydra_analytics_chart.png)
+![スクリプトの作成](../../../images/hydra-analytics-chart.png)

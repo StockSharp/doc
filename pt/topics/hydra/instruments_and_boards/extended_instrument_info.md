@@ -10,8 +10,8 @@ Se a fonte não contiver informações alargadas para um instrumento, as colunas
 
 Para selecionar as informações alargadas necessárias, deve:
 
-1. No painel **Instrumentos**, clique no botão **Informação alargada**![Captura de ecrã de Informações alargadas do instrumento 1](../../../images/hydra_extensioninfo_securities.png)
-2. Aparecerá uma janela na qual deve selecionar o caminho para o ficheiro CSV necessário![Captura de ecrã de Informações alargadas do instrumento 2](../../../images/hydra_extensioninfo_window.png)
+1. No painel **Instrumentos**, clique no botão **Informação alargada**![Captura de ecrã de Informações alargadas do instrumento 1](../../../images/hydra-extended-instrument-info-securities.png)
+2. Aparecerá uma janela na qual deve selecionar o caminho para o ficheiro CSV necessário![Captura de ecrã de Informações alargadas do instrumento 2](../../../images/hydra-extended-instrument-info-window.png)
 
 Abaixo está um exemplo de um ficheiro **CSV** de informações alargadas. Os valores são separados por ponto e vírgula: a primeira linha contém os nomes das propriedades, a segunda, os seus tipos, e cada uma das seguintes, o identificador do instrumento e os valores das suas propriedades:
 

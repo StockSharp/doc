@@ -1,6 +1,6 @@
 # Working Time
 
-![Designer Working time 00](../../../../../../images/designer_working_time_00.png)
+![Designer Working time 00](../../../../../../images/designer-working-time-00.png)
 
 This block is used to determine the working time for the strategy. For example, to define when trading is taking place for a specific instrument or when the strategy is allowed to trade.
 #### Incoming Sockets
@@ -16,7 +16,7 @@ This block is used to determine the working time for the strategy. For example, 
 
 The block can be used to determine when trading is conducted for multiple instruments from different trading platforms.
 
-![Designer Working time 01](../../../../../../images/designer_working_time_01.png)
+![Designer Working time 01](../../../../../../images/designer-working-time-01.png)
 
 ## See Also
 

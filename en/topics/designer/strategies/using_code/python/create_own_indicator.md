@@ -4,7 +4,7 @@ Creating a custom indicator in [API](../../../../api.md) is described in the [Cu
 
 To create an indicator, you need to select the **Indicators** folder on the **Schemes** panel, right-click, and select **Add** from the context menu:
 
-![Designer_Source_Code_Indicator_00](../../../../../images/designer_source_code_indicator_00.png)
+![Designer_Source_Code_Indicator_00](../../../../../images/designer-source-code-indicator-00.png)
 
 The indicator code will look like this:
 
@@ -108,7 +108,7 @@ Description of indicator methods is available in the [Custom Indicator](../../..
 
 To add the created indicator to the scheme, you need to use the [Indicator](../../using_visual_designer/elements/common/indicator.md) cube, and then set the desired indicator within it:
 
-![Designer_Source_Code_Indicator_01](../../../../../images/designer_source_code_indicator_01.png)
+![Designer_Source_Code_Indicator_01](../../../../../images/designer-source-code-indicator-01.png)
 
 The **Change** parameter, previously set in the indicator code, is shown in the properties panel.
 

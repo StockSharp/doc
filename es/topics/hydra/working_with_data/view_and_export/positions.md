@@ -1,8 +1,8 @@
 # Posiciones
 
-En la ventana que aparece, seleccione los instrumentos, el intervalo de tiempo requerido y haga clic en el botón ![Hydra botón Buscar](../../../../images/hydra_find.png):
+En la ventana que aparece, seleccione los instrumentos, el intervalo de tiempo requerido y haga clic en el botón ![Hydra botón Buscar](../../../../images/hydra-find.png):
 
-![Hydra exportar posición](../../../../images/hydra_export_position.png)
+![Hydra exportar posición](../../../../images/hydra-export-position.png)
 
 La lista **Campos** define qué valores de la posición se muestran en la tabla y se incluyen en la exportación.
 

@@ -1,6 +1,6 @@
 # График позиций опционов
 
-![Designer параметры графика позиций 00](../../../../../../images/designer_graph_options_positions_00.png)
+![Designer параметры графика позиций 00](../../../../../../images/designer-graph-options-positions-00.png)
 
 Кубик используется для отображения **Графика позиций опционов**.
 
@@ -13,9 +13,9 @@
 - **Модель** – модель расчета (например, Блэк-Шоулз).
 - **Цена базового актива** – цена базового актива.
 
-![Designer параметры графика позиций 01](../../../../../../images/designer_graph_options_positions_01.png)
+![Designer параметры графика позиций 01](../../../../../../images/designer-graph-options-positions-01.png)
 
-![Designer параметры графика позиций 02](../../../../../../images/designer_graph_options_positions_02.png)
+![Designer параметры графика позиций 02](../../../../../../images/designer-graph-options-positions-02.png)
 
 ## См. также
 

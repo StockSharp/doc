@@ -2,9 +2,9 @@
 
 El componente **Instrumentos** (el título del panel es **Instrumentos**) es una tabla con instrumentos que muestra información sobre todos los instrumentos seleccionados.
 
-Para añadir un nuevo instrumento, haga clic en el botón ![Designer botón Añadir 00](../../../../images/designer_creation_tool_00.png). Se abrirá la ventana de selección de instrumentos: tiene búsqueda, filtro por tipo de instrumento y por mercado, y mientras se carga la lista de instrumentos, debajo de la tabla se ve una barra de carga. El botón **Eliminar instrumentos** quita de la tabla los instrumentos seleccionados.
+Para añadir un nuevo instrumento, haga clic en el botón ![Designer botón Añadir 00](../../../../images/designer-creation-tool-00.png). Se abrirá la ventana de selección de instrumentos: tiene búsqueda, filtro por tipo de instrumento y por mercado, y mientras se carga la lista de instrumentos, debajo de la tabla se ve una barra de carga. El botón **Eliminar instrumentos** quita de la tabla los instrumentos seleccionados.
 
-![Terminal instrumentos 00](../../../../images/terminal_securities_00.png)
+![Terminal instrumentos 00](../../../../images/terminal-securities-00.png)
 
 El instrumento seleccionado en la tabla se muestra en el panel **Propiedades** de la misma área de trabajo. Si el gráfico del área todavía no tiene un instrumento para el que registra órdenes, el instrumento seleccionado pasa a ser ese instrumento.
 

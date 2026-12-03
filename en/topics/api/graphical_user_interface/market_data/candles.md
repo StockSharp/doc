@@ -1,6 +1,6 @@
 # Candles
 
-![Screenshot: candle table](../../../../images/gui_candlemessagegrid.png)
+![Screenshot: candle table](../../../../images/gui-candle-message-grid.png)
 
 [CandleMessageGrid](xref:StockSharp.Xaml.CandleMessageGrid) - a candle table. It shows the open, high, low and close prices, the volumes, the open interest and the state of every candle.
 

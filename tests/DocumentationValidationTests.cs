@@ -33,6 +33,7 @@ public sealed class DocumentationValidationTests : BaseTestClass
 	private const string LocalizedAuditReportFileName = "LOCALIZED_AUDIT_REPORT.md";
 
 	private static readonly string _repoRoot = FindRepoRoot();
+	private static readonly Regex _markdownImage = new(@"!\[(?<alt>(?:\\.|[^\]\\])*)\]\((?<url>[^\r\n)]*)\)", RegexOptions.CultureInvariant);
 
 	private static readonly string[] _stockSharpSiteLanguages =
 	[
@@ -1591,7 +1592,6 @@ public sealed class DocumentationValidationTests : BaseTestClass
 		{
 			if (text.Contains("Download Key File", StringComparison.Ordinal)
 				|| text.Contains("products/download", StringComparison.OrdinalIgnoreCase)
-				|| text.Contains("download_installer.png", StringComparison.OrdinalIgnoreCase)
 				|| text.Contains("dotnet.microsoft.com/download", StringComparison.OrdinalIgnoreCase))
 				return;
 
@@ -1613,7 +1613,7 @@ public sealed class DocumentationValidationTests : BaseTestClass
 				var markdown = ReadAllText(file);
 
 				foreach (var (text, line) in EnumerateUserVisibleMarkdownLines(markdown))
-					AddErrorIfMatched(file, line, "visible text", text);
+					AddErrorIfMatched(file, line, "visible text", _markdownImage.Replace(text, " "));
 
 				foreach (var altText in EnumerateMarkdownImageAltTexts(markdown))
 					AddErrorIfMatched(file, altText.Line, "image alt text", altText.Text);
@@ -2536,6 +2536,21 @@ public sealed class DocumentationValidationTests : BaseTestClass
 				errors.Add($"{RelativeToRepo(path)}: content file and directory names must be lowercase.");
 			}
 		}
+
+		AssertNoErrors(errors);
+	}
+
+	[TestMethod]
+	public void ImageFileNamesUseKebabCase()
+	{
+		var errors = GetContentLanguages()
+			.SelectMany(lang => Directory.EnumerateFiles(Path.Combine(_repoRoot, lang), "*", SearchOption.AllDirectories))
+			.Where(path => Path.GetExtension(path).ToLowerInvariant() is
+				".png" or ".jpg" or ".jpeg" or ".svg" or ".gif" or ".webp" or ".bmp" or ".ico" or ".tif" or ".tiff" or ".avif")
+			.Where(path => !Regex.IsMatch(Path.GetFileNameWithoutExtension(path), @"\A[a-z0-9]+(?:-[a-z0-9]+)*\z", RegexOptions.CultureInvariant))
+			.Select(path => $"{RelativeToRepo(path)}: use lowercase words separated by hyphens in image file names.")
+			.Order(StringComparer.Ordinal)
+			.ToArray();
 
 		AssertNoErrors(errors);
 	}
@@ -10270,9 +10285,11 @@ public sealed class DocumentationValidationTests : BaseTestClass
 
 				for (var text = reader.ReadLine(); text is not null; text = reader.ReadLine(), line++)
 				{
+					var visibleText = _markdownImage.Replace(text, "${alt}");
+
 					foreach (var phrase in phrases)
 					{
-						if (!ContainsStandaloneText(text, phrase))
+						if (!ContainsStandaloneText(visibleText, phrase))
 							continue;
 
 						errors.Add($"{RelativeToRepo(file)}:{line}: indicator formula or label keeps English text '{phrase}'. Localize formula labels and explanatory parameter names.");
@@ -13451,7 +13468,7 @@ public sealed class DocumentationValidationTests : BaseTestClass
 	{
 		var lineStarts = GetLineStarts(markdown);
 
-		foreach (Match match in Regex.Matches(markdown, @"!\[(?<alt>(?:\\.|[^\]\\])*)\]\((?<url>[^\r\n)]*)\)", RegexOptions.CultureInvariant))
+		foreach (Match match in _markdownImage.Matches(markdown))
 		{
 			var text = NormalizeMarkdownImageAltTextForTranslationCheck(match.Groups["alt"].Value);
 			if (text.Length == 0)

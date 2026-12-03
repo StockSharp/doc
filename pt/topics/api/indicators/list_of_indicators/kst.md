@@ -80,7 +80,7 @@ O indicador KST pode ser interpretado da seguinte forma:
    - Valores positivos do KST indicam predominância de sentimento altista
    - Valores negativos do KST indicam predominância de sentimento baixista
 
-![Gráfico do indicador KST](../../../../images/indicator_kst.png)
+![Gráfico do indicador KST](../../../../images/indicator-kst.png)
 
 ## Ver Também
 

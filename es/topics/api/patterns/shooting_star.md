@@ -10,7 +10,7 @@ Estrella fugaz es un patrón de velas de reversión bajista que se forma en una 
 - Sin sombra inferior o con una muy corta (BS == 0).
 - Se forma en una tendencia alcista.
 
-![Patrón de estrella fugaz](../../../images/shootingstarpattern.png)
+![Patrón de estrella fugaz](../../../images/candle-pattern-shooting-star.png)
 
 ### Interpretación
 

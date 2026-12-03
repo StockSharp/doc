@@ -9,7 +9,7 @@ Marubozu branco é um padrão de velas altista caracterizado pela ausência de s
 - O preço de abertura é igual ao mínimo da vela e o preço de fecho é igual ao máximo da vela.
 - Representa um forte movimento altista, em que os compradores controlaram o preço durante todo o período.
 
-![Padrão marubozu branco](../../../images/whitemarubozu.png)
+![Padrão marubozu branco](../../../images/candle-pattern-white-marubozu.png)
 
 ### Interpretação
 

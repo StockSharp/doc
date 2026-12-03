@@ -13,9 +13,9 @@ Cómo trabajar con velas se muestra en el ejemplo ubicado en la carpeta *Samples
 
 Las siguientes imágenes muestran los gráficos de [TimeFrameCandleMessage](xref:StockSharp.Messages.TimeFrameCandleMessage) y [RangeCandleMessage](xref:StockSharp.Messages.RangeCandleMessage):
 
-![Ejemplo de velas por intervalo temporal](../../images/sample_timeframecandles.png)
+![Ejemplo de velas por intervalo temporal](../../images/sample-time-frame-candles.png)
 
-![Ejemplo de velas por rango](../../images/sample_rangecandles.png)
+![Ejemplo de velas por rango](../../images/sample-range-candles.png)
 
 ## Inicio de la recepción de datos
 

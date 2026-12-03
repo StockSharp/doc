@@ -14,7 +14,7 @@
 - **搜索列...** — 用于显示和隐藏列的窗口；
 - **重置** — 将表格恢复为初始外观。
 
-![Terminal 表格菜单 00](../../../images/terminal_tables_00.png)
+![Terminal 表格菜单 00](../../../images/terminal-tables-00.png)
 
 ## 列菜单
 
@@ -29,7 +29,7 @@
 - **冻结左侧**、**冻结右侧**、**取消冻结** — 冻结的列在表格横向滚动时保持不动；
 - **重置** 该列或整个表格。
 
-![Terminal 列菜单 00](../../../images/terminal_tables_01.png)
+![Terminal 列菜单 00](../../../images/terminal-tables-01.png)
 
 表格的外观（显示哪些列、列的顺序和宽度）会与窗口布局一起保存。
 

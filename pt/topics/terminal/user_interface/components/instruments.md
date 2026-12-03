@@ -2,9 +2,9 @@
 
 O componente **Instrumentos** (o título do painel é **Instrumentos**) é uma tabela com instrumentos que apresenta informações sobre todos os instrumentos selecionados.
 
-Para adicionar um novo instrumento, clique no botão ![Designer botão Adicionar 00](../../../../images/designer_creation_tool_00.png). Abre-se a janela de seleção de instrumentos: tem pesquisa, filtro por tipo de instrumento e por mercado, e enquanto a lista de instrumentos é carregada, por baixo da tabela vê-se uma barra de carregamento. O botão **Excluir instrumentos** retira da tabela os instrumentos selecionados.
+Para adicionar um novo instrumento, clique no botão ![Designer botão Adicionar 00](../../../../images/designer-creation-tool-00.png). Abre-se a janela de seleção de instrumentos: tem pesquisa, filtro por tipo de instrumento e por mercado, e enquanto a lista de instrumentos é carregada, por baixo da tabela vê-se uma barra de carregamento. O botão **Excluir instrumentos** retira da tabela os instrumentos selecionados.
 
-![Terminal instrumentos 00](../../../../images/terminal_securities_00.png)
+![Terminal instrumentos 00](../../../../images/terminal-securities-00.png)
 
 O instrumento selecionado na tabela é mostrado no painel **Propriedades** da mesma área de trabalho. Se o gráfico da área ainda não tiver um instrumento para o qual regista ordens, o instrumento selecionado passa a sê-lo.
 

@@ -42,7 +42,7 @@ BOP a menudo se suaviza adicionalmente mediante una media móvil para reducir la
   - Si el precio sube y BOP baja, esto puede ser una advertencia de que la tendencia alcista se está debilitando.
   - Si el precio cae y BOP aumenta, esto puede indicar un posible fin de la tendencia a la baja.
 
-![Gráfico del indicador BOP](../../../../images/indicator_balance_of_power.png)
+![Gráfico del indicador BOP](../../../../images/indicator-balance-of-power.png)
 
 ## Véase también
 

@@ -9,7 +9,7 @@ Harami bajista es un patrón de velas de reversión compuesto por dos velas que 
 - El cuerpo de la segunda vela está completamente contenido dentro del cuerpo de la primera vela (O < pC) y (C > pO).
 - Se forma en una tendencia alcista.
 
-![Patrón Harami bajista](../../../images/bearishharamipattern.png)
+![Patrón Harami bajista](../../../images/candle-pattern-bearish-harami.png)
 
 ### Interpretación
 

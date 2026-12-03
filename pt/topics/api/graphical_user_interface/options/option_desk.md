@@ -4,7 +4,7 @@ O componente gráfico [OptionDesk](xref:StockSharp.Xaml.OptionDesk) é uma tabel
 
 Abaixo está o exemplo **OptionCalculator**, que utiliza este componente. O código-fonte do exemplo pode ser encontrado na pasta *Samples\/06\_Strategies\/09\_LiveOptionsQuoting*.
 
-![Captura de ecrã de Mesa de opções](../../../../images/option_desk.png)
+![Captura de ecrã de Mesa de opções](../../../../images/option-desk.png)
 
 ## Exemplo OptionCalculator
 

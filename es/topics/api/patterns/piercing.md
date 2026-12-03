@@ -9,7 +9,7 @@ Penetrante es un patrón de velas de reversión alcista compuesto por dos velas 
 - El precio de cierre de la segunda vela penetra profundamente en el cuerpo de la primera vela, cerrando por encima del punto medio de la primera vela (C > (pB / 2 + pC)).
 - Se forma en una tendencia bajista.
 
-![Patrón Penetrante](../../../images/piercingpattern.png)
+![Patrón Penetrante](../../../images/candle-pattern-piercing.png)
 
 ### Interpretación
 

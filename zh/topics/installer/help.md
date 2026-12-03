@@ -2,7 +2,7 @@
 
 **帮助** 页面可以通过[安装程序](../installer.md)窗口顶部的同名选项卡打开。
 
-![安装程序：帮助](../../images/installer_help.png)
+![安装程序：帮助](../../images/installer-help.png)
 
 该页面汇集了用户最常从[安装程序](../installer.md)访问的链接：**文档**、**YouTube**、**Telegram**（支持聊天）、**Twitter**、**Dzen** 和 **GitHub**。链接会在系统默认浏览器中打开。页面底部是可用于联系公司的电子邮件地址。
 

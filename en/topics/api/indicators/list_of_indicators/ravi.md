@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [RangeActionVerificationIndex](xref:StockSharp.Algo.Indicators.RangeActionVerificationIndex) class. 
 
-![IndicatorRangeActionVerificationIndex](../../../../images/indicatorrangeactionverificationindex.png)
+![IndicatorRangeActionVerificationIndex](../../../../images/indicator-range-action-verification-index.png)
 
 ## Recommended content
 

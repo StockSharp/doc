@@ -83,7 +83,7 @@ The Kase Peak Oscillator can be interpreted as follows:
    - KPO is often used with other technical indicators to confirm signals
    - Particularly effective when combined with trend indicators and support/resistance levels
 
-![indicator_kase_peak_oscillator](../../../../images/indicator_kase_peak_oscillator.png)
+![indicator_kase_peak_oscillator](../../../../images/indicator-kase-peak-oscillator.png)
 
 ## See Also
 

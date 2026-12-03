@@ -4,13 +4,13 @@
 
 利用可能な更新を手動で確認するには、ウィンドウ左上の円形の矢印ボタンをクリックします。
 
-![インストーラーの強制更新](../../images/force_update_installer.png)
+![インストーラーの強制更新](../../images/installer-force-update.png)
 
 プログラムの更新が利用可能な場合、[インストーラー](../installer.md) がその旨を通知します。
 
 次に、ボタンをクリックする必要があります。
 
-![インストーラーを更新](../../images/updat_installer.png)
+![インストーラーを更新](../../images/installer-update-app.png)
 
 [インストーラー](../installer.md) は、プログラムウィンドウの **"X"** をクリックしても終了せず、ツールバーを使用して終了します。
 

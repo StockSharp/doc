@@ -51,7 +51,7 @@ O cálculo do RMI é efetuado em vários passos:
    RMI = 100 - (100 / (1 + RS))
    ```
 
-![Gráfico do indicador RMI](../../../../images/indicator_relative_momentum_index.png)
+![Gráfico do indicador RMI](../../../../images/indicator-relative-momentum-index.png)
 
 ## Ver também
 

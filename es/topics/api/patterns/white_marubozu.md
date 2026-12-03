@@ -9,7 +9,7 @@ Marubozu blanco es un patrón de velas alcista caracterizado por la ausencia de 
 - El precio de apertura es igual al mínimo de la vela, y el precio de cierre es igual al máximo de la vela.
 - Representa un fuerte movimiento alcista, donde los compradores controlaron el precio durante todo el período.
 
-![Patrón Marubozu blanco](../../../images/whitemarubozu.png)
+![Patrón Marubozu blanco](../../../images/candle-pattern-white-marubozu.png)
 
 ### Interpretación
 

@@ -1,6 +1,6 @@
 # Precios de ejercicio
 
-![Captura de Precios de ejercicio](../../../../../../images/designer_derivatives_00.png)
+![Captura de Precios de ejercicio](../../../../../../images/designer-derivatives-00.png)
 
 El cubo se usa para obtener una lista de opciones por un filtro especificado.
 

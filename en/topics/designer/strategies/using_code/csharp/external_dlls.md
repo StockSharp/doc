@@ -8,4 +8,4 @@ When creating content from **Source Code**, along with [API](../../../../api.md)
 
 The reference table shows the name, path and status of each reference, and the **Search** line above it finds a reference in a long list. If a reference cannot be added, the reason is shown in red under the table.
 
-![Designer Add Dll Lib](../../../../../images/designer_add_dll_lib.png)
+![Designer Add Dll Lib](../../../../../images/designer-add-dll-lib.png)

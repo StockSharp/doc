@@ -1,6 +1,6 @@
 # Orderregistrierung
 
-![Designer Positionseröffnung 00](../../../../../../images/designer_position_opening_00.png)
+![Designer Positionseröffnung 00](../../../../../../images/designer-position-opening-00.png)
 
 Die Komponente „Orderregistrierung“ wird verwendet, um Handelsorders für ein ausgewähltes Instrument zu platzieren.
 
@@ -34,7 +34,7 @@ Die Komponente „Orderregistrierung“ wird verwendet, um Handelsorders für ei
 
 Öffnen Sie **Zusatzbedingungen** in den Parametern des Bausteins. Das Beispiel zeigt **Take-Profit + Stop** für **QUIK LUA. Transaktionen** mit einem Stopp-Preis von 123.
 
-![Orderregistrierung Bildschirmfoto](../../../../../../images/designer_conditional_application.png)
+![Orderregistrierung Bildschirmfoto](../../../../../../images/designer-conditional-application.png)
 
 - **Verbindung** - die Verbindung, über die die Order platziert wird.
 - **Stop-Order-Typ** - der Typ der Stop-Order.

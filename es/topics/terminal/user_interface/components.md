@@ -2,7 +2,7 @@
 
 Durante la negociación hay que ver el mercado, las órdenes y las posiciones propias. Para ello, al [área de trabajo](workspace.md) se añaden componentes gráficos con los botones de la franja vertical del borde derecho del área. Cada pulsación abre un panel más de ese tipo.
 
-![Terminal componentes 00](../../../images/terminal_components_00.png)
+![Terminal componentes 00](../../../images/terminal-components-00.png)
 
 - [Instrumentos](components/instruments.md) - tabla con instrumentos que muestra información sobre todos los instrumentos seleccionados.
 - [Level 1](components/level_1.md) - tabla con el historial de cambios de Level 1 para los instrumentos seleccionados.

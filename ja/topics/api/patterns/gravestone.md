@@ -9,7 +9,7 @@
 - 下ヒゲがない (BS == 0)。
 - 流れ星 に似ているが、実体が中立的 (doji)。
 
-![墓石 パターン](../../../images/gravestonepattern.png)
+![墓石 パターン](../../../images/candle-pattern-gravestone.png)
 
 ### 解釈
 

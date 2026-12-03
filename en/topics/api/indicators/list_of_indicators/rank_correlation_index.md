@@ -28,7 +28,7 @@ When multiplied by 100 the indicator ranges between −100 and +100.
 
 The indicator is helpful for short-term trend assessment and spotting turning points, especially when combined with momentum tools.
 
-![indicator_rank_correlation_index](../../../../images/indicator_rank_correlation_index.png)
+![indicator_rank_correlation_index](../../../../images/indicator-rank-correlation-index.png)
 
 ## See also
 

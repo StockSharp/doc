@@ -10,8 +10,8 @@ Wenn die Quelle keine erweiterten Informationen für ein Instrument enthält, bl
 
 Um die erforderlichen erweiterten Informationen auszuwählen, gehen Sie wie folgt vor:
 
-1. Klicken Sie im Panel **Instrumente** auf die Schaltfläche **Erweiterte Informationen**.![Erweiterte Instrumentinformationen Bildschirmfoto 1](../../../images/hydra_extensioninfo_securities.png)
-2. Es erscheint ein Fenster, in dem Sie den Pfad zur erforderlichen CSV-Datei auswählen müssen.![Erweiterte Instrumentinformationen Bildschirmfoto 2](../../../images/hydra_extensioninfo_window.png)
+1. Klicken Sie im Panel **Instrumente** auf die Schaltfläche **Erweiterte Informationen**.![Erweiterte Instrumentinformationen Bildschirmfoto 1](../../../images/hydra-extended-instrument-info-securities.png)
+2. Es erscheint ein Fenster, in dem Sie den Pfad zur erforderlichen CSV-Datei auswählen müssen.![Erweiterte Instrumentinformationen Bildschirmfoto 2](../../../images/hydra-extended-instrument-info-window.png)
 
 Unten sehen Sie ein Beispiel einer **CSV**-Datei mit erweiterten Informationen. Die Werte werden durch Semikolons getrennt: Die erste Zeile enthält die Namen der Eigenschaften, die zweite ihre Typen und jede weitere Zeile die Kennung eines Instruments und die Werte seiner Eigenschaften:
 

@@ -9,7 +9,7 @@ O perfil é recalculado sobre todas as barras visíveis — desloque e amplie o 
 ```chart-demo volume-profile
 ```
 
-![Perfil de volume com ponto de controlo e área de valor](../../../../images/chart_volume_profile.png)
+![Perfil de volume com ponto de controlo e área de valor](../../../../images/chart-volume-profile.png)
 
 ## Configuração
 

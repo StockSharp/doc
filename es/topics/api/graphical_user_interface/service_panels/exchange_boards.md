@@ -1,6 +1,6 @@
 # Plazas
 
-![Captura de pantalla: catálogo de plazas de negociación](../../../../images/gui_exchangeboardspanel.png)
+![Captura de pantalla: catálogo de plazas de negociación](../../../../images/gui-exchange-boards-panel.png)
 
 [ExchangeBoardsPanel](xref:StockSharp.Xaml.ExchangeBoardsPanel) - un catálogo de plazas [ExchangeBoard](xref:StockSharp.BusinessEntities.ExchangeBoard). Para cada plaza se definen el código, la bolsa, la zona horaria y el horario de funcionamiento.
 

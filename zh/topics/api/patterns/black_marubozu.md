@@ -9,7 +9,7 @@
 - 开盘价等于K线的最高价，收盘价等于K线的最低价。
 - 表示强烈的看跌走势，期间卖方控制了价格。
 
-![黑色光头光脚阴线形态](../../../images/blackmarubozu.png)
+![黑色光头光脚阴线形态](../../../images/candle-pattern-black-marubozu.png)
 
 ### 解释
 

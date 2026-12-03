@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [ChandeMomentumOscillator](xref:StockSharp.Algo.Indicators.ChandeMomentumOscillator) class. 
 
-![IndicatorChandeMomentumOscillator](../../../../images/indicatorchandemomentumoscillator.png)
+![IndicatorChandeMomentumOscillator](../../../../images/indicator-chande-momentum-oscillator.png)
 
 ## Recommended content
 

@@ -14,7 +14,7 @@ CLOSE(i) — the closing price of the current bar;
 CLOSE(i - n) — the closing price of n bars back.  
 
 
-![IndicatorMomentum](../../../../images/indicatormomentum.png)
+![IndicatorMomentum](../../../../images/indicator-momentum.png)
 
 ## See Also
 

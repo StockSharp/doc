@@ -9,7 +9,7 @@ Estrela da noite é um padrão de velas de reversão baixista composto por três
 - A terceira vela é preta (baixista), com preço de abertura superior ao preço de fecho e um corpo grande ((O > C) && (B > pB * 2)), que fecha profundamente dentro do corpo da primeira vela.
 - Forma-se numa tendência ascendente.
 
-![Padrão estrela da tarde](../../../images/eveningstarpattern.png)
+![Padrão estrela da tarde](../../../images/candle-pattern-evening-star.png)
 
 ### Interpretação
 

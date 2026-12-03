@@ -4,7 +4,7 @@
 
 **Level 1** には、必要な銘柄を選択するためのフィルターがあります。
 
-![Terminal レベル1 表示 00](../../../../images/terminal_level1_00.png)
+![Terminal レベル1 表示 00](../../../../images/terminal-level-1-00.png)
 
 ## 推奨コンテンツ
 

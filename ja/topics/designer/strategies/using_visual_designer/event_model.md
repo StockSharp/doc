@@ -6,7 +6,7 @@
 
 この例では、[板情報](elements/market_depths/order_book.md) キューブが更新のたびに接続先の [コンバーター](elements/converters/converter.md) にデータを渡します。コンバーターは `Bids[4].Price` を読み取り、買い板の第 5 レベルの価格を出力につながるキューブへ渡します。
 
-![Designer イベントモデル 00](../../../../images/designer_event_model_00.png)
+![Designer イベントモデル 00](../../../../images/designer-event-model-00.png)
 
 ## 推奨コンテンツ
 

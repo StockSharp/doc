@@ -2,7 +2,7 @@
 
 `OptionSmileWidget` dibuja la sonrisa de volatilidad de una serie de opciones: la volatilidad implícita de las call y de las put por strike, dos líneas en una misma escala. El gráfico lo construye el motor del paquete `@stocksharp/chart`, declarado como dependencia de pares (peer).
 
-![Sonrisa de volatilidad por los strikes de la cadena de opciones](../../../../images/javascript_controls_option_smile.png)
+![Sonrisa de volatilidad por los strikes de la cadena de opciones](../../../../images/javascript-controls-option-smile.png)
 
 ## Creación y actualización
 

@@ -1,6 +1,6 @@
 # 注文登録
 
-![Designer ポジション開始 00](../../../../../../images/designer_position_opening_00.png)
+![Designer ポジション開始 00](../../../../../../images/designer-position-opening-00.png)
 
 「注文登録」コンポーネントは、選択した銘柄の取引注文を発注するために使用します。
 
@@ -34,7 +34,7 @@
 
 要素のパラメーターで **追加条件** を開きます。例では **QUIK LUA. トランザクション** の **利益確定 + ストップロス** を選び、ストップ価格を 123 に設定しています。
 
-![注文登録 のスクリーンショット](../../../../../../images/designer_conditional_application.png)
+![注文登録 のスクリーンショット](../../../../../../images/designer-conditional-application.png)
 
 - **接続** - 注文が発注される接続。
 - **ストップ注文タイプ** - ストップ注文のタイプ。

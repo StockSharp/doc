@@ -2,7 +2,7 @@
 
 Для всех продуктов [S\#](../../../../api.md) графическая настройка подключения выполняется в экранной форме [Окно настройки подключений](../../../graphical_user_interface/connection_settings_window.md):
 
-![Настройки GUI API OpenECry GainFutures](../../../../../images/api_gui_settings_openecry_gainfutures.png)
+![Настройки GUI API OpenECry GainFutures](../../../../../images/api-connector-openecry-gainfutures-settings.png)
 
 - **Адрес** \- Адрес сервера.
 - **Логин** \- Логин.

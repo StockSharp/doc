@@ -2,7 +2,7 @@
 
 `OptionDeskWidget` 显示期权链中的一个系列：左侧是看涨，右侧对称显示看跌，中间是行权价和内在价值。成交量、未平仓合约和波动率不仅以数字输出，还以色条呈现，因此这条链可以通过形状来阅读，而不只是数值。
 
-![以行权价为中心、两侧为看涨和看跌的期权 T 型报价表](../../../../images/javascript_controls_option_desk.png)
+![以行权价为中心、两侧为看涨和看跌的期权 T 型报价表](../../../../images/javascript-controls-option-desk.png)
 
 ## 创建和更新
 

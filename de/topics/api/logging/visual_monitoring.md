@@ -2,7 +2,7 @@
 
 Zur Vereinfachung des Monitorings können Sie die spezielle Komponente [Monitor](xref:StockSharp.Xaml.Monitor) verwenden. Siehe auch [Visuelle Protokollierungskomponenten](../graphical_user_interface/logging.md).
 
-![GUI-Protokollanzeige](../../../images/gui_logcontrol.png)
+![GUI-Protokollanzeige](../../../images/gui-log-control.png)
 
 Dieses Fenster ermöglicht die Anzeige von Nachrichten aus allen [ILogSource](xref:Ecng.Logging.ILogSource):
 

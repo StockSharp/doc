@@ -101,4 +101,4 @@ namespace StockSharp.Algo.Analytics
 
 ## 执行结果
 
-![创建脚本](../../../images/hydra_analytics_chart.png)
+![创建脚本](../../../images/hydra-analytics-chart.png)

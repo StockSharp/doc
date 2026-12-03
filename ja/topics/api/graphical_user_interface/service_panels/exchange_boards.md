@@ -1,6 +1,6 @@
 # 市場
 
-![スクリーンショット: 取引市場の一覧](../../../../images/gui_exchangeboardspanel.png)
+![スクリーンショット: 取引市場の一覧](../../../../images/gui-exchange-boards-panel.png)
 
 [ExchangeBoardsPanel](xref:StockSharp.Xaml.ExchangeBoardsPanel) - [ExchangeBoard](xref:StockSharp.BusinessEntities.ExchangeBoard) 市場の一覧です。市場ごとにコード、取引所、タイムゾーン、営業スケジュールを設定します。
 

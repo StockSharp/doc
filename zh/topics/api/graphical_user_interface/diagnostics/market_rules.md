@@ -1,6 +1,6 @@
 # 活动规则
 
-![屏幕截图: 活动规则表格](../../../../images/gui_marketrulegrid.png)
+![屏幕截图: 活动规则表格](../../../../images/gui-market-rule-grid.png)
 
 [MarketRuleGrid](xref:StockSharp.Xaml.MarketRuleGrid) - 由策略或连接器创建的 [IMarketRule](xref:StockSharp.Algo.IMarketRule) 规则表格。显示规则名称、暂停标志和活动标志。
 

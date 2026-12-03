@@ -2,7 +2,7 @@
 
 Um ein neues Analyseskript zu erstellen, öffnen Sie im linken Panel die Registerkarte **Analytik**, wählen Sie die Sprache des Skripts und eine Vorlage für einen schnellen Einstieg und klicken Sie auf **Hinzufügen**. Das Skript wird in einer eigenen Registerkarte geöffnet:
 
-![Skript ausführen 00](../../../images/hydra_analytics_main_00.png)
+![Skript ausführen 00](../../../images/hydra-analytics-main-00.png)
 
 Der Screenshot zeigt die Hauptoberflache dieser Funktion, die aus mehreren wichtigen Komponenten besteht:
 
@@ -18,11 +18,11 @@ Beim Festlegen der Parameter:
 
 - **Instrument** kann je nach Logik des Skripts auf ein oder mehrere Instrumente gesetzt werden.
 
-![Skript ausführen 01](../../../images/hydra_analytics_main_01.png)
+![Skript ausführen 01](../../../images/hydra-analytics-main-01.png)
 
 - Der Datumsbereich.
 - Der Speicher, aus dem Daten abgerufen werden sollen.
 - Der Arbeitszeitrahmen des Skripts, falls es einen verwendet.
 
-Durch Klicken auf die Schaltfläche ![Skript ausführen Bildschirmfoto](../../../images/hydra_analytics_compile.png) wird das Skript kompiliert und ausgeführt, und die Ergebnisse seiner Ausführung werden in einer neuen Registerkarte geöffnet.
+Durch Klicken auf die Schaltfläche ![Skript ausführen Bildschirmfoto](../../../images/hydra-analytics-compile.png) wird das Skript kompiliert und ausgeführt, und die Ergebnisse seiner Ausführung werden in einer neuen Registerkarte geöffnet.
 

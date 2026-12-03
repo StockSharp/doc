@@ -1,6 +1,6 @@
 # Notificación
 
-![Captura de Notificación](../../../../../../images/designer_notice_00.png)
+![Captura de Notificación](../../../../../../images/designer-notice-00.png)
 
 El cubo envía una notificación cuando llegan datos a su conector de entrada. El valor entrante se convierte en texto mediante `ToString`. Puede conectar una [Variable](../data_sources/variable.md) para enviar texto fijo, adjuntar flujos de operaciones o velas para ver sus detalles, o usar los cubos [Formato de cadena](string_format.md) y [Concatenación de cadenas](string_concat.md) para preparar un mensaje personalizado.
 

@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[AverageDirectionalIndex](xref:StockSharp.Algo.Indicators.AverageDirectionalIndex) を使用する必要があります。
 
-![ADX のチャート](../../../../images/indicatoraveragedirectionalindex.png)
+![ADX のチャート](../../../../images/indicator-average-directional-index.png)
 
 ## 推奨コンテンツ
 

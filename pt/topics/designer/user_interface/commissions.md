@@ -4,7 +4,7 @@ No painel [Definições de testes históricos](components/backtesting_settings.m
 
 Na janela **Comissões**, deve selecionar o tipo de comissão, definir o valor da comissão e a condição sob a qual a comissão será cobrada.
 
-![Designer Regra de comissão](../../../images/designer_commission_rule.png)
+![Designer Regra de comissão](../../../images/designer-commission-rule.png)
 
 ### Lista de tipos de comissão
 

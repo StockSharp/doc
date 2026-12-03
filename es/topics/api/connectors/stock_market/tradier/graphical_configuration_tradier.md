@@ -2,7 +2,7 @@
 
 Para todos los productos StockSharp, la configuración gráfica de la conexión se realiza en el formulario de pantalla [Ventana de configuración de conexión](../../../graphical_user_interface/connection_settings_window.md):
 
-![Configuración de API GUI Tradier](../../../../../images/api_gui_settings_tradier.png)
+![Configuración de API GUI Tradier](../../../../../images/api-connector-tradier-settings.png)
 
 - **Token** - Token de autorización.
 - **Demostración** - Modo demo.
@@ -16,15 +16,15 @@ Proceso de autorización OAuth:
 
 1. Al hacer clic en el botón "Comprobar", se abrirá una ventana:
 
-   ![inicio de OAuth](../../../../../images/oauth_start.png)
+   ![inicio de OAuth](../../../../../images/oauth-start.png)
 
 2. Después de hacer clic en "Iniciar", el usuario será redirigido al sitio web de Tradier para iniciar sesión:
 
-   ![Inicio de sesión Tradier](../../../../../images/api_gui_settings_tradier_2.png)
+   ![Inicio de sesión Tradier](../../../../../images/api-connector-tradier-settings-2.png)
 
 3. En el sitio web de Tradier, debe permitir a la aplicación StockSharp el acceso a operaciones de negociación:
 
-   ![Permisos de Tradier](../../../../../images/api_gui_settings_tradier_3.png)
+   ![Permisos de Tradier](../../../../../images/api-connector-tradier-settings-3.png)
 
 4. Después de eso, será redirigido de vuelta al sitio web de StockSharp y el programa iniciará sesión automáticamente.
 

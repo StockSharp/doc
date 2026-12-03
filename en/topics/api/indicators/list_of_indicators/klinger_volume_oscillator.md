@@ -89,7 +89,7 @@ The Klinger Volume Oscillator can be interpreted as follows:
    - KVO allows assessment of price and volume movement consistency
    - Strong volume in the trend direction leads to more extreme KVO values
 
-![indicator_klinger_volume_oscillator](../../../../images/indicator_klinger_volume_oscillator.png)
+![indicator_klinger_volume_oscillator](../../../../images/indicator-klinger-volume-oscillator.png)
 
 ## See Also
 

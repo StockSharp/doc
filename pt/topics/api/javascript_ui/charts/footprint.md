@@ -9,7 +9,7 @@ Aproxime o zoom para ler as células individuais — o footprint só é legível
 ```chart-demo footprint
 ```
 
-![Gráfico de footprint](../../../../images/chart_footprint.png)
+![Gráfico de footprint](../../../../images/chart-footprint.png)
 
 ## Configuração
 

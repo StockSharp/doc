@@ -1,6 +1,6 @@
 # Transactions and trades
 
-![Screenshot: table of execution messages](../../../../images/gui_executiongrid.png)
+![Screenshot: table of execution messages](../../../../images/gui-execution-grid.png)
 
 [ExecutionGrid](xref:StockSharp.Xaml.ExecutionGrid) - a universal table of [ExecutionMessage](xref:StockSharp.Messages.ExecutionMessage) messages. A single control shows tick trades, order log and own transactions \- the kind of data is set by [ExecutionMessage.DataTypeEx](xref:StockSharp.Messages.ExecutionMessage.DataTypeEx).
 

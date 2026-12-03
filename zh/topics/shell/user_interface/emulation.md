@@ -2,11 +2,11 @@
 
 **模拟** 选项卡在历史数据上运行策略。这不需要连接：每次运行都通过自己的模拟连接器从磁盘读取历史数据。
 
-![Shell 仿真 00](../../../images/shell_emulation_00.png)
+![Shell 仿真 00](../../../images/shell-emulation-00.png)
 
 该区域的结构与[实盘](real_time.md)相同：顶部是带按钮的 **策略** 表格，左侧是所选策略的面板，右侧是包含运行产生的全部结果的选项卡。不同之处在于策略面板上有两个选项卡，结果中还有 **优化** 选项卡。
 
-![Shell 模拟：运行设置](../../../images/shell_backtest_settings_00.png)
+![Shell 模拟：运行设置](../../../images/shell-backtest-settings-00.png)
 
 ## 运行参数
 
@@ -32,7 +32,7 @@
 
 **开始** 按钮会启动运行，面板标题下方的进度条显示已完成的部分。历史数据结束时运行会自动结束；**取消** 按钮可提前停止运行。
 
-![Shell 模拟：运行结果](../../../images/shell_backtest_run_00.png)
+![Shell 模拟：运行结果](../../../images/shell-backtest-run-00.png)
 
 运行期间及运行结束后，策略表格中显示的内容与实盘交易时相同：状态、持仓、订单和成交数量以及盈亏。
 
@@ -53,11 +53,11 @@
 
 图表上显示运行所用交易品种的K线，以及其上的策略成交标记。
 
-![Shell 模拟：图表](../../../images/shell_backtest_chart_00.png)
+![Shell 模拟：图表](../../../images/shell-backtest-chart-00.png)
 
 ### 统计
 
-![Shell 模拟：统计](../../../images/shell_backtest_statistics_00.png)
+![Shell 模拟：统计](../../../images/shell-backtest-statistics-00.png)
 
 统计信息按部分分组：盈亏、成交、订单、延迟。其中包括净利润、以金额和百分比表示的最大回撤、盈利和亏损成交的数量、每笔成交的平均利润、盈利因子，以及夏普、索提诺、卡玛和斯特林比率。
 
@@ -67,17 +67,17 @@
 
 收益曲线显示运行期间策略结果的变化情况。
 
-![Shell 模拟：盈亏](../../../images/shell_backtest_equity_00.png)
+![Shell 模拟：盈亏](../../../images/shell-backtest-equity-00.png)
 
 ### 订单和成交
 
 **委托** 选项卡显示策略提交的全部内容：每个订单的时间、方向、类型、数量、价格和状态。
 
-![Shell 模拟：订单](../../../images/shell_backtest_orders_00.png)
+![Shell 模拟：订单](../../../images/shell-backtest-orders-00.png)
 
 **我的成交** 选项卡显示这些订单中已执行的部分。
 
-![Shell 模拟：成交](../../../images/shell_backtest_trades_00.png)
+![Shell 模拟：成交](../../../images/shell-backtest-trades-00.png)
 
 ## 推荐内容
 

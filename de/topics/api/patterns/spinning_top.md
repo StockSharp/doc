@@ -9,7 +9,7 @@ Kreisel ist ein Candlestick-Muster, das durch einen kleinen Kerzenkörper sowie 
 - Weist auf ein Gleichgewicht zwischen Bullen und Bären hin.
 - Spiegelt Marktunsicherheit und eine mögliche Trendänderung wider.
 
-![Spinning-Top-Muster](../../../images/spinningtop.png)
+![Spinning-Top-Muster](../../../images/candle-pattern-spinning-top.png)
 
 ### Interpretation
 

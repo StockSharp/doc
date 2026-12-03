@@ -10,7 +10,7 @@ Sternschnuppe ist ein bärisches Umkehr-Candlestick-Muster, das in einem Aufwär
 - Kein unterer Schatten oder nur ein sehr kurzer (BS == 0).
 - Entsteht in einem Aufwärtstrend.
 
-![Shooting-Star-Muster](../../../images/shootingstarpattern.png)
+![Shooting-Star-Muster](../../../images/candle-pattern-shooting-star.png)
 
 ### Interpretation
 

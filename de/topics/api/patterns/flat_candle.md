@@ -9,7 +9,7 @@ Eine flache (neutrale) Kerze ist ein Candlestick-Muster, das entsteht, wenn Erö
 - Weist auf Neutralität oder Unentschlossenheit im Markt hin.
 - Kann eine Konsolidierung vor der Fortsetzung des bestehenden Trends oder eine mögliche Umkehr signalisieren.
 
-![Flaches Kerzenmuster](../../../images/flatcandlepattern.png)
+![Flaches Kerzenmuster](../../../images/candle-pattern-flat-candle.png)
 
 ### Interpretation
 

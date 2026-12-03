@@ -2,7 +2,7 @@
 
 Für alle [S#](../../../../api.md)-Produkte wird die grafische Konfiguration der Verbindung im [Fenster der Verbindungseinstellungen](../../../graphical_user_interface/connection_settings_window.md) durchgeführt:
 
-![API-GUI-Einstellungen ByBit](../../../../../images/api_gui_settings_bybit.png)
+![API-GUI-Einstellungen ByBit](../../../../../images/api-connector-bybit-settings.png)
 
 - **Schlüssel** - Key.
 - **Geheimnis** - Geheimer Schlüssel.

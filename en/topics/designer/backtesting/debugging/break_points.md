@@ -1,20 +1,20 @@
 # Break points
 
-To add a breakpoint, select the cube and click the ![Designer Debug 01](../../../../images/designer_debug_01.png)**Add Breakpoint** button. The breakpoints are highlighted with a red circle:
+To add a breakpoint, select the cube and click the ![Designer Debug 01](../../../../images/designer-debug-01.png)**Add Breakpoint** button. The breakpoints are highlighted with a red circle:
 
-![Designer Stopping point 00](../../../../images/designer_debug_break_points_00.png)
+![Designer Stopping point 00](../../../../images/designer-debug-break-points-00.png)
 
 When the breakpoint actuates on an element, its background changes to light red.
 The element is automatically selected, and the **Element parameters** panel displays its properties and the values of the input and output parameters.
 If you point over the input or output parameter with the mouse, a prompt appears with the parameter value.
 
-![Designer Stopping point 01](../../../../images/designer_debug_break_points_01.png)
+![Designer Stopping point 01](../../../../images/designer-debug-break-points-01.png)
 
 Breakpoints can be added both before the launch of the testing process and during the testing of the strategy on history.
 
-If you click the ![Designer Debug 01](../../../../images/designer_debug_01.png)**Breakpoints** button, a window will appear in which all breakpoints will be displayed. For each of them, an additional triggering condition can be set. For example, you can set the **True** value for the logical signal. In this case, the breakpoint will stop only if the signal value is **True**. 
+If you click the ![Designer Debug 01](../../../../images/designer-debug-01.png)**Breakpoints** button, a window will appear in which all breakpoints will be displayed. For each of them, an additional triggering condition can be set. For example, you can set the **True** value for the logical signal. In this case, the breakpoint will stop only if the signal value is **True**.
 
-![Designer Stopping point 02](../../../../images/designer_stopping_point_02.png)
+![Designer Stopping point 02](../../../../images/designer-stopping-point-02.png)
 
 ## Recommended content
 

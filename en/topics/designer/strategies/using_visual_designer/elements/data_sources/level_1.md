@@ -1,6 +1,6 @@
 # Level 1
 
-![Designer Level 1 00](../../../../../../images/designer_level_1_00.png)
+![Designer Level 1 00](../../../../../../images/designer-level-1-00.png)
 
 This block is used to receive **Level1** data for an instrument.
 

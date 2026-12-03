@@ -2,7 +2,7 @@
 
 此策略图计算反转持仓所需的订单数量。
 
-![Designer 确定成交量位置 00](../../../../../images/designer_determination_of_volume_position_00.png)
+![Designer 确定成交量位置 00](../../../../../images/designer-determination-of-volume-position-00.png)
 
 两个输入均保持未连接时，[持仓](../elements/positions/current.md)模块读取策略所选交易工具和投资组合的持仓。将其输出连接到两个**公式**模块的 `pos` 输入。
 

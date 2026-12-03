@@ -8,7 +8,7 @@
 
 
 
-![График индикатора MACD](../../../../images/indicatormovingaverageconvergencedivergence.png)
+![График индикатора MACD](../../../../images/indicator-macd.png)
 
 ## См. также
 

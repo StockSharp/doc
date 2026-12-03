@@ -1,6 +1,6 @@
 # サブスクリプション
 
-![スクリーンショット: セッション別にまとめたサブスクリプションのテーブル](../../../../images/gui_subscriptionpanel.png)
+![スクリーンショット: セッション別にまとめたサブスクリプションのテーブル](../../../../images/gui-subscription-panel.png)
 
 [SubscriptionPanel](xref:StockSharp.Xaml.SubscriptionPanel) - セッション単位でグループ化された、有効なサブスクリプションのテーブルです。各サブスクリプションについてデータ種別、メッセージ数、最終メッセージ時刻、エラー数、転送量を表示します。
 

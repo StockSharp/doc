@@ -1,6 +1,6 @@
 # ポジションの変化
 
-![スクリーンショット: ポジション変化のテーブル](../../../../images/gui_positionchangegrid.png)
+![スクリーンショット: ポジション変化のテーブル](../../../../images/gui-position-change-grid.png)
 
 [PositionChangeGrid](xref:StockSharp.Xaml.PositionChangeGrid) - [PositionChangeMessage](xref:StockSharp.Messages.PositionChangeMessage) メッセージのテーブルです。ポートフォリオ表とは異なり現在の状態ではなく変化の流れを表示し、各行が変化した値の集合を持つ 1 件のメッセージです。
 

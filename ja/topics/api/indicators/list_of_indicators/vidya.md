@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[Vidya](xref:StockSharp.Algo.Indicators.Vidya) クラスを使用する必要があります。
 
-![VIDYA のチャート](../../../../images/indicatorvidya.png)
+![VIDYA のチャート](../../../../images/indicator-vidya.png)
 
 ## 推奨コンテンツ
 

@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[DoubleExponentialMovingAverage](xref:StockSharp.Algo.Indicators.DoubleExponentialMovingAverage) クラスを使用する必要があります。 
 
-![DEMA のチャート](../../../../images/indicatordoubleexponentialmovingaverage.png)
+![DEMA のチャート](../../../../images/indicator-double-exponential-moving-average.png)
 
 ## 推奨コンテンツ
 

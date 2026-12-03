@@ -9,7 +9,7 @@ Marubozu preto é um padrão de velas baixista caracterizado pela ausência de s
 - O preço de abertura é igual ao máximo da vela, e o preço de fecho é igual ao mínimo da vela.
 - Representa um forte movimento baixista, em que os vendedores controlaram o preço durante todo o período.
 
-![Padrão marubozu preto](../../../images/blackmarubozu.png)
+![Padrão marubozu preto](../../../images/candle-pattern-black-marubozu.png)
 
 ### Interpretação
 

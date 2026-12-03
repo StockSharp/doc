@@ -4,4 +4,4 @@
 
 交互机制如图所示：
 
-![Blackwood (Fusion) 配置 截图](../../../../../images/blackwood_trader.png)
+![Blackwood (Fusion) 配置 截图](../../../../../images/blackwood-trader.png)

@@ -10,7 +10,7 @@
 - 所有三根K线的实体相对较长，影线较短。
 - 处于上升趋势的形态。
 
-![三只黑乌鸦形态](../../../images/threeblackcrowspattern.png)
+![三只黑乌鸦形态](../../../images/candle-pattern-three-black-crows.png)
 
 ### 解释
 

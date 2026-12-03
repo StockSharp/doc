@@ -2,7 +2,7 @@
 
 Für alle [S#](../../../../api.md)-Produkte erfolgt die grafische Konfiguration der Verbindung im [Fenster für Verbindungseinstellungen](../../../graphical_user_interface/connection_settings_window.md):
 
-![API-GUI-Einstellungen CoinEx](../../../../../images/api_gui_settings_coinex.png)
+![API-GUI-Einstellungen CoinEx](../../../../../images/api-connector-coinex-settings.png)
 
 - **Schlüssel** - Schlüssel.
 - **Geheimnis** - Geheimer Schlüssel.

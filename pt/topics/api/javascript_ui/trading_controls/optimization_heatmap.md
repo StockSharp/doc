@@ -2,7 +2,7 @@
 
 `OptimizationHeatmapWidget` desenha uma métrica sobre dois parâmetros: os valores do primeiro parâmetro seguem na horizontal, os do segundo na vertical e, no cruzamento, fica a célula colorida pelo que esse conjunto de parâmetros produziu. O controlo não sabe nada sobre a otimização em si — o mapa de uma métrica sobre dois eixos é o mesmo, seja qual for a forma como os pares foram calculados —, pelo que os pares são fornecidos pelo anfitrião juntamente com os nomes dos eixos e da métrica.
 
-![Mapa de calor de otimização sobre dois parâmetros](../../../../images/javascript_controls_optimization_heatmap.png)
+![Mapa de calor de otimização sobre dois parâmetros](../../../../images/javascript-controls-optimization-heatmap.png)
 
 ## Criação e atualização
 

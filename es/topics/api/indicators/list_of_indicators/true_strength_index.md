@@ -30,7 +30,7 @@ Utilice la clase [TrueStrengthIndex](xref:StockSharp.Algo.Indicators.TrueStrengt
 Debido al doble suavizado y normalización, el indicador filtra el ruido pero sigue respondiendo en comparación con los simples.
 cálculos de impulso.
 
-![Gráfico del indicador índice de fuerza verdadera](../../../../images/indicator_true_strength_index.png)
+![Gráfico del indicador índice de fuerza verdadera](../../../../images/indicator-true-strength-index.png)
 
 ## Véase también
 

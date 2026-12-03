@@ -4,7 +4,7 @@ The **Mean Deviation** indicator shows the average deviation of the price from i
 
 To use the indicator, the [MeanDeviation](xref:StockSharp.Algo.Indicators.MeanDeviation) class should be used.
 
-![IndicatorMeanDeviation](../../../../images/indicatormeandeviation.png)
+![IndicatorMeanDeviation](../../../../images/indicator-mean-deviation.png)
 
 ## See Also
 

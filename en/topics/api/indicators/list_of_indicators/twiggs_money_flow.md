@@ -50,7 +50,7 @@ Twiggs Money Flow calculation is performed in several steps:
 
 TMF values range from -1 (strong bearish signal) to +1 (strong bullish signal).
 
-![IndicatorTwiggsMoneyFlow](../../../../images/indicator_twiggs_money_flow.png)
+![IndicatorTwiggsMoneyFlow](../../../../images/indicator-twiggs-money-flow.png)
 
 ## See Also
 

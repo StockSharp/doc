@@ -12,7 +12,7 @@
 - 起動してからのプログラムの **稼働時間**。
 - **ログディレクトリ** ボタン — Terminal がログを書き込むフォルダーを開きます。
 
-![Terminal ステータスバー 00](../../../images/terminal_status_bar_00.png)
+![Terminal ステータスバー 00](../../../images/terminal-status-bar-00.png)
 
 Terminal が接続されていない間は、ティックと遅延は計測されません。バーには **0 tps** と **— ms** が表示されます。
 

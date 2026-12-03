@@ -30,7 +30,7 @@ Use the [TrueStrengthIndex](xref:StockSharp.Algo.Indicators.TrueStrengthIndex) c
 Because of the double smoothing and normalisation, the indicator filters out noise yet remains responsive compared with simple
 momentum calculations.
 
-![indicator_true_strength_index](../../../../images/indicator_true_strength_index.png)
+![indicator_true_strength_index](../../../../images/indicator-true-strength-index.png)
 
 ## See also
 

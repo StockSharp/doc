@@ -1,6 +1,6 @@
 # 取引所
 
-![スクリーンショット: 取引所の一覧](../../../../images/gui_exchangespanel.png)
+![スクリーンショット: 取引所の一覧](../../../../images/gui-exchanges-panel.png)
 
 [ExchangesPanel](xref:StockSharp.Xaml.ExchangesPanel) - 取引所の一覧です。名称と国を伴う [Exchange](xref:StockSharp.BusinessEntities.Exchange) の一覧を表示し、独自の取引所を追加できます。
 

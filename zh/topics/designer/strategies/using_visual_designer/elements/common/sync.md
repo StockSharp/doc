@@ -1,6 +1,6 @@
 ## 同步
 
-![Designer 同步 00](../../../../../../images/designer_sync_00.png)
+![Designer 同步 00](../../../../../../images/designer-sync-00.png)
 
 Synchronization 模块用于汇集并同步来自不同数据源的数据（例如不同交易品种的K线、不同时间周期的数据，或K线与成交的组合），并在收集到一定数量后将其输出。该模块适合用于创建自定义指数或套利策略。
 
@@ -20,4 +20,4 @@ Synchronization 模块用于汇集并同步来自不同数据源的数据（例�
 
 在此示例中，模块同步 `ETHUSDT@BNBFT` 和 `BTCUSDT@BNBFT` 的五分钟 K 线。转换器随后提取收盘价，公式 `a / b` 将 ETH 与 BTC 的价格比值发送至图表。只要有一根 K 线缺失，对应区间便不会生成数据点。
 
-![Designer 同步 01](../../../../../../images/designer_sync_01.png)
+![Designer 同步 01](../../../../../../images/designer-sync-01.png)

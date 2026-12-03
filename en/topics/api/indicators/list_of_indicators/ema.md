@@ -4,7 +4,7 @@ Exponential Moving Average (EMA) is a type of moving average (MA) that gives mor
 
 To use the indicator, you must use the [ExponentialMovingAverage](xref:StockSharp.Algo.Indicators.ExponentialMovingAverage) class. 
 
-![IndicatorExponentialMovingAverage](../../../../images/indicatorexponentialmovingaverage.png)
+![IndicatorExponentialMovingAverage](../../../../images/indicator-exponential-moving-average.png)
 
 ## Recommended content
 

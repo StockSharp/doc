@@ -2,7 +2,7 @@
 
 [StockSharp JavaScript 交易控件](https://github.com/StockSharp/JS-TradingControls) 是一套面向交易终端的浏览器面板。该包以 [`@stocksharp/trading-controls`](https://www.npmjs.com/package/@stocksharp/trading-controls) 的名称发布在 npm 上，可在[在线演示](https://stocksharp.github.io/JS-TradingControls/demo/)中查看所有控件。
 
-![包含成交明细、订单簿、自选交易品种列表、订单输入和表格的交易界面](../../../images/javascript_trading_controls.jpg)
+![包含成交明细、订单簿、自选交易品种列表、订单输入和表格的交易界面](../../../images/javascript-trading-controls.jpg)
 
 截图中还显示了来自独立 `@stocksharp/chart` 包的K线图。`@stocksharp/trading-controls` 包含十五个独立控件：
 

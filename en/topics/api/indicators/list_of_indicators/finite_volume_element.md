@@ -83,7 +83,7 @@ The FVE indicator can be interpreted as follows:
 6. **Support and Resistance Levels**:
    - Historical reversal points on the FVE chart can serve as guidelines for future reversals
 
-![indicator_finite_volume_element](../../../../images/indicator_finite_volume_element.png)
+![indicator_finite_volume_element](../../../../images/indicator-finite-volume-element.png)
 
 ## See Also
 

@@ -123,7 +123,7 @@ _longSmaLength = Param(nameof(LongSmaLength), 80)
 					.SetBasic(true);
 ```
 
-![estratégia parâmetros básicos e avançados](../../../images/strategy_parameters_basic_advanced.png)
+![estratégia parâmetros básicos e avançados](../../../images/strategy-parameters-basic-advanced.png)
 
 ### SetReadOnly
 

@@ -4,7 +4,7 @@ Similar to creating a [cube from a diagram](../../using_visual_designer/composit
 
 To create a cube from code, it needs to be created in the **Own elements** folder:
 
-![Designer_Source_Code_Elem_00](../../../../../images/designer_source_code_elem_00.png)
+![Designer_Source_Code_Elem_00](../../../../../images/designer-source-code-elem-00.png)
 
 In the example provided below, the cube inherits from the [DiagramExternalElement](xref:StockSharp.Diagram.DiagramExternalElement) class, and looks as follows:
 
@@ -117,7 +117,7 @@ If uncommented, the **Process** method will always be called as soon as at least
 
 To add the resulting cube to the diagram, you need to select the created cube in the palette in the **Own elements** section:
 
-![Designer_Source_Code_Elem_01](../../../../../images/designer_source_code_elem_01.png)
+![Designer_Source_Code_Elem_01](../../../../../images/designer-source-code-elem-01.png)
 
 > [!WARNING] 
 > Cubes from C# code cannot be used in strategies created in C# code. They can only be used in strategies created [from cubes](../../using_visual_designer.md).

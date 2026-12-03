@@ -1,6 +1,6 @@
 # 最適化パラメーター
 
-![スクリーンショット: 最適化パラメーターのエディタ](../../../../images/gui_optimizationparameterspanel.png)
+![スクリーンショット: 最適化パラメーターのエディタ](../../../../images/gui-optimization-parameters-panel.png)
 
 [OptimizationParametersPanel](xref:StockSharp.Xaml.OptimizationParametersPanel) \- 探索の対象となるパラメーターのエディタです。1 行が戦略の 1 つのパラメーターにあたり、チェックボックスでそれを探索に含めるかどうかを決め、その先に上下限と刻み、または値の一覧が並びます。テーブルの下には集計として、現在の設定が何回の実行になるかが表示されます。
 

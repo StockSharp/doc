@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [WeightedClosePrice](xref:StockSharp.Algo.Indicators.WeightedClosePrice) class.
 
-![IndicatorWeightedClosePrice](../../../../images/indicatorweightedcloseprice.png)
+![IndicatorWeightedClosePrice](../../../../images/indicator-weighted-close-price.png)
 
 ## Recommended content
 

@@ -65,7 +65,7 @@ A interpretação do indicador Fase lunar pode variar, pois é uma ferramenta de
 
 Note que não há evidência científica suficiente de influência direta das fases lunares nos mercados financeiros, e muitos operadores profissionais abordam estas ferramentas com ceticismo. No entanto, alguns participantes do mercado encontram valor em incluir o LP no seu arsenal analítico.
 
-![Gráfico do indicador LP](../../../../images/indicator_lunar_phase.png)
+![Gráfico do indicador LP](../../../../images/indicator-lunar-phase.png)
 
 ## Ver Também
 

@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[Highest](xref:StockSharp.Algo.Indicators.Highest) クラスを使用する必要があります。
 
-![最大値のチャート](../../../../images/indicatorhighest.png)
+![最大値のチャート](../../../../images/indicator-highest.png)
 
 ## 推奨コンテンツ
 

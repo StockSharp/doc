@@ -1,6 +1,6 @@
 ## Sincronización
 
-![Designer sincronización 00](../../../../../../images/designer_sync_00.png)
+![Designer sincronización 00](../../../../../../images/designer-sync-00.png)
 
 El bloque Synchronization está diseñado para acumular y sincronizar datos de varias fuentes (por ejemplo, velas de distintos instrumentos, distintos marcos temporales, combinaciones de velas y transacciones) y posteriormente emitirlos cuando se acumula una cierta cantidad. Este bloque es útil para crear índices personalizados o arbitraje.
 
@@ -20,4 +20,4 @@ El bloque Synchronization está diseñado para acumular y sincronizar datos de v
 
 En este ejemplo, el bloque sincroniza las velas de cinco minutos de `ETHUSDT@BNBFT` y `BTCUSDT@BNBFT`. Los convertidores extraen luego los precios de cierre y `a / b` envía al gráfico la relación entre ETH y BTC. Si falta una vela en un intervalo, no se genera un punto para ese intervalo.
 
-![Designer sincronización 01](../../../../../../images/designer_sync_01.png)
+![Designer sincronización 01](../../../../../../images/designer-sync-01.png)

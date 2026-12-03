@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[VolumeIndicator](xref:StockSharp.Algo.Indicators.VolumeIndicator) クラスを使用する必要があります。
 
-![出来高のチャート](../../../../images/indicatorvolumeindicator.png)
+![出来高のチャート](../../../../images/indicator-volume.png)
 
 ## 推奨コンテンツ
 

@@ -5,7 +5,7 @@ The absolute values of the indicator cannot provide any trading signals, unlike 
 
 To use the indicator, the [MarketFacilitationIndex](xref:StockSharp.Algo.Indicators.MarketFacilitationIndex) class should be used.
 
-![IndicatorMarketFacilitationIndex](../../../../images/indicatormarketfacilitationindex.png)
+![IndicatorMarketFacilitationIndex](../../../../images/indicator-market-facilitation-index.png)
 
 ## See Also
 

@@ -6,7 +6,7 @@
 
 [リアルタイム](user_interface/real_time.md) 領域または [エミュレーション](user_interface/emulation.md) 領域を開き、**追加** をクリックして、開いたウィンドウで **インポート** をクリックします。
 
-![Shell ストラテジーの選択](../../images/shell_add_strategy_00.png)
+![Shell ストラテジーの選択](../../images/shell-add-strategy-00.png)
 
 Designer から書き出したスキームのファイルを選択します。スキームは、付属のストラテジーと並んで、Designer での名前で一覧に表示されます。一覧の横には、インポートの結果（スキームがインポートされた、インポートがキャンセルされた、または原因付きでインポートに失敗した）が表示されます。
 

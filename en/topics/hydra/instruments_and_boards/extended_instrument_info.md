@@ -10,8 +10,8 @@ If the source does not contain extended information for an instrument, the corre
 
 To select the required extended information, you need:
 
-1. On the **Securities** panel, click the **Extended information** button![hydra Extension Info securities](../../../images/hydra_extensioninfo_securities.png)
-2. A window will appear in which you need to select the path to the required CSV file![hydra Extension Info window](../../../images/hydra_extensioninfo_window.png)
+1. On the **Securities** panel, click the **Extended information** button![hydra Extension Info securities](../../../images/hydra-extended-instrument-info-securities.png)
+2. A window will appear in which you need to select the path to the required CSV file![hydra Extension Info window](../../../images/hydra-extended-instrument-info-window.png)
 
 Below is an example of a **CSV** file of extended information. The values are separated by semicolons: the first line contains the property names, the second one their types, and each following line an instrument identifier and the values of its properties:
 

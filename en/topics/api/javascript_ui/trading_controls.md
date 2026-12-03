@@ -2,7 +2,7 @@
 
 [StockSharp JS Trading Controls](https://github.com/StockSharp/JS-TradingControls) is a set of browser panels for a trading terminal. The package is published on npm as [@stocksharp/trading-controls](https://www.npmjs.com/package/@stocksharp/trading-controls), and all controls can be viewed in the [online demo](https://stocksharp.github.io/JS-TradingControls/demo/).
 
-![Trading screen with a trade feed, order book, watchlist, order entry, and tables](../../../images/javascript_trading_controls.jpg)
+![Trading screen with a trade feed, order book, watchlist, order entry, and tables](../../../images/javascript-trading-controls.jpg)
 
 The screenshot also shows a candlestick chart from the separate `@stocksharp/chart` package. `@stocksharp/trading-controls` includes fifteen independent controls:
 

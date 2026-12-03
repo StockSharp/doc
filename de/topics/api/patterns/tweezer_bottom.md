@@ -11,7 +11,7 @@ Pinzettentief ist ein bullisches Umkehr-Candlestick-Muster aus zwei Kerzen, das 
 - Beide Kerzen haben dasselbe oder sehr nahe beieinanderliegende Tiefs.
 - Entsteht in einem Abwärtstrend.
 
-![Tweezer-Bottom-Muster](../../../images/tweezerbottompattern.png)
+![Tweezer-Bottom-Muster](../../../images/candle-pattern-tweezer-bottom.png)
 
 ### Interpretation
 

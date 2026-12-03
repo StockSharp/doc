@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [Peak](xref:StockSharp.Algo.Indicators.Peak) class. 
 
-![IndicatorPeak](../../../../images/indicatorpeak.png)
+![IndicatorPeak](../../../../images/indicator-peak.png)
 
 ## Recommended content
 

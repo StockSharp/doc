@@ -2,15 +2,15 @@
 
 **图表** 组件用于绘制所选交易品种的K线和指标。
 
-![Terminal 图形面板 00](../../../../images/terminal_panel_graphics_00.png)
+![Terminal 图形面板 00](../../../../images/terminal-panel-graphics-00.png)
 
-要添加新的图表区域，请单击 ![Designer 添加按钮 00](../../../../images/designer_creation_tool_00.png) 按钮。
+要添加新的图表区域，请单击 ![Designer 添加按钮 00](../../../../images/designer-creation-tool-00.png) 按钮。
 
 要向图表添加新元素，请右键单击图表区域中的任意位置并选择所需元素。可选元素包括K线、指标、订单和自有成交。
 
 图表左上角的图例会列出已添加的元素。取消勾选元素旁的复选框即可将其隐藏。单击齿轮图标可打开该元素的设置。
 
-![K 线序列设置](../../../../images/terminal_candle_series_settings.png)
+![K 线序列设置](../../../../images/terminal-candle-series-settings.png)
 
 ## 从图表交易
 
@@ -20,7 +20,7 @@
 - 自己的活动订单在图表上显示为其价格处的线。可以将该线拖到其他价格，订单会随之移动；线旁的叉号用于撤销订单。**取消委托** 按钮会撤销图表上的全部订单。
 - **显示快速订单输入面板** 按钮会在图表上方显示一个面板，其中包含按最优买价 **卖出** 和按最优卖价 **买** 的按钮、两者之间的价差以及订单数量。可以将该面板拖到图表上的任意位置。
 
-![Terminal 图形面板 01](../../../../images/terminal_panel_graphics_01.png)
+![Terminal 图形面板 01](../../../../images/terminal-panel-graphics-01.png)
 
 > [!WARNING]
 > 从图表提交的订单会立即发送到交易场所，不经确认。
@@ -39,21 +39,21 @@
 
 双击绘图区的空白处或时间轴，可显示所有已加载的数据。双击价格轴，可根据可见数据调整价格范围，同时保留所选的时间范围。
 
-![Terminal 图形面板 02](../../../../images/terminal_panel_graphics_02.png)
+![Terminal 图形面板 02](../../../../images/terminal-panel-graphics-02.png)
 
 在图形元素设置中，可以选择所需的图表样式，例如日本K线、柱状图、箱形图、聚类轮廓图等。
 
 使用箱形图或集群剖面图时，请在添加K线系列时启用 **成交量分布**。根据成交明细构建K线时，系列会记录每个价格档位的成交量。
 
-![Terminal 中的K线样式](../../../../images/designer_schedule_04.png)
+![Terminal 中的K线样式](../../../../images/designer-schedule-04.png)
 
 对于箱形图，还可以对K线进行分组。分组顺序通过“第二时间周期倍数”和“第三时间周期倍数”字段设置。
 
-![箱形图分组](../../../../images/designer_schedule_05.png)
+![箱形图分组](../../../../images/designer-schedule-05.png)
 
 图表上方设有工具栏，可以在其中选择自动滚动、自动缩放、图例模式以及其他通用图表设置。还可以选择要绘制到图表上的元素，包括线条、水平线、指针、矩形和文本。
 
-![Terminal 图表中的绘图](../../../../images/terminal_chart_annotations.png)
+![Terminal 图表中的绘图](../../../../images/terminal-chart-annotations.png)
 
 ## 推荐内容
 

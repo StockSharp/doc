@@ -2,6 +2,6 @@
 
 对于所有 [S#](../../../../api.md) 产品，连接的图形化配置都在[连接设置窗口](../../../graphical_user_interface/connection_settings_window.md)中完成：
 
-![API GUI 设置 Binance 历史](../../../../../images/api_gui_settings_binancehistory.png)
+![API GUI 设置 Binance 历史](../../../../../images/api-connector-binance-history-settings.png)
 
 - **检查日期** - 发送下载请求前验证请求日期。

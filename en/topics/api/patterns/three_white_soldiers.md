@@ -10,7 +10,7 @@ Three White Soldiers is a powerful bullish reversal candlestick pattern consisti
 - All three candles have relatively long bodies and short shadows.
 - Forms in a downtrend.
 
-![Three White Soldiers Pattern](../../../images/threewhitesoldierspattern.png)
+![Three White Soldiers Pattern](../../../images/candle-pattern-three-white-soldiers.png)
 
 ### Interpretation
 

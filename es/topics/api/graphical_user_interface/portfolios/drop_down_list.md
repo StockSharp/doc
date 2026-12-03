@@ -2,7 +2,7 @@
 
 [PortfolioComboBox](xref:StockSharp.Xaml.PortfolioComboBox) es un cuadro combinado para seleccionar un portafolio.
 
-![Captura de Lista desplegable](../../../../images/gui_portfoliocombobox.png)
+![Captura de Lista desplegable](../../../../images/gui-portfolio-combo-box.png)
 
 **Propiedades principales**
 

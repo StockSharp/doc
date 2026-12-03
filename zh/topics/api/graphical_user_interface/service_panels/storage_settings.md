@@ -1,6 +1,6 @@
 # 存储设置
 
-![屏幕截图: 数据存储设置面板](../../../../images/gui_storagesettingspanel.png)
+![屏幕截图: 数据存储设置面板](../../../../images/gui-storage-settings-panel.png)
 
 [StorageSettingsPanel](xref:StockSharp.Xaml.StorageSettingsPanel) - 用于选择行情数据存储位置的面板。可在本地目录与远程服务器之间切换，并设置所选方式的参数。
 

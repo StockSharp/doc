@@ -1,6 +1,6 @@
 # Optimization results
 
-![Screenshot: optimization results](../../../../images/gui_optimizationresultspanel.png)
+![Screenshot: optimization results](../../../../images/gui-optimization-results-panel.png)
 
 [OptimizationResultsPanel](xref:StockSharp.Xaml.Charting.OptimizationResultsPanel) \- three ways to read the results of a sweep, collected in one control:
 

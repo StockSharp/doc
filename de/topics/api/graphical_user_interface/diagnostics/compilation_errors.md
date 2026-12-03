@@ -1,6 +1,6 @@
 # Kompilierungsfehler
 
-![Bildschirmfoto: Tabelle der Kompilierungsfehler](../../../../images/gui_errorsgrid.png)
+![Bildschirmfoto: Tabelle der Kompilierungsfehler](../../../../images/gui-errors-grid.png)
 
 [ErrorsGrid](xref:StockSharp.Xaml.Code.ErrorsGrid) - eine Tabelle der Kompilierungsfehler. Für jeden [CompilationError](xref:Ecng.Compilation.CompilationError)\-Eintrag zeigt sie die Art (Fehler, Warnung, Meldung), die Zeile, die Position in der Zeile und den Text.
 

@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[PriceChannels](xref:StockSharp.Algo.Indicators.PriceChannels) クラスを使用する必要があります。
 
-![価格チャネルのチャート](../../../../images/indicatorpricechannels.png)
+![価格チャネルのチャート](../../../../images/indicator-price-channels.png)
 
 ## 推奨コンテンツ
 

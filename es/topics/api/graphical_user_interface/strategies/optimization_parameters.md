@@ -1,6 +1,6 @@
 # Parámetros de optimización
 
-![Captura de pantalla: editor de parámetros de optimización](../../../../images/gui_optimizationparameterspanel.png)
+![Captura de pantalla: editor de parámetros de optimización](../../../../images/gui-optimization-parameters-panel.png)
 
 [OptimizationParametersPanel](xref:StockSharp.Xaml.OptimizationParametersPanel) \- editor de los parámetros sobre los que se hace la búsqueda por fuerza bruta. Una fila \- un parámetro de la estrategia: la casilla lo incluye en la búsqueda, después vienen los límites y el paso o bien la lista de valores, y debajo de la tabla \- el total: cuántas iteraciones da el conjunto actual.
 

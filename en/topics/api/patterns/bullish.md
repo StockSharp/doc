@@ -7,7 +7,7 @@ Bullish Candle is a candlestick pattern characterized by a closing price higher 
 - Opening price is lower than closing price (O < C).
 - Indicates bullish pressure in the market.
 
-![Bullish Candle Pattern](../../../images/bullishcandlepattern.png)
+![Bullish Candle Pattern](../../../images/candle-pattern-bullish-candle.png)
 
 ### Interpretation
 

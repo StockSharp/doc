@@ -2,7 +2,7 @@
 
 La página **Licencias** se abre con la pestaña del mismo nombre de la parte superior de la ventana de [Installer](../installer.md) y está disponible después de iniciar sesión en la cuenta.
 
-![instalador: licencias](../../images/installer_licenses.png)
+![instalador: licencias](../../images/installer-licenses.png)
 
 Aquí se ve qué licencia se ha emitido para esta cuenta y a qué da derecho.
 

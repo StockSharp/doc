@@ -18,11 +18,11 @@
 
 После установки **IQ Feed Client** необходимо запустить **IQLink Launcher**.
 
-![Снимок экрана: IQFeed 2](../../../../images/iqfeediqlinklauncher.png)
+![Снимок экрана: IQFeed 2](../../../../images/iqfeed-iqlink-launcher.png)
 
 В открывшемся окне **IQLink Launcher** необходимо нажать **Start IQLink**. 
 
-![Снимок экрана: IQFeed 3](../../../../images/iqfeediqconnectlogin.png)
+![Снимок экрана: IQFeed 3](../../../../images/iqfeed-iqconnect-login.png)
 
 В открывшемся окне **IQ Connect Login** необходимо ввести **Логин** и **Пароль** (или ПИН), полученные у сервиса **iQFeed**, в данном случае Логин и Пароль — это не Логин и Пароль от сайта **iQFeed**. После заполнения Логин и Пароль необходимо нажать **Connect** для подключения.
 

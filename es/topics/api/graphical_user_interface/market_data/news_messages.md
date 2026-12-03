@@ -1,8 +1,8 @@
 # Noticias como mensajes
 
-![Captura de pantalla: tabla de mensajes de noticias](../../../../images/gui_newsmessagegrid.png)
+![Captura de pantalla: tabla de mensajes de noticias](../../../../images/gui-news-message-grid.png)
 
-![Captura de pantalla: panel de noticias con el texto de la noticia seleccionada](../../../../images/gui_newsmessagepanel.png)
+![Captura de pantalla: panel de noticias con el texto de la noticia seleccionada](../../../../images/gui-news-message-panel.png)
 
 [NewsMessageGrid](xref:StockSharp.Xaml.NewsMessageGrid) - una tabla de noticias que trabaja con mensajes [NewsMessage](xref:StockSharp.Messages.NewsMessage) en lugar de entidades de negocio. Muestra la hora, la fuente, el identificador, el titular y el enlace al texto completo.
 

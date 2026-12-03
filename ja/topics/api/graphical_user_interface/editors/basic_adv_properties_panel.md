@@ -1,8 +1,8 @@
 # 基本プロパティと詳細プロパティ
 
-![スクリーンショット: 基本モードのプロパティパネル](../../../../images/gui_basicadvproperties_basic.png)
+![スクリーンショット: 基本モードのプロパティパネル](../../../../images/gui-basic-advanced-properties-basic.png)
 
-![スクリーンショット: 詳細モードのプロパティパネル](../../../../images/gui_basicadvproperties_advanced.png)
+![スクリーンショット: 詳細モードのプロパティパネル](../../../../images/gui-basic-advanced-properties-advanced.png)
 
 [BasicAdvPropertiesPanel](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel) - 2 つのモードを持つプロパティパネルです。基本モードでは必須項目の短い一覧を、詳細モードではオブジェクトの全プロパティをカテゴリ別に表示します。
 

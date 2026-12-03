@@ -2,7 +2,7 @@
 
 El script "Volumen intradía" es una herramienta para analizar la distribución del volumen de negociación de valores por horas dentro de una sola sesión de negociación. Diseñado para usarse dentro de la plataforma StockSharp, está orientado a operadores y analistas cuantitativos que buscan estudiar en profundidad el comportamiento del mercado y optimizar estrategias de negociación.
 
-![Volumen intradía](../../../../images/hydra_analytics_intraday_volume.png)
+![Volumen intradía](../../../../images/hydra-analytics-intraday-volume.png)
 
 ## Descripción funcional
 

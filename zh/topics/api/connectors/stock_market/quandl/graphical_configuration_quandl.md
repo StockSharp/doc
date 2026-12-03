@@ -2,7 +2,7 @@
 
 对于所有[S#](../../../../api.md) 产品，连接的图形化配置在[连接设置窗口](../../../graphical_user_interface/connection_settings_window.md) 上进行：
 
-![API GUI 设置 Quandl](../../../../../images/api_gui_settings_quandl.png)
+![API GUI 设置 Quandl](../../../../../images/api-connector-quandl-settings.png)
 
 - **令牌** - 访问令牌。
 - **数据库** - 数据库 Quandl 标识符。

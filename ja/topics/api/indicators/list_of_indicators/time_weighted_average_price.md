@@ -42,4 +42,4 @@ TWAP(current) = (TWAP(previous) * (n-1) + P(current)) / n
 
 ここで n は TWAP ウィンドウ内の観測数です。
 
-![TWAP のチャート](../../../../images/indicator_time_weighted_average_price.png)
+![TWAP のチャート](../../../../images/indicator-time-weighted-average-price.png)

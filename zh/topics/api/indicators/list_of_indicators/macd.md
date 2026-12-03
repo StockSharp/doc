@@ -6,7 +6,7 @@
 
 要使用该指标，应使用 [MovingAverageConvergenceDivergence](xref:StockSharp.Algo.Indicators.MovingAverageConvergenceDivergence) 类。
 
-![MACD 指标图表](../../../../images/indicatormovingaverageconvergencedivergence.png)
+![MACD 指标图表](../../../../images/indicator-macd.png)
 
 ## 另请参阅
 

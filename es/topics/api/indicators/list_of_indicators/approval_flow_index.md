@@ -30,7 +30,7 @@ AFI busca determinar en qué medida el volumen de operaciones "confirma" el movi
 
 Los valores positivos de AFI indican una fuerte tendencia al alza, mientras que los valores negativos sugieren una tendencia a la baja. Los valores cercanos a cero pueden indicar la ausencia de una tendencia pronunciada.
 
-![Gráfico del indicador AFI](../../../../images/indicator_approval_flow_index.png)
+![Gráfico del indicador AFI](../../../../images/indicator-approval-flow-index.png)
 
 ## Véase también
 

@@ -152,7 +152,7 @@ For option quoting, a special [VolatilityQuotingStrategy](xref:StockSharp.Algo.S
    }
    ```
 
-   ![sample quote iv](../../../images/sample_quote_iv.png)
+   ![sample quote iv](../../../images/sample-quote-iv.png)
 
 6. Ending quoting and stopping the strategy:
 

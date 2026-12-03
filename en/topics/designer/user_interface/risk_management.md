@@ -6,7 +6,7 @@ In the Risks window, it's necessary to select a **Risk Rule**, configure the tri
 
 You can configure several rules of the same type with different actions. The strategy takes the action of the first matching rule in the saved list for each message it checks. In the example below, an order volume of at least 20 triggers the first rule, which cancels orders.
 
-![Designer Risk Rule](../../../images/designer_risk_rule.png)
+![Designer Risk Rule](../../../images/designer-risk-rule.png)
 
 ### List of Risk Rules
 

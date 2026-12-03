@@ -11,7 +11,7 @@ Bärische Umschließung ist ein starkes bärisches Umkehr-Candlestick-Muster aus
 - Der Körper der zweiten Kerze umschließt den Körper der ersten Kerze vollständig.
 - Entsteht in einem Aufwärtstrend.
 
-![Bärisches Engulfing-Muster](../../../images/bearishengulfingpattern.png)
+![Bärisches Engulfing-Muster](../../../images/candle-pattern-bearish-engulfing.png)
 
 ### Interpretation
 

@@ -10,7 +10,7 @@
 - 下ヒゲがない、または非常に短い。
 - 下降トレンドで形成される。
 
-![逆ハンマー パターン](../../../images/invertedhammer.png)
+![逆ハンマー パターン](../../../images/candle-pattern-inverted-hammer.png)
 
 ### 解釈
 

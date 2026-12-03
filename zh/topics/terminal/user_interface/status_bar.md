@@ -12,7 +12,7 @@
 - 程序自启动以来的 **运行时间**；
 - **日志目录** 按钮 — 打开 Terminal 写入日志的文件夹。
 
-![Terminal 状态栏 00](../../../images/terminal_status_bar_00.png)
+![Terminal 状态栏 00](../../../images/terminal-status-bar-00.png)
 
 Terminal 未连接时，不会统计逐笔成交和延迟：状态栏中显示 **0 tps** 和 **— ms**。
 

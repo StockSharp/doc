@@ -5,7 +5,7 @@ The parameters set are the period of the moving average and the size of the devi
 
 To use the indicator, the [Envelope](xref:StockSharp.Algo.Indicators.Envelope) class should be used.
 
-![IndicatorEnvelope](../../../../images/indicatorenvelope.png)
+![IndicatorEnvelope](../../../../images/indicator-envelope.png)
 
 ## See Also
 

@@ -9,7 +9,7 @@
 - 強気派と弱気派の均衡を示す。
 - 市場の迷いと潜在的なトレンド変化を反映する。
 
-![コマ足 パターン](../../../images/spinningtop.png)
+![コマ足 パターン](../../../images/candle-pattern-spinning-top.png)
 
 ### 解釈
 

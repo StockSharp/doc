@@ -10,7 +10,7 @@ Hombre colgado es un patrón de velas de reversión bajista que se forma en una 
 - Sin sombra superior o con una muy corta (TS == 0).
 - Se forma en una tendencia alcista.
 
-![Patrón de hombre colgado](../../../images/hangingmanpattern.png)
+![Patrón de hombre colgado](../../../images/candle-pattern-hanging-man.png)
 
 ### Interpretación
 

@@ -2,7 +2,7 @@
 
 `TradingLayer` é a camada de estado de negociação do gráfico, independente da corretora: guarda ordens, posições, negócios e a cotação já normalizados e entrega as ações do utilizador ao exterior sob a forma de intenções (`TradingIntent`). A camada não envia nada por si — não tem transporte, nem conta, nem repetições — e a ligação à corretora fica a cargo do anfitrião.
 
-![Linhas de ordens, posição e ordens de proteção sobre o gráfico](../../../../images/javascript_charts_trading.png)
+![Linhas de ordens, posição e ordens de proteção sobre o gráfico](../../../../images/javascript-charts-trading.png)
 
 ## Ligação
 

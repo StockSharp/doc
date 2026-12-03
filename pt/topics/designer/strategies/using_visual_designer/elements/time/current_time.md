@@ -1,6 +1,6 @@
 # Hora atual
 
-![Captura de ecrã de Hora atual](../../../../../../images/designer_time_00.png)
+![Captura de ecrã de Hora atual](../../../../../../images/designer-time-00.png)
 
 Este bloco é utilizado para obter a hora atual.
 

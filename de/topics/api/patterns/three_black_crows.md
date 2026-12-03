@@ -10,7 +10,7 @@ Drei schwarze Krähen ist ein starkes bärisches Umkehr-Candlestick-Muster aus d
 - Alle drei Kerzen haben relativ lange Körper und kurze Schatten.
 - Entsteht in einem Aufwärtstrend.
 
-![Drei-schwarze-Krähen-Muster](../../../images/threeblackcrowspattern.png)
+![Drei-schwarze-Krähen-Muster](../../../images/candle-pattern-three-black-crows.png)
 
 ### Interpretation
 

@@ -4,11 +4,11 @@ In server mode, it's possible to connect another Hydra program, which will act a
 
 The **Server** source is used for connection: mark it in the window that opens with the **+** button of the **Sources** section and click **Add selected**.
 
-![hydra tasks server](../../../images/hydratasksserver_1.png)
+![hydra tasks server](../../../images/hydra-server-task-1.png)
 
 **Settings**
 
-![hydra tasks server](../../../images/hydratasksserver_2.png)
+![hydra tasks server](../../../images/hydra-server-task-2.png)
 
 **Server**
 

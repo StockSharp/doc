@@ -4,7 +4,7 @@ El indicador **Error estándar** es una estimación de la desviación cuadrátic
 
 Para utilizar el indicador, debe utilizar la clase [StandardError](xref:StockSharp.Algo.Indicators.StandardError).
 
-![Gráfico del indicador Error estándar](../../../../images/indicatorstandarderror.png)
+![Gráfico del indicador Error estándar](../../../../images/indicator-standard-error.png)
 
 ## Contenido recomendado
 

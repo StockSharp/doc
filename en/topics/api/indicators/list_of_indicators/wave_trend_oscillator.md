@@ -52,7 +52,7 @@ Wave Trend Oscillator calculation involves several steps:
 
 Typical values for the indicator parameters are: EsaPeriod = 10, DPeriod = 21, AveragePeriod = 4, but they can be adapted to different timeframes and instruments.
 
-![IndicatorWaveTrendOscillator](../../../../images/indicator_wave_trend_oscillator.png)
+![IndicatorWaveTrendOscillator](../../../../images/indicator-wave-trend-oscillator.png)
 
 ## See Also
 

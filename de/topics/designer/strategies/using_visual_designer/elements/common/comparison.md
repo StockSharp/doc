@@ -1,6 +1,6 @@
 # Vergleich
 
-![Vergleich Bildschirmfoto](../../../../../../images/designer_comparison_00.png)
+![Vergleich Bildschirmfoto](../../../../../../images/designer-comparison-00.png)
 
 Ein Element wird verwendet, um zwei Eingabeobjekte zu vergleichen.
 

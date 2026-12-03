@@ -1,6 +1,6 @@
 # Transacciones y operaciones
 
-![Captura de pantalla: tabla de mensajes de ejecución](../../../../images/gui_executiongrid.png)
+![Captura de pantalla: tabla de mensajes de ejecución](../../../../images/gui-execution-grid.png)
 
 [ExecutionGrid](xref:StockSharp.Xaml.ExecutionGrid) - una tabla universal de mensajes [ExecutionMessage](xref:StockSharp.Messages.ExecutionMessage). Un solo control muestra ticks, registro de órdenes y transacciones propias \- el tipo de datos lo define [ExecutionMessage.DataTypeEx](xref:StockSharp.Messages.ExecutionMessage.DataTypeEx).
 

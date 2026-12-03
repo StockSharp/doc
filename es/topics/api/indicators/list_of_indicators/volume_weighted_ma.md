@@ -4,7 +4,7 @@
 
 Para utilizar el indicador, debe utilizar la clase [VolumeWeightedMovingAverage](xref:StockSharp.Algo.Indicators.VolumeWeightedMovingAverage). 
 
-![Gráfico del indicador Media móvil ponderada por volumen](../../../../images/indicatorvolumeweightedmovingaverage.png)
+![Gráfico del indicador Media móvil ponderada por volumen](../../../../images/indicator-volume-weighted-moving-average.png)
 
 ## Contenido recomendado
 

@@ -56,7 +56,7 @@ Bollinger Percent B can be used in various ways:
 4. **Finding Hidden Support and Resistance Levels**:
    - Levels 0.8 and 0.2 are often used as additional support and resistance levels
 
-![indicator_bollinger_percent_b](../../../../images/indicator_bollinger_percent_b.png)
+![indicator_bollinger_percent_b](../../../../images/indicator-bollinger-percent-b.png)
 
 ## See Also
 

@@ -2,7 +2,7 @@
 
 Propiedades de conexión comunes a todas las fuentes.
 
-![Hydra configuración de parámetros de conexión](../../../images/hydra_settings_connectionparams.png)
+![Hydra configuración de parámetros de conexión](../../../images/hydra-settings-connectionparams.png)
 
 **General**
 

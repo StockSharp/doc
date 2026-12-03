@@ -18,7 +18,7 @@
 3. 第二根K线是一根白色（向上）的K线，实体很小，其开盘价和收盘价都在第一根K线的实体范围内。
 4. 第三根K线是一根白色（向上）K线，其收盘价高于第二根K线的收盘价。
 
-![三内部下跌和三内部上涨 截图 1](../../../images/indicatorpattern3iu.png)
+![三内部下跌和三内部上涨 截图 1](../../../images/indicator-pattern-three-inside-up.png)
 
 ### 3 内侧下
 
@@ -31,7 +31,7 @@
 
 这些形态本质上是孕线形态，后面跟随一根确认K线，许多交易者会等待这根K线确认孕线信号。
 
-![三内部下跌和三内部上涨 截图 2](../../../images/indicatorpattern3id.png)
+![三内部下跌和三内部上涨 截图 2](../../../images/indicator-pattern-three-inside-down.png)
 
 ## 另请参阅
 

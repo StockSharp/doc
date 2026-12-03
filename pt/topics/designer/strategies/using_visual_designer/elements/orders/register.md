@@ -1,6 +1,6 @@
 # Registo de ordem
 
-![Designer Abertura de posição 00](../../../../../../images/designer_position_opening_00.png)
+![Designer Abertura de posição 00](../../../../../../images/designer-position-opening-00.png)
 
 O componente "Registo de ordem" é utilizado para colocar ordens de negociação para um instrumento selecionado.
 
@@ -34,7 +34,7 @@ O componente "Registo de ordem" é utilizado para colocar ordens de negociação
 
 Abra **Condições extras** nos parâmetros do bloco. O exemplo usa **Realização de lucro + stop-loss** para **QUIK LUA. Transações** com preço stop de 123.
 
-![Captura de ecrã de Registo de ordem](../../../../../../images/designer_conditional_application.png)
+![Captura de ecrã de Registo de ordem](../../../../../../images/designer-conditional-application.png)
 
 - **Ligação** - A ligação onde a ordem será colocada.
 - **Tipo de ordem stop** - O tipo de ordem stop.

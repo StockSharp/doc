@@ -2,7 +2,7 @@
 
 すべての StockSharp 製品では、接続のグラフィカル設定は [接続設定ウィンドウ](../../../graphical_user_interface/connection_settings_window.md) 画面フォームで行います。
 
-![API GUI 設定 Tradier](../../../../../images/api_gui_settings_tradier.png)
+![API GUI 設定 Tradier](../../../../../images/api-connector-tradier-settings.png)
 
 - **トークン** - 認証トークンです。
 - **デモ** - デモモードです。
@@ -16,15 +16,15 @@ OAuth 認可プロセス:
 
 1. "確認" ボタンをクリックすると、ウィンドウが開きます。
 
-   ![OAuth 開始](../../../../../images/oauth_start.png)
+   ![OAuth 開始](../../../../../images/oauth-start.png)
 
 2. "開始" をクリックすると、ユーザーはログインのため Tradier Web サイトにリダイレクトされます。
 
-   ![Tradier ログイン](../../../../../images/api_gui_settings_tradier_2.png)
+   ![Tradier ログイン](../../../../../images/api-connector-tradier-settings-2.png)
 
 3. Tradier Web サイトで、StockSharp アプリケーションに取引操作へのアクセスを許可する必要があります。
 
-   ![Tradier の権限](../../../../../images/api_gui_settings_tradier_3.png)
+   ![Tradier の権限](../../../../../images/api-connector-tradier-settings-3.png)
 
 4. その後、StockSharp Web サイトにリダイレクトされ、プログラムは自動的にログインします。
 

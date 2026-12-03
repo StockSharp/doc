@@ -1,6 +1,6 @@
 # Расписание работы
 
-![Снимок экрана: редактор расписания работы площадки](../../../../images/gui_workingtimecontrol.png)
+![Снимок экрана: редактор расписания работы площадки](../../../../images/gui-working-time-control.png)
 
 [WorkingTimeControl](xref:StockSharp.Xaml.WorkingTimeControl) - редактор расписания [WorkingTime](xref:StockSharp.Messages.WorkingTime). Задаёт периоды действия расписания, часы работы по дням недели и особые дни \- праздники и переносы.
 

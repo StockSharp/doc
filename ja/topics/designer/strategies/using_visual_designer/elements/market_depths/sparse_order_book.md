@@ -1,8 +1,8 @@
 # 間引き板情報
 
-![Designer 疎な板情報 01](../../../../../../images/designer_sparse_orderbook_01.png)
+![Designer 疎な板情報 01](../../../../../../images/designer-sparse-order-book-01.png)
 
-![Designer 疎な板情報 00](../../../../../../images/designer_sparse_orderbook_00.png)
+![Designer 疎な板情報 00](../../../../../../images/designer-sparse-order-book-00.png)
 
 このキューブは、買い板と売り板の空きに加え、最良買い気配と最良売り気配の間も補います。追加される価格レベルの数量はゼロです。刻みを 1 にした画面では、98 と 101 に追加されたレベルが表示されています。
 

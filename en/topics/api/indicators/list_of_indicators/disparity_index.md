@@ -60,7 +60,7 @@ The Disparity Index can be interpreted as follows:
 5. **Mean Reversion Strategies**:
    - Extreme DPI values can be used to open positions against the current price movement, expecting a return to the mean
 
-![indicator_disparity_index](../../../../images/indicator_disparity_index.png)
+![indicator_disparity_index](../../../../images/indicator-disparity-index.png)
 
 ## See Also
 

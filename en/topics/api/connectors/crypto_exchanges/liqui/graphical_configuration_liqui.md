@@ -5,7 +5,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed on the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings Liqui](../../../../../images/api_gui_settings_liqui.png)
+![API GUI Settings Liqui](../../../../../images/api-connector-liqui-settings.png)
 
 - **Key** - Key.
 - **Secret** - Secret.

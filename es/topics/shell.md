@@ -4,7 +4,7 @@
 
 No necesita dedicar tiempo a crear una GUI (interfaz gráfica de usuario): la conexión a fuentes de datos, las tablas de carteras, instrumentos, órdenes y operaciones, los gráficos, las pruebas sobre historial, la optimización de parámetros y el registro de trabajo ya vienen incluidos. Solo queda escribir la propia estrategia.
 
-![Captura de Shell](../images/shell_title_00.png)
+![Captura de Shell](../images/shell-title-00.png)
 
 ## Características principales
 

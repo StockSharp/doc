@@ -2,7 +2,7 @@
 
 Для всех продуктов [S\#](../../../../api.md) графическая настройка подключения выполняется в экранной форме [Окно настройки подключений](../../../graphical_user_interface/connection_settings_window.md):
 
-![Настройки GUI API Yobit](../../../../../images/api_gui_settings_yobit.png)
+![Настройки GUI API Yobit](../../../../../images/api-connector-yobit-settings.png)
 
 - **Ключ** \- Ключ. 
 - **Секрет** \- Секрет. 

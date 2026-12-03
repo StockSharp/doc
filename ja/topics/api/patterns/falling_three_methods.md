@@ -11,7 +11,7 @@
 - 5 本目のローソク足は 1 本目のローソク足の安値を下抜け、より低い位置で終わる。
 - 下降トレンドで形成される。
 
-![下落三法 パターン](../../../images/fallingthreemethodspattern.png)
+![下落三法 パターン](../../../images/candle-pattern-falling-three-methods.png)
 
 ### 解釈
 

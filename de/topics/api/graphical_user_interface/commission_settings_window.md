@@ -2,7 +2,7 @@
 
 [CommissionWindow](xref:StockSharp.Xaml.CommissionWindow) ist ein spezielles Fenster zum Festlegen der Regeln für die Berechnung von Provisionen.
 
-![Fenster für Provisionseinstellungen Bildschirmfoto](../../../images/api_comissionwindow.png)
+![Fenster für Provisionseinstellungen Bildschirmfoto](../../../images/api-commission-settings-window.png)
 
 Unten sehen Sie ein Codebeispiel zum Aufrufen eines Fensters für die Festlegung von Provisionsregeln.
 

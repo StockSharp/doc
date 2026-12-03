@@ -2,7 +2,7 @@
 
 Эта схема получает цену пятого уровня покупки.
 
-![Designer событийная модель 00](../../../../../images/designer_event_model_00.png)
+![Designer событийная модель 00](../../../../../images/designer-event-model-00.png)
 
 Подключите выход кубика [Стакан](../elements/market_depths/order_book.md) к кубику [Конвертер](../elements/converters/converter.md) с типом **Стакан**.
 

@@ -4,7 +4,7 @@
 
 ニュースの受信を開始するには、**ニュースを受信** ボタンをクリックします。
 
-![Terminal ニュース 00](../../../../images/terminal_news_00.png)
+![Terminal ニュース 00](../../../../images/terminal-news-00.png)
 
 ## 推奨コンテンツ
 

@@ -2,7 +2,7 @@
 
 `EquityWidget` zeichnet den kumulierten P&L eines Laufs als Diagramm über die Zeit. Das Panel ist unter der Kennung `equity` (`ControlTypes.Equity`) registriert, und die Kurve selbst baut die Engine `@stocksharp/chart` auf, die als Peer-Abhängigkeit eingebunden wird.
 
-![Equity-Kurve aus den Ergebnissen eines Laufs](../../../../images/javascript_controls_equity.png)
+![Equity-Kurve aus den Ergebnissen eines Laufs](../../../../images/javascript-controls-equity.png)
 
 ## Erstellen und aktualisieren
 

@@ -1,6 +1,6 @@
 # Reglas activas
 
-![Captura de pantalla: tabla de reglas activas](../../../../images/gui_marketrulegrid.png)
+![Captura de pantalla: tabla de reglas activas](../../../../images/gui-market-rule-grid.png)
 
 [MarketRuleGrid](xref:StockSharp.Xaml.MarketRuleGrid) - una tabla de reglas [IMarketRule](xref:StockSharp.Algo.IMarketRule) creadas por una estrategia o un conector. Muestra el nombre de la regla y los indicadores de suspensión y de actividad.
 

@@ -9,7 +9,7 @@ No pescoço é um padrão de velas de continuação de tendência baixista compo
 - O preço de fecho da segunda vela fica em torno (ou ao nível) do mínimo da primeira vela.
 - Forma-se numa tendência descendente.
 
-![Padrão No pescoço](../../../images/onneckpattern.png)
+![Padrão No pescoço](../../../images/candle-pattern-on-neck.png)
 
 ### Interpretação
 

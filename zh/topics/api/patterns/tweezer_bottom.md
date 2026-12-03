@@ -11,7 +11,7 @@
 - 两个K线的最低点相同或非常接近。
 - 处于下降趋势的形态。
 
-![镊子底部形态](../../../images/tweezerbottompattern.png)
+![镊子底部形态](../../../images/candle-pattern-tweezer-bottom.png)
 
 ### 解释
 

@@ -4,7 +4,7 @@
 
 ## 日志控制
 
-![GUI 日志控制](../../../../images/gui_logcontrol.png)
+![GUI 日志控制](../../../../images/gui-log-control.png)
 
 示例代码
 

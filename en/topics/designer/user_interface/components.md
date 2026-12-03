@@ -2,7 +2,7 @@
 
 During testing or trading, there arises a need to fully control the process. For complete control and analysis, [Designer](../../designer.md) includes graphical components that can be added by selecting them in the **Ribbon** under the **Components** group:
 
-![Designer Components](../../../images/designer_components.png)
+![Designer Components](../../../images/designer-components.png)
 
 - [Chart](components/chart.md) - represents a candlestick chart and/or indicators. Contains all the [Chart Panel](../strategies/using_visual_designer/elements/common/chart.md) cubes present in the strategy.
 - [P/L](components/pnl_equity.md) - represents a chart of Profit/Loss (unrealized), Profit/Loss (realized), and commissions.

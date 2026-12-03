@@ -1,6 +1,6 @@
 # 銘柄検索
 
-![スクリーンショット: 銘柄検索パネル](../../../../images/gui_securitylookuppanel.png)
+![スクリーンショット: 銘柄検索パネル](../../../../images/gui-security-lookup-panel.png)
 
 [SecurityLookupPanel](xref:StockSharp.Xaml.SecurityLookupPanel) - 銘柄を検索するパネルです。検索欄にコードまたはその一部を入力し、追加フィルタのボタンを押すと [Security](xref:StockSharp.BusinessEntities.Security) のエディタが開き、種別、取引所、通貨、満期日を指定できます。
 

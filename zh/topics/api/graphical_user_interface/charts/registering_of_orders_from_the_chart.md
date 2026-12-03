@@ -2,7 +2,7 @@
 
 S# 允许从图表注册订单，要激活此功能，您需要将 [Chart.OrderCreationMode](xref:StockSharp.Xaml.Charting.Chart.OrderCreationMode) 属性设置为 **"True"**，默认情况下该功能是禁用的。
 
-![从图表使用 API GUI 交易](../../../../images/api_gui_trading_from_chart.png)
+![从图表使用 API GUI 交易](../../../../images/api-gui-trading-from-chart.png)
 
 购买订单将使用 **Ctrl + 左键单击** 组合来注册。
 

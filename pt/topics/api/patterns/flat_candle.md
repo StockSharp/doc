@@ -9,7 +9,7 @@ Vela plana (neutra) é um padrão de velas que se forma quando os preços de abe
 - Indica neutralidade ou indecisão no mercado.
 - Pode sinalizar consolidação antes da continuação da tendência existente ou uma possível reversão.
 
-![Padrão de vela plana](../../../images/flatcandlepattern.png)
+![Padrão de vela plana](../../../images/candle-pattern-flat-candle.png)
 
 ### Interpretação
 

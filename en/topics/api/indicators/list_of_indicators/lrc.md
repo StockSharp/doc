@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [LinearReg](xref:StockSharp.Algo.Indicators.LinearReg) class. 
 
-![IndicatorLinearReg](../../../../images/indicatorlinearreg.png)
+![IndicatorLinearReg](../../../../images/indicator-linear-regression.png)
 
 ## Recommended content
 

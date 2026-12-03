@@ -2,7 +2,7 @@
 
 **成交** 组件以表格形式显示策略全部成交的完整信息：
 
-![Designer 事务 00](../../../../images/designer_trades_00.png)
+![Designer 事务 00](../../../../images/designer-trades-00.png)
 
 ## 推荐内容
 

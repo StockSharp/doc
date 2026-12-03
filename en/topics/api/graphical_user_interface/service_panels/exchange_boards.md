@@ -1,6 +1,6 @@
 # Boards
 
-![Screenshot: reference of trading boards](../../../../images/gui_exchangeboardspanel.png)
+![Screenshot: reference of trading boards](../../../../images/gui-exchange-boards-panel.png)
 
 [ExchangeBoardsPanel](xref:StockSharp.Xaml.ExchangeBoardsPanel) - a reference of [ExchangeBoard](xref:StockSharp.BusinessEntities.ExchangeBoard) trading boards. Every board has a code, an exchange, a time zone and a working schedule.
 

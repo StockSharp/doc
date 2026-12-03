@@ -2,7 +2,7 @@
 
 对于所有[S#](../../../../api.md) 产品，连接的图形化配置在[连接设置窗口](../../../graphical_user_interface/connection_settings_window.md) 上进行：
 
-![API GUI 设置 PolygonIO](../../../../../images/api_gui_settings_polygonio.png)
+![API GUI 设置 PolygonIO](../../../../../images/api-connector-polygonio-settings.png)
 
 - **令牌** - 代币。
 - **连接类型** - 连接到历史记录 (REST) 或实时 (WebSockets)。

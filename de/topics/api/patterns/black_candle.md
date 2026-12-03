@@ -9,7 +9,7 @@ Schwarze Kerze (bärische Kerze) ist ein klassisches Candlestick-Muster, das ent
 - Zeigt die Dominanz von Verkäufern gegenüber Käufern.
 - Die Größe des Kerzenkörpers zeigt die Stärke der bärischen Bewegung.
 
-![Schwarzes Kerzenmuster](../../../images/blackcandlepattern.png)
+![Schwarzes Kerzenmuster](../../../images/candle-pattern-black-candle.png)
 
 ### Interpretation
 

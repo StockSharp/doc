@@ -20,7 +20,7 @@ The acceleration factor is a floating coefficient, characterized by minimum, max
   
 The factor takes a minimum value equal to one step at the reversal point, and as soon as the price reaches a new extreme value according to the trend (high or low), the factor is increased by a step. When the factor reaches its maximum value, its growth is paused.
   
-![IndicatorParabolicSar](../../../../images/indicatorparabolicsar.png)
+![IndicatorParabolicSar](../../../../images/indicator-parabolic-sar.png)
 
 ## See Also
 

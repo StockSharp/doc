@@ -2,7 +2,7 @@
 
 The [SecurityPicker](xref:StockSharp.Xaml.SecurityPicker) component is designed to find and select instruments. It supports both single and multiple choice. The component allows you to filter the list of instruments by their type. This component can also be used to display financial information (level1 fields), as shown in the [SecurityGrid](table.md) section. 
 
-![GUI SecurityPicker2](../../../../images/gui_securitypicker2.png)
+![GUI SecurityPicker2](../../../../images/gui-security-picker.png)
 
 [SecurityPicker](xref:StockSharp.Xaml.SecurityPicker) consists of: 
 

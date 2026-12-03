@@ -1,6 +1,6 @@
 # Livro de ordens truncado
 
-![Captura de ecrã de Livro de ordens truncado](../../../../../../images/designer_marketdepthtruncatediagramelement_00.png)
+![Captura de ecrã de Livro de ordens truncado](../../../../../../images/designer-marketdepthtruncatediagramelement-00.png)
 
 O cubo é usado para obter um livro de ordens truncado até uma profundidade especificada.
 

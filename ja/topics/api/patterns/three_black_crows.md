@@ -10,7 +10,7 @@
 - 3 本すべてのローソク足が比較的長い実体と短いヒゲを持つ。
 - 上昇トレンドで形成される。
 
-![三羽烏 パターン](../../../images/threeblackcrowspattern.png)
+![三羽烏 パターン](../../../images/candle-pattern-three-black-crows.png)
 
 ### 解釈
 

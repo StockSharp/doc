@@ -68,7 +68,7 @@ La clase [Strategy](xref:StockSharp.Algo.Strategies.Strategy) implementa la inte
    logManager.Listeners.Add(guiListener);
    logManager.Sources.Add(lkohSmaStrategy);
    ```
-2. Esta es la ventana de registro cuando la estrategia está funcionando: ![Captura de registro de estrategias](../../../images/strategy_logging.png)
+2. Esta es la ventana de registro cuando la estrategia está funcionando: ![Captura de registro de estrategias](../../../images/strategy-logging.png)
 
 ## Contenido recomendado
 

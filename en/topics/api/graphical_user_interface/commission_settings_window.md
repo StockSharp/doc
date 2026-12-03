@@ -2,7 +2,7 @@
 
 [CommissionWindow](xref:StockSharp.Xaml.CommissionWindow) - A special window for setting the rules for charging a commission.
 
-![API ComissionWindow](../../../images/api_comissionwindow.png)
+![API ComissionWindow](../../../images/api-commission-settings-window.png)
 
 Below is an example of the code to call a window for setting the rules for charging a commission.
 

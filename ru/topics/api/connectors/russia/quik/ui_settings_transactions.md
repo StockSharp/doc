@@ -2,7 +2,7 @@
 
 Для всех продуктов [S\#](../../../../api.md) графическая настройка подключения выполняется в экранной форме [Окно настройки подключений](../../../graphical_user_interface/connection_settings_window.md):
 
-![Настройки API GUI Quik LUA: транзакции](../../../../../images/api_gui_settings_quik_lua_transactions.png)
+![Настройки API GUI Quik LUA: транзакции](../../../../../images/api-connector-quik-lua-transactions-settings.png)
 
 - **Адрес** \- Адрес.
 - **Диалект** \- Диалект FIX протокола.

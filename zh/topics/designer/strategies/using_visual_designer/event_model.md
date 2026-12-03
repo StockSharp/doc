@@ -6,7 +6,7 @@
 
 在此示例中，[订单簿](elements/market_depths/order_book.md)模块将每次更新传给连接的[转换器](elements/converters/converter.md)。转换器读取 `Bids[4].Price`，再把买方第五档的价格传递给连接到其输出的模块。
 
-![Designer 事件模型 00](../../../../images/designer_event_model_00.png)
+![Designer 事件模型 00](../../../../images/designer-event-model-00.png)
 
 ## 推荐内容
 

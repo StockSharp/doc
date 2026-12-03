@@ -1,6 +1,6 @@
 # P&L-Strategie
 
-![P&L-Strategie Bildschirmfoto](../../../../../../images/designer_strategypnldiagramelement_00.png)
+![P&L-Strategie Bildschirmfoto](../../../../../../images/designer-strategypnldiagramelement-00.png)
 
 Das Element stellt P/L-Informationen der Strategie bereit.
 

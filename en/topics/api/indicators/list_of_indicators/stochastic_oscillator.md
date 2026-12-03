@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [StochasticOscillator](xref:StockSharp.Algo.Indicators.StochasticOscillator) class. 
 
-![IndicatorStochasticOscillator](../../../../images/indicatorstochasticoscillator.png)
+![IndicatorStochasticOscillator](../../../../images/indicator-stochastic-oscillator.png)
 
 ## Recommended content
 

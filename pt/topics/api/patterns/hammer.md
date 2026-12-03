@@ -10,7 +10,7 @@ Martelo é um padrão de velas altista que se forma durante uma tendência desce
 - Sem sombra superior ou com uma sombra muito curta.
 - Forma-se numa tendência descendente.
 
-![Padrão martelo](../../../images/hammerpattern.png)
+![Padrão martelo](../../../images/candle-pattern-hammer.png)
 
 ### Interpretação
 

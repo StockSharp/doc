@@ -1,6 +1,6 @@
 # Conjunto de painéis Comprar\/Vender
 
-![Captura de tela: conjunto de painéis de negociação rápida](../../../../images/gui_buysellgrid.png)
+![Captura de tela: conjunto de painéis de negociação rápida](../../../../images/gui-buy-sell-grid.png)
 
 [BuySellGrid](xref:StockSharp.Xaml.BuySellGrid) - um contêiner de vários painéis [BuySellPanel](xref:StockSharp.Xaml.BuySellPanel), um por instrumento. Permite negociar vários instrumentos em uma única tela.
 

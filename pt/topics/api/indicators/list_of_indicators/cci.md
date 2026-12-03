@@ -4,7 +4,7 @@
 
 Para usar o indicador, deve usar a classe [CommodityChannelIndex](xref:StockSharp.Algo.Indicators.CommodityChannelIndex).
 
-![Gráfico do indicador CCI](../../../../images/indicatorcommoditychannelindex.png)
+![Gráfico do indicador CCI](../../../../images/indicator-commodity-channel-index.png)
 
 ## Conteúdo recomendado
 

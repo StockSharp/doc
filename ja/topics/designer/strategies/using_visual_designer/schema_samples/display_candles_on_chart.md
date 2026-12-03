@@ -2,7 +2,7 @@
 
 銘柄のローソク足をチャートに出力するには、次のスキーマを使用できます:
 
-![Designer チャートへのローソク足出力 00](../../../../../images/designer_conclusion_of_candles_on_chart_00.png)
+![Designer チャートへのローソク足出力 00](../../../../../images/designer-conclusion-of-candles-on-chart-00.png)
 
 [変数](../elements/data_sources/variable.md) キューブでは、**銘柄** データ型が選択されています。銘柄が指定されていないが、**共通** プロパティグループの **パラメーター** フラグが設定されている場合、銘柄はストラテジーから取得され、[ローソク足](../elements/data_sources/candles.md) キューブに渡されます。[ローソク足](../elements/data_sources/candles.md) キューブでは、5 分足を構築し、完全に形成済みのローソク足のみを渡すための設定が指定されています。
 

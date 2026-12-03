@@ -13,9 +13,9 @@ How to work with candles is shown in the example located in the *Samples\/02\_Ca
 
 The following images show [TimeFrameCandleMessage](xref:StockSharp.Messages.TimeFrameCandleMessage) and [RangeCandleMessage](xref:StockSharp.Messages.RangeCandleMessage) charts:
 
-![sample timeframecandles](../../images/sample_timeframecandles.png)
+![sample timeframecandles](../../images/sample-time-frame-candles.png)
 
-![sample rangecandles](../../images/sample_rangecandles.png)
+![sample rangecandles](../../images/sample-range-candles.png)
 
 ## Starting Data Retrieval
 

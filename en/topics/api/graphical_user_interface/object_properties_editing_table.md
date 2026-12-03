@@ -2,7 +2,7 @@
 
 [PropertyGridEx](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx) - the table for editing object properties. The component includes a set of additional editors for system types and [S#](../../api.md) types. 
 
-![GUI PropertyDataGridEx](../../../images/gui_propertydatagridex.png)
+![GUI PropertyDataGridEx](../../../images/gui-property-data-grid.png)
 
 [PropertyGridEx](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx) has its own editors for the following types: 
 

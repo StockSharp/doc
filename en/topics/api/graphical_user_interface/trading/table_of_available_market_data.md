@@ -2,7 +2,7 @@
 
 [MarketDataGrid](xref:StockSharp.Xaml.MarketDataGrid) - a table displaying available market data. 
 
-![API GUI MarketDataGrid](../../../../images/api_gui_marketdatagrid.png)
+![API GUI MarketDataGrid](../../../../images/api-gui-market-data-grid.png)
 
 The following is an example of the code for adding a [MarketDataGrid](xref:StockSharp.Xaml.MarketDataGrid) table to the screen form. 
 

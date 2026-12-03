@@ -1,6 +1,6 @@
 # ティック約定
 
-![ティック約定 のスクリーンショット](../../../../images/gui_tradegrid.png)
+![ティック約定 のスクリーンショット](../../../../images/gui-trade-grid.png)
 
 [TradeGrid](xref:StockSharp.Xaml.TradeGrid) は、約定テーブルです。
 

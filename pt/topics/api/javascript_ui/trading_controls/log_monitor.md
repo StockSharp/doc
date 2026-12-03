@@ -2,7 +2,7 @@
 
 `LogMonitorWidget` apresenta o registo de funcionamento: à esquerda a árvore de fontes, à direita a tabela de mensagens da fonte selecionada e de toda a sua subárvore. Cada mensagem é guardada uma única vez e transporta o identificador da fonte que a escreveu; o número de linhas guardadas é limitado.
 
-![Registo com a árvore de fontes, o filtro de níveis e a tabela de mensagens](../../../../images/javascript_controls_log_monitor.png)
+![Registo com a árvore de fontes, o filtro de níveis e a tabela de mensagens](../../../../images/javascript-controls-log-monitor.png)
 
 ## Criação e atualização
 

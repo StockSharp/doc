@@ -127,7 +127,7 @@ grid.groupBy(null);
 
 ## Kontextmenü und Filterdialog
 
-![DataGrid-Kontextmenü mit Sortierung, Filterung, Gruppierung und Anwendungsaktionen](../../../../images/javascript_grids_context_menu.jpg)
+![DataGrid-Kontextmenü mit Sortierung, Filterung, Gruppierung und Anwendungsaktionen](../../../../images/javascript-grids-context-menu.jpg)
 
 Bei `contextMenu: true` bietet das integrierte `GridContextMenu` Sortierung, Gruppierung, Filterung nach Wert, Ausblenden und Wiederherstellen von Spalten, Kopieren einer Zelle oder Zeile sowie den Export nach `.xlsx`. Mit einem `contextMenu`-Objekt können CSS-Klassen, Beschriftungen und die Aktionsliste geändert werden:
 
@@ -155,7 +155,7 @@ contextMenu: {
 
 Die `labels`-Felder sind optional: Für nicht angegebene Beschriftungen bleiben die englischen Standardwerte erhalten. Für eine vollständig deutsche Oberfläche muss die Anwendung alle sichtbaren Beschriftungen von `GridMenuLabels` und `GridFilterDialogLabels` übergeben.
 
-![Dialog für erweiterte DataGrid-Filter mit einer Liste der Spaltenwerte](../../../../images/javascript_grids_filter_dialog.jpg)
+![Dialog für erweiterte DataGrid-Filter mit einer Liste der Spaltenwerte](../../../../images/javascript-grids-filter-dialog.jpg)
 
 `GridFilterDialog` wird über das Menü oder mit der Methode `openFilterDialog(key, x, y)` geöffnet. Anders als die Schnellfilterzeile ermöglicht er die Auswahl eines Operators und seines Operanden. Für den Filter `set` zeigt der Dialog die tatsächlich vorhandenen Werte an. Auf einer Seite ist zu jedem Zeitpunkt höchstens ein integrierter Dialog und ein Kontextmenü geöffnet.
 
@@ -194,7 +194,7 @@ Die angehefteten Zeilen aus `pinnedRows()` werden bei jedem Rendern neu gelesen 
 
 ## Lokalisierung und Instanzbereinigung
 
-![Dieselbe DataGrid-Tabelle mit chinesischen Überschriften, Menüs und Gruppen](../../../../images/javascript_grids_chinese.jpg)
+![Dieselbe DataGrid-Tabelle mit chinesischen Überschriften, Menüs und Gruppen](../../../../images/javascript-grids-chinese.jpg)
 
 Das Paket übersetzt Überschriften und Werte nicht selbst. Die Anwendung übergibt lokalisierte Werte für `header`, `emptyText`, `text`, `groupHeader` sowie die Menü- und Dialogbeschriftungen. Der Zustand speichert Schlüssel und Rohwerte und kann deshalb nach einem Sprachwechsel in eine neue Instanz übernommen werden.
 

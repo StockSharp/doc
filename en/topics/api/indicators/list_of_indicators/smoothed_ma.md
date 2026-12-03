@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [SmoothedMovingAverage](xref:StockSharp.Algo.Indicators.SmoothedMovingAverage) class. 
 
-![IndicatorSmoothedMovingAverage](../../../../images/indicatorsmoothedmovingaverage.png)
+![IndicatorSmoothedMovingAverage](../../../../images/indicator-smoothed-moving-average.png)
 
 ## Recommended content
 

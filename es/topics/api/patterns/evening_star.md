@@ -9,7 +9,7 @@ Estrella vespertina es un patrón de velas de reversión bajista compuesto por t
 - La tercera vela es negra (bajista) con precio de apertura mayor que el de cierre y un cuerpo grande ((O > C) && (B > pB * 2)), que cierra profundamente dentro del cuerpo de la primera vela.
 - Se forma en una tendencia alcista.
 
-![Patrón de estrella vespertina](../../../images/eveningstarpattern.png)
+![Patrón de estrella vespertina](../../../images/candle-pattern-evening-star.png)
 
 ### Interpretación
 

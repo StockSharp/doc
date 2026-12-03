@@ -2,7 +2,7 @@
 
 [Monitor](xref:StockSharp.Xaml.Monitor) - is the visual element where [LogControl](log_panel.md) is used in conjunction with the **TreeView** hierarchical tree, in which log sources are shown. Initially, the component was designed to monitor the trading strategies. Therefore, by default, the "tree" includes the **Strategy** node. At the same time other sources can be used with this component.
 
-![GUI Monitor](../../../../images/gui_monitor.png)
+![GUI Monitor](../../../../images/gui-monitor.png)
 
 Sample code
 

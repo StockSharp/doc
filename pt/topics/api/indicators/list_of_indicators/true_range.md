@@ -4,7 +4,7 @@
 
 Para usar o indicador, deve usar a classe [TrueRange](xref:StockSharp.Algo.Indicators.TrueRange).
 
-![Gráfico do indicador Intervalo verdadeiro](../../../../images/indicatortruerange.png)
+![Gráfico do indicador Intervalo verdadeiro](../../../../images/indicator-true-range.png)
 
 ## Conteúdo recomendado
 

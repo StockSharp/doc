@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[RangeActionVerificationIndex](xref:StockSharp.Algo.Indicators.RangeActionVerificationIndex) クラスを使用する必要があります。
 
-![RAVI のチャート](../../../../images/indicatorrangeactionverificationindex.png)
+![RAVI のチャート](../../../../images/indicator-range-action-verification-index.png)
 
 ## 推奨コンテンツ
 

@@ -2,18 +2,18 @@
 
 要切换到策略优化模式，请在 **回测** 选项卡中打开 **打开** 下拉列表并选择 **优化**。下面使用通过[模块](../strategies/using_visual_designer/first_strategy.md)创建的 SMA 策略介绍优化过程。
 
-![Designer 优化 00](../../../images/designer_optimization_00.png)
+![Designer 优化 00](../../../images/designer-optimization-00.png)
 
 工作区会打开名为“优化 + 策略名称”的选项卡。**优化** 选项卡分为两个区域：左侧设置优化什么以及如何优化，右侧显示优化结果：
 
-![Designer 优化 02](../../../images/designer_optimization_02.png)
+![Designer 优化 02](../../../images/designer-optimization-02.png)
 
 - 左上方是 **模式**：**暴力破解** 或 **遗传的**。其下有以下选项卡：**参数** — 要[遍历](optimization_parameters.md)的策略参数；**遗传的** — [遗传算法](genetic.md)设置；**设置** — 模拟设置和优化器本身的设置，例如同时执行多少次运行（**并行**）以及允许多少次迭代（**迭代**）。
 - 右侧是 **进度**：已用时间、预计剩余时间，以及已完成的迭代数与计划迭代数。其下是 **表** 选项卡（每一行都表示使用一组唯一参数测试策略得到的结果）和 **图表** 选项卡（以 [3D 图表](3d_chart.md)形式显示结果）。
 
 示例分别为两个 SMA 周期测试两个取值。进度面板显示已完成的迭代次数和预计剩余时间。结果表中的每一行对应一种参数组合。
 
-![Designer 优化 03](../../../images/designer_optimization_03.png)
+![Designer 优化 03](../../../images/designer-optimization-03.png)
 
 ## 参数表和面板按钮
 
@@ -21,7 +21,7 @@
 
 **开始**、**停止** 和 **重置** 按钮直接位于优化器面板上，其下方是当前运行的进度条。结果表中有 **交易品种** 列，显示该次运行所用的交易品种。
 
-![Designer 优化 04](../../../images/designer_optimization_04.png)
+![Designer 优化 04](../../../images/designer-optimization-04.png)
 
 ## 另请参阅
 

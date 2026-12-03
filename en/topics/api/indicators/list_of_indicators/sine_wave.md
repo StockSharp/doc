@@ -44,7 +44,7 @@ The Sine Wave indicator calculation is based on using the sine function and dete
 
 The indicator may include additional components such as a trend line or filter to improve signal accuracy.
 
-![IndicatorSineWave](../../../../images/indicator_sine_wave.png)
+![IndicatorSineWave](../../../../images/indicator-sine-wave.png)
 
 ## See Also
 

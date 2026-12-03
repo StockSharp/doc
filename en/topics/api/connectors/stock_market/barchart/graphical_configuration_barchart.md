@@ -2,7 +2,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed on the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings Barchart](../../../../../images/api_gui_settings_barchart.png)
+![API GUI Settings Barchart](../../../../../images/api-connector-barchart-settings.png)
 
 - **Login** - Login.
 - **Password** - Password.

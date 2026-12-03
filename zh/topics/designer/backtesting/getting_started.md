@@ -17,21 +17,21 @@ SMA 策略示例使用以下参数：
 
 策略本身基于 5 分钟K线构建两条移动平均线——**SMA 10** 和 **SMA 80**，并按策略图中 **Vol = 1** 模块设定的数量进行交易。
 
-![Designer 回测示例 00](../../../images/designer_example_of_backtesting_00.png)
+![Designer 回测示例 00](../../../images/designer-example-of-backtesting-00.png)
 
-设置完所有必需参数后，单击 ![Designer 回测界面 01](../../../images/designer_interface_backtesting_01.png) 按钮启动策略测试。
+设置完所有必需参数后，单击 ![Designer 回测界面 01](../../../images/designer-interface-backtesting-01.png) 按钮启动策略测试。
 
 测试期间或测试完成后，可以查看包含测试信息的图表和表格。
 
-![Designer 回测示例 02](../../../images/designer_example_of_backtesting_02.png)
+![Designer 回测示例 02](../../../images/designer-example-of-backtesting-02.png)
 
 图表表明，成交按照策略设计发生在移动平均线的交叉点。
 
-![Designer 回测示例 03](../../../images/designer_example_of_backtesting_03.png)
+![Designer 回测示例 03](../../../images/designer-example-of-backtesting-03.png)
 
 从 **持仓图表** 可以看出，策略的持仓在 0 和 1 之间切换：短期均线自下而上穿过长期均线时，策略买入；出现反向交叉时，策略平仓。
 
-![Designer 回测示例 04](../../../images/designer_example_of_backtesting_04.png)
+![Designer 回测示例 04](../../../images/designer-example-of-backtesting-04.png)
 
 **盈亏** 图表显示了测试期间策略盈亏的变化以及佣金。
 

@@ -4,7 +4,7 @@
 
 Для создания кубика из кода, необходимо создать его в папке **Собственные элементы**:
 
-![Designer элемент с исходным кодом 00](../../../../../images/designer_source_code_elem_00.png)
+![Designer элемент с исходным кодом 00](../../../../../images/designer-source-code-elem-00.png)
 
 В приведенном ниже примере кубик наследуется от класса [DiagramExternalElement](xref:StockSharp.Diagram.DiagramExternalElement) и выглядит следующим образом:
 
@@ -209,7 +209,7 @@ self._minValue = self.AddParam("MinValue", 10)\
 
 Чтобы добавить получившийся кубик на схему, необходимо в палитре в разделе **Собственные элементы** выбрать созданный кубик:
 
-![Designer элемент с исходным кодом 01](../../../../../images/designer_source_code_elem_01.png)
+![Designer элемент с исходным кодом 01](../../../../../images/designer-source-code-elem-01.png)
 
 > [!WARNING] 
 > Кубики из Python кода невозможно использовать в стратегиях, созданных на Python коде. Их возможно использовать только в стратегиях, созданных [из кубиков](../../using_visual_designer.md).

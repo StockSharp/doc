@@ -10,7 +10,7 @@ Pinzettenhoch ist ein bärisches Umkehr-Candlestick-Muster aus zwei Kerzen, das 
 - Der Körper der zweiten Kerze ist deutlich größer als der Körper der ersten Kerze (B > (pB * 3)).
 - Entsteht in einem Aufwärtstrend.
 
-![Tweezer-Top-Muster](../../../images/tweezertoppattern.png)
+![Tweezer-Top-Muster](../../../images/candle-pattern-tweezer-top.png)
 
 ### Interpretation
 

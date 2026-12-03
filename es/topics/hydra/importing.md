@@ -2,7 +2,7 @@
 
 [Hydra](../hydra.md) permite importar datos propios guardados en formato .csv. Para importar, abra el menú **Importar** y seleccione el tipo de datos bursátiles que desea importar.
 
-![Captura de Importación](../../images/hydra_import_menu.png)
+![Captura de Importación](../../images/hydra-import-menu.png)
 
 Se pueden importar los siguientes tipos:
 

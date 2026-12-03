@@ -70,7 +70,7 @@ El Índice de demanda se puede interpretar de varias maneras:
 
 El uso del Índice de demanda es más efectivo cuando se combina con otros indicadores y métodos de análisis para filtrar señales falsas.
 
-![Gráfico del indicador DI](../../../../images/indicator_demand_index.png)
+![Gráfico del indicador DI](../../../../images/indicator-demand-index.png)
 
 ## Véase también
 

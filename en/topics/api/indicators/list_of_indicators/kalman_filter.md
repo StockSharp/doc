@@ -21,7 +21,7 @@ At each step the filter performs:
 
 This yields an optimized estimate that reacts quickly to price changes while filtering out short-term fluctuations.
 
-![indicator_kalman_filter](../../../../images/indicator_kalman_filter.png)
+![indicator_kalman_filter](../../../../images/indicator-kalman-filter.png)
 
 ## See Also
 

@@ -4,7 +4,7 @@ La página **Mis productos** se abre con la pestaña del mismo nombre de la part
 
 La página es para quienes publican sus propios productos en la [tienda](https://stocksharp.com/es/store/): robots, indicadores, conectores. Un comprador no la necesita: la instalación y la actualización se describen en las secciones [Instalar y eliminar aplicaciones](install_and_remove_apps.md) y [Actualizar aplicaciones](update_apps.md).
 
-![instalador: mis productos](../../images/installer_my_products.png)
+![instalador: mis productos](../../images/installer-my-products.png)
 
 ## Ficha del producto
 

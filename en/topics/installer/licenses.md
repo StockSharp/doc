@@ -2,7 +2,7 @@
 
 The **Licenses** page is opened with the tab of the same name at the top of the [Installer](../installer.md) window and is available after signing in to the account.
 
-![Installer: licenses](../../images/installer_licenses.png)
+![Installer: licenses](../../images/installer-licenses.png)
 
 Here you can see which license has been issued to this account and what it entitles you to.
 

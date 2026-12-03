@@ -4,7 +4,7 @@ Die Aufgabe konvertiert Börsendaten. Zum Beispiel von Orderprotokollen in Ticks
 
 Die Aufgabe wird mit der Schaltfläche **Tools** hinzugefügt: Markieren Sie im geöffneten Fenster den Eintrag **Konverter** und klicken Sie auf die Schaltfläche **Ausgewählte hinzufügen**. Die Einstellungen der Aufgabe sind auf Registerkarten verteilt, und der Link **Erweiterte Einstellungen** zeigt sie alle in einer Liste.
 
-![Hydra Aufgaben Konverter](../../../images/hydra_tasks_converter.png)
+![Hydra Aufgaben Konverter](../../../images/hydra-tasks-converter.png)
 
 **Konverter**
 
@@ -33,7 +33,7 @@ Die Aufgabe wird mit der Schaltfläche **Tools** hinzugefügt: Markieren Sie im 
 - **Format** - Format der zu konvertierenden Daten: BIN\/CSV.
 - **Max. Fehler** - maximale Anzahl von Fehlern, bei deren Erreichen die Aufgabe gestoppt wird. Standardmäßig 0, die Anzahl der Fehler wird ignoriert.
 - **Kopfzeile** - Konverter.
-- **Arbeitszeiten** - der Zeitplan der Aufgabe. ![Hydra Aufgaben Sicherung](../../../images/hydra_tasks_backup_desk.png)
+- **Arbeitszeiten** - der Zeitplan der Aufgabe. ![Hydra Aufgaben Sicherung](../../../images/hydra-tasks-backup-desk.png)
 
 **Protokollierung**
 
@@ -41,7 +41,7 @@ Die Aufgabe wird mit der Schaltfläche **Tools** hinzugefügt: Markieren Sie im 
 
 Betrachten wir ein Beispiel für eine Datenkonvertierung.
 
-1. Wechseln Sie zur Aufgabe **Konverter** und fügen Sie mit der Schaltfläche **+** über der Tabelle ein Instrument hinzu. ![Hydra Aufgaben Konverter 00](../../../images/hydra_tasks_converter_00.png)
+1. Wechseln Sie zur Aufgabe **Konverter** und fügen Sie mit der Schaltfläche **+** über der Tabelle ein Instrument hinzu. ![Hydra Aufgaben Konverter 00](../../../images/hydra-tasks-converter-00.png)
 2. Legen Sie im erscheinenden Fenster den Datentyp, der bei der Konvertierung entstehen soll, und den Zeitraum fest. Der Datentyp, aus dem konvertiert wird, wird in der Einstellung **Von** festgelegt.
 
    Zum Beispiel müssen Ticks in Kerzen mit einem Zeitrahmen von 15 Minuten konvertiert werden.
@@ -49,11 +49,11 @@ Betrachten wir ein Beispiel für eine Datenkonvertierung.
    > [!TIP]
    > WICHTIG\! Der angeforderte Datenzeitraum muss dem für die Konvertierung verfügbaren Zeitraum entsprechen, andernfalls werden die Daten nicht konvertiert. Geben Sie in den Einstellungen das korrekte Quelldatenformat an, damit es dem Format der zu konvertierenden Daten entspricht.
 3. Geben Sie die erforderlichen Verzeichnisse, den Zeitoffset und das Ausführungsintervall an.
-4. Aktivieren Sie die Aufgabe mit dem Schalter **Aktiviert** und starten Sie die Konvertierung mit der Schaltfläche **Start**. ![Hydra Aufgaben Konverter 01](../../../images/hydra_tasks_converter_01.png)
+4. Aktivieren Sie die Aufgabe mit dem Schalter **Aktiviert** und starten Sie die Konvertierung mit der Schaltfläche **Start**. ![Hydra Aufgaben Konverter 01](../../../images/hydra-tasks-converter-01.png)
 
 Es ist zu sehen, dass die Daten konvertiert wurden. [Sehen wir uns](../working_with_data/view_and_export.md) die resultierenden Daten an.
 
-![Hydra Aufgaben Konverter 02](../../../images/hydra_tasks_converter_02.png)
+![Hydra Aufgaben Konverter 02](../../../images/hydra-tasks-converter-02.png)
 
 Diese Funktion ist vergleichbar mit dem [Abrufen der erforderlichen Marktdaten](../working_with_data/any_market_data_types.md) aus einem anderen Datentyp.
 

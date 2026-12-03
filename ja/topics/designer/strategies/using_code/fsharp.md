@@ -4,13 +4,13 @@
 
 ストラテジーの作成プロセスは、[Designer](../../../designer.md) 内で直接、または **F#** 開発環境 (最も一般的なのは **Visual Studio** と **JetBrains Rider**) で、**F#** による取引ロボットの専門的な開発用ライブラリと [API](../../../api.md) を使用して行います。
 
-新しいストラテジーは、**共通** タブの **追加** ![Designer 回路パネル 01](../../../../images/designer_panel_circuits_01_button.png) ボタンを押して **ストラテジー** を選択することで追加できます。または、**スキーム** パネルの **バックテスト** フォルダーを右クリックし、ドロップダウンメニューの **追加** ![Designer 回路パネル 01](../../../../images/designer_panel_circuits_01_button.png) ボタンを押します。
+新しいストラテジーは、**共通** タブの **追加** ![Designer 回路パネル 01](../../../../images/designer-panel-circuits-01-button.png) ボタンを押して **ストラテジー** を選択することで追加できます。または、**スキーム** パネルの **バックテスト** フォルダーを右クリックし、ドロップダウンメニューの **追加** ![Designer 回路パネル 01](../../../../images/designer-panel-circuits-01-button.png) ボタンを押します。
 
-![Designer ストラテジーの作成 00](../../../../images/designer_creation_of_strategy_00.png)
+![Designer ストラテジーの作成 00](../../../../images/designer-creation-of-strategy-00.png)
 
-**追加** ![Designer 回路パネル 01](../../../../images/designer_panel_circuits_01_button.png) ボタンを押すと、ストラテジーを作成するコンテンツタイプを選択するウィンドウが表示されます。
+**追加** ![Designer 回路パネル 01](../../../../images/designer-panel-circuits-01-button.png) ボタンを押すと、ストラテジーを作成するコンテンツタイプを選択するウィンドウが表示されます。
 
-![Designer ソースコード要素の作成 00](../../../../images/designer_fsharp_create_strategy_00.png)
+![Designer ソースコード要素の作成 00](../../../../images/designer-fsharp-create-strategy-00.png)
 
 F# コードからストラテジーを作成するには、2 番目のタブを選択する必要があります。初期コードとして使用するテンプレートを選択することもできます。
 
@@ -18,12 +18,12 @@ F# コードからストラテジーを作成するには、2 番目のタブを
 
 ただし、ダイアグラムの代わりに F# コードエディターが表示されます。
 
-![Designer ソースコード要素の作成 01](../../../../images/designer_fsharp_create_strategy_01.png)
+![Designer ソースコード要素の作成 01](../../../../images/designer-fsharp-create-strategy-01.png)
 
 コードエディターのタブは、**ソースコード** パネルと **エラー一覧** パネルで構成されています。**ソースコード** パネルには F# コードエディター本体があります。上部にはツールバーがあり、**現在行**、**行番号** などの強調表示をオンまたはオフにできます。フォントサイズを大きくするには、CTRL+MouseWheel の組み合わせを使用できます。
 
 **エラー一覧** パネルはコード内のエラー一覧を表示するテーブルで、行をダブルクリックすると **ソースコード** パネル内のエラー位置へカーソルが自動的に移動します。さらに、ビルドのエラーと警告は、コードのテキスト内に波線で直接下線が引かれます。
 
-コードを編集すると、**エラー一覧**の右下に ![Designer ソースコードを含むキューブの作成 03](../../../../images/designer_creation_of_element_containing_source_code_03.png) が表示されます。このアイコンは、前回のビルドが古くなったことを示します。編集をしばらく止めると Designer が自動的にコードをコンパイルします。コンパイルに成功するとアイコンが消えます。
+コードを編集すると、**エラー一覧**の右下に ![Designer ソースコードを含むキューブの作成 03](../../../../images/designer-creation-of-element-containing-source-code-03.png) が表示されます。このアイコンは、前回のビルドが古くなったことを示します。編集をしばらく止めると Designer が自動的にコードをコンパイルします。コンパイルに成功するとアイコンが消えます。
 
 [バックテスト](../../backtesting/user_interface.md)、[ライブ](../../live_execution/getting_started.md)でのストラテジー実行、およびその他の操作は、ダイアグラムから作成したストラテジーと同様です。

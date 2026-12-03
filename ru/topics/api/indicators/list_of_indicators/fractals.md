@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [Fractals](xref:StockSharp.Algo.Indicators.Fractals).
 
-![График индикатора Фракталы](../../../../images/indicatorfractals.png)
+![График индикатора Фракталы](../../../../images/indicator-fractals.png)
 
 ## См. также
 

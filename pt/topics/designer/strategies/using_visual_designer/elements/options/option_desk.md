@@ -1,6 +1,6 @@
 # Mesa de opções
 
-![Designer painel de opções 00](../../../../../../images/designer_options_board_00.png)
+![Designer painel de opções 00](../../../../../../images/designer-options-board-00.png)
 
 O cubo é usado para apresentar o painel de opções.
 
@@ -12,9 +12,9 @@ Conectores de entrada
 
 - **Modelo** - o modelo de cálculo (por exemplo, Black-Scholes).
 
-![Designer painel de opções 01](../../../../../../images/designer_options_board_01.png)
+![Designer painel de opções 01](../../../../../../images/designer-options-board-01.png)
 
-![Designer painel de opções 02](../../../../../../images/designer_options_board_02.png)
+![Designer painel de opções 02](../../../../../../images/designer-options-board-02.png)
 
 ## Conteúdo recomendado
 

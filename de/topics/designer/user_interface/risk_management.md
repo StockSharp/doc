@@ -6,7 +6,7 @@ Im Fenster Risiken müssen Sie eine **Risikoregel** auswählen, die Auslösebedi
 
 Sie können mehrere Risikoregeln desselben Typs mit unterschiedlichen Aktionen konfigurieren. Die Strategie führt für jede geprüfte Nachricht die Aktion der ersten passenden Regel in der gespeicherten Liste aus. Im Beispiel unten greift bei einem Ordervolumen von mindestens 20 die erste Regel und storniert Orders.
 
-![Designer Risikoregel](../../../images/designer_risk_rule.png)
+![Designer Risikoregel](../../../images/designer-risk-rule.png)
 
 ### Liste der Risikoregeln
 

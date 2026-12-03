@@ -4,11 +4,11 @@
 
 接続には **サーバー** ソースを使用します。**ソース** セクションの **+** ボタンで開くウィンドウでこのソースにチェックを付け、**選択項目を追加** をクリックします。
 
-![Hydra サーバータスク (1)](../../../images/hydratasksserver_1.png)
+![Hydra サーバータスク (1)](../../../images/hydra-server-task-1.png)
 
 **設定**
 
-![Hydra サーバータスク (2)](../../../images/hydratasksserver_2.png)
+![Hydra サーバータスク (2)](../../../images/hydra-server-task-2.png)
 
 **サーバー**
 

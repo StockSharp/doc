@@ -11,7 +11,7 @@ Falling Three Methods is a bearish trend continuation pattern consisting of five
 - The fifth candle breaks through the low of the first candle and closes lower.
 - Forms in a downtrend.
 
-![Falling Three Methods Pattern](../../../images/fallingthreemethodspattern.png)
+![Falling Three Methods Pattern](../../../images/candle-pattern-falling-three-methods.png)
 
 ### Interpretation
 

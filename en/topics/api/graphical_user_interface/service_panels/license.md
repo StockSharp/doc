@@ -1,6 +1,6 @@
 # Licenses
 
-![Screenshot: panel of installed licenses](../../../../images/gui_licensepanel.png)
+![Screenshot: panel of installed licenses](../../../../images/gui-license-panel.png)
 
 [LicensePanel](xref:StockSharp.Xaml.LicensePanel) - a panel of installed licenses. The license is picked in the list at the top; below it are its number, who it was issued to, the issue and expiry dates, how many days are left and the supported operating systems, and on the right \- the features it allows.
 

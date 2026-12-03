@@ -127,7 +127,7 @@ grid.groupBy(null);
 
 ## Context menu and filter dialog
 
-![DataGrid context menu with sorting, filtering, grouping, and application actions](../../../../images/javascript_grids_context_menu.jpg)
+![DataGrid context menu with sorting, filtering, grouping, and application actions](../../../../images/javascript-grids-context-menu.jpg)
 
 With `contextMenu: true`, the built-in `GridContextMenu` offers sorting, grouping, filtering by value, hiding and restoring columns, copying a cell or row, and exporting to `.xlsx`. A `contextMenu` object lets you customize CSS classes, labels, and the action list:
 
@@ -155,7 +155,7 @@ contextMenu: {
 
 The `labels` fields are optional: unspecified labels retain their default English values. To localize the entire interface, the application must pass all visible `GridMenuLabels` and `GridFilterDialogLabels`.
 
-![DataGrid advanced filter dialog with a list of column values](../../../../images/javascript_grids_filter_dialog.jpg)
+![DataGrid advanced filter dialog with a list of column values](../../../../images/javascript-grids-filter-dialog.jpg)
 
 `GridFilterDialog` opens from the menu or through `openFilterDialog(key, x, y)`. Unlike the quick-filter row, it lets the user select an operator and its operand. For a `set` filter, the dialog shows the values actually present. No more than one built-in dialog and one context menu can be open on the page at a time.
 
@@ -194,7 +194,7 @@ Pinned rows returned by `pinnedRows()` are read again on every render and do not
 
 ## Localization and instance cleanup
 
-![The same DataGrid table with Chinese headers, menus, and groups](../../../../images/javascript_grids_chinese.jpg)
+![The same DataGrid table with Chinese headers, menus, and groups](../../../../images/javascript-grids-chinese.jpg)
 
 The package does not translate headers or values itself. The application supplies localized `header`, `emptyText`, `text`, `groupHeader`, menu labels, and dialog labels. State stores keys and source values, so it can be transferred to a new instance after the language changes.
 

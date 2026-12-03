@@ -8,11 +8,11 @@
 
 - выбрать интересующую стратегию, и нажать на кнопку Скачать:
 
-  ![Designer галерея стратегий 00](../../images/designer_gallery_of_strategies_00.png)
+  ![Designer галерея стратегий 00](../../images/designer-gallery-of-strategies-00.png)
 
 - стратегия будет добавлена в дерево стратегий в раздел **Бэктест**:
 
-  ![Designer галерея стратегий 01](../../images/designer_gallery_of_strategies_01.png)
+  ![Designer галерея стратегий 01](../../images/designer-gallery-of-strategies-01.png)
 
 ## См. также
 

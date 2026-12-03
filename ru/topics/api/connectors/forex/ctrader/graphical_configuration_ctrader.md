@@ -2,7 +2,7 @@
 
 Для всех продуктов StockSharp графическая настройка подключения выполняется в экранной форме [Окно настройки подключений](../../../graphical_user_interface/connection_settings_window.md):
 
-![Настройки GUI API cTrader](../../../../../images/api_gui_settings_ctrader.png)
+![Настройки GUI API cTrader](../../../../../images/api-connector-ctrader-settings.png)
 
 - **Демо** - Подключение к демо торгам.
 
@@ -14,11 +14,11 @@ cTrader предоставляет только OAuth способ автори�
 
 1. При нажатии кнопки "Проверить" откроется окно:
 
-   ![запуск OAuth](../../../../../images/oauth_start.png)
+   ![запуск OAuth](../../../../../images/oauth-start.png)
 
 2. После нажатия "Старт" пользователь будет перенаправлен на сайт cTrader для входа. На сайте cTrader нужно разрешить приложению StockSharp доступ к торговым операциям:
 
-   ![Вход в cTrader](../../../../../images/api_gui_settings_ctrader_2.png)
+   ![Вход в cTrader](../../../../../images/api-connector-ctrader-settings-2.png)
 
 3. После этого произойдет перенаправление обратно на сайт StockSharp, и программа автоматически выполнит вход.
 

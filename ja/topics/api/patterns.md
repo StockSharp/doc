@@ -16,13 +16,13 @@
 
 [Designer](../designer.md) には、取引戦略で使用できる組み込みのプリセット ローソク足パターンがあります。パターンは [インジケーター](../designer/strategies/using_visual_designer/elements/common/indicator.md) キューブから呼び出し、その後、対応する値を選択します。パターン自体は、右側のウィンドウにあるドロップダウン リストから選択します。
 
-![共通パターン](../../images/indicatorpatterncommon00.png)
+![共通パターン](../../images/indicator-pattern-overview-00.png)
 
-既存のパターンを編集したり、独自のカスタム パターンを追加したりすることもできます。これを行うには、![Designer 編集ボタン](../../images/designer_creating_repository_of_historical_data_01.png) ボタンをクリックします。すると、パターン編集ウィンドウが表示されます。
+既存のパターンを編集したり、独自のカスタム パターンを追加したりすることもできます。これを行うには、![Designer 編集ボタン](../../images/designer-creating-repository-of-historical-data-01.png) ボタンをクリックします。すると、パターン編集ウィンドウが表示されます。
 
-![パターン のスクリーンショット](../../images/indicatorpatterncommon01.png)
+![パターン のスクリーンショット](../../images/indicator-pattern-overview-01.png)
 
-独自のパターンを作成するには、ウィンドウ上部の ![Designer プラスボタン](../../images/designer_panel_circuits_01_button.png) ボタンをクリックします。![Designer 削除ボタン](../../images/designer_delete_button.png) ボタンをクリックすると、パターンが削除されます。
+独自のパターンを作成するには、ウィンドウ上部の ![Designer プラスボタン](../../images/designer-panel-circuits-01-button.png) ボタンをクリックします。![Designer 削除ボタン](../../images/designer-delete-button.png) ボタンをクリックすると、パターンが削除されます。
 
 ### Terminal で
 
@@ -89,7 +89,7 @@ if (result.GetValue<bool>())
 
 ## 標準パターン
 
-既存のパターンに基づいてパターンをすばやく作成するには、パターン エディター ウィンドウの下部にあるセクションを使用できます。ウィンドウ下部の ![Designer プラスボタン](../../images/designer_panel_circuits_01_button.png) ボタンをクリックすると、反対側のドロップダウン リストで選択したパターンのロジックが編集ウィンドウに追加されます。ウィンドウ下部の ![Designer 削除ボタン](../../images/designer_delete_button.png) ボタンは、編集ウィンドウ内の選択された行を削除します。
+既存のパターンに基づいてパターンをすばやく作成するには、パターン エディター ウィンドウの下部にあるセクションを使用できます。ウィンドウ下部の ![Designer プラスボタン](../../images/designer-panel-circuits-01-button.png) ボタンをクリックすると、反対側のドロップダウン リストで選択したパターンのロジックが編集ウィンドウに追加されます。ウィンドウ下部の ![Designer 削除ボタン](../../images/designer-delete-button.png) ボタンは、編集ウィンドウ内の選択された行を削除します。
 
 ## 高度な機能
 

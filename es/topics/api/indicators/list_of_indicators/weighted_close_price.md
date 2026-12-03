@@ -4,7 +4,7 @@
 
 Para utilizar el indicador, debe utilizar la clase [WeightedClosePrice](xref:StockSharp.Algo.Indicators.WeightedClosePrice).
 
-![Gráfico del indicador Precio de cierre ponderado](../../../../images/indicatorweightedcloseprice.png)
+![Gráfico del indicador Precio de cierre ponderado](../../../../images/indicator-weighted-close-price.png)
 
 ## Contenido recomendado
 

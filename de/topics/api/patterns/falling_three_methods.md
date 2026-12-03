@@ -11,7 +11,7 @@ Fallende Drei-Methoden-Formation ist ein bärisches Trendfortsetzungsmuster aus 
 - Die fünfte Kerze durchbricht das Tief der ersten Kerze und schließt tiefer.
 - Entsteht in einem Abwärtstrend.
 
-![Falling-Three-Methods-Muster](../../../images/fallingthreemethodspattern.png)
+![Falling-Three-Methods-Muster](../../../images/candle-pattern-falling-three-methods.png)
 
 ### Interpretation
 

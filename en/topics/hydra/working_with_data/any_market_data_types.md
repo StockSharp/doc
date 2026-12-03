@@ -12,11 +12,11 @@ Remember that **Level 1** values can be downloaded from any source that provides
 
 To build it, you need to:
 
-1. Select the period and instrument for which you want to get market data.![Hydra panel for building an order book from the order log](../../../images/hydra_level1_build_depth_data.png)
-2. Select the **Build from** field and select the required data type![hydra type build data](../../../images/hydra_type_build_data.png)
+1. Select the period and instrument for which you want to get market data.![Hydra panel for building an order book from the order log](../../../images/hydra-level-1-build-depth-data.png)
+2. Select the **Build from** field and select the required data type![hydra type build data](../../../images/hydra-type-build-data.png)
 
-   IMPORTANT\! If **Order Book, Order Log, Level 1** are selected as a source for building a candle, a selection of additional parameters appears.![hydra ext proper build data](../../../images/hydra_ext_proper_build_data.png)
-3. After setting the parameters, click the ![hydra candles](../../../images/hydra_candles.png) button.![Hydra result of building an order book from the order log](../../../images/hydra_level1_build_depth_data_result.png)
+   IMPORTANT\! If **Order Book, Order Log, Level 1** are selected as a source for building a candle, a selection of additional parameters appears.![hydra ext proper build data](../../../images/hydra-ext-proper-build-data.png)
+3. After setting the parameters, click the ![hydra candles](../../../images/hydra-candles.png) button.![Hydra result of building an order book from the order log](../../../images/hydra-level-1-build-depth-data-result.png)
 
 To build **Candles**, the option of building candles of a larger Time Frame from candles of a smaller Time Frame is also available. 
 

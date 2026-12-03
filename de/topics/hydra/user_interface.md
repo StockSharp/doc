@@ -2,7 +2,7 @@
 
 Das Fenster von [Hydra](../hydra.md) besteht aus einem Menü, einer Befehlsleiste darunter, den Panels **Aufgaben** und **Analytik** links, dem Panel **Protokolle** unten und Dokumenten in der Mitte: Panels von Quellen, Werkzeugen und Marktdaten. Unten im Fenster befindet sich die Statusleiste.
 
-![Hydra-Fenster mit seinen Hauptbereichen](../../images/hydra_user_interface_00.png)
+![Hydra-Fenster mit seinen Hauptbereichen](../../images/hydra-user-interface-00.png)
 
 ## Menü
 
@@ -23,7 +23,7 @@ Unter dem Menü befindet sich die Befehlsleiste mit den häufigsten Aktionen: **
 
 Im Panel **Aufgaben** links sind die Aufgaben in die Gruppen **Quellen** und **Tools** aufgeteilt. Eine Gruppe zeigt die Anzahl ihrer Aufgaben und die Schaltfläche **+**, die eine neue hinzufügt. Eine Aufgabe zeigt einen Punkt (grün, wenn die Aufgabe aktiviert ist), ein Symbol, einen Namen, eine Zeile mit ihrem aktuellen Zustand und einen Schalter; das Uhrsymbol zeigt, dass für die Aufgabe eine Arbeitszeit festgelegt ist. Ein Doppelklick öffnet das Panel der Aufgabe, ein Rechtsklick ein Menü mit den Einträgen **Öffnen** und **Löschen**.
 
-![Panel der Aufgaben mit Quellen und Werkzeugen](../../images/hydra_user_interface_01.png)
+![Panel der Aufgaben mit Quellen und Werkzeugen](../../images/hydra-user-interface-01.png)
 
 Solange in der Mitte des Fensters nichts geöffnet ist, wird dort ein Begrüßungsbildschirm mit den Schaltflächen **Quellen hinzufügen** und **Tools hinzufügen** angezeigt.
 
@@ -33,7 +33,7 @@ Während eine lange Arbeit läuft — zum Beispiel ein großer Speicher gelesen 
 
 Über der Instrumententabelle der Quelle befinden sich die Suche, der Schalter **Aktiviert**, die Schaltflächen zum Hinzufügen, Löschen und Bearbeiten von Instrumenten, **ALL@ hinzufügen** (alle Instrumente der Quelle auf einmal), die Synchronisierung der Daten, der Wechsel zu den Daten und zum Ordner des Speichers sowie das Ein- und Ausklappen der Zeilen. Die Registerkarte der Einstellungen enthält eine Schaltfläche zur Prüfung der Verbindung und die Beschreibung der Quelle, und die Registerkarte **Ausgewähltes Instrument** zeigt die Eigenschaften des in der Tabelle markierten Instruments.
 
-![Panel einer Quelle mit der Instrumententabelle](../../images/hydra_user_interface_02.png)
+![Panel einer Quelle mit der Instrumententabelle](../../images/hydra-user-interface-02.png)
 
 ## Statusleiste
 

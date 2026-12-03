@@ -11,7 +11,7 @@ Rising Three Methods is a bullish trend continuation pattern consisting of five 
 - The fifth candle breaks through the high of the first candle and closes higher.
 - Forms in an uptrend.
 
-![Rising Three Methods Pattern](../../../images/risingthreemethodspattern.png)
+![Rising Three Methods Pattern](../../../images/candle-pattern-rising-three-methods.png)
 
 ### Interpretation
 

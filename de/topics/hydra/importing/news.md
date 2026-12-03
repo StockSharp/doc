@@ -2,7 +2,7 @@
 
 Um Nachrichten zu importieren, wählen Sie im Hauptmenü der Anwendung **Importieren \=\> Nachrichten**.
 
-![Nachrichten Bildschirmfoto](../../../images/hydra_import_news.png)
+![Nachrichten Bildschirmfoto](../../../images/hydra-import-news.png)
 
 ## Nachrichtenimportprozess
 

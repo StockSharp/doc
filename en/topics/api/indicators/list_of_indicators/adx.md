@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [AverageDirectionalIndex](xref:StockSharp.Algo.Indicators.AverageDirectionalIndex). 
 
-![IndicatorAverageDirectionalIndex](../../../../images/indicatoraveragedirectionalindex.png)
+![IndicatorAverageDirectionalIndex](../../../../images/indicator-average-directional-index.png)
 
 ## Recommended content
 

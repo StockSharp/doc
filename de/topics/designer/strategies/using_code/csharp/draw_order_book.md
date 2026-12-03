@@ -38,9 +38,9 @@ Im Do-Handler wird die Methode [DrawOrderBook](xref:StockSharp.Algo.Strategies.S
 
 4. Öffnen Sie das Panel [Orderbuch](../../../user_interface/components/order_book.md) und wählen Sie `Book from C#` in der Quellenliste.
 
-  ![Designer Quellcode-Orderbuch 00](../../../../../images/designer_source_code_orderbook_00.png)
+  ![Designer Quellcode-Orderbuch 00](../../../../../images/designer-source-code-order-book-00.png)
 
 5. Nach dem Start der Strategie zum Testen wird das Orderbuch mit Daten gefüllt:
 
-  ![Designer Quellcode-Orderbuch 01](../../../../../images/designer_source_code_orderbook_01.png)
+  ![Designer Quellcode-Orderbuch 01](../../../../../images/designer-source-code-order-book-01.png)
 

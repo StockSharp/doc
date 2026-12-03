@@ -11,7 +11,7 @@ Tweezer Bottom is a bullish reversal candlestick pattern consisting of two candl
 - Both candles have the same or very close lows.
 - Forms in a downtrend.
 
-![Tweezer Bottom Pattern](../../../images/tweezerbottompattern.png)
+![Tweezer Bottom Pattern](../../../images/candle-pattern-tweezer-bottom.png)
 
 ### Interpretation
 

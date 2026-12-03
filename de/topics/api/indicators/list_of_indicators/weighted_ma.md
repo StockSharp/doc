@@ -4,7 +4,7 @@
 
 Um den Indikator zu verwenden, nutzen Sie die Klasse [WeightedMovingAverage](xref:StockSharp.Algo.Indicators.WeightedMovingAverage).
 
-![gewichteter gleitender Durchschnitt Diagramm](../../../../images/indicatorweightedmovingaverage.png)
+![gewichteter gleitender Durchschnitt Diagramm](../../../../images/indicator-weighted-moving-average.png)
 
 ## Empfohlene Inhalte
 

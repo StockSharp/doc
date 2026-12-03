@@ -10,17 +10,17 @@ Para corresponder instrumentos e ligações, deve:
 
 1. Abra **Instrumentos** na barra de ferramentas. No painel de instrumentos, clique em **Mapeamentos**.
 
-   ![Mapeamentos no painel de instrumentos](../../../images/hydra_security_mappings_open.png)
+   ![Mapeamentos no painel de instrumentos](../../../images/hydra-security-mappings-open.png)
 
 2. Selecione o adaptador na lista, por exemplo **ByBit**.
 
-   ![Seleção de adaptador para o mapeamento de instrumentos](../../../images/hydra_security_mappings_selector.png)
+   ![Seleção de adaptador para o mapeamento de instrumentos](../../../images/hydra-security-mappings-selector.png)
 
 3. Clique em **+**. Introduza o identificador StockSharp em **Código do instrumento** e **Código do mercado**. Em **Código no adaptador** e **Código do mercado no adaptador**, indique o identificador da ligação selecionada. O exemplo mapeia `BTC-USD@CRYPTO` para `BTCUSDT@BBITLIN` na ByBit.
 4. Clique em **Salvar**. Repita o procedimento para cada ligação que necessite de um mapeamento.
 
-   ![Mapeamento de instrumento para a ByBit](../../../images/hydra_security_mappings_example.png)
+   ![Mapeamento de instrumento para a ByBit](../../../images/hydra-security-mappings-example.png)
 
 Para os mapeamentos do **Servidor Hydra**, abra **Dados de mercado** → **Instrumentos e conexões**.
 
-![Mapeamentos de instrumentos para o Servidor Hydra](../../../images/designer_security_mapping_01_00.png)
+![Mapeamentos de instrumentos para o Servidor Hydra](../../../images/designer-security-mapping-01-00.png)

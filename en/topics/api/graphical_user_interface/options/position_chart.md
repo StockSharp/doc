@@ -4,7 +4,7 @@ The [OptionPositionChart](xref:StockSharp.Xaml.Charting.OptionPositionChart) gra
 
 The following is the SampleOptionQuoting example, in which this chart is used. The source code of the example can be found in the *Samples\/06\_Strategies\/09\_LiveOptionsQuoting* folder.
 
-![option volsmile](../../../../images/option_volsmile.png)
+![option volsmile](../../../../images/option-volatility-smile.png)
 
 ## SampleOptionQuoting example
 

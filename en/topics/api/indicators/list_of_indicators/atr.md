@@ -18,7 +18,7 @@ Based on this indicator, ATR is calculated. It has only one parameter - the peri
   
 ATR(t) = ((ATR(t-1) x (N-1)) + TR(t)) / N  
 
-![IndicatorAverageTrueRange](../../../../images/indicatoraveragetruerange.png)
+![IndicatorAverageTrueRange](../../../../images/indicator-average-true-range.png)
 
 ## See Also
 

@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [PriceChannels](xref:StockSharp.Algo.Indicators.PriceChannels) class.
 
-![IndicatorPriceChannels](../../../../images/indicatorpricechannels.png)
+![IndicatorPriceChannels](../../../../images/indicator-price-channels.png)
 
 ## Recommended content
 

@@ -1,6 +1,6 @@
 # Active rules
 
-![Screenshot: table of active rules](../../../../images/gui_marketrulegrid.png)
+![Screenshot: table of active rules](../../../../images/gui-market-rule-grid.png)
 
 [MarketRuleGrid](xref:StockSharp.Xaml.MarketRuleGrid) - a table of [IMarketRule](xref:StockSharp.Algo.IMarketRule) rules created by a strategy or a connector. It shows the rule name, the suspended flag and the active flag.
 

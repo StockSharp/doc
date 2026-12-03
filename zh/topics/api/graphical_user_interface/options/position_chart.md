@@ -4,7 +4,7 @@
 
 以下是 SampleOptionQuoting 示例，其中使用了该图表。示例的源代码可以在 *Samples/06_Strategies/09_LiveOptionsQuoting* 文件夹中找到。
 
-![期权波动率微笑](../../../../images/option_volsmile.png)
+![期权波动率微笑](../../../../images/option-volatility-smile.png)
 
 ## SampleOptionQuoting 示例
 

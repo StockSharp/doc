@@ -1,6 +1,6 @@
 # Registro de órdenes
 
-![Captura de Registro de órdenes](../../../../images/gui_orderlog.png)
+![Captura de Registro de órdenes](../../../../images/gui-order-log.png)
 
 [OrderLogGrid](xref:StockSharp.Xaml.OrderLogGrid) - componente gráfico para mostrar el registro de órdenes ([OrderLogItem](xref:StockSharp.BusinessEntities.OrderLogItem)).
 

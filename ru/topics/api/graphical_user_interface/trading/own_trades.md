@@ -2,7 +2,7 @@
 
 [MyTradeGrid](xref:StockSharp.Xaml.MyTradeGrid) \- таблица для отображения собственных сделок. 
 
-![Снимок экрана: Собственные сделки](../../../../images/gui_mytradegrid.png)
+![Снимок экрана: Собственные сделки](../../../../images/gui-own-trades-grid.png)
 
 **Основные члены**
 

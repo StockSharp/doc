@@ -2,18 +2,18 @@
 
 Um in den Strategieoptimierungsmodus zu wechseln, öffnen Sie auf der Registerkarte **Backtest** die Dropdown-Liste **Öffnen** und wählen Sie **Optimierung**. Das Optimierungsbeispiel wird anhand der SMA-Strategie betrachtet, die [aus Würfeln](../strategies/using_visual_designer/first_strategy.md) erstellt wurde.
 
-![Designer Optimierung 00](../../../images/designer_optimization_00.png)
+![Designer Optimierung 00](../../../images/designer-optimization-00.png)
 
 Im Arbeitsbereich wird ein Tab mit dem Namen Optimierung + 'Strategiename' geöffnet. Der Tab **Optimierung** ist in zwei Bereiche unterteilt: links — was und wie optimiert wird, rechts — das Optimierungsergebnis:
 
-![Designer Optimierung 02](../../../images/designer_optimization_02.png)
+![Designer Optimierung 02](../../../images/designer-optimization-02.png)
 
 - Links oben — **Modus**: **Brute-Force** oder **Genetisch**. Darunter die Tabs: **Parameter** — die Strategieparameter, die [durchlaufen](optimization_parameters.md) werden; **Genetisch** — Einstellungen für [Genetik](genetic.md); **Einstellungen** — Einstellungen der Emulation und des Optimierers selbst, zum Beispiel wie viele Durchläufe gleichzeitig ausgeführt werden (**Parallel**) und wie viele Iterationen zulässig sind (**Iterationen**).
 - Rechts — **Fortschritt**: wie viel Zeit vergangen ist, wie viel ungefähr noch bleibt und wie viele der geplanten Iterationen ausgeführt sind. Darunter der Tab **Tabelle**, in der jede Zeile das Ergebnis des Tests der Strategie mit eindeutigen Parametern darstellt, und der Tab **Chart** zur Anzeige der Ergebnisse als [3D-Chart](3d_chart.md).
 
 Das Beispiel prüft je zwei Werte für die beiden SMA-Zeiträume. Im Fortschrittsbereich stehen die abgeschlossenen Iterationen und die geschätzte Restzeit. Die Ergebnistabelle enthält für jede Kombination eine Zeile.
 
-![Designer Optimierung 03](../../../images/designer_optimization_03.png)
+![Designer Optimierung 03](../../../images/designer-optimization-03.png)
 
 ## Parametertabelle und Schaltflächen des Panels
 
@@ -21,7 +21,7 @@ In der Parametertabelle ist für jede Zeile zu sehen, wie viele Werte sie bei de
 
 Die Schaltflächen **Start**, **Stoppen** und **Zurücksetzen** befinden sich direkt im Panel des Optimierers, darunter der Fortschrittsbalken des aktuellen Durchlaufs. Die Ergebnistabelle hat die Spalte **Instrument**: das Instrument, auf dem der Durchlauf stattfand.
 
-![Designer Optimierung 04](../../../images/designer_optimization_04.png)
+![Designer Optimierung 04](../../../images/designer-optimization-04.png)
 
 ## Siehe auch
 

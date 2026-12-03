@@ -2,7 +2,7 @@
 
 Для всех продуктов [S\#](../../../../api.md) графическая настройка подключения выполняется в экранной форме [Окно настройки подключений](../../../graphical_user_interface/connection_settings_window.md):
 
-![Настройки GUI API OKEx](../../../../../images/api_gui_settings_okex.png)
+![Настройки GUI API OKEx](../../../../../images/api-connector-okex-settings.png)
 
 - **Ключ** \- Ключ.
 - **Секрет** \- Секрет.

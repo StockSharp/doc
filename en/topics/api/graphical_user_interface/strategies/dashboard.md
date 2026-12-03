@@ -1,6 +1,6 @@
 # Strategies dashboard
 
-![Screenshot: dashboard of running strategies](../../../../images/gui_strategiesdashboard.png)
+![Screenshot: dashboard of running strategies](../../../../images/gui-strategies-dashboard.png)
 
 [StrategiesDashboard](xref:StockSharp.Xaml.StrategiesDashboard) - a table of simultaneously running strategies. One row shows the security, portfolio, state, position, profit, order and trade counts and the control buttons.
 

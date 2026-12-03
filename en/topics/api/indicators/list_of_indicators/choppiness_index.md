@@ -61,7 +61,7 @@ Where:
   - 30-60: Moderate "choppiness" (transitional state)
   - Below 30: Low "choppiness" (strong trend)
 
-![indicator_choppiness_index](../../../../images/indicator_choppiness_index.png)
+![indicator_choppiness_index](../../../../images/indicator-choppiness-index.png)
 
 ## See Also
 

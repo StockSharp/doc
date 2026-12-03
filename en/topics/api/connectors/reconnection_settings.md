@@ -2,7 +2,7 @@
 
 All connectors provide the ability to configure reconnection in case of disconnection. In the [Connection settings window](../graphical_user_interface/connection_settings_window.md) graphic element, it looks like this: 
 
-![API GUI ReconnectionSettings](../../../images/api_gui_reconnectionsettings.png)
+![API GUI ReconnectionSettings](../../../images/api-gui-reconnection-settings.png)
 
 **Reconnection properties**
 
@@ -32,10 +32,10 @@ The reconnection mechanism is configured through the [ReConnectionSettings](xref
    ```
 2. To check how the connection control mechanism works, you can turn off the Internet connection: 
 
-   ![transactions](../../../images/transactions.png)
+   ![transactions](../../../images/api-reconnection-transactions.png)
 3. Below is the program log, which shows that the application is initially in a connected state, and after turning off the Internet connection, the application tries to reconnect. After restoring the Internet connection, the application connection is restored: 
 
-   ![API ReconnectionLog](../../../images/api_reconnectionlog.png)
+   ![API ReconnectionLog](../../../images/api-reconnection-log.png)
 4. Since several connections can be used in [Connector](xref:StockSharp.Algo.Connector), by default events related to reconnection, such as [ConnectionRestored](xref:StockSharp.Algo.Connector.ConnectionRestored) are not triggered, and connection adapters try to reconnect themselves. For the event to start being raised, you need to set the value of the adapter's [BasketMessageAdapter.SuppressReconnectingErrors](xref:StockSharp.Algo.BasketMessageAdapter.SuppressReconnectingErrors) property to **false**. 
 
    ```cs
@@ -44,4 +44,4 @@ The reconnection mechanism is configured through the [ReConnectionSettings](xref
    Connector.ConnectionRestored += adapter => this.Sync(() => MessageBox.Show(this, "Connection restored"));
    ```
 
-   ![sampleconnectionerror](../../../images/sample_connection_error.png)![sampleconnectionrestore](../../../images/sample_connection_restored.png)
+   ![sampleconnectionerror](../../../images/sample-connection-error.png)![sampleconnectionrestore](../../../images/sample-connection-restored.png)

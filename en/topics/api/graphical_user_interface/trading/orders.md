@@ -2,7 +2,7 @@
 
 [OrderGrid](xref:StockSharp.Xaml.OrderGrid) is a table for displaying orders and conditional orders. In addition, the context menu of this table contains commands for operations with orders: registration, replacement, and cancellation of orders. Selecting a menu item generates events: [OrderGrid.OrderRegistering](xref:StockSharp.Xaml.OrderGrid.OrderRegistering), [OrderGrid.OrderReRegistering](xref:StockSharp.Xaml.OrderGrid.OrderReRegistering), or [OrderGrid.OrderCanceling](xref:StockSharp.Xaml.OrderGrid.OrderCanceling) respectively.
 
-![GUI OrderGrid](../../../../images/gui_ordergrid.png)
+![GUI OrderGrid](../../../../images/gui-order-grid.png)
 
 > [!TIP]
 > The operation itself (registration, replacement, cancellation) is not performed. The corresponding code needs to be written in the event handlers manually.

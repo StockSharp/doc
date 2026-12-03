@@ -6,7 +6,7 @@ Jeder Würfel im [Designer](../../../designer.md), der einen Ausgabeparameter ha
 
 Im Beispiel übergibt der Würfel [Orderbuch](elements/market_depths/order_book.md) jede Aktualisierung an den verbundenen [Konverter](elements/converters/converter.md). Der Konverter liest `Bids[4].Price` und gibt den fünften Geldkurs an die verbundenen Würfel weiter.
 
-![Designer Ereignismodell 00](../../../../images/designer_event_model_00.png)
+![Designer Ereignismodell 00](../../../../images/designer-event-model-00.png)
 
 ## Empfohlene Inhalte
 

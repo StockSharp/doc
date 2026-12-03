@@ -9,7 +9,7 @@ To use the indicator, the [JurikMovingAverage](xref:StockSharp.Algo.Indicators.J
 - Phase - determines the speed at which the moving average will unfold;
 - Period - determines the period of the moving average.
 
-![IndicatorJurikMovingAverage](../../../../images/indicatorjurikmovingaverage.png)
+![IndicatorJurikMovingAverage](../../../../images/indicator-jurik-moving-average.png)
 
 ## See Also
 

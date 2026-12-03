@@ -21,7 +21,7 @@ AO - [オーサムオシレーター](ao.md) インジケーター。
 
 パラメーターは SMA 期間の値として設定されます。
 
-![A/D のチャート](../../../../images/indicatoracceleration.png)
+![A/D のチャート](../../../../images/indicator-acceleration.png)
 
 ## 関連項目
 

@@ -1,6 +1,6 @@
 # Результаты оптимизации
 
-![Снимок экрана: результаты оптимизации](../../../../images/gui_optimizationresultspanel.png)
+![Снимок экрана: результаты оптимизации](../../../../images/gui-optimization-results-panel.png)
 
 [OptimizationResultsPanel](xref:StockSharp.Xaml.Charting.OptimizationResultsPanel) \- три способа прочитать результаты перебора, собранные в одном контроле:
 

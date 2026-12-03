@@ -9,7 +9,7 @@ Lápida es un patrón de velas caracterizado por precios de apertura y cierre ig
 - Sin sombra inferior (BS == 0).
 - Similar a Estrella fugaz, pero con cuerpo neutral (doji).
 
-![Patrón lápida](../../../images/gravestonepattern.png)
+![Patrón lápida](../../../images/candle-pattern-gravestone.png)
 
 ### Interpretación
 

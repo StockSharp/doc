@@ -2,7 +2,7 @@
 
 [StockSharp JS 交易图表](https://github.com/StockSharp/JS-Charts) 是一个独立、无依赖的浏览器图表库。它以 [@stocksharp/chart](https://www.npmjs.com/package/@stocksharp/chart) 的名称发布在 npm 上，并提供 StockSharp 网页终端所使用的 `sschart` canvas 引擎。可在[在线演示](https://stocksharp.github.io/JS-Charts/demo/)中查看可运行的版本。
 
-![StockSharp JavaScript 交易图表](../../../images/javascript_charts.jpg)
+![StockSharp JavaScript 交易图表](../../../images/javascript-charts.jpg)
 
 与 `StockSharp.Xaml.Charting` 中的 Windows 组件不同，该库在浏览器中运行，并直接绘制到 HTML `canvas` 上。引擎通过全局对象 `SSChart`（来自 `dist/sschart.js`）暴露，也可以作为 ECMAScript 模块从 npm 包中导入（`import { createChart, CandlestickSeries } from '@stocksharp/chart'`）。
 

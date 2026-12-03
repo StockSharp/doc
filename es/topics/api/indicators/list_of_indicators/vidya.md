@@ -4,7 +4,7 @@
 
 Para utilizar el indicador, debe utilizar la clase [Vidya](xref:StockSharp.Algo.Indicators.Vidya).
 
-![Gráfico del indicador VIDYA](../../../../images/indicatorvidya.png)
+![Gráfico del indicador VIDYA](../../../../images/indicator-vidya.png)
 
 ## Contenido recomendado
 

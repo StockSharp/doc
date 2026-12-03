@@ -2,7 +2,7 @@
 
 Für alle StockSharp-Produkte erfolgt die grafische Verbindungseinrichtung im [Fenster für Verbindungseinstellungen](../../../graphical_user_interface/connection_settings_window.md):
 
-![API-GUI-Einstellungen Tradier](../../../../../images/api_gui_settings_tradier.png)
+![API-GUI-Einstellungen Tradier](../../../../../images/api-connector-tradier-settings.png)
 
 - **Token** - Autorisierungstoken.
 - **Demomodus** - Demomodus.
@@ -16,15 +16,15 @@ OAuth-Autorisierungsprozess:
 
 1. Wenn Sie auf die Schaltfläche "Prüfen" klicken, wird ein Fenster geöffnet:
 
-   ![Grafische Konfiguration von Tradier Bildschirmfoto](../../../../../images/oauth_start.png)
+   ![Grafische Konfiguration von Tradier Bildschirmfoto](../../../../../images/oauth-start.png)
 
 2. Nach dem Klick auf "Starten" wird der Benutzer zur Tradier-Website weitergeleitet, um sich anzumelden:
 
-   ![Tradier Anmeldung](../../../../../images/api_gui_settings_tradier_2.png)
+   ![Tradier Anmeldung](../../../../../images/api-connector-tradier-settings-2.png)
 
 3. Auf der Tradier-Website müssen Sie der StockSharp-Anwendung Zugriff auf Handelsoperationen erlauben:
 
-   ![Tradier-Berechtigungen](../../../../../images/api_gui_settings_tradier_3.png)
+   ![Tradier-Berechtigungen](../../../../../images/api-connector-tradier-settings-3.png)
 
 4. Anschließend werden Sie zurück zur StockSharp-Website geleitet, und das Programm meldet sich automatisch an.
 

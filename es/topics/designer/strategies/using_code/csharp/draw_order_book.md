@@ -38,8 +38,8 @@ En el manejador Do se llama al método [DrawOrderBook](xref:StockSharp.Algo.Stra
 
 4. Abra el panel [Libro de órdenes](../../../user_interface/components/order_book.md) y seleccione `Book from C#` en la lista de fuentes.
 
-  ![Designer libro de órdenes con código fuente 00](../../../../../images/designer_source_code_orderbook_00.png)
+  ![Designer libro de órdenes con código fuente 00](../../../../../images/designer-source-code-order-book-00.png)
 
 5. Después de iniciar la estrategia para pruebas, el libro de órdenes se llenará con datos:
 
-  ![Designer libro de órdenes con código fuente 01](../../../../../images/designer_source_code_orderbook_01.png)
+  ![Designer libro de órdenes con código fuente 01](../../../../../images/designer-source-code-order-book-01.png)

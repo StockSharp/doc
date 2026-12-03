@@ -1,6 +1,6 @@
 # MATLAB
 
-![matlab stocksharp](../images/matlab_stocksharp.png)
+![matlab stocksharp](../images/matlab-stocksharp.png)
 
 **MATLAB** is designed for traders who develop trading algorithms within the [MATLAB MathWorks](https://www.mathworks.com/) environment. 
 

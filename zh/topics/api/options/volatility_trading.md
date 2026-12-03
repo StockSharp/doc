@@ -152,7 +152,7 @@
    }
    ```
 
-   ![示例报价 IV](../../../images/sample_quote_iv.png)
+   ![示例报价 IV](../../../images/sample-quote-iv.png)
 
 6. 结束报价并停止策略：
 

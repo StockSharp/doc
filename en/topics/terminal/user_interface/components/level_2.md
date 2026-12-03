@@ -4,7 +4,7 @@ The **Level 2** component shows the quotes of an instrument on all venues at onc
 
 Under the tables are the bid, ask, last price and spread of the row selected in the table. The **Bid** and **Ask** buttons put this price into a limit order, and below is the same ticket as in the [Buy\/Sell](buy_sell.md) component: limit and market orders.
 
-![Level 2 panel with the quotes of an instrument on all venues](../../../../images/terminal_level2_00.png)
+![Level 2 panel with the quotes of an instrument on all venues](../../../../images/terminal-level-2-00.png)
 
 ## See also
 

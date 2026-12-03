@@ -1,6 +1,6 @@
 # ローソク足
 
-![スクリーンショット: ローソク足テーブル](../../../../images/gui_candlemessagegrid.png)
+![スクリーンショット: ローソク足テーブル](../../../../images/gui-candle-message-grid.png)
 
 [CandleMessageGrid](xref:StockSharp.Xaml.CandleMessageGrid) - ローソク足のテーブルです。始値、高値、安値、終値、出来高、建玉、そして各ローソク足の状態を表示します。
 

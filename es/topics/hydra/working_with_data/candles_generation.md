@@ -8,7 +8,7 @@ Esto permite usar los datos generados en cualquier programa de análisis técnic
 
 1. En el menú **Datos del mercado**, seleccione la opción **Velas**; se abrirá el siguiente panel:
 
-   ![Hydra velas vista principal](../../../images/hydra_candles_main.png)
+   ![Hydra velas vista principal](../../../images/hydra-candles-main.png)
 
 2. En la ventana abierta, debe configurar los parámetros de generación de velas:
 
@@ -22,7 +22,7 @@ Esto permite usar los datos generados en cualquier programa de análisis técnic
      - Para [PnFCandleMessage](xref:StockSharp.Messages.PnFCandleMessage) - especifique **Parámetros P&F**
    - Seleccione el instrumento para el que se generarán las velas.
    - Especifique un rango de tiempo (si es necesario).
-   - Haga clic en el botón ![Hydra botón Buscar](../../../images/hydra_find.png) para iniciar la generación.
+   - Haga clic en el botón ![Hydra botón Buscar](../../../images/hydra-find.png) para iniciar la generación.
 
 ### Ejemplo de generación de velas por marco temporal
 
@@ -35,7 +35,7 @@ Para generar velas de 5 minutos para el instrumento AAPL@NASDAQ:
 
 Después de la generación de datos, verá el resultado:
 
-![Hydra velas tf](../../../images/hydra_candles_tf.png)
+![Hydra velas tf](../../../images/hydra-candles-tf.png)
 
 ### Ejemplo de generación de velas por volumen
 
@@ -49,7 +49,7 @@ Para generar velas por volumen:
 
 Resultado de la generación:
 
-![Hydra velas de volumen](../../../images/hydra_candles_volume.png)
+![Hydra velas de volumen](../../../images/hydra-candles-volume.png)
 
 ## Fuentes de datos para construir velas
 
@@ -64,11 +64,11 @@ Si no fue posible obtener datos de mercado directamente desde la fuente, puede g
 
 - Velas de 10 minutos a partir de ticks:
 
-  ![Hydra velas tf 10](../../../images/hydra_candles_tf_10.png)
+  ![Hydra velas tf 10](../../../images/hydra-candles-tf-10.png)
 
 - Velas de 30 minutos a partir de velas de 5 minutos:
 
-  ![Hydra velas tf 01](../../../images/hydra_candles_tf_01.png)
+  ![Hydra velas tf 01](../../../images/hydra-candles-tf-01.png)
 
 > [!TIP]
 > Si selecciona **no construir** en el campo **Construir a partir de**, solo se buscarán velas preparadas que se descargaron directamente mediante la fuente de datos.
@@ -77,12 +77,12 @@ Si no fue posible obtener datos de mercado directamente desde la fuente, puede g
 
 Para mostrar gráficamente las velas generadas:
 
-1. Haga clic en el botón ![Hydra velas](../../../images/hydra_candles.png).
+1. Haga clic en el botón ![Hydra velas](../../../images/hydra-candles.png).
 2. Se abrirá un gráfico con las velas construidas:
 
-   ![Hydra gráfico de velas por marco temporal](../../../images/hydra_candles_tf_chart.png)
+   ![Hydra gráfico de velas por marco temporal](../../../images/hydra-candles-tf-chart.png)
 
-   ![Hydra gráfico de volumen de velas](../../../images/hydra_candles_volume_chart.png)
+   ![Hydra gráfico de volumen de velas](../../../images/hydra-candles-volume-chart.png)
 
 ## Añadir indicadores al gráfico
 
@@ -91,12 +91,12 @@ Se pueden añadir indicadores técnicos al gráfico de velas:
 1. Abra el menú contextual haciendo clic derecho en el panel del gráfico.
 2. Seleccione el elemento **Indicador** y el indicador deseado de la lista.
 3. Para mostrar el indicador en un panel separado:
-   - Añada un nuevo panel usando el botón ![Hydra botón Añadir](../../../images/hydra_add.png).
+   - Añada un nuevo panel usando el botón ![Hydra botón Añadir](../../../images/hydra-add.png).
    - Seleccione el indicador deseado en el menú contextual.
 
 Ejemplo de gráfico con indicadores añadidos:
 
-![Hydra gráfico de indicadores de velas](../../../images/hydra_candles_ind_chart.png)
+![Hydra gráfico de indicadores de velas](../../../images/hydra-candles-ind-chart.png)
 
 ## Exportación de datos
 

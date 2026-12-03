@@ -17,21 +17,21 @@ SMA ストラテジーの例では、次のパラメーターを使用します�
 
 ストラテジー自体は、5 分のローソク足から 2 本の移動平均（**SMA 10** と **SMA 80**）を描き、スキーム上の **Vol = 1** キューブで指定された数量で取引します。
 
-![Designer バックテストの例 00](../../../images/designer_example_of_backtesting_00.png)
+![Designer バックテストの例 00](../../../images/designer-example-of-backtesting-00.png)
 
-必要なすべてのパラメーターを設定したら、![Designer バックテスト画面 01](../../../images/designer_interface_backtesting_01.png) ボタンをクリックしてストラテジーのテストを開始します。
+必要なすべてのパラメーターを設定したら、![Designer バックテスト画面 01](../../../images/designer-interface-backtesting-01.png) ボタンをクリックしてストラテジーのテストを開始します。
 
 テスト中またはテスト後に、テスト情報を含むチャートやテーブルを表示できます。
 
-![Designer バックテストの例 02](../../../images/designer_example_of_backtesting_02.png)
+![Designer バックテストの例 02](../../../images/designer-example-of-backtesting-02.png)
 
 グラフから、ストラテジーで計画したとおり、移動平均の交差で取引が行われていることがわかります。
 
-![Designer バックテストの例 03](../../../images/designer_example_of_backtesting_03.png)
+![Designer バックテストの例 03](../../../images/designer-example-of-backtesting-03.png)
 
 **ポジションチャート** では、ストラテジーのポジションが 0 と 1 の間で切り替わっていることがわかります。ストラテジーは、短期移動平均が長期移動平均を下から上へ交差したときに買い、逆方向に交差したときにポジションを閉じます。
 
-![Designer バックテストの例 04](../../../images/designer_example_of_backtesting_04.png)
+![Designer バックテストの例 04](../../../images/designer-example-of-backtesting-04.png)
 
 **損益** チャートは、テスト期間中にストラテジーの損益がどのように推移したかと、手数料を示します。
 

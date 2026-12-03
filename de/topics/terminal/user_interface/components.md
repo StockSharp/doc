@@ -2,7 +2,7 @@
 
 Beim Handeln muss man den Markt, die eigenen Orders und Positionen sehen. Dafür werden dem [Arbeitsbereich](workspace.md) grafische Komponenten hinzugefügt — mit den Schaltflächen der senkrechten Leiste am rechten Rand des Bereichs. Jeder Klick öffnet ein weiteres Panel dieser Art.
 
-![Schaltflächen der Komponenten im Terminal](../../../images/terminal_components_00.png)
+![Schaltflächen der Komponenten im Terminal](../../../images/terminal-components-00.png)
 
 - [Instrumente](components/instruments.md) - eine Tabelle mit Instrumenten, die Informationen zu allen ausgewählten Instrumenten anzeigt.
 - [Level 1](components/level_1.md) - eine Tabelle mit der Änderungshistorie von Level 1 für die ausgewählten Instrumente.

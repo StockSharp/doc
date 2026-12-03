@@ -80,7 +80,7 @@ The Oscillator of Moving Average can be interpreted as follows:
    - OMA is often used in combination with other indicators to confirm signals
    - Particularly effective when combined with overbought/oversold indicators like RSI or Stochastic
 
-![indicator_oscillator_of_moving_average](../../../../images/indicator_oscillator_of_moving_average.png)
+![indicator_oscillator_of_moving_average](../../../../images/indicator-oscillator-of-moving-average.png)
 
 ## See Also
 

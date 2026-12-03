@@ -10,7 +10,7 @@ Drei weiße Soldaten ist ein starkes bullisches Umkehr-Candlestick-Muster aus dr
 - Alle drei Kerzen haben relativ lange Körper und kurze Schatten.
 - Entsteht in einem Abwärtstrend.
 
-![Drei-weiße-Soldaten-Muster](../../../images/threewhitesoldierspattern.png)
+![Drei-weiße-Soldaten-Muster](../../../images/candle-pattern-three-white-soldiers.png)
 
 ### Interpretation
 

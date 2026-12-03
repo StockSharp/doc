@@ -9,7 +9,7 @@ Grabstein-Doji ist ein Candlestick-Muster, das durch gleiche Eröffnungs- und Sc
 - Kein unterer Schatten (BS == 0).
 - Ähnlich wie ein Sternschnuppe, jedoch mit neutralem Körper (Doji).
 
-![Grabstein-Doji-Doji-Muster](../../../images/gravestonepattern.png)
+![Grabstein-Doji-Doji-Muster](../../../images/candle-pattern-gravestone.png)
 
 ### Interpretation
 

@@ -2,7 +2,7 @@
 
 Die Seite **Einstellungen** wird mit der gleichnamigen Registerkarte oben im Fenster des [Installer](../installer.md) geöffnet.
 
-![Installer: Seite Einstellungen](../../images/installer_settings.png)
+![Installer: Seite Einstellungen](../../images/installer-settings.png)
 
 ## Was hier geändert werden kann
 

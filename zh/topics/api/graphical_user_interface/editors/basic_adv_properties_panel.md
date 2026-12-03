@@ -1,8 +1,8 @@
 # 基本属性与高级属性
 
-![屏幕截图: 基本模式下的属性面板](../../../../images/gui_basicadvproperties_basic.png)
+![屏幕截图: 基本模式下的属性面板](../../../../images/gui-basic-advanced-properties-basic.png)
 
-![屏幕截图: 高级模式下的属性面板](../../../../images/gui_basicadvproperties_advanced.png)
+![屏幕截图: 高级模式下的属性面板](../../../../images/gui-basic-advanced-properties-advanced.png)
 
 [BasicAdvPropertiesPanel](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel) - 带两种模式的属性面板。基本模式只显示必填字段的简短列表，高级模式按类别显示对象的全部属性。
 

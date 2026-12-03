@@ -1,6 +1,6 @@
 # 注文ログ
 
-![注文ログ のスクリーンショット](../../../../images/gui_orderlog.png)
+![注文ログ のスクリーンショット](../../../../images/gui-order-log.png)
 
 [OrderLogGrid](xref:StockSharp.Xaml.OrderLogGrid) は、注文ログ（[OrderLogItem](xref:StockSharp.BusinessEntities.OrderLogItem)）を表示するためのグラフィカルコンポーネントです。
 

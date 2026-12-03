@@ -10,7 +10,7 @@ Tweezer Top is a bearish reversal candlestick pattern consisting of two candles 
 - The body of the second candle is significantly larger than the body of the first candle (B > (pB * 3)).
 - Forms in an uptrend.
 
-![Tweezer Top Pattern](../../../images/tweezertoppattern.png)
+![Tweezer Top Pattern](../../../images/candle-pattern-tweezer-top.png)
 
 ### Interpretation
 

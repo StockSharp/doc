@@ -71,7 +71,7 @@ Fibonacci Retracement levels are interpreted as follows:
 5. **Plotting on Different Timeframes**:
    - Fibonacci levels plotted on different timeframes can create clustering zones where the probability of reversal increases
 
-![indicator_fibonacci_retracement](../../../../images/indicator_fibonacci_retracement.png)
+![indicator_fibonacci_retracement](../../../../images/indicator-fibonacci-retracement.png)
 
 ## See Also
 

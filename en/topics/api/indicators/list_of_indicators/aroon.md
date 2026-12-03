@@ -54,7 +54,7 @@ Both Aroon lines oscillate between 0 and 100:
 - **Potential Trend Reversal**: crossing of Aroon Up and Aroon Down lines
 - **Consolidation**: both lines oscillate around 50
 
-![indicator_aroon](../../../../images/indicator_aroon.png)
+![indicator_aroon](../../../../images/indicator-aroon.png)
 
 ## See Also
 

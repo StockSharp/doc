@@ -2,7 +2,7 @@
 
 BoxChart - is the special type of chart for displaying the volumes in the form of a numbers grid. To use this chart type, you need to set the special style [ChartCandleElement.DrawStyle](xref:StockSharp.Xaml.Charting.ChartCandleElement.DrawStyle) \= [ChartCandleDrawStyles.BoxVolume](xref:StockSharp.Charting.ChartCandleDrawStyles.BoxVolume) This chart uses the information from the [PriceLevels](xref:StockSharp.Messages.CandleMessage.PriceLevels) property as source data.
 
-![Gui BoxChart](../../../../images/gui_boxchart.png)
+![Gui BoxChart](../../../../images/gui-box-chart.png)
 
 **Main properties**
 

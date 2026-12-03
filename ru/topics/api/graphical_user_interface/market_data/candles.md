@@ -1,6 +1,6 @@
 # Свечи
 
-![Снимок экрана: таблица свечей](../../../../images/gui_candlemessagegrid.png)
+![Снимок экрана: таблица свечей](../../../../images/gui-candle-message-grid.png)
 
 [CandleMessageGrid](xref:StockSharp.Xaml.CandleMessageGrid) - таблица свечей. Показывает цены открытия, максимума, минимума и закрытия, объёмы, открытый интерес и состояние каждой свечи.
 

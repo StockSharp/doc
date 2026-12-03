@@ -4,7 +4,7 @@ Creating your own indicator in [API](../../../../api.md) is described in the sec
 
 To create an indicator, on the **Scheme** panel you need to select the **Indicators** folder, right-click and in the context menu select **Add**:
 
-![Designer_Source_Code_Indicator_00](../../../../../images/designer_source_code_indicator_00.png)
+![Designer_Source_Code_Indicator_00](../../../../../images/designer-source-code-indicator-00.png)
 
 The indicator code will look like this:
 
@@ -96,7 +96,7 @@ The description of the indicator methods is available in the section [Custom Ind
 
 To add the created indicator to the diagram, you need to use the [Indicator](../../using_visual_designer/elements/common/indicator.md) cube, and in it, specify the necessary indicator:
 
-![Designer_Source_Code_Indicator_01](../../../../../images/designer_source_code_indicator_01.png)
+![Designer_Source_Code_Indicator_01](../../../../../images/designer-source-code-indicator-01.png)
 
 The **Change** parameter, previously set in the indicator code, is shown in the properties panel.
 

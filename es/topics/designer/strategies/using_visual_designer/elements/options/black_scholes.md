@@ -1,6 +1,6 @@
 # Black-Scholes
 
-![Bloque de modelo de opciones Black-Scholes en Designer](../../../../../../images/designer_black_scholes_00.png)
+![Bloque de modelo de opciones Black-Scholes en Designer](../../../../../../images/designer-black-scholes-00.png)
 
 Este bloque se usa para crear un modelo de valoración de opciones.
 

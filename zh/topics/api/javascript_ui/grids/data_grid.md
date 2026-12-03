@@ -127,7 +127,7 @@ grid.groupBy(null);
 
 ## 上下文菜单和筛选对话框
 
-![包含排序、筛选、分组和应用程序操作的 DataGrid 上下文菜单](../../../../images/javascript_grids_context_menu.jpg)
+![包含排序、筛选、分组和应用程序操作的 DataGrid 上下文菜单](../../../../images/javascript-grids-context-menu.jpg)
 
 设置 `contextMenu: true` 后，内置 `GridContextMenu` 会提供排序、分组、按值筛选、隐藏及恢复列、复制单元格或行以及导出 `.xlsx` 等功能。使用 `contextMenu` 对象可以修改 CSS 类、标签和操作列表：
 
@@ -155,7 +155,7 @@ contextMenu: {
 
 `labels` 字段是可选字段集合：未指定的标签会保留默认英文值。若要获得完全中文化的界面，应用程序必须传入 `GridMenuLabels` 和 `GridFilterDialogLabels` 中的所有可见标签。
 
-![列值列表所在的 DataGrid 高级筛选对话框](../../../../images/javascript_grids_filter_dialog.jpg)
+![列值列表所在的 DataGrid 高级筛选对话框](../../../../images/javascript-grids-filter-dialog.jpg)
 
 `GridFilterDialog` 可从菜单打开，也可通过 `openFilterDialog(key, x, y)` 方法打开。与快速筛选行不同，它允许选择运算符及其操作数。对于 `set` 筛选器，对话框会显示实际存在的值列表。页面在任意时刻最多只会打开一个内置对话框和一个上下文菜单。
 
@@ -194,7 +194,7 @@ if (saved)
 
 ## 本地化和销毁实例
 
-![具有中文表头、菜单和分组的同一个 DataGrid 表格](../../../../images/javascript_grids_chinese.jpg)
+![具有中文表头、菜单和分组的同一个 DataGrid 表格](../../../../images/javascript-grids-chinese.jpg)
 
 该包不会自行翻译表头和值。应用程序应传入本地化后的 `header`、`emptyText`、`text`、`groupHeader` 以及菜单和对话框标签。状态中保存的是键和原始值，因此切换语言后可以将其迁移到新实例。
 

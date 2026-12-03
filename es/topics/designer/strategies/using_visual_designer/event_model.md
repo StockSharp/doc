@@ -6,7 +6,7 @@ Cada cubo de [Designer](../../../designer.md) que tiene un parámetro de salida 
 
 En el ejemplo, el cubo [Libro de órdenes](elements/market_depths/order_book.md) envía cada actualización al [Convertidor](elements/converters/converter.md) conectado. El convertidor lee `Bids[4].Price` y transmite a los cubos enlazados el precio del quinto nivel de compra.
 
-![Designer modelo de eventos 00](../../../../images/designer_event_model_00.png)
+![Designer modelo de eventos 00](../../../../images/designer-event-model-00.png)
 
 ## Contenido recomendado
 

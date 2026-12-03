@@ -4,7 +4,7 @@ A média móvel exponencial (EMA) é um tipo de média móvel (MA) que atribui m
 
 Para utilizar o indicador, deve usar a classe [ExponentialMovingAverage](xref:StockSharp.Algo.Indicators.ExponentialMovingAverage). 
 
-![Gráfico do indicador EMA](../../../../images/indicatorexponentialmovingaverage.png)
+![Gráfico do indicador EMA](../../../../images/indicator-exponential-moving-average.png)
 
 ## Conteúdo recomendado
 

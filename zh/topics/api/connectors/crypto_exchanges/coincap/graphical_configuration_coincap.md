@@ -2,7 +2,7 @@
 
 对于所有 [S#](../../../../api.md) 产品，连接的图形化配置都在[连接设置窗口](../../../graphical_user_interface/connection_settings_window.md)中完成：
 
-![API GUI 设置 CoinCap](../../../../../images/api_gui_settings_coincap.png)
+![API GUI 设置 CoinCap](../../../../../images/api-connector-coincap-settings.png)
 
 - **心跳** - 用于服务器检查连接是否存活的间隔时间。默认值为1分钟。
 - **重新连接设置** - 用于跟踪与交易系统设置连接的机制。([重新连接设置](../../reconnection_settings.md))

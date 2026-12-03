@@ -4,11 +4,11 @@ All S# graphic components come in two themes \- the light one and the dark one. 
 
 The light theme:
 
-![API GUI Thems 01](../../../images/api_gui_thems_01.png)
+![API GUI Thems 01](../../../images/api-gui-light-theme.png)
 
 The dark theme:
 
-![API GUI Thems 02](../../../images/api_gui_thems_02.png)
+![API GUI Thems 02](../../../images/api-gui-dark-theme.png)
 
 One line is enough to set the theme:
 

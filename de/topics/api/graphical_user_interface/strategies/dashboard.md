@@ -1,6 +1,6 @@
 # Strategie-Monitor
 
-![Bildschirmfoto: Monitor der laufenden Strategien](../../../../images/gui_strategiesdashboard.png)
+![Bildschirmfoto: Monitor der laufenden Strategien](../../../../images/gui-strategies-dashboard.png)
 
 [StrategiesDashboard](xref:StockSharp.Xaml.StrategiesDashboard) - eine Tabelle gleichzeitig laufender Strategien. Eine Zeile zeigt Instrument, Portfolio, Zustand, Position, Gewinn, Anzahl Orders und Trades sowie die Steuerschaltflächen.
 

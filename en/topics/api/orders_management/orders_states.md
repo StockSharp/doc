@@ -18,7 +18,7 @@ StockSharp API provides the ability to receive information about orders through 
 
 During its lifetime, an order goes through the following states:
 
-![OrderStates](../../../images/orderstates.png)
+![OrderStates](../../../images/order-states.png)
 
 - [OrderStates.None](xref:StockSharp.Messages.OrderStates.None) - the order has been created in the trading algorithm but has not yet been sent for registration.
 - [OrderStates.Pending](xref:StockSharp.Messages.OrderStates.Pending) - the order has been sent for registration ([RegisterOrder](xref:StockSharp.BusinessEntities.ITransactionProvider.RegisterOrder(StockSharp.BusinessEntities.Order)). The system is waiting for confirmation of its acceptance from the exchange. If the acceptance is successful, the [OrderReceived](xref:StockSharp.BusinessEntities.ISubscriptionProvider.OrderReceived) event will be triggered, and the order will be transferred to the [OrderStates.Active](xref:StockSharp.Messages.OrderStates.Active) state. The [Order.Id](xref:StockSharp.BusinessEntities.Order.Id) and [Order.ServerTime](xref:StockSharp.BusinessEntities.Order.ServerTime) properties will also be initialized. If the order is rejected, the [OrderRegisterFailReceived](xref:StockSharp.BusinessEntities.ISubscriptionProvider.OrderRegisterFailReceived) event will be triggered with an error description, and the order will be transferred to the [OrderStates.Failed](xref:StockSharp.Messages.OrderStates.Failed) state.

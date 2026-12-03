@@ -17,7 +17,7 @@ Este padrão de velas altista tem as seguintes características:
 3. A segunda vela é altista, com um corpo longo, e engloba completamente a primeira vela.
 4. A terceira vela é altista, com um fecho mais alto do que a segunda vela.
 
-![Captura de ecrã de Padrão Três exteriores baixistas e Três exteriores altistas 1](../../../images/indicatorpattern3ou.png)
+![Captura de ecrã de Padrão Três exteriores baixistas e Três exteriores altistas 1](../../../images/indicator-pattern-three-outside-up.png)
 
 ### Três exteriores baixistas
 
@@ -30,7 +30,7 @@ Esta variação do padrão é um modelo de velas baixista com as seguintes carac
 
 A primeira vela assinala o início do fim da tendência predominante, à medida que a segunda vela engole a primeira. A terceira vela assinala então uma aceleração da reversão.
 
-![Captura de ecrã de Padrão Três exteriores baixistas e Três exteriores altistas 2](../../../images/indicatorpattern3od.png)
+![Captura de ecrã de Padrão Três exteriores baixistas e Três exteriores altistas 2](../../../images/indicator-pattern-three-outside-down.png)
 
 ## Ver Também
 

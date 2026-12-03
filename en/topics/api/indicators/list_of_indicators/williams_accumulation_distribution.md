@@ -48,7 +48,7 @@ The Williams Accumulation/Distribution indicator is calculated using the followi
 
 The indicator accumulates positive and negative values, forming a cumulative line that can be used to compare with price movement.
 
-![IndicatorWilliamsAccumulationDistribution](../../../../images/indicator_williams_accumulation_distribution.png)
+![IndicatorWilliamsAccumulationDistribution](../../../../images/indicator-williams-accumulation-distribution.png)
 
 ## See Also
 

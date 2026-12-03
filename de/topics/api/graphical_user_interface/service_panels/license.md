@@ -1,6 +1,6 @@
 # Lizenzen
 
-![Bildschirmfoto: Panel der installierten Lizenzen](../../../../images/gui_licensepanel.png)
+![Bildschirmfoto: Panel der installierten Lizenzen](../../../../images/gui-license-panel.png)
 
 [LicensePanel](xref:StockSharp.Xaml.LicensePanel) - ein Panel der installierten Lizenzen. Die Lizenz wird in der Liste oben gewählt; darunter stehen ihre Nummer, der Inhaber, Ausstellungs\- und Ablaufdatum, die verbleibenden Tage und die unterstützten Betriebssysteme, rechts die freigeschalteten Funktionen.
 

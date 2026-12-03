@@ -1,6 +1,6 @@
 # Storage settings
 
-![Screenshot: panel of data storage settings](../../../../images/gui_storagesettingspanel.png)
+![Screenshot: panel of data storage settings](../../../../images/gui-storage-settings-panel.png)
 
 [StorageSettingsPanel](xref:StockSharp.Xaml.StorageSettingsPanel) - a panel that selects the market data storage. It switches between a local folder and a remote server and sets the parameters of the chosen option.
 

@@ -11,7 +11,7 @@ Envolvente bajista es un potente patrón de velas de reversión bajista compuest
 - El cuerpo de la segunda vela envuelve completamente el cuerpo de la primera vela.
 - Se forma en una tendencia alcista.
 
-![Patrón envolvente bajista](../../../images/bearishengulfingpattern.png)
+![Patrón envolvente bajista](../../../images/candle-pattern-bearish-engulfing.png)
 
 ### Interpretación
 

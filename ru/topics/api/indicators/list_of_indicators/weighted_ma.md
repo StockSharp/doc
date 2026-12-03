@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [WeightedMovingAverage](xref:StockSharp.Algo.Indicators.WeightedMovingAverage). 
 
-![График индикатора взвешенная скользящая средняя](../../../../images/indicatorweightedmovingaverage.png)
+![График индикатора взвешенная скользящая средняя](../../../../images/indicator-weighted-moving-average.png)
 
 ## См. также
 

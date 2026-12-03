@@ -4,7 +4,7 @@ A tarefa converte dados da bolsa. Por exemplo, de registos de ordens para ticks 
 
 A tarefa adiciona-se com o botão **Ferramentas**: na janela que se abre, é preciso assinalar o item **Conversor** e premir o botão **Adicionar selecionados**. As definições da tarefa estão divididas em separadores, e a ligação **Configurações avançadas** mostra-as todas numa única lista.
 
-![Hydra tarefas de conversão](../../../images/hydra_tasks_converter.png)
+![Hydra tarefas de conversão](../../../images/hydra-tasks-converter.png)
 
 **Conversor**
 
@@ -33,7 +33,7 @@ A tarefa adiciona-se com o botão **Ferramentas**: na janela que se abre, é pre
 - **Formato** - o formato dos dados que são convertidos: BIN\/CSV.
 - **Máx. erros** - o número máximo de erros; ao atingi-lo, a tarefa será parada. Por predefinição, 0 - o número de erros é ignorado.
 - **Cabeçalho** - Conversor.
-- **Horário de trabalho** - horário de funcionamento da tarefa. ![Hydra tarefas de cópia de segurança](../../../images/hydra_tasks_backup_desk.png)
+- **Horário de trabalho** - horário de funcionamento da tarefa. ![Hydra tarefas de cópia de segurança](../../../images/hydra-tasks-backup-desk.png)
 
 **Registo**
 
@@ -41,17 +41,17 @@ A tarefa adiciona-se com o botão **Ferramentas**: na janela que se abre, é pre
 
 Consideremos um exemplo de conversão de dados.
 
-1. Aceda à tarefa **Conversor** e adicione um instrumento com o botão **+** por cima da tabela. ![Hydra tarefas de conversão 00](../../../images/hydra_tasks_converter_00.png)
+1. Aceda à tarefa **Conversor** e adicione um instrumento com o botão **+** por cima da tabela. ![Hydra tarefas de conversão 00](../../../images/hydra-tasks-converter-00.png)
 2. Na janela que aparece, defina o tipo de dados que devemos receber durante a conversão e o período. O tipo de dados a partir do qual se faz a conversão define-se na opção **Origem**. Por exemplo, precisa de converter Ticks em velas com um período de 15 minutos.
 
    > [!TIP]
 > IMPORTANTE\! O período de dados solicitado deve corresponder ao período disponível para conversão; caso contrário, os dados não serão convertidos. Nas definições, especifique o formato correto dos dados de origem para que corresponda ao formato dos dados que estão a ser convertidos.
 3. Especifique os diretórios necessários. Desfasamento temporal. Intervalo de funcionamento.
-4. Ativamos a tarefa com o interruptor **Ativado** e iniciamos a conversão com o botão **Iniciar**. ![Hydra tarefas de conversão 01](../../../images/hydra_tasks_converter_01.png)
+4. Ativamos a tarefa com o interruptor **Ativado** e iniciamos a conversão com o botão **Iniciar**. ![Hydra tarefas de conversão 01](../../../images/hydra-tasks-converter-01.png)
 
 Pode ver-se que os dados foram convertidos. [Vamos analisar](../working_with_data/view_and_export.md) os dados resultantes.
 
-![Hydra tarefas de conversão 02](../../../images/hydra_tasks_converter_02.png)
+![Hydra tarefas de conversão 02](../../../images/hydra-tasks-converter-02.png)
 
 Esta função é semelhante a [obter os dados de mercado necessários](../working_with_data/any_market_data_types.md) a partir de outro tipo de dados.
 

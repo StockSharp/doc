@@ -11,7 +11,7 @@ O S# funciona com qualquer corretora, bolsa ou fonte de dados suportada pelos co
 
 ### Designer
 
-![Captura de ecrã de Sobre o StockSharp 1](images/stocksharptitle_0.png)
+![Captura de ecrã de Sobre o StockSharp 1](images/stocksharp-overview.png)
 
 O [Designer](topics/designer.md) é uma aplicação universal para criar estratégias de negociação algorítmica:
 
@@ -27,7 +27,7 @@ O [Designer](topics/designer.md) é uma aplicação universal para criar estrat�
 
 ### Hydra
 
-![Janela principal da Hydra](images/hydra_main.png)
+![Janela principal da Hydra](images/hydra-main-window.png)
 
 O [Hydra](topics/hydra.md) transfere automaticamente dados de mercado históricos e em tempo real:
 
@@ -43,7 +43,7 @@ O [Hydra](topics/hydra.md) transfere automaticamente dados de mercado histórico
 
 ### Terminal
 
-![Terminal principal 00](images/terminal_main_00.png)
+![Terminal principal 00](images/terminal-main-window.png)
 
 O [Terminal](topics/terminal.md) é uma aplicação de negociação e gráficos (terminal de negociação):
 

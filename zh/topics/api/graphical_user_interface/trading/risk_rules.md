@@ -1,6 +1,6 @@
 # 风险管理规则
 
-![屏幕截图: 风险管理规则表格](../../../../images/gui_riskpanel.png)
+![屏幕截图: 风险管理规则表格](../../../../images/gui-risk-panel.png)
 
 [RiskPanel](xref:StockSharp.Xaml.RiskPanel) - 风险管理规则表格。可以添加、删除和配置 [IRiskRule](xref:StockSharp.Algo.Risk.IRiskRule) 规则，每条规则都有触发条件和触发动作。
 

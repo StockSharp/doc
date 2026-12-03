@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[TripleExponentialMovingAverage](xref:StockSharp.Algo.Indicators.TripleExponentialMovingAverage) クラスを使用する必要があります。
 
-![TEMA のチャート](../../../../images/indicatortripleexponentialmovingaverage.png)
+![TEMA のチャート](../../../../images/indicator-triple-exponential-moving-average.png)
 
 ## 推奨コンテンツ
 

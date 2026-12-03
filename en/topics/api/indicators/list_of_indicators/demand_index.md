@@ -70,7 +70,7 @@ The Demand Index can be interpreted in various ways:
 
 Using the Demand Index is most effective when combined with other indicators and analysis methods to filter out false signals.
 
-![indicator_demand_index](../../../../images/indicator_demand_index.png)
+![indicator_demand_index](../../../../images/indicator-demand-index.png)
 
 ## See Also
 

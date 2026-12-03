@@ -42,7 +42,7 @@ BOP is often additionally smoothed using a moving average to reduce volatility a
   - If the price is rising and BOP is falling, this may be a warning of a weakening upward trend.
   - If the price is falling and BOP is rising, this may indicate a potential end to the downward trend.
 
-![indicator_balance_of_power](../../../../images/indicator_balance_of_power.png)
+![indicator_balance_of_power](../../../../images/indicator-balance-of-power.png)
 
 ## See Also
 

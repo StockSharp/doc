@@ -1,6 +1,6 @@
 # Статистика стратегии
 
-![Снимок экрана: таблица статистических параметров](../../../../images/gui_statisticparametergrid.png)
+![Снимок экрана: таблица статистических параметров](../../../../images/gui-statistic-parameter-grid.png)
 
 [StatisticParameterGrid](xref:StockSharp.Xaml.StatisticParameterGrid) - таблица статистических параметров [IStatisticParameter](xref:StockSharp.Algo.Statistics.IStatisticParameter) одной стратегии. Параметры сгруппированы по категориям (сделки, заявки, доходность, просадка), в каждой строке - название, текущее значение и описание.
 

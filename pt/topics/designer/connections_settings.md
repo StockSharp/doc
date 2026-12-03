@@ -1,14 +1,14 @@
 # Definições de ligações
 
-1. Ao clicar na seta junto ao botão **Ligar** ![Designer Barra de ferramentas de acesso rápido 00](../../images/designer_quick_access_toolbar_00.png), aparece o botão **Definições de ligação**:
+1. Ao clicar na seta junto ao botão **Ligar** ![Designer Barra de ferramentas de acesso rápido 00](../../images/designer-quick-access-toolbar-00.png), aparece o botão **Definições de ligação**:
 
-![Designer Definições de ligação 00](../../images/designer_connection_settings_00.png)
+![Designer Definições de ligação 00](../../images/designer-connection-settings-00.png)
 
 2. Ao clicar no botão **Definições de ligação**, abre-se a janela **Definições de ligação**, que está dividida em 3 áreas:
 
-![Designer Definições de ligação 01](../../images/designer_connection_settings_01.png)
+![Designer Definições de ligação 01](../../images/designer-connection-settings-01.png)
 
-3. Clicar no botão ![Designer Definições de ligação 02](../../images/designer_connection_settings_02.png) ativa a lista pendente de conectores suportados. Os conectores selecionados são apresentados na área n.º 1. O botão ![Designer Definições de ligação 03](../../images/designer_connection_settings_03.png) remove o conector selecionado. Na primeira coluna da área 1, assinale os conectores que pretende iniciar ao clicar em **Ligar** ![Designer Definições de ligação 04](../../images/designer_connection_settings_04.png).
+3. Clicar no botão ![Designer Definições de ligação 02](../../images/designer-connection-settings-02.png) ativa a lista pendente de conectores suportados. Os conectores selecionados são apresentados na área n.º 1. O botão ![Designer Definições de ligação 03](../../images/designer-connection-settings-03.png) remove o conector selecionado. Na primeira coluna da área 1, assinale os conectores que pretende iniciar ao clicar em **Ligar** ![Designer Definições de ligação 04](../../images/designer-connection-settings-04.png).
 
 Os campos **Dados de mercado** e **Transações** mostram se o conector suporta dados de mercado e trabalho com ordens.
 
@@ -21,15 +21,15 @@ Os campos **Dados de mercado** e **Transações** mostram se o conector suporta 
 
 6. Clique em **Verificar** para testar o conector selecionado. O resultado aparece na parte inferior da janela de definições da ligação.
 
-![Designer Definições de ligação 10](../../images/designer_connection_settings_10.png)
+![Designer Definições de ligação 10](../../images/designer-connection-settings-10.png)
 
 7. A área 3 apresenta os tipos de mensagens que o conector pode receber ou enviar. Assinale as caixas de seleção dos tipos necessários.
 
-![Designer Definições de ligação 11](../../images/designer_connection_settings_11.png)
+![Designer Definições de ligação 11](../../images/designer-connection-settings-11.png)
 
 8. Clicar no botão **Definições de rede** irá abrir a janela **Definições do servidor proxy**:
 
-![Designer Definições de ligação 13](../../images/designer_connection_settings_13.png)
+![Designer Definições de ligação 13](../../images/designer-connection-settings-13.png)
 
 ## Conteúdo recomendado
 

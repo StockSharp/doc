@@ -1,6 +1,6 @@
 # 标的检索
 
-![屏幕截图: 标的检索面板](../../../../images/gui_securitylookuppanel.png)
+![屏幕截图: 标的检索面板](../../../../images/gui-security-lookup-panel.png)
 
 [SecurityLookupPanel](xref:StockSharp.Xaml.SecurityLookupPanel) - 用于检索标的的面板。在搜索框中输入代码或其片段，点击附加过滤按钮会打开 [Security](xref:StockSharp.BusinessEntities.Security) 编辑器，在其中设置类型、交易板块、货币和到期日。
 

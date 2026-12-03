@@ -5,7 +5,7 @@ The indicator is a technical oscillator for determining overbought or oversold c
 
 To use the indicator, the [MoneyFlowIndex](xref:StockSharp.Algo.Indicators.MoneyFlowIndex) class should be used.
 
-![IndicatorMoneyFlowIndex](../../../../images/indicatormoneyflowindex.png)
+![IndicatorMoneyFlowIndex](../../../../images/indicator-money-flow-index.png)
 
 ## See Also
 

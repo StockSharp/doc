@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [CommodityChannelIndex](xref:StockSharp.Algo.Indicators.CommodityChannelIndex) class. 
 
-![IndicatorCommodityChannelIndex](../../../../images/indicatorcommoditychannelindex.png)
+![IndicatorCommodityChannelIndex](../../../../images/indicator-commodity-channel-index.png)
 
 ## Recommended content
 

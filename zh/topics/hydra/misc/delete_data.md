@@ -2,6 +2,6 @@
 
 在 **市场数据** 菜单中选择 **删除数据...** 项。
 
-![Hydra 删除数据](../../../images/hydra_data_delete.png)
+![Hydra 删除数据](../../../images/hydra-data-delete.png)
 
 该功能可以删除全部或指定交易品种在特定日期的数据。

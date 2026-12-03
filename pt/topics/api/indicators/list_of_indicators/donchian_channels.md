@@ -67,7 +67,7 @@ canais de Donchian podem ser usados de várias formas:
 5. **Estratégias contra a tendência**:
    - Alguns operadores usam sinais opostos, esperando que o preço regresse à linha média após atingir os limites do canal
 
-![Gráfico do indicador DC](../../../../images/indicator_donchian_channels.png)
+![Gráfico do indicador DC](../../../../images/indicator-donchian-channels.png)
 
 ## Ver também
 

@@ -42,7 +42,7 @@ The APZ calculation is based on the Exponential Moving Average (EMA) and Average
 
 When the price is above the upper APZ line, this can be considered an upward trend. When the price is below the lower APZ line, this may indicate a downward trend. When the price moves within the APZ zone, the market may be in a consolidation or sideways movement phase.
 
-![indicator_adaptive_price_zone](../../../../images/indicator_adaptive_price_zone.png)
+![indicator_adaptive_price_zone](../../../../images/indicator-adaptive-price-zone.png)
 
 ## See Also
 

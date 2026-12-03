@@ -1,6 +1,6 @@
 # 営業スケジュール
 
-![スクリーンショット: 市場の営業スケジュールエディタ](../../../../images/gui_workingtimecontrol.png)
+![スクリーンショット: 市場の営業スケジュールエディタ](../../../../images/gui-working-time-control.png)
 
 [WorkingTimeControl](xref:StockSharp.Xaml.WorkingTimeControl) - [WorkingTime](xref:StockSharp.Messages.WorkingTime) スケジュールのエディタです。スケジュールの有効期間、曜日ごとの営業時間、休日や振替といった特別日を設定します。
 

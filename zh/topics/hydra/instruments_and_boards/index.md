@@ -6,12 +6,12 @@
 
 创建**指数**前，请先检查可用的市场数据。选择数据的存储路径，然后依次查看应参与指数计算的交易品种。如果数据存在缺口，请从支持的数据源下载所需的市场数据。
 
-![Hydra 连续期货数据检查](../../../images/hydragluingcheckdata.png)
+![Hydra 连续期货数据检查](../../../images/hydra-continuous-futures-check-data.png)
 
 下面以交易品种比值指数 AAPL@NYSE\/GOOG@NYSE 为例。
 
-1. 第一步是创建 **指数**。在 **交易品种** 面板上单击 **新建指数** 按钮。![Hydra 交易品种指数 00](../../../images/hydra_index_sec_00.png)
-2. 将显示以下窗口：![Hydra 交易品种指数](../../../images/hydra_index_sec.png)
+1. 第一步是创建 **指数**。在 **交易品种** 面板上单击 **新建指数** 按钮。![Hydra 交易品种指数 00](../../../images/hydra-index-sec-00.png)
+2. 将显示以下窗口：![Hydra 交易品种指数](../../../images/hydra-index-sec.png)
 3. 创建 **指数** 交易品种时，需要指定名称，并添加由多个交易品种组成的数学公式。除标准数学运算符外，还可以使用以下函数：
 
 - **abs(a)** \- 返回数字的绝对值。
@@ -33,9 +33,9 @@
 - **tan(a)** \- 返回指定角度的正切值。
 - **truncate(a)** \- 计算指定数字的整数部分。
 
-4. 输入用于计算指数的数学运算。![Hydra 交易品种指数 01](../../../images/hydra_index_sec_01.png)
-5. 接下来，在 **市场数据** 菜单中选择 [K线](../working_with_data/view_and_export/candles.md) 项，选择已创建的 **指数** 交易品种和数据时间段，在 **创建来源:** 字段中选择 **复合元素**，然后单击 ![Hydra 查找按钮](../../../images/hydra_find.png)。![Hydra K线索引](../../../images/hydra_index_candle.png)
+4. 输入用于计算指数的数学运算。![Hydra 交易品种指数 01](../../../images/hydra-index-sec-01.png)
+5. 接下来，在 **市场数据** 菜单中选择 [K线](../working_with_data/view_and_export/candles.md) 项，选择已创建的 **指数** 交易品种和数据时间段，在 **创建来源:** 字段中选择 **复合元素**，然后单击 ![Hydra 查找按钮](../../../images/hydra-find.png)。![Hydra K线索引](../../../images/hydra-index-candle.png)
 
 生成的数据可以导出为 Excel、XML 或 TXT 格式。通过下拉列表选择导出格式。
 
-![Hydra 导出](../../../images/hydra_export.png)
+![Hydra 导出](../../../images/hydra-export.png)

@@ -40,7 +40,7 @@ Im vollstochastischen Oszillator wird die %D-Linie als einfacher gleitender Durc
 %D = SMA(%K, 3)
 ```
 
-![Stochastischer Oszillator %K Diagramm](../../../../images/indicatorstochastick.png)
+![Stochastischer Oszillator %K Diagramm](../../../../images/indicator-stochastic-k.png)
 
 ## Siehe auch
 

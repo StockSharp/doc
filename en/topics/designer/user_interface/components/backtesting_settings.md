@@ -2,7 +2,7 @@
 
 The emulation settings are opened with the **Emulator** button on the **Backtest** tab of the Ribbon when a strategy is open for backtesting or for optimization. When you select a property, its detailed description appears at the bottom of the window. The properties are grouped:
 
-![Designer Properties emulation 00](../../../../images/designer_properties_emulation_00.png)
+![Designer Properties emulation 00](../../../../images/designer-properties-emulation-00.png)
 
 **Backtest**
 

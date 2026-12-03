@@ -2,7 +2,7 @@
 
 La configuración de la emulación se abre con el botón **Emulador** de la pestaña **Backtest** de la cinta cuando hay abierta una estrategia para la prueba sobre historial o para la optimización. Al seleccionar una propiedad, en la parte inferior de la ventana aparece su descripción detallada. Las propiedades están agrupadas:
 
-![Designer Propiedades de emulación 00](../../../../images/designer_properties_emulation_00.png)
+![Designer Propiedades de emulación 00](../../../../images/designer-properties-emulation-00.png)
 
 **Backtest**
 

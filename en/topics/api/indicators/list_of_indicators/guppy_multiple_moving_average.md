@@ -78,7 +78,7 @@ GMMA interpretation involves analyzing both individual groups and their interact
    - Short-term averages change direction first, then changes begin to appear in long-term averages
    - Crossover between groups can serve as a trend reversal confirmation
 
-![indicator_guppy_multiple_moving_average](../../../../images/indicator_guppy_multiple_moving_average.png)
+![indicator_guppy_multiple_moving_average](../../../../images/indicator-guppy-multiple-moving-average.png)
 
 ## See Also
 

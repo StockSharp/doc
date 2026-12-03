@@ -1,6 +1,6 @@
 # Биржи
 
-![Снимок экрана: справочник бирж](../../../../images/gui_exchangespanel.png)
+![Снимок экрана: справочник бирж](../../../../images/gui-exchanges-panel.png)
 
 [ExchangesPanel](xref:StockSharp.Xaml.ExchangesPanel) - справочник бирж. Показывает список [Exchange](xref:StockSharp.BusinessEntities.Exchange) с названием и страной и позволяет добавлять свои биржи.
 

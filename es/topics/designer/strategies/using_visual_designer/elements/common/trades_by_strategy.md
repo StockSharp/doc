@@ -1,6 +1,6 @@
 # Operaciones por estrategia
 
-![Designer Estrategia de transacción 00](../../../../../../images/designer_trades_strategy_00.png)
+![Designer Estrategia de transacción 00](../../../../../../images/designer-trades-strategy-00.png)
 
 El cubo se usa para obtener todas las operaciones de la estrategia.
 

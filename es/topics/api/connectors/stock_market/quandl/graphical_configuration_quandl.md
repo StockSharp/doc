@@ -2,7 +2,7 @@
 
 Para todos los productos [S#](../../../../api.md), la configuración gráfica de la conexión se realiza en la [Ventana de configuración de conexión](../../../graphical_user_interface/connection_settings_window.md):
 
-![Configuración de API GUI Quandl](../../../../../images/api_gui_settings_quandl.png)
+![Configuración de API GUI Quandl](../../../../../images/api-connector-quandl-settings.png)
 
 - **Token** - Token.
 - **Base de datos** - Identificador de base de datos Quandl.

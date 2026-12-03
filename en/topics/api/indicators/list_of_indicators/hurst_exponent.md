@@ -28,7 +28,7 @@ A common method is based on the rescaled range (R/S) approach:
 
 Higher values of the exponent suggest stronger trending behaviour, while lower values imply greater mean reversion.
 
-![indicator_hurst_exponent](../../../../images/indicator_hurst_exponent.png)
+![indicator_hurst_exponent](../../../../images/indicator-hurst-exponent.png)
 
 ## See Also
 

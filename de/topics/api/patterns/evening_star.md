@@ -9,7 +9,7 @@ Abendstern ist ein bärisches Umkehr-Candlestick-Muster aus drei Kerzen, das in 
 - Die dritte Kerze ist schwarz (bärisch), mit Eröffnungskurs oberhalb des Schlusskurses und großem Körper ((O > C) && (B > pB * 2)); sie schließt tief innerhalb des Körpers der ersten Kerze.
 - Entsteht in einem Aufwärtstrend.
 
-![Evening-Star-Muster](../../../images/eveningstarpattern.png)
+![Evening-Star-Muster](../../../images/candle-pattern-evening-star.png)
 
 ### Interpretation
 

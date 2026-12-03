@@ -1,6 +1,6 @@
 # Orderprotokoll
 
-![Orderprotokoll Bildschirmfoto](../../../../images/gui_orderlog.png)
+![Orderprotokoll Bildschirmfoto](../../../../images/gui-order-log.png)
 
 [OrderLogGrid](xref:StockSharp.Xaml.OrderLogGrid) - eine grafische Komponente zur Anzeige des Orderprotokolls ([OrderLogItem](xref:StockSharp.BusinessEntities.OrderLogItem)).
 

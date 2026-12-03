@@ -2,19 +2,19 @@
 
 ブロックを使用する場合、プログラミングスキルは不要です。ストラテジーを作成するプロセスでは、ブロックと接続（線）を組み合わせ、ワークフロー全体を視覚的に表現します。
 
-**共通** タブで **追加** ![Designer 回路パネル 01](../../../images/designer_panel_circuits_01_button.png) ボタンを押し、**ストラテジー** を選択すると、新しいストラテジーを追加できます。または、**スキーム** パネルの **バックテスト** フォルダーを右クリックし、ドロップダウンメニューの **追加** ![Designer 回路パネル 01](../../../images/designer_panel_circuits_01_button.png) ボタンを押します。
+**共通** タブで **追加** ![Designer 回路パネル 01](../../../images/designer-panel-circuits-01-button.png) ボタンを押し、**ストラテジー** を選択すると、新しいストラテジーを追加できます。または、**スキーム** パネルの **バックテスト** フォルダーを右クリックし、ドロップダウンメニューの **追加** ![Designer 回路パネル 01](../../../images/designer-panel-circuits-01-button.png) ボタンを押します。
 
-![Designer ストラテジー作成 00](../../../images/designer_creation_of_strategy_00.png)
+![Designer ストラテジー作成 00](../../../images/designer-creation-of-strategy-00.png)
 
-**追加** ![Designer 回路パネル 01](../../../images/designer_panel_circuits_01_button.png) ボタンを押すと、ストラテジーを作成するコンテンツタイプを選択するウィンドウが表示されます。
+**追加** ![Designer 回路パネル 01](../../../images/designer-panel-circuits-01-button.png) ボタンを押すと、ストラテジーを作成するコンテンツタイプを選択するウィンドウが表示されます。
 
-![Designer ストラテジー作成 02](../../../images/designer_creation_of_strategy_02.png)
+![Designer ストラテジー作成 02](../../../images/designer-creation-of-strategy-02.png)
 
 ブロックからストラテジーを作成するには、**スキーム** タブを選択する必要があります。初期スキームとして使用するテンプレートを選択することもできます。
 
 **確定** を押すと、**スキーム** パネルの **バックテスト** フォルダーに新しいストラテジーが表示されます。ワークスペースにはそのストラテジーの新しいタブが表示され、そこへ移動するとリボンの **バックテスト** タブが自動的に開きます。**スキーム** パネルでストラテジーを右クリックすると、ストラテジー名の変更などを行えるメニューが開きます。
 
-![Designer ストラテジー作成 01](../../../images/designer_creation_of_strategy_01.png)
+![Designer ストラテジー作成 01](../../../images/designer-creation-of-strategy-01.png)
 
 ストラテジータブは、**スキーム** パネル（[ストラテジーデザイナー](using_visual_designer/diagram_panel.md)）と、**スキーム** 領域で作成されたストラテジーのテスト結果を表示するために必要な、ストラテジーの[グラフィカルコンポーネント](../user_interface/components.md)を表すその他のタブで構成されます。ストラテジーテストの詳細情報は、[バックテストの例](../backtesting/getting_started.md)セクションで説明されています。
 

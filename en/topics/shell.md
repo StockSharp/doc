@@ -4,7 +4,7 @@
 
 You do not need to spend time creating a GUI (Graphical User Interface): connecting to data sources, tables of portfolios, instruments, orders and trades, charts, backtesting, parameter optimization and the work log are already included. All that is left is to write the strategy itself.
 
-![Shell Title 00](../images/shell_title_00.png)
+![Shell Title 00](../images/shell-title-00.png)
 
 ## Main features
 

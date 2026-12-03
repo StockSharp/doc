@@ -6,7 +6,7 @@ The indicator is calculated as the difference between a short moving average and
 
 To use the indicator, the [MovingAverageConvergenceDivergence](xref:StockSharp.Algo.Indicators.MovingAverageConvergenceDivergence) class should be used.
 
-![IndicatorMovingAverageConvergenceDivergence](../../../../images/indicatormovingaverageconvergencedivergence.png)
+![IndicatorMovingAverageConvergenceDivergence](../../../../images/indicator-macd.png)
 
 ## See Also
 

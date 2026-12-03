@@ -2,7 +2,7 @@
 
 The main process of designing a strategy and its component elements takes place in the **Scheme** panel by combining blocks and connecting lines. The Scheme panel consists of the panels: **Palette**, **Designer**, and **Element parameters**.
 
-![Designer Designer schemes strategies and component elements 00](../../../../images/designer_designer_schemes_strategies_and_component_elements_00.png)
+![Designer Designer schemes strategies and component elements 00](../../../../images/designer-designer-schemes-strategies-and-component-elements-00.png)
 
 ## Palette Panel
 
@@ -10,7 +10,7 @@ The **Palette** panel contains blocks from which strategies are created. All ele
 
 The search line above the palette finds a block by its name, by its description and by the name of its category. The **Enter** key puts the selected block on the **Designer** panel, or the first one found if nothing is selected.
 
-![Designer palette search 00](../../../../images/designer_palette_search_00.png)
+![Designer palette search 00](../../../../images/designer-palette-search-00.png)
 
 ## Designer Panel
 
@@ -34,13 +34,13 @@ The scale of the scheme is changed with the **Scale** slider under the panel or 
 
 The button with a check mark on the scheme toolbar, whose tooltip is **Validate the diagram by generating and compiling its code**, checks the scheme without starting the strategy. If the scheme has an error, its text is shown in red over the **Designer** panel; debugger errors are shown there as well.
 
-![Designer scheme check 00](../../../../images/designer_check_scheme_00.png)
+![Designer scheme check 00](../../../../images/designer-check-scheme-00.png)
 
 ## Element Parameters Panel
 
 The **Element parameters** panel displays the parameters of the selected block on the **Designer** panel. The selected block is highlighted with a frame.
 
-![Designer The Properties Panel 00](../../../../images/designer_properties_panel_00.png)
+![Designer The Properties Panel 00](../../../../images/designer-properties-panel-00.png)
 
 The **Element parameters** panel can be displayed in two modes: *Basic settings* and *Advanced settings*.
 
@@ -50,7 +50,7 @@ In *basic settings* mode, only the most necessary properties of the block are di
 
 In *advanced settings* mode, all properties of the block available for change and setting will be displayed.
 
-![Designer The Properties Panel 00](../../../../images/designer_properties_panel_01.png)
+![Designer The Properties Panel 00](../../../../images/designer-properties-panel-01.png)
 
 All blocks contain a set of predefined properties, which become visible in *advanced settings* mode:
 

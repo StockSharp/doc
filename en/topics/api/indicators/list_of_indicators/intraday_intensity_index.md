@@ -73,7 +73,7 @@ The Intraday Intensity Index can be interpreted as follows:
    - Rapid change from negative to positive values may indicate a sharp shift in market sentiment
    - Gradual convergence towards the zero line may indicate a weakening of current momentum
 
-![indicator_intraday_intensity_index](../../../../images/indicator_intraday_intensity_index.png)
+![indicator_intraday_intensity_index](../../../../images/indicator-intraday-intensity-index.png)
 
 ## See Also
 

@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[UltimateOscillator](xref:StockSharp.Algo.Indicators.UltimateOscillator) クラスを使用する必要があります。
 
-![UO のチャート](../../../../images/indicatorultimateoscillator.png)
+![UO のチャート](../../../../images/indicator-ultimate-oscillator.png)
 
 ## 推奨コンテンツ
 

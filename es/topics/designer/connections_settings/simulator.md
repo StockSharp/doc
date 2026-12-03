@@ -2,13 +2,13 @@
 
 [Designer](../../designer.md) permite ejecutar las estrategias creadas en modo **Simulación**. Para configurar la **Simulación**, se deben realizar las siguientes acciones:
 
-1. Al hacer clic en la flecha junto al botón **Conectar** ![Designer Barra de herramientas de acceso rápido 00](../../../images/designer_quick_access_toolbar_00.png), aparece el botón **Configuración del emulador**:
+1. Al hacer clic en la flecha junto al botón **Conectar** ![Designer Barra de herramientas de acceso rápido 00](../../../images/designer-quick-access-toolbar-00.png), aparece el botón **Configuración del emulador**:
 
-![Designer Configuración de conexión 00](../../../images/designer_connection_settings_00.png)
+![Designer Configuración de conexión 00](../../../images/designer-connection-settings-00.png)
 
 2. Al hacer clic en el botón **Configuración del emulador**, se abre la ventana **Configuración del emulador**:
 
-![Designer Propiedades de emulación 00](../../../images/designer_properties_emulation_00.png)
+![Designer Propiedades de emulación 00](../../../images/designer-properties-emulation-00.png)
 
 1. **Simulador**
 

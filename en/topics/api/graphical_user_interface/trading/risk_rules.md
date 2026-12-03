@@ -1,6 +1,6 @@
 # Risk management rules
 
-![Screenshot: table of risk management rules](../../../../images/gui_riskpanel.png)
+![Screenshot: table of risk management rules](../../../../images/gui-risk-panel.png)
 
 [RiskPanel](xref:StockSharp.Xaml.RiskPanel) - a table of risk management rules. It allows adding, removing and editing [IRiskRule](xref:StockSharp.Algo.Risk.IRiskRule) rules: every rule has a trigger condition and an action.
 

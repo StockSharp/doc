@@ -14,9 +14,9 @@
 
 На следующих рисунках представлены графики [TimeFrameCandleMessage](xref:StockSharp.Messages.TimeFrameCandleMessage) и [RangeCandleMessage](xref:StockSharp.Messages.RangeCandleMessage):
 
-![Пример свечей по таймфрейму](../../images/sample_timeframecandles.png)
+![Пример свечей по таймфрейму](../../images/sample-time-frame-candles.png)
 
-![Пример диапазонных свечей](../../images/sample_rangecandles.png)
+![Пример диапазонных свечей](../../images/sample-range-candles.png)
 
 ## Запуск получения данных
 

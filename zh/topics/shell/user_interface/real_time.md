@@ -2,7 +2,7 @@
 
 **实盘** 选项卡用于管理已启动用于交易的策略。
 
-![实盘 截图](../../../images/shell_realtime_00.png)
+![实盘 截图](../../../images/shell-real-time-00.png)
 
 该区域由三部分组成：
 
@@ -44,7 +44,7 @@
 
 **添加** 按钮会打开包含可用策略列表的窗口。
 
-![Shell 选择策略](../../../images/shell_add_strategy_00.png)
+![Shell 选择策略](../../../images/shell-add-strategy-00.png)
 
 窗口中列出了自带的四个策略以及从 [Designer](../run_strategies_from_designer.md) 导入的所有策略图。**导入** 按钮可将从 Designer 导出的策略图添加到此列表；**新建** 按钮用于添加自定义策略的模板；**移除** 按钮会从列表中删除所选条目。
 

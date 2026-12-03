@@ -11,7 +11,7 @@
 - 2 本目のローソク足の実体が、1 本目のローソク足の実体を完全に包み込む。
 - 上昇トレンドで形成される。
 
-![弱気包み線 パターン](../../../images/bearishengulfingpattern.png)
+![弱気包み線 パターン](../../../images/candle-pattern-bearish-engulfing.png)
 
 ### 解釈
 

@@ -1,6 +1,6 @@
 # 账户与权限
 
-![屏幕截图: 账户及其权限表格](../../../../images/gui_permissioncredentialspanel.png)
+![屏幕截图: 账户及其权限表格](../../../../images/gui-permission-credentials-panel.png)
 
 [PermissionCredentialsPanel](xref:StockSharp.Xaml.PermissionCredentialsPanel) - 带访问权限的服务器账户表格。对每条记录标明允许哪些操作：下载数据、编辑、下单、管理服务器。
 

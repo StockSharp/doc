@@ -4,7 +4,7 @@
 
 在图表上方的一行中选择 **交易品种** 和时间段（开始日期和结束日期），然后单击 **找**。K线从存储中读取，并在读取的同时绘制；**停止** 会中断读取，按钮旁的文字显示工作进度。
 
-![Hydra 图表 00](../../../images/hydra_chart_pane_00.png)
+![Hydra 图表 00](../../../images/hydra-chart-pane-00.png)
 
 下方是一个功能完整的图表，与 [Terminal](../../terminal/user_interface/components/chart.md) 中的图表相同：包含工具栏、K线样式、指标和绘图工具。可以向图表添加[指标](view_and_export/indicators.md)，**停止绘制** 按钮用于停止长时间段的耗时绘制。
 

@@ -4,7 +4,7 @@ O **Shell** é uma framework gráfica pronta a usar para um terminal de negocia�
 
 Não precisa de perder tempo a criar uma GUI (interface gráfica de utilizador): a ligação a fontes de dados, as tabelas de carteiras, instrumentos, ordens e negócios, os gráficos, os testes no histórico, a otimização de parâmetros e o registo de trabalho já vêm incluídos. Só falta escrever a própria estratégia.
 
-![Captura de ecrã de Shell](../images/shell_title_00.png)
+![Captura de ecrã de Shell](../images/shell-title-00.png)
 
 ## Principais funcionalidades
 

@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [DoubleExponentialMovingAverage](xref:StockSharp.Algo.Indicators.DoubleExponentialMovingAverage) class. 
 
-![IndicatorDoubleExponentialMovingAverage](../../../../images/indicatordoubleexponentialmovingaverage.png)
+![IndicatorDoubleExponentialMovingAverage](../../../../images/indicator-double-exponential-moving-average.png)
 
 ## Recommended content
 

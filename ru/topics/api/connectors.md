@@ -10,7 +10,7 @@
 
 Рассмотрим работу с [Connector](xref:StockSharp.Algo.Connector). Исходные коды примера находятся в проекте Samples\/01\_Basic\/01\_ConnectAndDownloadInstruments.
 
-![мультиподключение: главное окно](../../images/multiconnection_main.png)
+![мультиподключение: главное окно](../../images/multi-connection-main.png)
 
 Создаём экземпляр класса [Connector](xref:StockSharp.Algo.Connector):
 
@@ -44,7 +44,7 @@ private void Setting_Click(object sender, RoutedEventArgs e)
 
 ```
 
-![Окно подключения API GUI](../../images/api_gui_connectorwindow.png)
+![Окно подключения API GUI](../../images/api-gui-connector-window.png)
 
 Аналогично можно добавлять подключения напрямую из кода (без графических окон), воспользовавшись методом расширением [TraderHelper.AddAdapter\<TAdapter\>](xref:StockSharp.Algo.TraderHelper.AddAdapter``1(StockSharp.Algo.Connector,System.Action{``0}))**(**[StockSharp.Algo.Connector](xref:StockSharp.Algo.Connector) connector, [System.Action\<TAdapter\>](xref:System.Action`1) init **)**:
 

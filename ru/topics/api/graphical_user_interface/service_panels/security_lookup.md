@@ -1,6 +1,6 @@
 # Поиск инструментов
 
-![Снимок экрана: панель поиска инструментов](../../../../images/gui_securitylookuppanel.png)
+![Снимок экрана: панель поиска инструментов](../../../../images/gui-security-lookup-panel.png)
 
 [SecurityLookupPanel](xref:StockSharp.Xaml.SecurityLookupPanel) - панель поиска инструментов. В строке вводится код или его часть, а за кнопкой дополнительного фильтра открывается редактор [Security](xref:StockSharp.BusinessEntities.Security), где задаются тип, площадка, валюта и дата экспирации.
 

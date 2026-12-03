@@ -38,8 +38,8 @@ Subscribe(bookSubscription);
 
 4. Откройте панель [Стакан](../../../user_interface/components/order_book.md) и выберите `Book from C#` в списке источников.
 
-  ![Designer стакан с исходным кодом 00](../../../../../images/designer_source_code_orderbook_00.png)
+  ![Designer стакан с исходным кодом 00](../../../../../images/designer-source-code-order-book-00.png)
 
 5. После запуска стратегии на тестирование стакан будет заполняться данными:
 
-  ![Designer стакан с исходным кодом 01](../../../../../images/designer_source_code_orderbook_01.png)
+  ![Designer стакан с исходным кодом 01](../../../../../images/designer-source-code-order-book-01.png)

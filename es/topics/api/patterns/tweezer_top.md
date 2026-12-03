@@ -10,7 +10,7 @@ Techo de pinzas es un patrón de velas de reversión bajista compuesto por dos v
 - El cuerpo de la segunda vela es significativamente mayor que el cuerpo de la primera vela (B > (pB * 3)).
 - Se forma en una tendencia alcista.
 
-![Patrón de pinzas superiores](../../../images/tweezertoppattern.png)
+![Patrón de pinzas superiores](../../../images/candle-pattern-tweezer-top.png)
 
 ### Interpretación
 

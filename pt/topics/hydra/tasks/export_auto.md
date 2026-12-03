@@ -4,7 +4,7 @@ A tarefa exporta dados da bolsa para vários formatos: Excel, xml, sql, bin, Jso
 
 A tarefa adiciona-se com o botão **Ferramentas**: na janela que se abre, é preciso assinalar o item **Exportar (auto)** e premir o botão **Adicionar selecionados**. As definições da tarefa estão divididas em separadores, e a ligação **Configurações avançadas** mostra-as todas numa única lista.
 
-![Hydra tarefas de exportação](../../../images/hydra_tasks_export.png)
+![Hydra tarefas de exportação](../../../images/hydra-tasks-export.png)
 
 **Exportação (automática)**
 
@@ -25,7 +25,7 @@ A tarefa adiciona-se com o botão **Ferramentas**: na janela que se abre, é pre
 
 A janela de ligação abre-se com o botão da lupa do campo **Ligação**, e nela o botão **+** adiciona uma nova ligação:
 
-![Captura de ecrã de Exportação (automática)](../../../images/hydra_tasks_connstring.png)
+![Captura de ecrã de Exportação (automática)](../../../images/hydra-tasks-connstring.png)
 
 - **Fornecedor** - definições do fornecedor.
 - **Servidor** - endereço do servidor ou caminho para a base de dados.
@@ -53,7 +53,7 @@ A janela de ligação abre-se com o botão da lupa do campo **Ligação**, e nel
 - **Formato** - o formato dos dados convertidos: BIN\/CSV.
 - **Máx. erros** - o número máximo de erros; ao atingi-lo, a tarefa será parada. Por predefinição, 0 - o número de erros é ignorado.
 - **Cabeçalho** - título da tarefa.
-- **Horário de trabalho** - horário de funcionamento da tarefa. ![Hydra tarefas de cópia de segurança](../../../images/hydra_tasks_backup_desk.png)
+- **Horário de trabalho** - horário de funcionamento da tarefa. ![Hydra tarefas de cópia de segurança](../../../images/hydra-tasks-backup-desk.png)
 
 **Registo**
 
@@ -62,10 +62,10 @@ A janela de ligação abre-se com o botão da lupa do campo **Ligação**, e nel
 Consideremos um exemplo de exportação automática:
 
 1. Selecione o instrumento com o botão **+** por cima da tabela.
-2. Configure os dados de mercado que precisam de ser exportados.![Hydra tarefas de exportação 00](../../../images/hydra_tasks_export_00.png)
-3. Defina o período de exportação. Se estiver configurado o descarregamento de dados de mercado em tempo real, pode omitir a data de fim do período. Neste caso, os dados serão exportados em tempo real, de acordo com o intervalo de trabalho (atualização dos dados). ![Hydra tarefas de exportação 01](../../../images/hydra_tasks_export_01.png)
+2. Configure os dados de mercado que precisam de ser exportados.![Hydra tarefas de exportação 00](../../../images/hydra-tasks-export-00.png)
+3. Defina o período de exportação. Se estiver configurado o descarregamento de dados de mercado em tempo real, pode omitir a data de fim do período. Neste caso, os dados serão exportados em tempo real, de acordo com o intervalo de trabalho (atualização dos dados). ![Hydra tarefas de exportação 01](../../../images/hydra-tasks-export-01.png)
 4. Configuração de diretórios. Intervalo de funcionamento. Tipo de dados. Formato dos dados.
-5. Ativamos a tarefa com o interruptor **Ativado** e iniciamos a exportação com o botão **Iniciar**.![Hydra tarefas de exportação 02](../../../images/hydra_tasks_export_02.png)
+5. Ativamos a tarefa com o interruptor **Ativado** e iniciamos a exportação com o botão **Iniciar**.![Hydra tarefas de exportação 02](../../../images/hydra-tasks-export-02.png)
 
 Vamos ver os dados exportados. Os ticks de SBER@MICEX de 1 e 2 de abril, exportados para o tipo **Txt** com o modelo de ticks predefinido, estão no ficheiro `trades_SBER@MICEX_2025_04_01_2025_04_02.csv` e começam assim:
 

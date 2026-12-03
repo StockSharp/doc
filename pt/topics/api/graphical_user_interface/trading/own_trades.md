@@ -2,7 +2,7 @@
 
 [MyTradeGrid](xref:StockSharp.Xaml.MyTradeGrid) - uma tabela para apresentar negócios próprios.
 
-![Captura de ecrã de Negócios próprios](../../../../images/gui_mytradegrid.png)
+![Captura de ecrã de Negócios próprios](../../../../images/gui-own-trades-grid.png)
 
 **Membros principais**
 

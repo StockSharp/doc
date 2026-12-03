@@ -2,7 +2,7 @@
 
 Для всех продуктов StockSharp графическая настройка подключения выполняется в экранной форме [Окно настройки подключений](../../../graphical_user_interface/connection_settings_window.md):
 
-![Настройки API GUI Alor](../../../../../images/api_gui_settings_alor.png)
+![Настройки API GUI Alor](../../../../../images/api-connector-alor-settings.png)
 
 - **Токен** - Refresh токен.
 - **Демо** - Демо торги.
@@ -17,15 +17,15 @@
 
 1. При нажатии кнопки "Проверить" откроется окно:
 
-   ![запуск OAuth](../../../../../images/oauth_start.png)
+   ![запуск OAuth](../../../../../images/oauth-start.png)
 
 2. После нажатия "Старт" пользователь будет перенаправлен на сайт Alor Broker для входа:
 
-   ![Вход Alor](../../../../../images/api_gui_settings_alor_2.png)
+   ![Вход Alor](../../../../../images/api-connector-alor-settings-2.png)
 
 3. На сайте Alor Broker нужно разрешить приложению StockSharp доступ к торговым операциям:
 
-   ![Разрешения Alor](../../../../../images/api_gui_settings_alor_3.png)
+   ![Разрешения Alor](../../../../../images/api-connector-alor-settings-3.png)
 
 4. После этого произойдет перенаправление обратно на сайт StockSharp, и программа автоматически выполнит вход.
 

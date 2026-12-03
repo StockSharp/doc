@@ -4,11 +4,11 @@
 
 亮色主题：
 
-![API GUI 主题 01](../../../images/api_gui_thems_01.png)
+![API GUI 主题 01](../../../images/api-gui-light-theme.png)
 
 暗色主题：
 
-![API GUI 主题 02](../../../images/api_gui_thems_02.png)
+![API GUI 主题 02](../../../images/api-gui-dark-theme.png)
 
 设置主题只需要一行代码：
 

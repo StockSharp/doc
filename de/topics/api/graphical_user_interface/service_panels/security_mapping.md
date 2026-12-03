@@ -1,6 +1,6 @@
 # Zuordnung von Instrumentencodes
 
-![Bildschirmfoto: Tabelle der Zuordnungen von Instrumentencodes](../../../../images/gui_securitymappingpanel.png)
+![Bildschirmfoto: Tabelle der Zuordnungen von Instrumentencodes](../../../../images/gui-security-mapping-panel.png)
 
 [SecurityMappingPanel](xref:StockSharp.Xaml.SecurityMappingPanel) - eine Tabelle der Zuordnungen zwischen dem Instrumentencode im System und dem Code bei einem bestimmten Connector. Sie löst das übliche Problem, dass derselbe Kontrakt bei verschiedenen Datenanbietern unterschiedlich heißt.
 

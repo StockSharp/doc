@@ -16,7 +16,7 @@ Main parameters of the indicator:
 - **ROCPeriod** — the period number relative to which the calculation will be performed. Initially set to 5.
 - **SmoothPeriod** — the period of the moving average. By default, it is set to 32.
 
-![IndicatorChaikinVolatility](../../../../images/indicatorchaikinvolatility.png)
+![IndicatorChaikinVolatility](../../../../images/indicator-chaikin-volatility.png)
 
 ## See Also
 

@@ -4,7 +4,7 @@
 
 表格上方的列表用于选择显示哪些订单：**所有**、仅活动订单（**活跃**）、已成交订单（**完成**）或被拒绝的订单（**失败**）。
 
-![订单 截图](../../../../images/designer_applications_00.png)
+![订单 截图](../../../../images/designer-applications-00.png)
 
 有关如何复制表格行、搜索和筛选行以及设置列，请参阅[使用表格](../../../terminal/user_interface/tables.md)。
 

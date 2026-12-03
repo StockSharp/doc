@@ -2,7 +2,7 @@
 
 Para importar noticias, seleccione **Importar \=\> Noticias** en el menú principal de la aplicación.
 
-![Captura de Noticias](../../../images/hydra_import_news.png)
+![Captura de Noticias](../../../images/hydra-import-news.png)
 
 ## Proceso de importación de noticias
 

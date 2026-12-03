@@ -7,11 +7,11 @@ To export a strategy from [Designer](../designer.md):
 
 - Select the desired strategy in the tree, right-click it, and choose the **Runner** menu item:
 
-  ![Designer_Runner_1](../../images/designer_runner_1.png)
+  ![Designer_Runner_1](../../images/designer-runner-1.png)
 
 - In the window that opens, select an empty export folder and at least one connection. You can also configure [Telegram](../telegram_services.md) alerts and control.
 
-  ![Runner export options in Designer](../../images/designer_runner_2.png)
+  ![Runner export options in Designer](../../images/designer-runner-2.png)
 
   The **Alerts** check box enables messages about the trading progress to the Telegram channel selected under it. The **Bot** check box allows managing the strategy via the Telegram bot (it is available if the account has robots), and the **Orders**, **Trades**, **Positions** and **Equity** check boxes under it select what the bot sends about this strategy.
 

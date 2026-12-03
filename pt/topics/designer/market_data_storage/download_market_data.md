@@ -4,4 +4,4 @@ Para obter os dados históricos do instrumento, selecione o instrumento necessá
 
 Quando a transferência terminar, junto ao botão **Iniciar** aparecerá o seu resultado: **Executado**, **Operação cancelada** ou **Falhou** com a causa do erro.
 
-![Designer Início rápido 02](../../../images/designer_quick_start_02.png)
+![Designer Início rápido 02](../../../images/designer-quick-start-02.png)

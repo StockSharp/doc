@@ -6,7 +6,7 @@ Tudo o que o [Installer](../installer.md) faz com os programas é feito no separ
 
 A lista está dividida em duas partes: **Instalado**, o que já está neste computador, e **Disponível**, o que é possível instalar. Se uma parte não tiver nada, no seu lugar aparece **Vazio**.
 
-![instalador: catálogo](../../images/choose_installer.png)
+![instalador: catálogo](../../images/installer-select-app.png)
 
 Para encontrar o que precisa, servem:
 
@@ -34,15 +34,15 @@ Na parte inferior da janela há uma caixa de aceitação com uma ligação para 
 
 Um produto não instalado tem uma única opção, instalá-lo:
 
-![instalador: instalação assinalada](../../images/download_installer.png)
+![instalador: instalação assinalada](../../images/installer-download.png)
 
 Um instalado, a reparação:
 
-![instalador: reparação assinalada](../../images/repair_installer.png)
+![instalador: reparação assinalada](../../images/installer-repair-app.png)
 
 e a remoção:
 
-![instalador: remoção assinalada](../../images/del_installer.png)
+![instalador: remoção assinalada](../../images/installer-remove-app.png)
 
 O botão **Continuar** no canto inferior direito fica ativo assim que for assinalada pelo menos uma ação. É possível assinalar vários produtos de uma só vez, por exemplo, atualizar um e remover outro. Quando tudo estiver assinalado, prima **Continuar** no canto inferior direito.
 
@@ -51,7 +51,7 @@ O botão **Continuar** no canto inferior direito fica ativo assim que for assina
 Em seguida, em vez da lista, a janela mostra um assistente de três passos.
 
 1. **Aplicativos**: o que vai ser feito exatamente. Verifique a lista e prima **Continuar**.
-2. **Configurações de instalação** ![instalador: parâmetros](../../images/direction_installer.png)
+2. **Configurações de instalação** ![instalador: parâmetros](../../images/installer-installation-directory.png)
 
    Cada ação tem aqui as suas próprias definições:
 

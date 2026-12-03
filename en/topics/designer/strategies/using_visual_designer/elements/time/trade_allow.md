@@ -1,6 +1,6 @@
 # Is Trading Allowed
 
-![Designer TradeAllowedDiagramElement 00](../../../../../../images/designer_tradealloweddiagramelement_00.png)
+![Designer TradeAllowedDiagramElement 00](../../../../../../images/designer-tradealloweddiagramelement-00.png)
 
 This block is used to check if trading is currently allowed. The following conditions are checked:
 

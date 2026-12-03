@@ -2,7 +2,7 @@
 
 Para criar um novo script analítico, abra o separador **Análise** do painel esquerdo, escolha a linguagem do script e o modelo para um arranque rápido e prima **Adicionar**. O script abre-se num separador à parte:
 
-![Executar um Script 00](../../../images/hydra_analytics_main_00.png)
+![Executar um Script 00](../../../images/hydra-analytics-main-00.png)
 
 A captura de ecrã apresenta a interface principal desta funcionalidade, composta por vários componentes principais:
 
@@ -18,10 +18,10 @@ Ao definir parâmetros:
 
 - O **Instrumento** pode ser definido de um a vários instrumentos, consoante a lógica do script.
 
-![Executar um Script 01](../../../images/hydra_analytics_main_01.png)
+![Executar um Script 01](../../../images/hydra-analytics-main-01.png)
 
 - O intervalo de datas.
 - O armazenamento de onde obter os dados.
 - O intervalo de tempo de trabalho do script, caso utilize um.
 
-Ao clicar no botão ![Captura de ecrã de Executar um Script](../../../images/hydra_analytics_compile.png), o script é compilado e executado, e os resultados da sua execução abrem-se num novo separador.
+Ao clicar no botão ![Captura de ecrã de Executar um Script](../../../images/hydra-analytics-compile.png), o script é compilado e executado, e os resultados da sua execução abrem-se num novo separador.

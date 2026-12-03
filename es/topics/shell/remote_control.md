@@ -6,7 +6,7 @@
 
 En la barra de comandos de la ventana principal hay un interruptor **Remotamente**.
 
-![Shell título](../../images/shell_title_00.png)
+![Shell título](../../images/shell-title-00.png)
 
 Mientras está desactivado, [Shell](../shell.md) no se conecta a ningún sitio y no aparece en el sitio web. El estado activado se recuerda y se restaura en el siguiente inicio del programa.
 

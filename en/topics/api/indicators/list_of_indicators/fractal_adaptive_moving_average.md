@@ -78,7 +78,7 @@ FRAMA can be interpreted similarly to other moving averages, but with considerat
    - FRAMA can serve as a dynamic support level in an upward trend
    - FRAMA can serve as a dynamic resistance level in a downward trend
 
-![indicator_fractal_adaptive_moving_average](../../../../images/indicator_fractal_adaptive_moving_average.png)
+![indicator_fractal_adaptive_moving_average](../../../../images/indicator-fractal-adaptive-moving-average.png)
 
 ## See Also
 

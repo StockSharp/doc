@@ -4,4 +4,4 @@
 
 要使用该指标，必须使用 [RelativeVigorIndex](xref:StockSharp.Algo.Indicators.RelativeVigorIndex) 类。
 
-![RVI 指标图表](../../../../images/indicatorrelativevigorindex.png)
+![RVI 指标图表](../../../../images/indicator-relative-vigor-index.png)

@@ -1,6 +1,6 @@
 # Licencias
 
-![Captura de pantalla: panel de licencias instaladas](../../../../images/gui_licensepanel.png)
+![Captura de pantalla: panel de licencias instaladas](../../../../images/gui-license-panel.png)
 
 [LicensePanel](xref:StockSharp.Xaml.LicensePanel) - un panel de licencias instaladas. La licencia se elige en la lista superior; debajo están su número, a quién fue emitida, las fechas de emisión y de caducidad, cuántos días quedan y los sistemas operativos admitidos, y a la derecha las funciones que permite.
 

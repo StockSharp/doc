@@ -2,7 +2,7 @@
 
 [S#](../../../api.md) provides the ability to add annotations to the chart in the form of text, lines, etc.
 
-![ChartAnnotations](../../../../images/chartannotations.png)
+![ChartAnnotations](../../../../images/chart-annotations.png)
 
 Adding annotations is the same as adding any other information to the chart. First you need to create [ChartAnnotation](xref:StockSharp.Xaml.Charting.ChartAnnotation) and add it to the chart area:
 

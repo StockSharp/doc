@@ -1,6 +1,6 @@
 # MATLAB
 
-![Captura de MATLAB](../images/matlab_stocksharp.png)
+![Captura de MATLAB](../images/matlab-stocksharp.png)
 
 **MATLAB** está diseñado para operadores que desarrollan algoritmos de negociación dentro del entorno [MATLAB MathWorks](https://www.mathworks.com/).
 

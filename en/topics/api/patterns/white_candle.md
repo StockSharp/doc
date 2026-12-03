@@ -9,7 +9,7 @@ White candle (bullish candle) is a classic candlestick pattern that forms when t
 - Indicates the predominance of buyers over sellers.
 - The size of the candle body shows the strength of the bullish movement.
 
-![White Candle Pattern](../../../images/whitecandlepattern.png)
+![White Candle Pattern](../../../images/candle-pattern-white-candle.png)
 
 ### Interpretation
 

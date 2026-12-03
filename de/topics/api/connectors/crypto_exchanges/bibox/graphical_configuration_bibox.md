@@ -5,7 +5,7 @@
 
 Für alle [S#](../../../../api.md)-Produkte erfolgt die grafische Konfiguration der Verbindung im [Fenster für Verbindungseinstellungen](../../../graphical_user_interface/connection_settings_window.md):
 
-![API-GUI-Einstellungen Bibox](../../../../../images/api_gui_settings_bibox.png)
+![API-GUI-Einstellungen Bibox](../../../../../images/api-connector-bibox-settings.png)
 
 - **Schlüssel** - Schlüssel.
 - **Geheimnis** - Geheimer Schlüssel.

@@ -6,7 +6,7 @@ Las opciones se eligen con el mismo filtro que en la [mesa de opciones](option_d
 
 En la lista **Valor** se elige qué representar: **P/L**, **Delta**, **Gamma**, **Theta**, **Vega** o **Rho**. Debajo del gráfico hay una tabla de valores según los precios del activo subyacente: **Precio**, P/L actual, P/L a la **Expiración** y las griegas.
 
-![Terminal opciones del gráfico de posiciones 00](../../../../images/terminal_graph_options_positions_00.png)
+![Terminal opciones del gráfico de posiciones 00](../../../../images/terminal-graph-options-positions-00.png)
 
 ## Contenido recomendado
 

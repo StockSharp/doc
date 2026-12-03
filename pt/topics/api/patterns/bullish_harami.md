@@ -9,7 +9,7 @@ Harami altista é um padrão de velas de reversão composto por duas velas que s
 - O corpo da segunda vela está completamente contido dentro do corpo da primeira vela (O > pC) e (C < pO).
 - Forma-se numa tendência descendente.
 
-![Padrão harami de alta](../../../images/bullishharamipattern.png)
+![Padrão harami de alta](../../../images/candle-pattern-bullish-harami.png)
 
 ### Interpretação
 

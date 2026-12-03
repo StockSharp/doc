@@ -2,7 +2,7 @@
 
 Die Registerkarte **Allgemein** zeigt, was von der Verbindung gekommen ist: Portfolios, Positionen, Orders, eigene Trades und Instrumente.
 
-![Shell Allgemein 00](../../../images/shell_common_00.png)
+![Shell Allgemein 00](../../../images/shell-common-00.png)
 
 Der Bereich besteht aus einzelnen Panels. Jedes davon kann an seiner Überschrift an eine andere Stelle gezogen werden, der Bereich kann vertikal oder horizontal geteilt werden, und ein Panel kann in ein eigenes Fenster abgekoppelt und wieder angedockt werden. Die Anordnung wird mit der Schaltfläche **Layout speichern...** in der Befehlsleiste gespeichert und beim nächsten Start wiederhergestellt.
 

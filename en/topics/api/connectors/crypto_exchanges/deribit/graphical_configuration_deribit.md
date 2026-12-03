@@ -2,7 +2,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed on the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings Deribit](../../../../../images/api_gui_settings_deribit.png)
+![API GUI Settings Deribit](../../../../../images/api-connector-deribit-settings.png)
 
 - **Key** - Key.
 - **Secret** - Secret.

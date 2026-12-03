@@ -4,7 +4,7 @@
 
 Um den Indikator zu verwenden, nutzen Sie die Klasse [TrueRange](xref:StockSharp.Algo.Indicators.TrueRange).
 
-![Wahre Spanne Diagramm](../../../../images/indicatortruerange.png)
+![Wahre Spanne Diagramm](../../../../images/indicator-true-range.png)
 
 ## Empfohlene Inhalte
 

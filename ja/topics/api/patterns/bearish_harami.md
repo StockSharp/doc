@@ -9,7 +9,7 @@
 - 2 本目のローソク足の実体は、1 本目のローソク足の実体の中に完全に収まる（O < pC）かつ（C > pO）。
 - 上昇トレンドで形成される。
 
-![弱気はらみ線 パターン](../../../images/bearishharamipattern.png)
+![弱気はらみ線 パターン](../../../images/candle-pattern-bearish-harami.png)
 
 ### 解釈
 

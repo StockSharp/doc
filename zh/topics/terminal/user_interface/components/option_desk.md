@@ -2,7 +2,7 @@
 
 **期权面板** 组件是一个表格，用于显示标的资产期权的主要参数：表格的每一行是一个执行价，左侧是看涨期权的参数，右侧是看跌期权的参数。
 
-![Terminal 期权面板 00](../../../../images/terminal_option_desk_00.png)
+![Terminal 期权面板 00](../../../../images/terminal-option-desk-00.png)
 
 ## 期权筛选器
 

@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[RateOfChange](xref:StockSharp.Algo.Indicators.RateOfChange) クラスを使用する必要があります。
 
-![RoC のチャート](../../../../images/indicatorrateofchange.png)
+![RoC のチャート](../../../../images/indicator-rate-of-change.png)
 
 ## 推奨コンテンツ
 

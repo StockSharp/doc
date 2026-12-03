@@ -2,7 +2,7 @@
 
 交易时需要看到市场、自己的订单和持仓。为此，可以通过[工作区](workspace.md)右边缘竖栏中的按钮向工作区添加图形组件。每次单击都会再打开一个该类型的面板。
 
-![Terminal 组件 00](../../../images/terminal_components_00.png)
+![Terminal 组件 00](../../../images/terminal-components-00.png)
 
 - [交易品种](components/instruments.md) \- 显示所有已选交易品种信息的表格。
 - [Level 1](components/level_1.md) \- 显示所选交易品种 Level 1 数据变更历史的表格。

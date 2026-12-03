@@ -15,7 +15,7 @@ Graphically, the indicator consists of five colored lines similar to simple movi
   
 - Chikou (lagging span) — represents the last closing price, shifted 26 periods back. It helps confirm signals: if it crosses the chart from bottom to top, it's a buy signal, and from top to bottom — a sell signal. Essentially, Chikou acts as a trend filter.  
 
-![IndicatorIchimoku](../../../../images/indicatorichimoku.png)
+![IndicatorIchimoku](../../../../images/indicator-ichimoku.png)
 
 ## See Also
 

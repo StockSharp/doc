@@ -9,7 +9,7 @@
 - 買い手より売り手が優勢であることを示す。
 - ローソク足の実体の大きさは、弱気の動きの強さを示す。
 
-![黒いローソク足 パターン](../../../images/blackcandlepattern.png)
+![黒いローソク足 パターン](../../../images/candle-pattern-black-candle.png)
 
 ### 解釈
 

@@ -73,7 +73,7 @@ The Intraday Momentum Index is interpreted similarly to RSI:
    - Sustained IMI values above 50 confirm an upward trend
    - Sustained IMI values below 50 confirm a downward trend
 
-![indicator_intraday_momentum_index](../../../../images/indicator_intraday_momentum_index.png)
+![indicator_intraday_momentum_index](../../../../images/indicator-intraday-momentum-index.png)
 
 ## See Also
 

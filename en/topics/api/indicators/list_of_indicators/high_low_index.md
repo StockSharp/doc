@@ -71,7 +71,7 @@ The High Low Index is interpreted as follows:
    - If the market index rises and HLI also rises, this confirms the strength of an upward trend
    - If the market index falls and HLI also falls, this confirms the strength of a downward trend
 
-![indicator_high_low_index](../../../../images/indicator_high_low_index.png)
+![indicator_high_low_index](../../../../images/indicator-high-low-index.png)
 
 ## See Also
 

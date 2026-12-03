@@ -78,7 +78,7 @@ The EMV indicator can be interpreted as follows:
    - If price falls with a negative EMV, this confirms the strength of the downward movement
    - If price rises with a negative EMV or falls with a positive EMV, this may indicate the instability of the current movement
 
-![indicator_ease_of_movement](../../../../images/indicator_ease_of_movement.png)
+![indicator_ease_of_movement](../../../../images/indicator-ease-of-movement.png)
 
 ## See Also
 

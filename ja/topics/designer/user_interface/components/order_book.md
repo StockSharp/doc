@@ -4,7 +4,7 @@
 
 ストラテジーでは、複数の異なる種類の板情報（または異なる銘柄の板情報）を同時に使用し、それらを異なるパネルに表示できます。
 
-![Designer 板情報パネル](../../../../images/designer_panel_market_depth.png)
+![Designer 板情報パネル](../../../../images/designer-panel-market-depth.png)
 
 画面では BTCUSDT の履歴データを使ったバックテストで、ソース `Raw book` を選択しています。同じストラテジーで、グループ化した板情報や欠けていた価格レベルを補った板情報にも切り替えられます。
 

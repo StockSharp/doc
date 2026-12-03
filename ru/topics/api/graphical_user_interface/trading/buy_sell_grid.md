@@ -1,6 +1,6 @@
 # Набор панелей Купить\/Продать
 
-![Снимок экрана: набор панелей быстрой торговли](../../../../images/gui_buysellgrid.png)
+![Снимок экрана: набор панелей быстрой торговли](../../../../images/gui-buy-sell-grid.png)
 
 [BuySellGrid](xref:StockSharp.Xaml.BuySellGrid) - контейнер из нескольких панелей [BuySellPanel](xref:StockSharp.Xaml.BuySellPanel) \- по одной на инструмент. Даёт торговать несколькими инструментами с одного экрана.
 

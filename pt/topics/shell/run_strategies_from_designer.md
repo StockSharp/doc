@@ -6,7 +6,7 @@ O [Shell](../shell.md) consegue executar estratégias criadas no [Designer](../d
 
 Abra a área [Tempo real](user_interface/real_time.md) ou [Emulação](user_interface/emulation.md), prima **Adicionar** e, na janela que se abre, **Importar**.
 
-![Shell seleção de estratégia](../../images/shell_add_strategy_00.png)
+![Shell seleção de estratégia](../../images/shell-add-strategy-00.png)
 
 Selecione o ficheiro do esquema exportado do Designer. Aparece na lista junto às estratégias incluídas, com o nome que tinha no Designer. Junto à lista é mostrado como terminou a importação: esquema importado, importação cancelada ou importação falhada com a indicação da causa.
 

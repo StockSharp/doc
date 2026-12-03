@@ -1,6 +1,6 @@
 # Operaciones tick
 
-![Captura de Operaciones tick](../../../../images/gui_tradegrid.png)
+![Captura de Operaciones tick](../../../../images/gui-trade-grid.png)
 
 [TradeGrid](xref:StockSharp.Xaml.TradeGrid) - tabla de operaciones.
 

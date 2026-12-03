@@ -2,7 +2,7 @@
 
 To simplify monitoring, you can use the special [Monitor](xref:StockSharp.Xaml.Monitor) component. See also [Visual logging components](../graphical_user_interface/logging.md).
 
-![GUI LogControl](../../../images/gui_logcontrol.png)
+![GUI LogControl](../../../images/gui-log-control.png)
 
 This window allows you to display messages from all [ILogSource](xref:Ecng.Logging.ILogSource): 
 

@@ -2,7 +2,7 @@
 
 Das DLL-Panel zeigt die Metainformationen einer .NET-Assembly an:
 
-![DLL-Panel](../../../../images/designer_panel_dll_00.png)
+![DLL-Panel](../../../../images/designer-panel-dll-00.png)
 
 Im Panel sehen Sie die Änderungszeit der Datei, ihre Version und ihren Pfad. Die Änderungszeit ist die einfachste Möglichkeit festzustellen, welche Assembly-Version von **Designer** verwendet wird.
 

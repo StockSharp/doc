@@ -2,7 +2,7 @@
 
 Для всех продуктов [S\#](../../../../api.md) графическая настройка подключения выполняется в окне [Окно настройки подключений](../../../graphical_user_interface/connection_settings_window.md):
 
-![Настройки GUI API HitBTC](../../../../../images/api_gui_settings_hitbtc.png)
+![Настройки GUI API HitBTC](../../../../../images/api-connector-hitbtc-settings.png)
 
 - **Ключ** \- Ключ. 
 - **Секрет** \- Секрет. 

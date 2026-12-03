@@ -4,11 +4,11 @@ The task performs automatic import of exchange data from files in the specified 
 
 The task is added with the **Tools** button: in the window that opens, mark the **Import (auto)** item and click the **Add selected** button. The **Advanced settings** link shows all the task settings as one list.
 
-![hydra tasks import](../../../images/hydra_tasks_import.png)
+![hydra tasks import](../../../images/hydra-tasks-import.png)
 
 What to import and from where is set in the **Settings** row. The magnifier button in this row opens a window where, in addition to the same settings, the file columns are matched with the S# fields - the same way as on the [Importing](../importing.md) tab:
 
-![hydra tasks proper import](../../../images/hydra_tasks_proper_import.png)
+![hydra tasks proper import](../../../images/hydra-tasks-proper-import.png)
 
 **Settings**
 
@@ -33,7 +33,7 @@ What to import and from where is set in the **Settings** row. The magnifier butt
 - **Format** - the converted data format: BIN\/CSV.
 - **Max. errors** - the maximum number of errors, upon which the task will be stopped. By default, 0 - the number of errors is ignored.
 - **Header** - task title.
-- **Working hours** - the work schedule of the task. ![hydra tasks backup desk](../../../images/hydra_tasks_backup_desk.png)
+- **Working hours** - the work schedule of the task. ![hydra tasks backup desk](../../../images/hydra-tasks-backup-desk.png)
 
 **Logging**
 
@@ -44,4 +44,4 @@ Let's consider an example of automatic import of ticks. In the `ticks.csv` file,
 1. With the magnifier button in the **Settings** row, open the import settings window.
 2. Select the **Ticks** data type and specify the path to the file in the **File name** field.
 3. Add the **Time** field to the S# fields: the required fields - instrument, board, date, price and volume - are already in the order in which the columns go in the file, and the time is added after them. Click **OK**.
-4. Enable the task with the **Enabled** switch and start the import with the **Start** button. ![Import (auto) task started](../../../images/hydra_tasks_import_run.png)
+4. Enable the task with the **Enabled** switch and start the import with the **Start** button. ![Import (auto) task started](../../../images/hydra-tasks-import-run.png)

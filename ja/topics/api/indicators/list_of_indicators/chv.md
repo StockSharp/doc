@@ -16,7 +16,7 @@ CHV = (EMA(H-L(i), n) — EMA(H-L(i-n), n)) / EMA(H-L(i-n), n) x 100.
 - **ROC期間** — 計算の基準となる期間数。初期値は 5 です。
 - **平滑化期間** — 移動平均の期間。既定では 32 に設定されています。
 
-![CHV のチャート](../../../../images/indicatorchaikinvolatility.png)
+![CHV のチャート](../../../../images/indicator-chaikin-volatility.png)
 
 ## 関連項目
 

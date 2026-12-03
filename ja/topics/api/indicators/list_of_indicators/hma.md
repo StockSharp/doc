@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[HullMovingAverage](xref:StockSharp.Algo.Indicators.HullMovingAverage) クラスを使用する必要があります。
 
-![HMA のチャート](../../../../images/indicatorhullmovingaverage.png)
+![HMA のチャート](../../../../images/indicator-hull-moving-average.png)
 
 ## 推奨コンテンツ
 

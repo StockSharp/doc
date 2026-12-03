@@ -1,6 +1,6 @@
 # 銘柄コードの対応付け
 
-![スクリーンショット: 銘柄コード対応表](../../../../images/gui_securitymappingpanel.png)
+![スクリーンショット: 銘柄コード対応表](../../../../images/gui-security-mapping-panel.png)
 
 [SecurityMappingPanel](xref:StockSharp.Xaml.SecurityMappingPanel) - システム内の銘柄コードと、特定のコネクタでのコードとの対応表です。同じ限月の商品がデータ提供者ごとに違う名前で呼ばれる、という定番の問題を解決します。
 

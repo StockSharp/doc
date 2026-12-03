@@ -10,7 +10,7 @@
 - 3 本すべてのローソク足が比較的長い実体と短いヒゲを持つ。
 - 下降トレンドで形成される。
 
-![三兵 パターン](../../../images/threewhitesoldierspattern.png)
+![三兵 パターン](../../../images/candle-pattern-three-white-soldiers.png)
 
 ### 解釈
 

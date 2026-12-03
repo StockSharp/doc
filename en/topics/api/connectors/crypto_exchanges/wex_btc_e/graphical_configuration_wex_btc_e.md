@@ -5,7 +5,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed in the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings WEX (BTC-e)](../../../../../images/api_gui_settings_wex.png)
+![API GUI Settings WEX (BTC-e)](../../../../../images/api-connector-wex-settings.png)
 
 - **Key** - Key.
 - **Secret** - Secret.

@@ -10,17 +10,17 @@
 
 1. 在工具栏中打开 **交易品种**，然后在交易品种面板中点击 **映射**。
 
-   ![交易品种面板中的映射按钮](../../../images/hydra_security_mappings_open.png)
+   ![交易品种面板中的映射按钮](../../../images/hydra-security-mappings-open.png)
 
 2. 在列表中选择适配器，例如 **ByBit**。
 
-   ![交易品种映射的适配器选择列表](../../../images/hydra_security_mappings_selector.png)
+   ![交易品种映射的适配器选择列表](../../../images/hydra-security-mappings-selector.png)
 
 3. 点击 **+**。在 **交易品种代码** 和 **交易场所代码** 列中填写 StockSharp 标识符。在 **适配器代码** 和 **适配器中的交易场所代码** 列中填写所选连接使用的标识符。示例将 `BTC-USD@CRYPTO` 映射为 ByBit 上的 `BTCUSDT@BBITLIN`。
 4. 点击 **保存**。对需要映射的其他连接重复上述步骤。
 
-   ![ByBit 交易品种映射示例](../../../images/hydra_security_mappings_example.png)
+   ![ByBit 交易品种映射示例](../../../images/hydra-security-mappings-example.png)
 
 如需配置 **Hydra 服务器** 的映射，请打开 **市场数据** → **交易品种和连接**。
 
-![Hydra 服务器的交易品种映射](../../../images/designer_security_mapping_01_00.png)
+![Hydra 服务器的交易品种映射](../../../images/designer-security-mapping-01-00.png)

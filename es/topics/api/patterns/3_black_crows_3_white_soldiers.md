@@ -13,7 +13,7 @@ El patrón Tres cuervos negros consta de tres velas consecutivas que abrieron de
 - El tamaño de las velas y sus sombras pueden indicar el riesgo de que la reversión pase a ser un retroceso.
 - El patrón opuesto a Tres cuervos negros es Tres soldados blancos, que indica una reversión de tendencia bajista.
 
-![Captura de Patrón Tres cuervos negros y Tres soldados blancos 1](../../../images/indicatorpattern3bc.png)
+![Captura de Patrón Tres cuervos negros y Tres soldados blancos 1](../../../images/indicator-pattern-three-black-crows.png)
 
 ### Tres soldados blancos
 
@@ -25,4 +25,4 @@ Tres soldados blancos es un patrón de velas alcista usado para pronosticar la r
 - El tamaño de las velas y la longitud de las sombras se usan para evaluar si existe riesgo de retroceso.
 - El patrón opuesto a Tres soldados blancos es Tres cuervos negros, que indica una reversión de tendencia alcista.
 
-![Captura de Patrón Tres cuervos negros y Tres soldados blancos 2](../../../images/indicatorpattern3ws.png)
+![Captura de Patrón Tres cuervos negros y Tres soldados blancos 2](../../../images/indicator-pattern-three-white-soldiers.png)

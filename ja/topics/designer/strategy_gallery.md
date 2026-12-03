@@ -8,11 +8,11 @@
 
 - 目的のストラテジーを選択し、ダウンロードボタンをクリックします:
 
-  ![Designer ストラテジーギャラリー 00](../../images/designer_gallery_of_strategies_00.png)
+  ![Designer ストラテジーギャラリー 00](../../images/designer-gallery-of-strategies-00.png)
 
 - ストラテジーが **バックテスト** セクションのストラテジーツリーに追加されます:
 
-  ![Designer ストラテジーギャラリー 01](../../images/designer_gallery_of_strategies_01.png)
+  ![Designer ストラテジーギャラリー 01](../../images/designer-gallery-of-strategies-01.png)
 
 ## 関連項目
 

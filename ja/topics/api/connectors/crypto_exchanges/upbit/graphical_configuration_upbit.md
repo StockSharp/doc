@@ -2,7 +2,7 @@
 
 すべての [S#](../../../../api.md) 製品では、接続のグラフィカル設定は [接続設定ウィンドウ](../../../graphical_user_interface/connection_settings_window.md) で行います。
 
-![Upbit API GUI 設定](../../../../../images/api_gui_settings_upbit.png)
+![Upbit API GUI 設定](../../../../../images/api-connector-upbit-settings.png)
 
 - **キー** - キー。
 - **シークレット** - シークレット。

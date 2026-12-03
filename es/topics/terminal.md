@@ -2,7 +2,7 @@
 
 **Terminal** es un terminal de negociación gratuito. Su principal ventaja es la posibilidad de conectarse simultáneamente a múltiples bolsas, brókeres y fuentes de datos, incluidas plataformas que no proporcionan su propio terminal.
 
-![Terminal vista principal 00](../images/terminal_main_00.png)
+![Terminal vista principal 00](../images/terminal-main-window.png)
 
 ## Ventajas y características de Terminal:
 

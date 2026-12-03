@@ -4,7 +4,7 @@
 
 **注文ログ** には、必要な銘柄を選択するためのフィルターがあります。
 
-![Terminal 注文ログ 00](../../../../images/terminal_orderlog_00.png)
+![Terminal 注文ログ 00](../../../../images/terminal-order-log-00.png)
 
 ## 推奨コンテンツ
 

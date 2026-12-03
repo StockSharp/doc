@@ -1,6 +1,6 @@
 # Regeln des Risikomanagements
 
-![Bildschirmfoto: Tabelle der Risikomanagement-Regeln](../../../../images/gui_riskpanel.png)
+![Bildschirmfoto: Tabelle der Risikomanagement-Regeln](../../../../images/gui-risk-panel.png)
 
 [RiskPanel](xref:StockSharp.Xaml.RiskPanel) - eine Tabelle der Risikomanagement\-Regeln. Sie erlaubt das Hinzufügen, Entfernen und Bearbeiten von [IRiskRule](xref:StockSharp.Algo.Risk.IRiskRule)\-Regeln: Jede Regel hat eine Auslösebedingung und eine Aktion.
 

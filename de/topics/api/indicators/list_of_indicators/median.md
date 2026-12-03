@@ -22,7 +22,7 @@ Ein Medianfilter sortiert die Preise innerhalb des beweglichen Fensters und wäh
 - Kreuzungen zwischen Preis und Median können als Trendwechselsignale behandelt werden.
 - Kombinieren Sie den Median mit anderen Filtern, um Trends zu extrahieren und gleichzeitig wichtige Preissprünge beizubehalten.
 
-![Gleitender Median Diagramm](../../../../images/indicator_median.png)
+![Gleitender Median Diagramm](../../../../images/indicator-median.png)
 
 ## Siehe auch
 

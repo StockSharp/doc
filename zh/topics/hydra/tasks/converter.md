@@ -4,7 +4,7 @@
 
 该任务通过 **工具** 按钮添加：在打开的窗口中勾选 **转换器**，然后单击 **添加所选**。任务设置按选项卡分组，**高级设置** 链接会在一个列表中显示全部设置。
 
-![Hydra 转换任务](../../../images/hydra_tasks_converter.png)
+![Hydra 转换任务](../../../images/hydra-tasks-converter.png)
 
 **转换器**
 
@@ -33,7 +33,7 @@
 - **格式** — 待转换数据的格式：BIN\/CSV。
 - **最大错误数** — 任务停止前允许出现的最大错误数。默认值为 0，表示忽略错误数量。
 - **标题** — 转换器。
-- **工作时间** — 任务的工作计划。![Hydra 备份任务](../../../images/hydra_tasks_backup_desk.png)
+- **工作时间** — 任务的工作计划。![Hydra 备份任务](../../../images/hydra-tasks-backup-desk.png)
 
 **日志**
 
@@ -41,17 +41,17 @@
 
 下面以一个数据转换示例说明操作过程。
 
-1. 打开 **转换器** 任务，然后单击表格上方的 **+** 按钮添加交易品种。![Hydra 转换任务 00](../../../images/hydra_tasks_converter_00.png)
+1. 打开 **转换器** 任务，然后单击表格上方的 **+** 按钮添加交易品种。![Hydra 转换任务 00](../../../images/hydra-tasks-converter-00.png)
 2. 在打开的窗口中设置转换后需要得到的数据类型和时间段。用于转换的源数据类型在 **来源** 设置中指定。例如，将逐笔成交转换为 15 分钟时间周期的K线。
 
    > [!TIP]
    > **重要！**要生成的数据时间范围必须与可供转换的数据时间范围相对应，否则数据无法转换。还必须在设置中正确指定源数据格式，使其与实际待转换数据的格式一致。
 3. 指定所需目录、时间偏移和运行间隔。
-4. 通过 **已启用** 开关启用任务，然后单击 **开始** 按钮启动转换。![Hydra 转换任务 01](../../../images/hydra_tasks_converter_01.png)
+4. 通过 **已启用** 开关启用任务，然后单击 **开始** 按钮启动转换。![Hydra 转换任务 01](../../../images/hydra-tasks-converter-01.png)
 
 转换完成后，可以[查看](../working_with_data/view_and_export.md)生成的数据。
 
-![Hydra 转换任务 02](../../../images/hydra_tasks_converter_02.png)
+![Hydra 转换任务 02](../../../images/hydra-tasks-converter-02.png)
 
 此功能与通过其他数据类型[生成所需市场数据](../working_with_data/any_market_data_types.md)类似。
 

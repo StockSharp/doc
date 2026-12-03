@@ -1,6 +1,6 @@
 # 优化结果
 
-![屏幕截图: 优化结果](../../../../images/gui_optimizationresultspanel.png)
+![屏幕截图: 优化结果](../../../../images/gui-optimization-results-panel.png)
 
 [OptimizationResultsPanel](xref:StockSharp.Xaml.Charting.OptimizationResultsPanel) \- 把解读遍历结果的三种方式集中在一个控件中：
 

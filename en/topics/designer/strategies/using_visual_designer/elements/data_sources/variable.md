@@ -1,6 +1,6 @@
 ﻿# Variable
 
-![Designer Variable 00](../../../../../../images/designer_variable_00.png)
+![Designer Variable 00](../../../../../../images/designer-variable-00.png)
 
 The cube is used to store values and pass the previously stored value further along the chain of elements.
 

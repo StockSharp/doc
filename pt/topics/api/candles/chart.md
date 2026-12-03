@@ -2,7 +2,7 @@
 
 Para a apresentação gráfica de velas, pode utilizar o componente especial [Chart](xref:StockSharp.Xaml.Charting.Chart) (consulte [Componentes para construção de gráficos](../graphical_user_interface/charts.md)), que renderiza velas da seguinte forma:
 
-![Exemplo de gráfico de velas](../../../images/sample_candleschart.png)
+![Exemplo de gráfico de velas](../../../images/sample-candles-chart.png)
 
 ## Abordagem básica para exibir velas
 

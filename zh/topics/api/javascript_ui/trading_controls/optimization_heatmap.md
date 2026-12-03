@@ -2,7 +2,7 @@
 
 `OptimizationHeatmapWidget` 按两个参数绘制一个指标：第一个参数的取值沿水平方向排列，第二个沿垂直方向排列，交点处是一个单元格，其颜色代表这组参数所取得的结果。控件对优化过程本身一无所知——不论这些参数对是怎么算出来的，指标在两个轴上的分布图都是一样的——因此参数对由宿主连同轴名和指标名一起传入。
 
-![按两个参数绘制的优化热力图](../../../../images/javascript_controls_optimization_heatmap.png)
+![按两个参数绘制的优化热力图](../../../../images/javascript-controls-optimization-heatmap.png)
 
 ## 创建和更新
 

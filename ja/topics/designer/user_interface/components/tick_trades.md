@@ -2,4 +2,4 @@
 
 **約定フィード** コンポーネントには、ストラテジーが購読して受信した個々の約定が表示されます。購読する銘柄はストラテジーで指定します。
 
-![Designer 歩み値取引](../../../../images/designer_tape_trades.png)
+![Designer 歩み値取引](../../../../images/designer-tape-trades.png)

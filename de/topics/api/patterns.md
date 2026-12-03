@@ -16,13 +16,13 @@ Patterns werden üblicherweise unterteilt in:
 
 [Designer](../designer.md) enthält integrierte vordefinierte Candlestick-Muster, die in Ihrer Handelsstrategie verwendet werden können. Patterns werden über den [Indikator](../designer/strategies/using_visual_designer/elements/common/indicator.md)-Würfel aufgerufen, anschließend wird der entsprechende Wert ausgewählt. Das Pattern selbst wird aus der Dropdown-Liste im rechten Fenster ausgewählt.
 
-![Musterübersicht](../../images/indicatorpatterncommon00.png)
+![Musterübersicht](../../images/indicator-pattern-overview-00.png)
 
-Es ist auch möglich, vorhandene Patterns zu bearbeiten und eigene benutzerdefinierte Patterns hinzuzufügen. Klicken Sie dazu auf die Schaltfläche ![Designer Schaltfläche Bearbeiten](../../images/designer_creating_repository_of_historical_data_01.png); danach wird das Fenster zur Pattern-Bearbeitung angezeigt.
+Es ist auch möglich, vorhandene Patterns zu bearbeiten und eigene benutzerdefinierte Patterns hinzuzufügen. Klicken Sie dazu auf die Schaltfläche ![Designer Schaltfläche Bearbeiten](../../images/designer-creating-repository-of-historical-data-01.png); danach wird das Fenster zur Pattern-Bearbeitung angezeigt.
 
-![Muster Bildschirmfoto](../../images/indicatorpatterncommon01.png)
+![Muster Bildschirmfoto](../../images/indicator-pattern-overview-01.png)
 
-Um ein eigenes Pattern zu erstellen, klicken Sie oben im Fenster auf die Schaltfläche ![Designer Plus-Schaltfläche](../../images/designer_panel_circuits_01_button.png). Ein Klick auf die Schaltfläche ![Designer Löschschaltfläche](../../images/designer_delete_button.png) löscht das Pattern.
+Um ein eigenes Pattern zu erstellen, klicken Sie oben im Fenster auf die Schaltfläche ![Designer Plus-Schaltfläche](../../images/designer-panel-circuits-01-button.png). Ein Klick auf die Schaltfläche ![Designer Löschschaltfläche](../../images/designer-delete-button.png) löscht das Pattern.
 
 ### Im Terminal
 
@@ -89,7 +89,7 @@ Bei Verwendung von [ExpressionCandlePattern](xref:StockSharp.Algo.Candles.Patter
 
 ## Standard-Patterns
 
-Für die schnelle Erstellung von Patterns auf Basis vorhandener Patterns können Sie den Bereich am unteren Rand des Pattern-Editor-Fensters verwenden. Ein Klick auf die Schaltfläche ![Designer Plus-Schaltfläche](../../images/designer_panel_circuits_01_button.png) am unteren Fensterrand fügt die Logik des in der gegenüberliegenden Dropdown-Liste ausgewählten Patterns in das Bearbeitungsfenster ein. Die Schaltfläche ![Designer Löschschaltfläche](../../images/designer_delete_button.png) am unteren Fensterrand löscht die ausgewählte Zeile im Bearbeitungsfenster.
+Für die schnelle Erstellung von Patterns auf Basis vorhandener Patterns können Sie den Bereich am unteren Rand des Pattern-Editor-Fensters verwenden. Ein Klick auf die Schaltfläche ![Designer Plus-Schaltfläche](../../images/designer-panel-circuits-01-button.png) am unteren Fensterrand fügt die Logik des in der gegenüberliegenden Dropdown-Liste ausgewählten Patterns in das Bearbeitungsfenster ein. Die Schaltfläche ![Designer Löschschaltfläche](../../images/designer-delete-button.png) am unteren Fensterrand löscht die ausgewählte Zeile im Bearbeitungsfenster.
 
 ## Erweiterte Funktionen
 

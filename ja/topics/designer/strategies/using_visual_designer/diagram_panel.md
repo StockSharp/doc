@@ -2,7 +2,7 @@
 
 ストラテジーとその構成要素を設計する主な作業は、ブロックと接続線を組み合わせることで **スキーム** パネル上で行います。スキーム パネルは、**パレット**、**デザイナー**、**要素パラメーター** の各パネルで構成されています。
 
-![Designer Designer のスキーム、ストラテジー、コンポーネント要素 00](../../../../images/designer_designer_schemes_strategies_and_component_elements_00.png)
+![Designer Designer のスキーム、ストラテジー、コンポーネント要素 00](../../../../images/designer-designer-schemes-strategies-and-component-elements-00.png)
 
 ## パレット パネル
 
@@ -10,7 +10,7 @@
 
 パレットの上にある検索行では、名前、説明、カテゴリ名でブロックを検索できます。**Enter** キーを押すと、選択したブロックが **デザイナー** パネルに配置されます。何も選択していない場合は、最初に見つかったブロックが配置されます。
 
-![Designer パレット 00](../../../../images/designer_palette_search_00.png)
+![Designer パレット 00](../../../../images/designer-palette-search-00.png)
 
 ## Designer パネル
 
@@ -34,13 +34,13 @@
 
 スキームのパネルにあるチェックマークのボタン（ツールチップは **コードを生成してコンパイルし、図を検証します。**）は、ストラテジーを起動せずにスキームを検証します。スキームにエラーがある場合、そのテキストが **デザイナー** パネルの上に赤字で表示されます。デバッガーのエラーもここに表示されます。
 
-![Designer スキームの検証 00](../../../../images/designer_check_scheme_00.png)
+![Designer スキームの検証 00](../../../../images/designer-check-scheme-00.png)
 
 ## 要素パラメーター パネル
 
 **要素パラメーター** パネルには、**デザイナー** パネルで選択したブロックのパラメーターが表示されます。選択したブロックは枠で強調表示されます。
 
-![Designer プロパティパネル 00 (1)](../../../../images/designer_properties_panel_00.png)
+![Designer プロパティパネル 00 (1)](../../../../images/designer-properties-panel-00.png)
 
 **要素パラメーター** パネルは、*基本設定* と *詳細設定* の 2 つのモードで表示できます。
 
@@ -50,7 +50,7 @@
 
 *詳細設定* モードでは、変更および設定が可能なブロックのすべてのプロパティが表示されます。
 
-![Designer プロパティパネル 00 (2)](../../../../images/designer_properties_panel_01.png)
+![Designer プロパティパネル 00 (2)](../../../../images/designer-properties-panel-01.png)
 
 すべてのブロックには、*詳細設定* モードで表示される定義済みプロパティのセットがあります。
 

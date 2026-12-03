@@ -1,6 +1,6 @@
 # Satz von Kaufen\/Verkaufen\-Panels
 
-![Bildschirmfoto: Satz von Panels für den Schnellhandel](../../../../images/gui_buysellgrid.png)
+![Bildschirmfoto: Satz von Panels für den Schnellhandel](../../../../images/gui-buy-sell-grid.png)
 
 [BuySellGrid](xref:StockSharp.Xaml.BuySellGrid) - ein Container mit mehreren [BuySellPanel](xref:StockSharp.Xaml.BuySellPanel)\-Panels \- eines je Instrument. Damit lassen sich mehrere Instrumente von einem Bildschirm aus handeln.
 

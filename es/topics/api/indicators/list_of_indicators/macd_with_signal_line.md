@@ -6,7 +6,7 @@ Para obtener una descripción detallada del cálculo del indicador, consulte [Hi
 
 Para utilizar el indicador, se debe utilizar la clase [MovingAverageConvergenceDivergenceSignal](xref:StockSharp.Algo.Indicators.MovingAverageConvergenceDivergenceSignal).
 
-![Gráfico del indicador MACD con línea de señal](../../../../images/indicatormovingaverageconvergencedivergencesignal.png)
+![Gráfico del indicador MACD con línea de señal](../../../../images/indicator-macd-signal.png)
 
 ## Véase también
 

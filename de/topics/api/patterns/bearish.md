@@ -7,7 +7,7 @@ Bärische Kerze ist ein Candlestick-Muster, das durch einen Schlusskurs unterhal
 - Der Eröffnungskurs ist höher als der Schlusskurs (O > C).
 - Zeigt bärischen Druck im Markt an.
 
-![Bärisches Kerzenmuster](../../../images/bearishcandlepattern.png)
+![Bärisches Kerzenmuster](../../../images/candle-pattern-bearish-candle.png)
 
 ### Interpretation
 

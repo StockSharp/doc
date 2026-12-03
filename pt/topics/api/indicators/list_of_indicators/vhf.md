@@ -4,7 +4,7 @@
 
 Para usar o indicador, deve usar a classe [VerticalHorizontalFilter](xref:StockSharp.Algo.Indicators.VerticalHorizontalFilter).
 
-![Gráfico do indicador VHF](../../../../images/indicatorverticalhorizontalfilter.png)
+![Gráfico do indicador VHF](../../../../images/indicator-vertical-horizontal-filter.png)
 
 ## Conteúdo recomendado
 

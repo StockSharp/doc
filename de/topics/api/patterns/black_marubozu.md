@@ -9,7 +9,7 @@ Schwarzer Marubozu ist ein bärisches Candlestick-Muster, das durch das Fehlen v
 - Der Eröffnungskurs entspricht dem Hoch der Kerze, und der Schlusskurs entspricht dem Tief der Kerze.
 - Stellt eine starke bärische Bewegung dar, bei der Verkäufer während der gesamten Periode den Preis kontrollierten.
 
-![Schwarzes Marubozu-Muster](../../../images/blackmarubozu.png)
+![Schwarzes Marubozu-Muster](../../../images/candle-pattern-black-marubozu.png)
 
 ### Interpretation
 

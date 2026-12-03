@@ -9,7 +9,7 @@ Black Marubozu is a bearish candlestick pattern characterized by the absence of 
 - Opening price equals the high of the candle, and closing price equals the low of the candle.
 - Represents a strong bearish movement, where sellers controlled the price throughout the period.
 
-![Black Marubozu Pattern](../../../images/blackmarubozu.png)
+![Black Marubozu Pattern](../../../images/candle-pattern-black-marubozu.png)
 
 ### Interpretation
 

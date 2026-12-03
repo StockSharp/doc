@@ -127,7 +127,7 @@ grid.groupBy(null);
 
 ## Menú contextual y cuadro de diálogo de filtro
 
-![Menú contextual de DataGrid con ordenación, filtrado, agrupación y acciones de la aplicación](../../../../images/javascript_grids_context_menu.jpg)
+![Menú contextual de DataGrid con ordenación, filtrado, agrupación y acciones de la aplicación](../../../../images/javascript-grids-context-menu.jpg)
 
 Cuando se define `contextMenu: true`, el `GridContextMenu` integrado ofrece ordenación, agrupación, filtrado por valor, ocultación y restauración de columnas, copia de una celda o fila y exportación a `.xlsx`. El objeto `contextMenu` permite cambiar las clases CSS, los textos y la lista de acciones:
 
@@ -155,7 +155,7 @@ contextMenu: {
 
 Los campos de `labels` son parciales: los textos no especificados conservan sus valores predeterminados en inglés. Para obtener una interfaz completamente en español, la aplicación debe proporcionar todos los textos visibles de `GridMenuLabels` y `GridFilterDialogLabels`.
 
-![Cuadro de diálogo de filtro avanzado de DataGrid con una lista de valores de la columna](../../../../images/javascript_grids_filter_dialog.jpg)
+![Cuadro de diálogo de filtro avanzado de DataGrid con una lista de valores de la columna](../../../../images/javascript-grids-filter-dialog.jpg)
 
 `GridFilterDialog` se abre desde el menú o mediante el método `openFilterDialog(key, x, y)`. A diferencia de la fila de filtros rápidos, permite elegir el operador y su operando. Para el filtro `set`, el cuadro de diálogo muestra la lista de valores realmente presentes. En un momento dado no puede haber más de un cuadro de diálogo integrado y un menú contextual abiertos en la página.
 
@@ -194,7 +194,7 @@ Las filas fijadas que devuelve `pinnedRows()` se vuelven a leer en cada renderiz
 
 ## Localización y destrucción de la instancia
 
-![La misma tabla DataGrid con encabezados, menús y grupos en chino](../../../../images/javascript_grids_chinese.jpg)
+![La misma tabla DataGrid con encabezados, menús y grupos en chino](../../../../images/javascript-grids-chinese.jpg)
 
 El paquete no traduce por sí mismo los encabezados ni los valores. La aplicación proporciona los valores localizados de `header`, `emptyText`, `text`, `groupHeader` y los textos del menú y del cuadro de diálogo. El estado almacena las claves y los valores originales, por lo que puede transferirse a una nueva instancia después de cambiar el idioma.
 

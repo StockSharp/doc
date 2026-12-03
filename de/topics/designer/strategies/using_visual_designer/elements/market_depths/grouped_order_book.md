@@ -1,8 +1,8 @@
 # Gruppiertes Orderbuch
 
-![Designer Gruppiertes Orderbuch 01](../../../../../../images/designer_grouped_orderbook_01.png)
+![Designer Gruppiertes Orderbuch 01](../../../../../../images/designer-grouped-order-book-01.png)
 
-![Designer Gruppiertes Orderbuch 00](../../../../../../images/designer_grouped_orderbook_00.png)
+![Designer Gruppiertes Orderbuch 00](../../../../../../images/designer-grouped-order-book-00.png)
 
 Der Würfel fasst Preisstufen auf jeder Seite des Orderbuchs zusammen und addiert ihre Volumina. Im Beispiel beträgt der Preisbereich 3. Die Kaufvolumina 1 bei 100 und 2 bei 99 erscheinen gemeinsam als Volumen 3 bei 100.
 

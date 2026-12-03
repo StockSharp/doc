@@ -2,7 +2,7 @@
 
 A janela do [Hydra](../hydra.md) é composta pelo menu, pela barra de comandos por baixo dele, pelos painéis **Tarefas** e **Análise** à esquerda, pelo painel **Registros** em baixo e pelos documentos ao centro: painéis de fontes, de ferramentas e de dados de mercado. Na parte inferior da janela está a barra de estado.
 
-![Hydra interface 00](../../images/hydra_user_interface_00.png)
+![Hydra interface 00](../../images/hydra-user-interface-00.png)
 
 ## Menu
 
@@ -23,7 +23,7 @@ Por baixo do menu está a barra de comandos com as ações mais frequentes: **In
 
 No painel **Tarefas** à esquerda, as tarefas estão organizadas nos grupos **Fontes** e **Ferramentas**. Cada grupo mostra o número de tarefas e um botão **+** que adiciona uma nova. Cada tarefa tem um ponto (verde se a tarefa estiver ativada), um ícone, o nome, uma linha com o seu estado atual e um interruptor; o ícone do relógio indica que a tarefa tem um horário de trabalho definido. Um duplo clique abre o painel da tarefa, e um clique direito, um menu com as opções **Abrir** e **Excluir**.
 
-![Hydra interface 01](../../images/hydra_user_interface_01.png)
+![Hydra interface 01](../../images/hydra-user-interface-01.png)
 
 Enquanto não houver nada aberto no centro da janela, aí é apresentado o ecrã de boas-vindas com os botões **Adicionar fontes** e **Adicionar ferramentas**.
 
@@ -33,7 +33,7 @@ Enquanto decorre um trabalho longo, por exemplo, a leitura de um armazenamento g
 
 Por cima da tabela de instrumentos da fonte estão a pesquisa, o interruptor **Ativado**, os botões para adicionar, eliminar e alterar instrumentos, **Adicionar ALL@** (todos os instrumentos da fonte de uma só vez), a sincronização de datas, a passagem para os dados e para a pasta do armazenamento, e recolher e expandir as linhas. No separador de definições há um botão para verificar a ligação e a descrição da fonte, e no separador **Instrumento selecionado**, as propriedades do instrumento selecionado na tabela.
 
-![Hydra interface 02](../../images/hydra_user_interface_02.png)
+![Hydra interface 02](../../images/hydra-user-interface-02.png)
 
 ## Barra de estado
 

@@ -34,7 +34,7 @@ Signal = EMA(PPO, SignalPeriod)
 - **Confirmação da tendência.** Manter-se acima da linha de sinal confirma uma tendência ascendente, enquanto permanecer abaixo suporta uma tendência descendente.
 - **Divergências.** A divergência entre a ação do preço e a linha PPO enquanto interage com a linha de sinal pode antecipar reversões.
 
-![Gráfico do indicador Sinal do PPO](../../../../images/indicator_percentage_price_oscillator_signal.png)
+![Gráfico do indicador Sinal do PPO](../../../../images/indicator-percentage-price-oscillator-signal.png)
 
 ## Ver também
 

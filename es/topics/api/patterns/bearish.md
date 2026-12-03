@@ -7,7 +7,7 @@ Vela bajista es un patrón de velas caracterizado por un precio de cierre inferi
 - El precio de apertura es mayor que el precio de cierre (O > C).
 - Indica presión bajista en el mercado.
 
-![Patrón de vela bajista](../../../images/bearishcandlepattern.png)
+![Patrón de vela bajista](../../../images/candle-pattern-bearish-candle.png)
 
 ### Interpretación
 

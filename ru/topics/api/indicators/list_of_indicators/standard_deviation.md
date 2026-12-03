@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [StandardDeviation](xref:StockSharp.Algo.Indicators.StandardDeviation).
 
-![График индикатора Стандартное отклонение](../../../../images/indicatorstandarddeviation.png)
+![График индикатора Стандартное отклонение](../../../../images/indicator-standard-deviation.png)
 
 ## См. также
 

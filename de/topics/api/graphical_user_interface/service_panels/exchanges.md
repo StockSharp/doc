@@ -1,6 +1,6 @@
 # Börsen
 
-![Bildschirmfoto: Verzeichnis der Börsen](../../../../images/gui_exchangespanel.png)
+![Bildschirmfoto: Verzeichnis der Börsen](../../../../images/gui-exchanges-panel.png)
 
 [ExchangesPanel](xref:StockSharp.Xaml.ExchangesPanel) - ein Verzeichnis der Börsen. Es zeigt die Liste der [Exchange](xref:StockSharp.BusinessEntities.Exchange)\-Einträge mit Name und Land und erlaubt das Anlegen eigener Börsen.
 

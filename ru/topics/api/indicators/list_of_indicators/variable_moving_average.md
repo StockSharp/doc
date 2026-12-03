@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [VariableMovingAverage](xref:StockSharp.Algo.Indicators.VariableMovingAverage).
 
-![График индикатора переменная скользящая средняя](../../../../images/indicatorvariablemovingaverage.png)
+![График индикатора переменная скользящая средняя](../../../../images/indicator-variable-moving-average.png)
 
 ## См. также
 

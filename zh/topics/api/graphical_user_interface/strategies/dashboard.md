@@ -1,6 +1,6 @@
 # 策略监控台
 
-![屏幕截图: 运行中策略的监控台](../../../../images/gui_strategiesdashboard.png)
+![屏幕截图: 运行中策略的监控台](../../../../images/gui-strategies-dashboard.png)
 
 [StrategiesDashboard](xref:StockSharp.Xaml.StrategiesDashboard) - 同时运行的策略列表。一行显示标的、投资组合、状态、持仓、盈亏、订单与成交数量以及控制按钮。
 

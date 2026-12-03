@@ -5,7 +5,7 @@
 
 このインジケーターを使用するには、[MarketFacilitationIndex](xref:StockSharp.Algo.Indicators.MarketFacilitationIndex) クラスを使用する必要があります。
 
-![市場促進指数のチャート](../../../../images/indicatormarketfacilitationindex.png)
+![市場促進指数のチャート](../../../../images/indicator-market-facilitation-index.png)
 
 ## 関連項目
 

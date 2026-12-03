@@ -2,7 +2,7 @@
 
 `SurfaceWidget` 把参数搜索的结果显示为三维地形：一个指标位于两条离散轴之上，指标的数值同时决定高度和颜色。该控件接收与[优化热力图](optimization_heatmap.md)相同的数据，因此同一组结果既可以用平面图显示，也可以用曲面显示，或者两者同时显示。
 
-![优化曲面：把结果表现为按两个参数展开的地形](../../../../images/javascript_controls_optimization_surface.png)
+![优化曲面：把结果表现为按两个参数展开的地形](../../../../images/javascript-controls-optimization-surface.png)
 
 ## 创建和更新
 

@@ -2,7 +2,7 @@
 
 Um das Orderprotokoll zu importieren, wählen Sie im Hauptmenü der Anwendung den Eintrag **Importieren \=\> Orderprotokoll**.
 
-![Orderprotokoll Bildschirmfoto 1](../../../images/hydra_import_orderlog.png)
+![Orderprotokoll Bildschirmfoto 1](../../../images/hydra-import-order-log.png)
 
 ## Importprozess.
 
@@ -31,8 +31,8 @@ Um das Orderprotokoll zu importieren, wählen Sie im Hauptmenü der Anwendung de
    - Für das Feld {TimeInForce} wählen Sie im Fenster **S#-Feld** die **Gültigkeitsdauer** - eine Ausführungsbedingung der Limit-Order. Wir weisen ihr den Wert 9 zu.
    - Für das Feld {TradeId} wählen Sie im Fenster **S#-Feld** das Feld **Kennung (Trade)** - die Trade-Kennung. Wir weisen ihm den Wert 10 zu.
    - Für das Feld {TradePrice} wählen Sie im Fenster **S#-Feld** das Feld **Preis (Trade)** - den Trade-Preis. Wir weisen ihm den Wert 11 zu.
-   - Das Fenster zur Feldeinstellung sieht wie folgt aus:![Orderprotokoll Bildschirmfoto 2](../../../images/hydra_import_prop_orderlog.png)
+   - Das Fenster zur Feldeinstellung sieht wie folgt aus:![Orderprotokoll Bildschirmfoto 2](../../../images/hydra-import-prop-order-log.png)
 
    Der Benutzer kann eine große Anzahl von Eigenschaften für die heruntergeladenen Daten konfigurieren. Auf Basis der Vorlage der importierten Datei müssen Sie die Eigenschaft angeben und ihr die erforderliche Nummer in der Reihenfolge zuweisen.
-3. Um eine Vorschau der Daten anzuzeigen, klicken Sie auf die Schaltfläche **Vorschau**.![Orderprotokoll Bildschirmfoto 3](../../../images/hydra_import_preview_orderlog.png)
+3. Um eine Vorschau der Daten anzuzeigen, klicken Sie auf die Schaltfläche **Vorschau**.![Orderprotokoll Bildschirmfoto 3](../../../images/hydra-import-preview-order-log.png)
 4. Klicken Sie auf die Schaltfläche **Importieren**.

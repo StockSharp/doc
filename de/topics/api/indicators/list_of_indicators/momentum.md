@@ -14,7 +14,7 @@ CLOSE(i) – der Schlusskurs des aktuellen Balkens;
 CLOSE(i - n) – der Schlusskurs von n Balken zurück.
 
 
-![Impuls Diagramm](../../../../images/indicatormomentum.png)
+![Impuls Diagramm](../../../../images/indicator-momentum.png)
 
 ## Siehe auch
 

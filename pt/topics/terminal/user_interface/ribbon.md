@@ -4,7 +4,7 @@ Por baixo do título da janela do [Terminal](../../terminal.md) está a barra de
 
 No título da janela, junto aos botões de minimizar e fechar, estão os botões de mudança de tema, de ajuda, **Relatar um problema** e **Fale conosco**.
 
-![Terminal menu principal 00](../../../images/terminal_main_menu_00.png)
+![Terminal menu principal 00](../../../images/terminal-main-menu-00.png)
 
 ## Opções do menu
 
@@ -14,7 +14,7 @@ No título da janela, junto aos botões de minimizar e fechar, estão os botões
 - **Ferramentas**: **Criar novo instrumento**, **Novo instrumento de índice** a partir de vários instrumentos e **Instrumento contínuo** a partir de futuros de diferentes vencimentos; o instrumento criado aparece de imediato em [Instrumentos](components/instruments.md) da área aberta.
 - **Ajuda**: **Documentação**, **Relatório de erros**, contacto com a equipa da StockSharp e a janela **Sobre o programa**.
 
-![Terminal menu principal 01](../../../images/terminal_main_menu_01.png)
+![Terminal menu principal 01](../../../images/terminal-main-menu-01.png)
 
 ## Teclas de atalho
 

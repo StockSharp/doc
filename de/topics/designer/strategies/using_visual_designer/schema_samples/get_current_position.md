@@ -2,7 +2,7 @@
 
 Diese Schaltung berechnet die Ordermenge zur Umkehr einer Position.
 
-![Designer Bestimmung der Volumenposition 00](../../../../../images/designer_determination_of_volume_position_00.png)
+![Designer Bestimmung der Volumenposition 00](../../../../../images/designer-determination-of-volume-position-00.png)
 
 Der Würfel [Position](../elements/positions/current.md) liest die Position für das in der Strategie gewählte Instrument und Portfolio, wenn beide Eingänge frei bleiben. Verbinden Sie den Ausgang mit dem Eingang `pos` beider **Formel**-Würfel.
 

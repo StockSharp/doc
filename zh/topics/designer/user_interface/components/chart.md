@@ -2,19 +2,19 @@
 
 **图表** 组件包含策略中的所有 **图表面板** 模块。例如，如果策略使用两个 **图表面板** 模块，则 **图表** 组件中会显示两个图表，如图所示。
 
-![Designer 图形面板 04](../../../../images/designer_panel_graphics_04.png)
+![Designer 图形面板 04](../../../../images/designer-panel-graphics-04.png)
 
 每个图表的左上角会显示添加到图表中的全部图形元素。清除图形元素旁的复选框后，该元素会从图表中隐藏。单击 齿轮图标可以打开图形元素设置。也可以在 [图表](../../strategies/using_visual_designer/elements/common/chart.md) 模块的属性中配置图形元素。
 
-![K 线序列设置](../../../../images/designer_candle_series_settings.png)
+![K 线序列设置](../../../../images/designer-candle-series-settings.png)
 
 在图形元素设置中，可以选择所需的图表样式，例如日本K线、柱状图、箱形图和聚类分布图等。
 
-![K 线簇剖面](../../../../images/designer_cluster_profile.png)
+![K 线簇剖面](../../../../images/designer-cluster-profile.png)
 
 对于箱形图，还可以对K线进行额外分组。分组顺序通过以下字段设置：第二时间周期倍数和第三时间周期倍数。
 
-![分组 K 线箱形图](../../../../images/designer_box_chart.png)
+![分组 K 线箱形图](../../../../images/designer-box-chart.png)
 
 工具栏上的 **剪贴板图像** 按钮可以复制图表图片，以便粘贴到消息或文档中。右键单击工具栏本身会打开其按钮列表：取消勾选可隐藏按钮，勾选可重新显示；显示哪些按钮会随图表一起保存。图表设置窗口、十字光标以及滚动和缩放快捷键在 Terminal 的[图表](../../../terminal/user_interface/components/chart.md)章节中说明。
 
@@ -22,7 +22,7 @@
 
 回测完成后，可以在图表上添加和移动绘图。双击绘图可以打开其设置。开始新的回测时，之前的绘图会被清除。
 
-![Designer 图形元素 03](../../../../images/designer_schedule_03.png)
+![Designer 图形元素 03](../../../../images/designer-schedule-03.png)
 
 ## 推荐内容
 

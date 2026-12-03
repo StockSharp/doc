@@ -4,7 +4,7 @@
 
 Below is an example of using this component. The full example code is in the Samples\/Testing\/SampleHistoryTesting. 
 
-![Gui EquityCurveChart](../../../../images/gui_equitycurvechart.png)
+![Gui EquityCurveChart](../../../../images/gui-equity-curve-chart.png)
 
 ## Example of the EquityCurveChart plotting
 

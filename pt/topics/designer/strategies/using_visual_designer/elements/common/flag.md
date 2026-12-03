@@ -1,6 +1,6 @@
 # Sinalizador
 
-![Designer sinalizador](../../../../../../images/designer_flag_00.png)
+![Designer sinalizador](../../../../../../images/designer-flag-00.png)
 
 O componente "Flag" é usado para gerir um sinalizador binário, que pode ser definido ou reposto com base nos sinais recebidos.
 

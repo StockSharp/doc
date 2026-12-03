@@ -16,7 +16,7 @@ These two resulting curves represent the regular linear MACD. Also, the zero lin
 
 When constructing the MACD Histogram (MACD Histogram), the histogram bars show the difference between the Signal and MACD lines, further simplifying the perception of the indicator.
 
-![IndicatorMovingAverageConvergenceDivergenceHistogram](../../../../images/indicatormovingaverageconvergencedivergencehistogram.png)
+![IndicatorMovingAverageConvergenceDivergenceHistogram](../../../../images/indicator-macd-histogram.png)
 
 ## See Also
 

@@ -4,7 +4,7 @@
 
 ## LogControl
 
-![painel de registo GUI](../../../../images/gui_logcontrol.png)
+![painel de registo GUI](../../../../images/gui-log-control.png)
 
 Código de exemplo
 

@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [WilderMovingAverage](xref:StockSharp.Algo.Indicators.WilderMovingAverage). 
 
-![График индикатора скользящая средняя Уайлдера](../../../../images/indicatorwildermovingaverage.png)
+![График индикатора скользящая средняя Уайлдера](../../../../images/indicator-wilder-moving-average.png)
 
 ## См. также
 

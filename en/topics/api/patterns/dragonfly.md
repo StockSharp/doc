@@ -9,7 +9,7 @@ Dragonfly is a candlestick pattern characterized by equal opening and closing pr
 - Long lower shadow.
 - Similar to a Hammer, but with a neutral body (doji).
 
-![Dragonfly Pattern](../../../images/dragonflypattern.png)
+![Dragonfly Pattern](../../../images/candle-pattern-dragonfly.png)
 
 ### Interpretation
 

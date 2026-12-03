@@ -1,6 +1,6 @@
 # Import settings
 
-![Screenshot: panel of file import settings](../../../../images/gui_importsettingspanel.png)
+![Screenshot: panel of file import settings](../../../../images/gui-import-settings-panel.png)
 
 [ImportSettingsPanel](xref:StockSharp.Xaml.ImportSettingsPanel) - a panel that configures the data import from a text file. It defines the separator, the date and time format, the encoding and, most importantly, the set and the order of the columns.
 

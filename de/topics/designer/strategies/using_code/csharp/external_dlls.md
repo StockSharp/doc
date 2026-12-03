@@ -8,4 +8,4 @@ Beim Erstellen von Inhalten aus **Quellcode** können Sie neben den Bibliotheken
 
 Die Referenztabelle zeigt Name, Pfad und Status jeder Referenz, und die Zeile **Suche** darüber findet eine Referenz in einer langen Liste. Wenn eine Referenz nicht hinzugefügt werden kann, wird der Grund rot unter der Tabelle angezeigt.
 
-![Externe DLLs Bildschirmfoto](../../../../../images/designer_add_dll_lib.png)
+![Externe DLLs Bildschirmfoto](../../../../../images/designer-add-dll-lib.png)

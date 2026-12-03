@@ -5,7 +5,7 @@
 
 Para todos os produtos [S#](../../../../api.md), a configuração gráfica da conexão é realizada na [janela de configurações de conexão](../../../graphical_user_interface/connection_settings_window.md):
 
-![Configurações da API GUI BitMax](../../../../../images/api_gui_settings_bitmax.png)
+![Configurações da API GUI BitMax](../../../../../images/api-connector-bitmax-settings.png)
 
 - **chave** - Chave.
 - **segredo** - Chave secreta.

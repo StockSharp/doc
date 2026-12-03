@@ -8,7 +8,7 @@ Dadurch können Sie die erzeugten Daten in beliebigen Programmen für technische
 
 1. Wählen Sie im Menü **Marktdaten** den Eintrag **Kerzen**. Das folgende Panel wird geöffnet:
 
-   ![Hydra Kerzen Hauptansicht](../../../images/hydra_candles_main.png)
+   ![Hydra Kerzen Hauptansicht](../../../images/hydra-candles-main.png)
 
 2. Im geöffneten Fenster müssen Sie die Parameter für die Kerzenerzeugung konfigurieren:
 
@@ -22,7 +22,7 @@ Dadurch können Sie die erzeugten Daten in beliebigen Programmen für technische
      - Für [PnFCandleMessage](xref:StockSharp.Messages.PnFCandleMessage) - **P&F-Parameter** angeben.
    - Wählen Sie das Instrument aus, für das Kerzen erzeugt werden sollen.
    - Geben Sie bei Bedarf einen Zeitbereich an.
-   - Klicken Sie auf die Schaltfläche ![Hydra Suchschaltfläche](../../../images/hydra_find.png), um die Erzeugung zu starten.
+   - Klicken Sie auf die Schaltfläche ![Hydra Suchschaltfläche](../../../images/hydra-find.png), um die Erzeugung zu starten.
 
 ### Beispiel für die Zeitrahmen-Kerzenerzeugung
 
@@ -35,7 +35,7 @@ Um 5-Minuten-Kerzen für das Instrument AAPL@NASDAQ zu erzeugen:
 
 Nach der Datenerzeugung sehen Sie das Ergebnis:
 
-![Hydra Kerzen tf](../../../images/hydra_candles_tf.png)
+![Hydra Kerzen tf](../../../images/hydra-candles-tf.png)
 
 ### Beispiel für die Volumen-Kerzenerzeugung
 
@@ -49,7 +49,7 @@ Um Volumenkerzen zu erzeugen:
 
 Ergebnis der Erzeugung:
 
-![Hydra Volumenkerzen](../../../images/hydra_candles_volume.png)
+![Hydra Volumenkerzen](../../../images/hydra-candles-volume.png)
 
 ## Datenquellen für die Kerzenerstellung
 
@@ -64,11 +64,11 @@ Wenn Marktdaten nicht direkt aus der Quelle abgerufen werden konnten, können Si
 
 - 10-Minuten-Kerzen aus Ticks:
 
-  ![Hydra Kerzen tf 10](../../../images/hydra_candles_tf_10.png)
+  ![Hydra Kerzen tf 10](../../../images/hydra-candles-tf-10.png)
 
 - 30-Minuten-Kerzen aus 5-Minuten-Kerzen:
 
-  ![Hydra Kerzen tf 01](../../../images/hydra_candles_tf_01.png)
+  ![Hydra Kerzen tf 01](../../../images/hydra-candles-tf-01.png)
 
 > [!TIP]
 > Wenn Sie im Feld **Erstellen aus** den Wert **nicht erstellen** auswählen, werden nur fertige Kerzen gesucht, die direkt über die Datenquelle heruntergeladen wurden.
@@ -77,12 +77,12 @@ Wenn Marktdaten nicht direkt aus der Quelle abgerufen werden konnten, können Si
 
 Zur grafischen Anzeige erzeugter Kerzen:
 
-1. Klicken Sie auf die Schaltfläche ![Hydra Kerzen](../../../images/hydra_candles.png).
+1. Klicken Sie auf die Schaltfläche ![Hydra Kerzen](../../../images/hydra-candles.png).
 2. Ein Chart mit den erstellten Kerzen wird geöffnet:
 
-   ![Hydra Kerzen-Zeitrahmen-Chart](../../../images/hydra_candles_tf_chart.png)
+   ![Hydra Kerzen-Zeitrahmen-Chart](../../../images/hydra-candles-tf-chart.png)
 
-   ![Hydra Kerzen-Volumendiagramm](../../../images/hydra_candles_volume_chart.png)
+   ![Hydra Kerzen-Volumendiagramm](../../../images/hydra-candles-volume-chart.png)
 
 ## Indikatoren zum Chart hinzufügen
 
@@ -91,12 +91,12 @@ Technische Indikatoren können zum Kerzenchart hinzugefügt werden:
 1. Öffnen Sie das Kontextmenü durch Rechtsklick auf das Chartpanel.
 2. Wählen Sie den Eintrag **Indikator** und den gewünschten Indikator aus der Liste aus.
 3. Um den Indikator in einem separaten Panel anzuzeigen:
-   - Fügen Sie über die Schaltfläche ![Hydra Schaltfläche Hinzufügen](../../../images/hydra_add.png) ein neues Panel hinzu.
+   - Fügen Sie über die Schaltfläche ![Hydra Schaltfläche Hinzufügen](../../../images/hydra-add.png) ein neues Panel hinzu.
    - Wählen Sie den gewünschten Indikator im Kontextmenü aus.
 
 Beispiel für ein Chart mit hinzugefügten Indikatoren:
 
-![Hydra Kerzen-Indikatordiagramm](../../../images/hydra_candles_ind_chart.png)
+![Hydra Kerzen-Indikatordiagramm](../../../images/hydra-candles-ind-chart.png)
 
 ## Datenexport
 

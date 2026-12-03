@@ -30,7 +30,7 @@ Where:
 - i - line number (from 0 to n-1)
 - step - period increase step (usually 1)
 
-![IndicatorRainbowCharts](../../../../images/indicator_rainbow_charts.png)
+![IndicatorRainbowCharts](../../../../images/indicator-rainbow-charts.png)
 
 ## See Also
 

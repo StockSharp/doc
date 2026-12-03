@@ -6,15 +6,15 @@ Para habilitar la optimización **Genético**, debe:
 
 - cambiar el modo:
 
-  ![Genética 00](../../../images/designer_optimization_genetic_00.png)
+  ![Genética 00](../../../images/designer-optimization-genetic-00.png)
 
 - establecer los parámetros de optimización:
 
-  ![Genética 01](../../../images/designer_optimization_genetic_01.png)
+  ![Genética 01](../../../images/designer-optimization-genetic-01.png)
 
 - como función objetivo (Fitness), puede especificar una fórmula extendida:
 
-  ![Genética 02](../../../images/designer_optimization_genetic_02.png)
+  ![Genética 02](../../../images/designer-optimization-genetic-02.png)
 
   Por ejemplo, realizar cálculos no solo por **Beneficio**, sino también en relación con su **Drawdown máximo**. Las funciones matemáticas disponibles son similares a las del bloque [Fórmula](../strategies/using_visual_designer/elements/common/formula.md).
 

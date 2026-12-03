@@ -1,6 +1,6 @@
 # 最適化結果
 
-![スクリーンショット: 最適化結果](../../../../images/gui_optimizationresultspanel.png)
+![スクリーンショット: 最適化結果](../../../../images/gui-optimization-results-panel.png)
 
 [OptimizationResultsPanel](xref:StockSharp.Xaml.Charting.OptimizationResultsPanel) \- 探索の結果を読み解く 3 つの方法を 1 つのコントロールにまとめたものです:
 

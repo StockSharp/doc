@@ -5,7 +5,7 @@
 
 Für alle [S#](../../../../api.md)-Produkte erfolgt die grafische Konfiguration der Verbindung im [Fenster für Verbindungseinstellungen](../../../graphical_user_interface/connection_settings_window.md):
 
-![API-GUI-Einstellungen Cryptopia](../../../../../images/api_gui_settings_cryptopia.png)
+![API-GUI-Einstellungen Cryptopia](../../../../../images/api-connector-cryptopia-settings.png)
 
 - **Schlüssel** - Schlüssel.
 - **Geheimnis** - Geheimer Schlüssel.

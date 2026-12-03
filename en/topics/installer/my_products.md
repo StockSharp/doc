@@ -4,7 +4,7 @@ The **My products** page is opened with the tab of the same name at the top of t
 
 The page is needed by those who publish products in the [store](https://stocksharp.com/en/store/) themselves — robots, indicators, connectors. A buyer does not need it: installing and updating are described in the [Install and remove apps](install_and_remove_apps.md) and [Update apps](update_apps.md) sections.
 
-![Installer: my products](../../images/installer_my_products.png)
+![Installer: my products](../../images/installer-my-products.png)
 
 ## Product card
 

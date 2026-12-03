@@ -1,6 +1,6 @@
 # Konten und Rechte
 
-![Bildschirmfoto: Tabelle der Konten und ihrer Rechte](../../../../images/gui_permissioncredentialspanel.png)
+![Bildschirmfoto: Tabelle der Konten und ihrer Rechte](../../../../images/gui-permission-credentials-panel.png)
 
 [PermissionCredentialsPanel](xref:StockSharp.Xaml.PermissionCredentialsPanel) - eine Tabelle der Serverkonten mit Zugriffsrechten. Für jeden Eintrag wird vermerkt, welche Vorgänge erlaubt sind: Daten laden, bearbeiten, Orders erfassen, den Server verwalten.
 

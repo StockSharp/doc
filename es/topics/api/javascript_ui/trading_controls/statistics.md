@@ -2,7 +2,7 @@
 
 `StatisticsWidget` es una tabla con los parámetros estadísticos de la estrategia: beneficio, caída máxima, número de operaciones, latencias. El panel es de solo lectura: una fila por parámetro, con las filas agrupadas según el área a la que pertenece cada parámetro.
 
-![Panel de estadísticas de la ejecución con los indicadores agrupados](../../../../images/javascript_controls_statistics.png)
+![Panel de estadísticas de la ejecución con los indicadores agrupados](../../../../images/javascript-controls-statistics.png)
 
 ## Creación y actualización
 

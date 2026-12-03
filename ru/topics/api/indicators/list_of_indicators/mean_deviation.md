@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [MeanDeviation](xref:StockSharp.Algo.Indicators.MeanDeviation). 
 
-![График индикатора Среднее отклонение](../../../../images/indicatormeandeviation.png)
+![График индикатора Среднее отклонение](../../../../images/indicator-mean-deviation.png)
 
 ## См. также
 

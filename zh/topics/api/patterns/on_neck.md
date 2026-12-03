@@ -9,7 +9,7 @@
 - 第二根K线的收盘价大约在（或位于）第一根K线的最低点水平。
 - 处于下降趋势的形态。
 
-![颈部图案](../../../images/onneckpattern.png)
+![颈部图案](../../../images/candle-pattern-on-neck.png)
 
 ### 解释
 

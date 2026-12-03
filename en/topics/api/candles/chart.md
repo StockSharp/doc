@@ -2,7 +2,7 @@
 
 For graphical display of candles, you can use the special [Chart](xref:StockSharp.Xaml.Charting.Chart) component (see [Components for building charts](../graphical_user_interface/charts.md)), which renders candles as follows:
 
-![sample candleschart](../../../images/sample_candleschart.png)
+![sample candleschart](../../../images/sample-candles-chart.png)
 
 ## Basic Approach to Displaying Candles
 

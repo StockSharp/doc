@@ -4,7 +4,7 @@
 
 Para utilizar el indicador, debe utilizar la clase [UltimateOscillator](xref:StockSharp.Algo.Indicators.UltimateOscillator).
 
-![Gráfico del indicador UO](../../../../images/indicatorultimateoscillator.png)
+![Gráfico del indicador UO](../../../../images/indicator-ultimate-oscillator.png)
 
 ## Contenido recomendado
 

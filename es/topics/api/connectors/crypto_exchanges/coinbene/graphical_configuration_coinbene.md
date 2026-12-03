@@ -5,7 +5,7 @@
 
 Para todos los productos de [S#](../../../../api.md), la configuración gráfica de la conexión se realiza en la [Ventana de configuración de conexión](../../../graphical_user_interface/connection_settings_window.md):
 
-![Configuración de API GUI CoinBene](../../../../../images/api_gui_settings_coinbene.png)
+![Configuración de API GUI CoinBene](../../../../../images/api-connector-coinbene-settings.png)
 
 - **clave** - Clave.
 - **secreto** - Secreto.

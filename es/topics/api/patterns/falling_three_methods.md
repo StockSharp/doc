@@ -11,7 +11,7 @@ Tres métodos descendentes es un patrón bajista de continuación de tendencia c
 - La quinta vela rompe el mínimo de la primera vela y cierra más abajo.
 - Se forma en una tendencia bajista.
 
-![Patrón de tres métodos descendentes](../../../images/fallingthreemethodspattern.png)
+![Patrón de tres métodos descendentes](../../../images/candle-pattern-falling-three-methods.png)
 
 ### Interpretación
 

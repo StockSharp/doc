@@ -1,6 +1,6 @@
 # ストレージ設定
 
-![スクリーンショット: データストレージ設定のパネル](../../../../images/gui_storagesettingspanel.png)
+![スクリーンショット: データストレージ設定のパネル](../../../../images/gui-storage-settings-panel.png)
 
 [StorageSettingsPanel](xref:StockSharp.Xaml.StorageSettingsPanel) - マーケットデータの保存先を選ぶパネルです。ローカルフォルダーとリモートサーバーを切り替え、選んだ方のパラメータを設定します。
 

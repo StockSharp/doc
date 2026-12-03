@@ -70,7 +70,7 @@ The Negative Volume Index can be interpreted as follows:
    - Some traders set threshold levels for NVI (e.g., 5% above or below the moving average)
    - Crossing these thresholds may be considered a stronger signal than simple crossovers
 
-![indicator_negative_volume_index](../../../../images/indicator_negative_volume_index.png)
+![indicator_negative_volume_index](../../../../images/indicator-negative-volume-index.png)
 
 ## See Also
 

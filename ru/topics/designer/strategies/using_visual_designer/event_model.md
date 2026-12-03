@@ -6,7 +6,7 @@
 
 В примере кубик [Стакан](elements/market_depths/order_book.md) передаёт каждое обновление связанному кубику [Конвертер](elements/converters/converter.md). Конвертер читает `Bids[4].Price` и передаёт цену пятого уровня покупки кубикам, подключённым к его выходу.
 
-![Designer событийная модель 00](../../../../images/designer_event_model_00.png)
+![Designer событийная модель 00](../../../../images/designer-event-model-00.png)
 
 ## См. также
 

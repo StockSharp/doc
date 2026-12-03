@@ -2,7 +2,7 @@
 
 No painel **Editor de mercados**, pode criar **Mercados** e **Bolsas**, e ver ou personalizar os existentes.
 
-![Captura de ecrã de Mercados de negociação](../../../images/designer_boards.png)
+![Captura de ecrã de Mercados de negociação](../../../images/designer-boards.png)
 
 Em [S#](../../api.md), os instrumentos de diferentes origens utilizam um identificador unificado composto pelo código do instrumento e pelo código do mercado. A sintaxe é [**código do instrumento**]@[código do mercado]. Por exemplo, para as ações **AAPL** da bolsa **NASDAQ**, o identificador é **AAPL@NASDAQ**. Cada instrumento está associado a um mercado específico no qual é negociado. No entanto, o instrumento pode ser negociado em diferentes mercados. Neste caso, os códigos dos mercados serão diferentes. Para cada mercado, pode configurar um horário de trabalho com dias úteis e fins-de-semana.
 

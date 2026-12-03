@@ -77,7 +77,7 @@ The Historical Volatility Ratio can be interpreted as follows:
    - Extreme HVR values often precede significant price movements
    - A sharp HVR increase after a low volatility period may signal the start of a new trend
 
-![indicator_historical_volatility_ratio](../../../../images/indicator_historical_volatility_ratio.png)
+![indicator_historical_volatility_ratio](../../../../images/indicator-historical-volatility-ratio.png)
 
 ## See Also
 

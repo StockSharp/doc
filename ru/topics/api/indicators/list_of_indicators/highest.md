@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [Highest](xref:StockSharp.Algo.Indicators.Highest). 
 
-![График индикатора Максимум](../../../../images/indicatorhighest.png)
+![График индикатора Максимум](../../../../images/indicator-highest.png)
 
 ## См. также
 

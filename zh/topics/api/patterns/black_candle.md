@@ -9,7 +9,7 @@
 - 表示卖方相对于买方的占优势。
 - K线实体的大小显示了看跌走势的强度。
 
-![黑色K线形](../../../images/blackcandlepattern.png)
+![黑色K线形](../../../images/candle-pattern-black-candle.png)
 
 ### 解释
 

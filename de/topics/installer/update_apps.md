@@ -4,13 +4,13 @@ Der [Installer](../installer.md) verfolgt alle Softwareupdates und aktualisiert 
 
 Um manuell nach verfügbaren Aktualisierungen zu suchen, klicken Sie auf die Schaltfläche mit dem kreisförmigen Pfeil in der linken oberen Ecke des Fensters.
 
-![Installer-Update erzwingen](../../images/force_update_installer.png)
+![Installer-Update erzwingen](../../images/installer-force-update.png)
 
 Wenn Updates für das Programm verfügbar sind, informiert Sie der [Installer](../installer.md) entsprechend.
 
 Danach müssen Sie auf die Schaltfläche klicken.
 
-![Installer aktualisieren](../../images/updat_installer.png)
+![Installer aktualisieren](../../images/installer-update-app.png)
 
 Der [Installer](../installer.md) wird nicht durch Klicken auf **"X"** im Programmfenster geschlossen, sondern über die Symbolleiste.
 

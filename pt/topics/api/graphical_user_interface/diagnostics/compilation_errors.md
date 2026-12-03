@@ -1,6 +1,6 @@
 # Erros de compilação
 
-![Captura de tela: tabela de erros de compilação](../../../../images/gui_errorsgrid.png)
+![Captura de tela: tabela de erros de compilação](../../../../images/gui-errors-grid.png)
 
 [ErrorsGrid](xref:StockSharp.Xaml.Code.ErrorsGrid) - uma tabela de erros de compilação. Para cada entrada [CompilationError](xref:Ecng.Compilation.CompilationError) mostra o tipo (erro, aviso, mensagem), a linha, a posição na linha e o texto.
 

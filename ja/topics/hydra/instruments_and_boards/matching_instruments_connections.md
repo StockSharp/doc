@@ -10,17 +10,17 @@
 
 1. ツールバーの **銘柄** を開き、銘柄パネルで **マッピング** をクリックします。
 
-   ![銘柄パネルのマッピング](../../../images/hydra_security_mappings_open.png)
+   ![銘柄パネルのマッピング](../../../images/hydra-security-mappings-open.png)
 
 2. 一覧から **ByBit** などのアダプターを選択します。
 
-   ![銘柄マッピングのアダプター選択](../../../images/hydra_security_mappings_selector.png)
+   ![銘柄マッピングのアダプター選択](../../../images/hydra-security-mappings-selector.png)
 
 3. **+** をクリックします。**銘柄コード** と **取引所ボードコード** に StockSharp の識別子を入力します。**アダプターのコード** と **アダプター内の取引所ボードコード** に選択した接続での識別子を入力します。この例では `BTC-USD@CRYPTO` を ByBit の `BTCUSDT@BBITLIN` に対応付けています。
 4. **保存** をクリックします。マッピングが必要な接続ごとに同じ手順を繰り返します。
 
-   ![ByBit の銘柄マッピングの例](../../../images/hydra_security_mappings_example.png)
+   ![ByBit の銘柄マッピングの例](../../../images/hydra-security-mappings-example.png)
 
 **Hydraサーバー** のマッピングを設定するには、**マーケットデータ** → **銘柄と接続** を開きます。
 
-![Hydraサーバーの銘柄マッピング](../../../images/designer_security_mapping_01_00.png)
+![Hydraサーバーの銘柄マッピング](../../../images/designer-security-mapping-01-00.png)

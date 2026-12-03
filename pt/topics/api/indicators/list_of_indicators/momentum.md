@@ -14,7 +14,7 @@ CLOSE(i) — o preço de fecho da barra atual;
 CLOSE(i - n) — o preço de fecho de n barras atrás.
 
 
-![Gráfico do indicador Impulso](../../../../images/indicatormomentum.png)
+![Gráfico do indicador Impulso](../../../../images/indicator-momentum.png)
 
 ## Ver Também
 

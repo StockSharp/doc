@@ -16,7 +16,7 @@ Hauptparameter des Indikators:
 - **ROC-Zeitraum** – die Periodennummer, relativ zu der die Berechnung durchgeführt wird. Ursprünglich auf 5 eingestellt.
 - **Glättungszeitraum** – der Zeitraum des gleitenden Durchschnitts. Standardmäßig ist es auf 32 eingestellt.
 
-![CHV Diagramm](../../../../images/indicatorchaikinvolatility.png)
+![CHV Diagramm](../../../../images/indicator-chaikin-volatility.png)
 
 ## Siehe auch
 

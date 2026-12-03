@@ -35,7 +35,7 @@
 このオシレーターは、絶対水準とその差の両方を観察するために、基本の [Aroon](aroon.md) インジケーターとあわせて
 分析されることがよくあります。
 
-![Aroon オシレーターのチャート](../../../../images/indicator_aroon_oscillator.png)
+![Aroon オシレーターのチャート](../../../../images/indicator-aroon-oscillator.png)
 
 ## 関連項目
 

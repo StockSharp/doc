@@ -81,7 +81,7 @@ On Balance Volume Mean can be interpreted as follows:
    - Longer periods (e.g., 30-50) better identify long-term trends
    - Optimal period depends on trading time horizon and specific instrument characteristics
 
-![indicator_on_balance_volume_mean](../../../../images/indicator_on_balance_volume_mean.png)
+![indicator_on_balance_volume_mean](../../../../images/indicator-on-balance-volume-mean.png)
 
 ## See Also
 

@@ -2,7 +2,7 @@
 
 Die Registerkarte **Echtzeit** verwaltet die im Handel gestarteten Strategien.
 
-![Echtzeit Bildschirmfoto](../../../images/shell_realtime_00.png)
+![Echtzeit Bildschirmfoto](../../../images/shell-real-time-00.png)
 
 Der Bereich besteht aus drei Teilen:
 
@@ -44,7 +44,7 @@ Jede Zeile ist eine Strategie. Die Spalten zeigen ihren Zustand und ihr Ergebnis
 
 Die Schaltfläche **Hinzufügen** öffnet ein Fenster mit der Liste der verfügbaren Strategien.
 
-![Auswahl einer Strategie in Shell](../../../images/shell_add_strategy_00.png)
+![Auswahl einer Strategie in Shell](../../../images/shell-add-strategy-00.png)
 
 Das Fenster führt die vier mitgelieferten Strategien und alles auf, was aus dem [Designer](../run_strategies_from_designer.md) importiert wurde. Die Schaltfläche **Importieren** fügt dieser Liste ein aus dem Designer exportiertes Schema hinzu; die Schaltfläche **Neu** eine Vorlage für eine eigene Strategie; die Schaltfläche **Entfernen** entfernt den ausgewählten Eintrag aus der Liste.
 

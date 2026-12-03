@@ -1,6 +1,6 @@
 # 佣金规则
 
-![屏幕截图: 佣金规则表格](../../../../images/gui_commissionpanel.png)
+![屏幕截图: 佣金规则表格](../../../../images/gui-commission-panel.png)
 
 [CommissionPanel](xref:StockSharp.Xaml.CommissionPanel) - 佣金规则表格。每一行都是一条 [ICommissionRule](xref:StockSharp.Algo.Commissions.ICommissionRule) 规则：按成交笔数、按数量、按成交额或按金额百分比计费。
 

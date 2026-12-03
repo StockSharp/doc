@@ -1,6 +1,6 @@
 # Транзакции и сделки
 
-![Снимок экрана: таблица сообщений о транзакциях](../../../../images/gui_executiongrid.png)
+![Снимок экрана: таблица сообщений о транзакциях](../../../../images/gui-execution-grid.png)
 
 [ExecutionGrid](xref:StockSharp.Xaml.ExecutionGrid) - универсальная таблица сообщений [ExecutionMessage](xref:StockSharp.Messages.ExecutionMessage). Одним контролом показывает и тиковые сделки, и лог заявок, и собственные транзакции \- вид данных задаёт [ExecutionMessage.DataTypeEx](xref:StockSharp.Messages.ExecutionMessage.DataTypeEx).
 

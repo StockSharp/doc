@@ -10,7 +10,7 @@
 - 2 本目のローソク足の実体は、1 本目のローソク足の実体より大幅に大きい（B > (pB * 3)）。
 - 上昇トレンドで形成される。
 
-![毛抜き天井 パターン](../../../images/tweezertoppattern.png)
+![毛抜き天井 パターン](../../../images/candle-pattern-tweezer-top.png)
 
 ### 解釈
 

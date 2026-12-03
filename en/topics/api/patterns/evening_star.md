@@ -9,7 +9,7 @@ Evening Star is a bearish reversal candlestick pattern consisting of three candl
 - Third candle is black (bearish) with opening price higher than closing price and a large body ((O > C) && (B > pB * 2)), which closes deep inside the body of the first candle.
 - Forms in an uptrend.
 
-![Evening Star Pattern](../../../images/eveningstarpattern.png)
+![Evening Star Pattern](../../../images/candle-pattern-evening-star.png)
 
 ### Interpretation
 

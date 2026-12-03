@@ -1,6 +1,6 @@
 # Logical Condition
 
-![Designer The logical condition 00](../../../../../../images/designer_logical_condition_00.png)
+![Designer The logical condition 00](../../../../../../images/designer-logical-condition-00.png)
 
 This element is used to compute a logical formula with two arguments.
 

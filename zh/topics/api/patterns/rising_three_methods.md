@@ -11,7 +11,7 @@
 - 第五根K线突破了第一根K线的高点并收于更高的位置。
 - 处于上升趋势的形态。
 
-![三升方法形态](../../../images/risingthreemethodspattern.png)
+![三升方法形态](../../../images/candle-pattern-rising-three-methods.png)
 
 ### 解释
 

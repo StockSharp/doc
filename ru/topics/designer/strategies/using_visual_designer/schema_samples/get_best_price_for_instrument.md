@@ -2,7 +2,7 @@
 
 Эта схема получает цену лучшего бида по выбранному инструменту.
 
-![Designer получение лучших цен для инструмента 00](../../../../../images/designer_get_best_quote_for_instrument_00.png)
+![Designer получение лучших цен для инструмента 00](../../../../../images/designer-get-best-quote-for-instrument-00.png)
 
 Кубик [Стакан](../elements/market_depths/order_book.md) получает обновления по инструменту стратегии, если его вход инструмента свободен. Подключите выход стакана к кубику [Конвертер](../elements/converters/converter.md).
 

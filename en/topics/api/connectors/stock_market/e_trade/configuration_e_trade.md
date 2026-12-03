@@ -4,10 +4,10 @@ To work with a connector, you need to specify the **Login** and **Password**. **
 
 The interaction mechanism is shown in this figure: 
 
-![ETrade](../../../../../images/etrade.png)
+![ETrade](../../../../../images/e-trade-settings.png)
 
 [E\*TRADE](../e_trade.md) uses the OAuth 1.0a authorization protocol, which requires a login and password over the browser on the [E\*TRADE](https://etrade.com/) site. The full authorization procedure sequence is shown in the following figure:
 
-![etrade authorization](../../../../../images/etrade_autoriazation.png)
+![etrade authorization](../../../../../images/e-trade-authorization.png)
 
 A full authorization procedure should be performed only once a day (the [E\*TRADE](../e_trade.md) server resets AccessTokens issued earlier at midnight by EST). If the full authorization procedure is already carried out on current day by EST, [ETradeMessageAdapter](xref:StockSharp.ETrade.ETradeMessageAdapter) automatically downloads AccessToken, stored in a subdirectory of [E\*TRADE](../e_trade.md) algorithm.

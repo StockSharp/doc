@@ -2,7 +2,7 @@
 
 Für alle [S#](../../../../api.md)-Produkte erfolgt die grafische Konfiguration der Verbindung im [Fenster für Verbindungseinstellungen](../../../graphical_user_interface/connection_settings_window.md):
 
-![API-GUI-Einstellungen OpenECry GainFutures](../../../../../images/api_gui_settings_openecry_gainfutures.png)
+![API-GUI-Einstellungen OpenECry GainFutures](../../../../../images/api-connector-openecry-gainfutures-settings.png)
 
 - **Adresse** - Serveradresse.
 - **Benutzername** - Benutzername.

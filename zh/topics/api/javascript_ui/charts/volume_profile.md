@@ -9,7 +9,7 @@
 ```chart-demo volume-profile
 ```
 
-![带有控制点和价值区的成交量分布图](../../../../images/chart_volume_profile.png)
+![带有控制点和价值区的成交量分布图](../../../../images/chart-volume-profile.png)
 
 ## 设置
 

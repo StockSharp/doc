@@ -1,6 +1,6 @@
 # Accounts and permissions
 
-![Screenshot: table of accounts and their permissions](../../../../images/gui_permissioncredentialspanel.png)
+![Screenshot: table of accounts and their permissions](../../../../images/gui-permission-credentials-panel.png)
 
 [PermissionCredentialsPanel](xref:StockSharp.Xaml.PermissionCredentialsPanel) - a table of server accounts with access permissions. For every entry it marks which operations are allowed: data download, editing, order registration, server management.
 

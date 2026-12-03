@@ -9,7 +9,7 @@
 ```chart-demo volume-profile
 ```
 
-![ポイント・オブ・コントロールとバリューエリアを備えたボリュームプロファイル](../../../../images/chart_volume_profile.png)
+![ポイント・オブ・コントロールとバリューエリアを備えたボリュームプロファイル](../../../../images/chart-volume-profile.png)
 
 ## セットアップ
 

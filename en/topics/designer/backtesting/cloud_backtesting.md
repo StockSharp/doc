@@ -2,7 +2,7 @@
 
 To test strategies in the cloud, it's necessary to first find all the instruments of interest. For this, in the **Designer**, you need to open the instrument search panel available for testing in the **Cloud** tab:
 
-![Designer_Backtest_Cloud_01](../../../images/designer_backtest_cloud_01.png)
+![Designer_Backtest_Cloud_01](../../../images/designer-backtest-cloud-01.png)
 
 When you enter the instrument name in the search field and click **Search** (or press **Enter**), the StockSharp server returns suitable search results. The date ranges of historical data will also be indicated to the right of the instrument names.
 
@@ -10,16 +10,16 @@ This procedure needs to be done only once for each new instrument. After that, t
 
 After this, you need to return to the strategy and enable the cloud option in the **Backtest** tab:
 
-![Designer_Backtest_Cloud_00](../../../images/designer_backtest_cloud_00.png)
+![Designer_Backtest_Cloud_00](../../../images/designer-backtest-cloud-00.png)
 
 By starting the test, the strategy will be sent to the StockSharp cloud instead of being tested locally:
 
-![Designer_Backtest_Cloud_02](../../../images/designer_backtest_cloud_02.png)
+![Designer_Backtest_Cloud_02](../../../images/designer-backtest-cloud-02.png)
 
 After the testing is completed, the report with results will be shown in the task waiting tab:
 
-![Designer_Backtest_Cloud_03](../../../images/designer_backtest_cloud_03.png)
+![Designer_Backtest_Cloud_03](../../../images/designer-backtest-cloud-03.png)
 
 If you want to view the history of testing in the cloud, as well as see the current active tasks, open the **Tasks** panel in the **Cloud** tab:
 
-![Designer_Backtest_Cloud_04](../../../images/designer_backtest_cloud_04.png)
+![Designer_Backtest_Cloud_04](../../../images/designer-backtest-cloud-04.png)

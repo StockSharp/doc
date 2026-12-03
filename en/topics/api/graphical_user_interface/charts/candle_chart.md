@@ -4,7 +4,7 @@
 
 Below is an example of building a chart using the [Chart](xref:StockSharp.Xaml.Charting.Chart) component. The example is based on Samples\/02\_Candles\/01\_Realtime, with some modifications.
 
-![Gui ChartSample](../../../../images/gui_chartsample.png)
+![Gui ChartSample](../../../../images/gui-chart-sample.png)
 
 ## Example of building a chart using Chart
 

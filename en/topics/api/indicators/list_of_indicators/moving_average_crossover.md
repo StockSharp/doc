@@ -77,7 +77,7 @@ The Moving Average Crossover indicator can be interpreted as follows:
    - Shorter periods (e.g., 5 and 20) are more sensitive and suitable for short-term trading
    - Longer periods (e.g., 50 and 200) are less sensitive and suitable for long-term trading
 
-![indicator_moving_average_crossover](../../../../images/indicator_moving_average_crossover.png)
+![indicator_moving_average_crossover](../../../../images/indicator-moving-average-crossover.png)
 
 ## See Also
 

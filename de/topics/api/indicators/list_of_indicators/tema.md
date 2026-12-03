@@ -4,7 +4,7 @@
 
 Um den Indikator verwenden zu können, müssen Sie die Klasse [TripleExponentialMovingAverage](xref:StockSharp.Algo.Indicators.TripleExponentialMovingAverage) verwenden.
 
-![TEMA Diagramm](../../../../images/indicatortripleexponentialmovingaverage.png)
+![TEMA Diagramm](../../../../images/indicator-triple-exponential-moving-average.png)
 
 ## Empfohlene Inhalte
 

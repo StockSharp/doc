@@ -2,7 +2,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed in the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings OKEx](../../../../../images/api_gui_settings_okex.png)
+![API GUI Settings OKEx](../../../../../images/api-connector-okex-settings.png)
 
 - **Key** - Key.
 - **Secret** - Secret.

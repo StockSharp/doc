@@ -12,7 +12,7 @@ Na parte inferior da janela do [Terminal](../../terminal.md) está a barra de es
 - **tempo de funcionamento** do programa desde o arranque;
 - o botão **Diretório de registos**: abre a pasta na qual o Terminal escreve o registo.
 
-![Terminal barra de estado 00](../../../images/terminal_status_bar_00.png)
+![Terminal barra de estado 00](../../../images/terminal-status-bar-00.png)
 
 Enquanto o Terminal não está ligado, os ticks e a latência não são contados: na barra aparecem **0 tps** e **— ms**.
 

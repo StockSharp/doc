@@ -4,7 +4,7 @@
 
 **订单日志** 提供筛选器，可用于选择所需交易品种。
 
-![Terminal 订单日志 00](../../../../images/terminal_orderlog_00.png)
+![Terminal 订单日志 00](../../../../images/terminal-order-log-00.png)
 
 ## 推荐内容
 

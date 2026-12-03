@@ -7,7 +7,7 @@
 - 开盘价高于收盘价（O > C）。
 - 表示市场上的看跌压力。
 
-![看跌K线形态](../../../images/bearishcandlepattern.png)
+![看跌K线形态](../../../images/candle-pattern-bearish-candle.png)
 
 ### 解释
 

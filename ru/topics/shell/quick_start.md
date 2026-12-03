@@ -12,7 +12,7 @@ dotnet run --project Shell.Avalonia/Shell.Avalonia/Shell.Avalonia.csproj
 
 После запуска открывается окно следующего вида:
 
-![Shell быстрый старт 01](../../images/shell_quick_start_01.png)
+![Shell быстрый старт 01](../../images/shell-quick-start-01.png)
 
 Слева \- список рабочих областей, между которыми переключается приложение. Сверху \- строка команд: кнопка настроек подключения, кнопка **Подключиться** и сохранение текущей раскладки панелей. Внизу \- строка состояния с текущим состоянием подключения.
 
@@ -26,17 +26,17 @@ dotnet run --project Shell.Avalonia/Shell.Avalonia/Shell.Avalonia.csproj
 
 После подключения на вкладке [Общее](user_interface/common.md) появятся портфели, инструменты, заявки и собственные сделки, полученные из подключения.
 
-![Shell общее 00](../../images/shell_common_00.png)
+![Shell общее 00](../../images/shell-common-00.png)
 
 ## Стратегия в торговле
 
 Перейдите на вкладку [Реал\-тайм](user_interface/real_time.md).
 
-![Shell быстрый старт 03](../../images/shell_quick_start_03.png)
+![Shell быстрый старт 03](../../images/shell-quick-start-03.png)
 
 Нажмите **Добавить** и выберите стратегию в открывшемся окне.
 
-![Shell выбор стратегии](../../images/shell_add_strategy_00.png)
+![Shell выбор стратегии](../../images/shell-add-strategy-00.png)
 
 Стратегия появится в таблице **Стратегии**, а её параметры \- на панели **Стратегия** слева. Заполните **Инструмент**, **Портфель**, объём и параметры самой стратегии, после чего нажмите **Запустить**.
 
@@ -46,7 +46,7 @@ dotnet run --project Shell.Avalonia/Shell.Avalonia/Shell.Avalonia.csproj
 
 То же самое на вкладке [Эмуляция](user_interface/emulation.md) запускает стратегию не в торговлю, а на исторических данных.
 
-![Shell быстрый старт 05](../../images/shell_quick_start_05.png)
+![Shell быстрый старт 05](../../images/shell-quick-start-05.png)
 
 Подключение для этого не нужно: каждый запуск читает историю с диска через собственный эмуляционный коннектор.
 

@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [LinearRegressionForecast](xref:StockSharp.Algo.Indicators.LinearRegressionForecast).
 
-![График индикатора Прогноз линейной регрессии](../../../../images/indicatorlinearregressionforecast.png)
+![График индикатора Прогноз линейной регрессии](../../../../images/indicator-linear-regression-forecast.png)
 
 ## См. также
 

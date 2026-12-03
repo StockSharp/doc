@@ -18,7 +18,7 @@ Lower Band = ML - (D x Standard Deviation), where
 D - the channel width set in settings, Standard Deviation (StdDev) - standard deviation, calculated by the formula: SQRT(Sum(Close, n))^2, n)/n), where  
 Sum - the sum for n periods, n - calculation period, SQRT - square root, Close - closing price.  
 
-![IndicatorBollingerBands](../../../../images/indicatorbollingerbands.png)
+![IndicatorBollingerBands](../../../../images/indicator-bollinger-bands.png)
 
 ## See Also
 

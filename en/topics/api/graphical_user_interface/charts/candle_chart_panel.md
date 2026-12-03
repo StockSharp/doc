@@ -4,7 +4,7 @@
 
 The following figures show the appearance of the component, as well as the functions of the toolbar buttons. 
 
-![Gui ChartPanel](../../../../images/gui_chartpanel.png)
+![Gui ChartPanel](../../../../images/gui-chart-panel.png)
 
 1 - Horizontal line;
 
@@ -20,7 +20,7 @@ The following figures show the appearance of the component, as well as the funct
 
 **Toolbar functionality**
 
-![Gui ChartPanelTools](../../../../images/gui_chartpaneltools.png)
+![Gui ChartPanelTools](../../../../images/gui-chart-panel-tools.png)
 
 1 - Add panel;
 

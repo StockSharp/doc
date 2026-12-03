@@ -17,7 +17,7 @@ MIN(LOW(i - n)) - the lowest minimum of the past n periods.
 
 The value of n is set as the indicator parameter.
 
-![IndicatorWilliamsR](../../../../images/indicatorwilliamsr.png)
+![IndicatorWilliamsR](../../../../images/indicator-williams-r.png)
 
 ## See Also
 

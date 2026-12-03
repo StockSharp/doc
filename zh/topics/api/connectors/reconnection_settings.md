@@ -2,7 +2,7 @@
 
 所有连接器都提供在断开连接时配置重新连接的功能。在[连接设置窗口](../graphical_user_interface/connection_settings_window.md)图形元素中，它看起来像这样：
 
-![API GUI 重新连接设置](../../../images/api_gui_reconnectionsettings.png)
+![API GUI 重新连接设置](../../../images/api-gui-reconnection-settings.png)
 
 **重新连接属性**
 
@@ -32,10 +32,10 @@
    ```
 2. 要检查连接控制机制的工作原理，可以关闭互联网连接：
 
-   ![重连设置 截图](../../../images/transactions.png)
+   ![重连设置 截图](../../../images/api-reconnection-transactions.png)
 3. 以下是程序日志，显示应用程序最初处于已连接状态，在关闭互联网连接后，应用程序尝试重新连接。在恢复互联网连接后，应用程序连接得以恢复：
 
-   ![API 重连日志](../../../images/api_reconnectionlog.png)
+   ![API 重连日志](../../../images/api-reconnection-log.png)
 4. 由于在 [Connector](xref:StockSharp.Algo.Connector) 中可以使用多个连接，默认情况下与重新连接相关的事件（如 [ConnectionRestored](xref:StockSharp.Algo.Connector.ConnectionRestored)）不会被触发，并且连接适配器会尝试自行重新连接。要开始触发该事件，您需要将适配器的 [BasketMessageAdapter.SuppressReconnectingErrors](xref:StockSharp.Algo.BasketMessageAdapter.SuppressReconnectingErrors) 属性值设置为 **false**。
 
    ```cs
@@ -44,4 +44,4 @@
    Connector.ConnectionRestored += adapter => this.Sync(() => MessageBox.Show(this, "连接已恢复"));
    ```
 
-   ![连接错误示例](../../../images/sample_connection_error.png)![连接恢复示例](../../../images/sample_connection_restored.png)
+   ![连接错误示例](../../../images/sample-connection-error.png)![连接恢复示例](../../../images/sample-connection-restored.png)

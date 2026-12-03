@@ -4,7 +4,7 @@ Im Panel **Risiken** können Sie Einstellungen zur Risikokontrolle festlegen. Da
 
 Um eine **Risikoregel** hinzuzufügen, wählen Sie ihren Typ in der Liste unter der Tabelle aus und klicken auf die Schaltfläche **Regel hinzufügen**. Die Regel erscheint in der Tabelle und rechts ihre Einstellungen: die Auslösebedingung der **Risikoregel** und die Aktion (Positionen schließen, Handel stoppen, Orders stornieren), die ausgeführt wird, wenn die Bedingung eintritt. Unter den Einstellungen wird die Beschreibung der ausgewählten Regel angezeigt. Die Schaltfläche **Regel löschen** löscht die markierten Regeln.
 
-![Terminal Risikoregel](../../../images/terminal_risk_rule.png)
+![Terminal Risikoregel](../../../images/terminal-risk-rule.png)
 
 Die Regeln prüft die Verbindung des Terminals — an den Orders, Trades und Portfoliodaten, die über sie laufen. Die Menge der Regeln wird zwischen den Starts des Programms gespeichert.
 

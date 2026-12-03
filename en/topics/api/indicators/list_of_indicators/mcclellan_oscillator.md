@@ -74,7 +74,7 @@ The McClellan Oscillator can be interpreted as follows:
    - "Bullish Tail" - rapid MCO decline followed by quick recovery, often indicating a potential market bottom
    - "Bearish Tail" - rapid MCO rise followed by quick decline, often indicating a potential market top
 
-![indicator_mcclellan_oscillator](../../../../images/indicator_mcclellan_oscillator.png)
+![indicator_mcclellan_oscillator](../../../../images/indicator-mcclellan-oscillator.png)
 
 ## See Also
 

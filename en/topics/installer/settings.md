@@ -2,7 +2,7 @@
 
 The **Settings** page is opened with the tab of the same name at the top of the [Installer](../installer.md) window.
 
-![Installer: settings](../../images/installer_settings.png)
+![Installer: settings](../../images/installer-settings.png)
 
 ## What can be changed here
 

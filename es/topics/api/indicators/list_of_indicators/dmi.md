@@ -4,7 +4,7 @@ El indicador **índice de movimiento direccional (DMI)** es una herramienta téc
 
 Para utilizar el indicador, debe utilizar la clase [DirectionalIndex](xref:StockSharp.Algo.Indicators.DirectionalIndex).
 
-![Gráfico del indicador DMI](../../../../images/indicatordirectionalindex.png)
+![Gráfico del indicador DMI](../../../../images/indicator-directional-index.png)
 
 ## Contenido recomendado
 

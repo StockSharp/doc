@@ -2,7 +2,7 @@
 
 **许可证** 页面可以通过[安装程序](../installer.md)窗口顶部的同名选项卡打开，登录账户后可用。
 
-![安装程序：许可证](../../images/installer_licenses.png)
+![安装程序：许可证](../../images/installer-licenses.png)
 
 此页面显示为该账户颁发的许可证及其授予的权限。
 

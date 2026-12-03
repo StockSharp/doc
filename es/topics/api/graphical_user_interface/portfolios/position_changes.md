@@ -1,6 +1,6 @@
 # Cambios de posiciones
 
-![Captura de pantalla: tabla de cambios de posiciones](../../../../images/gui_positionchangegrid.png)
+![Captura de pantalla: tabla de cambios de posiciones](../../../../images/gui-position-change-grid.png)
 
 [PositionChangeGrid](xref:StockSharp.Xaml.PositionChangeGrid) - una tabla de mensajes [PositionChangeMessage](xref:StockSharp.Messages.PositionChangeMessage). A diferencia de la tabla de carteras no muestra el estado actual sino el flujo de cambios: cada fila es un mensaje con el conjunto de valores modificados.
 

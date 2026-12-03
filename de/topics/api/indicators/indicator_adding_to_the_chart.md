@@ -97,7 +97,7 @@ private void UnsubscribeFromCandles()
 }
 ```
 
-![Indikatoren Chart](../../../images/indicators_chart.png)
+![Indikatoren Chart](../../../images/indicators-chart.png)
 
 ## Beispiel für die Arbeit mit mehreren Indikatoren
 

@@ -9,7 +9,7 @@ Penetrante é um padrão de velas de reversão altista composto por duas velas q
 - O preço de fecho da segunda vela penetra profundamente no corpo da primeira vela, fechando acima do ponto médio da primeira vela (C > (pB / 2 + pC)).
 - Forma-se numa tendência descendente.
 
-![Padrão Penetrante](../../../images/piercingpattern.png)
+![Padrão Penetrante](../../../images/candle-pattern-piercing.png)
 
 ### Interpretação
 

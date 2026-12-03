@@ -18,6 +18,8 @@ This repository contains the public source files for the StockSharp documentatio
 
 Help us make the documentation clearer and more useful. If you find a typo, an outdated article, a broken link, or a missing translation, please open an issue or send a pull request. When reporting a problem, include the page URL, the language, and a short description of what should be fixed.
 
+Name images with lowercase English words separated by hyphens, such as `hydra-main-window.png`. Use the same file name in every language's `images` directory and in the screenshot plan that generates it.
+
 ## Русский
 
 Этот репозиторий содержит публичные исходные файлы документации StockSharp.

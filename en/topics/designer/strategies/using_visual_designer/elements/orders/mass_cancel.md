@@ -1,6 +1,6 @@
 # Mass Order Cancellations
 
-![Designer Mass Cancellations 00](../../../../../../images/designer_mass_cancellations_00.png)
+![Designer Mass Cancellations 00](../../../../../../images/designer-mass-cancellations-00.png)
 
 This block is used for canceling all orders for an instrument.
 

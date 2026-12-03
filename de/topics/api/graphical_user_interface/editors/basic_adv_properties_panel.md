@@ -1,8 +1,8 @@
 # Basis- und erweiterte Eigenschaften
 
-![Bildschirmfoto: Eigenschaftenpanel im Basismodus](../../../../images/gui_basicadvproperties_basic.png)
+![Bildschirmfoto: Eigenschaftenpanel im Basismodus](../../../../images/gui-basic-advanced-properties-basic.png)
 
-![Bildschirmfoto: Eigenschaftenpanel im erweiterten Modus](../../../../images/gui_basicadvproperties_advanced.png)
+![Bildschirmfoto: Eigenschaftenpanel im erweiterten Modus](../../../../images/gui-basic-advanced-properties-advanced.png)
 
 [BasicAdvPropertiesPanel](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel) - ein Eigenschaftenpanel mit zwei Modi. Der Basismodus zeigt eine kurze Liste der Pflichtfelder, der erweiterte Modus alle nach Kategorien gruppierten Eigenschaften des Objekts.
 

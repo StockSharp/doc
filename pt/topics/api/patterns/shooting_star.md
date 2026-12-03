@@ -10,7 +10,7 @@ Estrela cadente é um padrão de velas de reversão baixista que se forma numa t
 - Sem sombra inferior ou com uma muito curta (BS == 0).
 - Forma-se numa tendência ascendente.
 
-![Padrão estrela cadente](../../../images/shootingstarpattern.png)
+![Padrão estrela cadente](../../../images/candle-pattern-shooting-star.png)
 
 ### Interpretação
 

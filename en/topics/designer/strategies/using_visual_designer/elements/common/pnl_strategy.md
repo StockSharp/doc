@@ -1,6 +1,6 @@
 # P&L strategy
 
-![Designer StrategyPnLDiagramElement 00](../../../../../../images/designer_strategypnldiagramelement_00.png)
+![Designer StrategyPnLDiagramElement 00](../../../../../../images/designer-strategypnldiagramelement-00.png)
 
 The element provides the strategy P/L information.
 

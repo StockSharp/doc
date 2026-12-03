@@ -10,7 +10,7 @@ The **Settings** window is opened with the **Settings → Settings** item of the
   - **Dialogs** — show a window with an error that the program has not handled itself. If the check box is cleared, such an error is only written to the log.
 - **Notification** — which order and connection events to report and in which way, as well as the Telegram channel for such messages. See the [Notifications](../notifications.md) section for details.
 
-![Terminal general settings window](../../../images/terminal_common_settings_00.png)
+![Terminal general settings window](../../../images/terminal-common-settings-00.png)
 
 The theme changes right after clicking **OK**. The language and the time zone take effect after a restart, so Terminal asks whether to restart now.
 

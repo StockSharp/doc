@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [ExponentialMovingAverage](xref:StockSharp.Algo.Indicators.ExponentialMovingAverage). 
 
-![График индикатора EMA](../../../../images/indicatorexponentialmovingaverage.png)
+![График индикатора EMA](../../../../images/indicator-exponential-moving-average.png)
 
 ## См. также
 

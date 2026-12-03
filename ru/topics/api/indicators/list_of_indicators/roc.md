@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [RateOfChange](xref:StockSharp.Algo.Indicators.RateOfChange). 
 
-![График индикатора RoC](../../../../images/indicatorrateofchange.png)
+![График индикатора RoC](../../../../images/indicator-rate-of-change.png)
 
 ## См. также
 

@@ -11,7 +11,7 @@
 - 第二根K线的实体完全吞没了第一根K线的实体。
 - 处于上升趋势的形态。
 
-![看跌吞没形态](../../../images/bearishengulfingpattern.png)
+![看跌吞没形态](../../../images/candle-pattern-bearish-engulfing.png)
 
 ### 解释
 

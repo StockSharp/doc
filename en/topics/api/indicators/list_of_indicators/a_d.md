@@ -21,7 +21,7 @@ AO — [Awesome Oscillator](ao.md) indicator.
 
 The parameters are set as the SMA periods values.
 
-![IndicatorAcceleration](../../../../images/indicatoracceleration.png)
+![IndicatorAcceleration](../../../../images/indicator-acceleration.png)
 
 ## See Also
 

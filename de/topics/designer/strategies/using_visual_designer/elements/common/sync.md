@@ -1,6 +1,6 @@
 ## Synchronisierung
 
-![Designer Synchronisierung 00](../../../../../../images/designer_sync_00.png)
+![Designer Synchronisierung 00](../../../../../../images/designer-sync-00.png)
 
 Der Block Synchronisierung dient dazu, Daten aus verschiedenen Quellen (zum Beispiel Kerzen verschiedener Instrumente, unterschiedliche Zeitrahmen, Kombinationen aus Kerzen und Transaktionen) zu sammeln und zu synchronisieren und sie anschließend auszugeben, wenn eine bestimmte Menge angesammelt wurde. Dieser Block ist nützlich zum Erstellen eigener Indizes oder für Arbitrage.
 
@@ -20,4 +20,4 @@ Der Block Synchronisierung dient dazu, Daten aus verschiedenen Quellen (zum Beis
 
 Im Beispiel synchronisiert der Block die Fünf-Minuten-Kerzen von `ETHUSDT@BNBFT` und `BTCUSDT@BNBFT`. Die Konverter lesen anschließend die Schlusskurse aus. Die Formel `a / b` übergibt das Verhältnis ETH zu BTC an das Chart. Fehlt in einem Zeitfenster eine Kerze, entsteht dafür kein Punkt.
 
-![Designer Synchronisierung 01](../../../../../../images/designer_sync_01.png)
+![Designer Synchronisierung 01](../../../../../../images/designer-sync-01.png)

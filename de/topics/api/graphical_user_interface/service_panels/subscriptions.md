@@ -1,6 +1,6 @@
 # Abonnements
 
-![Bildschirmfoto: Tabelle der nach Sitzungen gruppierten Abonnements](../../../../images/gui_subscriptionpanel.png)
+![Bildschirmfoto: Tabelle der nach Sitzungen gruppierten Abonnements](../../../../images/gui-subscription-panel.png)
 
 [SubscriptionPanel](xref:StockSharp.Xaml.SubscriptionPanel) - eine Tabelle der aktiven Abonnements, gruppiert nach Sitzungen. Für jedes Abonnement zeigt sie die Datenart, die Anzahl der Meldungen, die Zeit der letzten Meldung, die Fehleranzahl und die übertragene Datenmenge.
 

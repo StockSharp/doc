@@ -2,7 +2,7 @@
 
 对于所有[S#](../../../../api.md) 产品，连接的图形化配置在[连接设置窗口](../../../graphical_user_interface/connection_settings_window.md) 上进行：
 
-![API GUI 设置互动经纪商](../../../../../images/api_gui_settings_interactivebrokers.png)
+![API GUI 设置互动经纪商](../../../../../images/api-connector-interactive-brokers-settings.png)
 
 - **地址** - TWS 地址。
 - **标识符** - 唯一ID。当多个客户端连接到同一终端或网关时使用。

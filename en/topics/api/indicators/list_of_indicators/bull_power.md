@@ -28,7 +28,7 @@ Bull Power inherits its parameters from [ExponentialMovingAverage](xref:StockSha
 - Price making new highs without higher Bull Power readings forms bearish divergence.
 - Combine Bull and Bear Power with the price EMA to evaluate the full [Elder Ray](elder_ray.md) structure.
 
-![indicator_bull_power](../../../../images/indicator_bull_power.png)
+![indicator_bull_power](../../../../images/indicator-bull-power.png)
 
 ## See also
 

@@ -2,7 +2,7 @@
 
 `StatisticsWidget` 是策略统计参数的表格：盈利、回撤、成交笔数、延迟。该面板只读：每个参数一行，各行按其所属的领域分组。
 
-![按指标分组显示的运行统计面板](../../../../images/javascript_controls_statistics.png)
+![按指标分组显示的运行统计面板](../../../../images/javascript-controls-statistics.png)
 
 ## 创建和更新
 

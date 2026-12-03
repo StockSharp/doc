@@ -9,7 +9,7 @@ Unlike [server mode](hydra/server_mode/settings.md), **Hydra Server** is a separ
 
 **Hydra Server** uses the same settings as [Hydra](hydra.md). For initial setup, run [Hydra](hydra.md) first and then use the settings created by Hydra Server.
 
-![Hydra server](../images/hydraserver_console.png)
+![Hydra server](../images/hydra-server-console.png)
 
 The program has a configuration file `appsettings.json`:
 

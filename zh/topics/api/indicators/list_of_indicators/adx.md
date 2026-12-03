@@ -4,7 +4,7 @@
 
 要使用该指标，必须使用 [AverageDirectionalIndex](xref:StockSharp.Algo.Indicators.AverageDirectionalIndex)。
 
-![ADX 指标图表](../../../../images/indicatoraveragedirectionalindex.png)
+![ADX 指标图表](../../../../images/indicator-average-directional-index.png)
 
 ## 推荐内容
 

@@ -2,7 +2,7 @@
 
 `TradingLayer` 是与经纪商无关的图表交易状态层：它保存规范化后的订单、持仓、成交和报价，并把用户操作以意图（`TradingIntent`）的形式向外输出。该层自己不发送任何东西——其中既没有传输通道，也没有账户和重试，与经纪商的通信仍由宿主负责。
 
-![图表之上的订单线、持仓和保护性订单](../../../../images/javascript_charts_trading.png)
+![图表之上的订单线、持仓和保护性订单](../../../../images/javascript-charts-trading.png)
 
 ## 引入
 

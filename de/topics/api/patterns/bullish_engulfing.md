@@ -11,7 +11,7 @@ Bullische Umschließung ist ein starkes bullisches Umkehr-Candlestick-Muster aus
 - Der Körper der zweiten Kerze umschließt den Körper der ersten Kerze vollständig.
 - Entsteht in einem Abwärtstrend.
 
-![Bullisches Engulfing-Muster](../../../images/bullishengulfingpattern.png)
+![Bullisches Engulfing-Muster](../../../images/candle-pattern-bullish-engulfing.png)
 
 ### Interpretation
 

@@ -2,7 +2,7 @@
 
 O separador **Tempo real** gere as estratégias lançadas em negociação.
 
-![Captura de ecrã de Tempo real](../../../images/shell_realtime_00.png)
+![Captura de ecrã de Tempo real](../../../images/shell-real-time-00.png)
 
 A área é composta por três partes:
 
@@ -44,7 +44,7 @@ Cada linha é uma estratégia. As colunas mostram o seu estado e o seu resultado
 
 O botão **Adicionar** abre uma janela com a lista de estratégias disponíveis.
 
-![Shell seleção de estratégia](../../../images/shell_add_strategy_00.png)
+![Shell seleção de estratégia](../../../images/shell-add-strategy-00.png)
 
 A janela enumera as quatro estratégias incluídas e tudo o que foi importado do [Designer](../run_strategies_from_designer.md). O botão **Importar** adiciona a esta lista um esquema exportado do Designer; o botão **Novo**, um modelo para uma estratégia própria; o botão **Excluir** retira da lista a entrada selecionada.
 

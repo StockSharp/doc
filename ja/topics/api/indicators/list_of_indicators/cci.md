@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[CommodityChannelIndex](xref:StockSharp.Algo.Indicators.CommodityChannelIndex) クラスを使用する必要があります。
 
-![CCI のチャート](../../../../images/indicatorcommoditychannelindex.png)
+![CCI のチャート](../../../../images/indicator-commodity-channel-index.png)
 
 ## 推奨コンテンツ
 

@@ -9,7 +9,7 @@ Durchdringung ist ein bullisches Umkehr-Candlestick-Muster aus zwei Kerzen, das 
 - Der Schlusskurs der zweiten Kerze dringt tief in den Körper der ersten Kerze ein und schließt oberhalb der Mitte der ersten Kerze (C > (pB / 2 + pC)).
 - Entsteht in einem Abwärtstrend.
 
-![Durchdringung-Muster](../../../images/piercingpattern.png)
+![Durchdringung-Muster](../../../images/candle-pattern-piercing.png)
 
 ### Interpretation
 

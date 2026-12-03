@@ -1,6 +1,6 @@
 # Instrumentensuche
 
-![Bildschirmfoto: Panel der Instrumentensuche](../../../../images/gui_securitylookuppanel.png)
+![Bildschirmfoto: Panel der Instrumentensuche](../../../../images/gui-security-lookup-panel.png)
 
 [SecurityLookupPanel](xref:StockSharp.Xaml.SecurityLookupPanel) - ein Panel für die Instrumentensuche. In das Suchfeld wird der Code oder ein Teil davon eingegeben; hinter der Schaltfläche für den zusätzlichen Filter öffnet sich ein [Security](xref:StockSharp.BusinessEntities.Security)\-Editor, in dem Typ, Börsenplatz, Währung und Verfallsdatum festgelegt werden.
 

@@ -1,6 +1,6 @@
 # Strategy statistics
 
-![Screenshot: table of statistics parameters](../../../../images/gui_statisticparametergrid.png)
+![Screenshot: table of statistics parameters](../../../../images/gui-statistic-parameter-grid.png)
 
 [StatisticParameterGrid](xref:StockSharp.Xaml.StatisticParameterGrid) - a table of the [IStatisticParameter](xref:StockSharp.Algo.Statistics.IStatisticParameter) statistics parameters of a single strategy. The parameters are grouped by category (trades, orders, return, drawdown), and every row shows the name, the current value and the description.
 

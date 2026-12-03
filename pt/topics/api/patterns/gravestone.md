@@ -9,7 +9,7 @@ Lápide é um padrão de velas caracterizado por preços de abertura e fecho igu
 - Sem sombra inferior (BS == 0).
 - Semelhante a uma Estrela cadente, mas com corpo neutro (doji).
 
-![Padrão Lápide](../../../images/gravestonepattern.png)
+![Padrão Lápide](../../../images/candle-pattern-gravestone.png)
 
 ### Interpretação
 

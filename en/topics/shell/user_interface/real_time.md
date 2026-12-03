@@ -2,7 +2,7 @@
 
 The **Real-time** tab manages the strategies launched in trading.
 
-![Shell realtime 00](../../../images/shell_realtime_00.png)
+![Shell realtime 00](../../../images/shell-real-time-00.png)
 
 The area consists of three parts:
 
@@ -44,7 +44,7 @@ Each row is one strategy. The columns show its state and result:
 
 The **Add** button opens a window with the list of available strategies.
 
-![Shell strategy selection](../../../images/shell_add_strategy_00.png)
+![Shell strategy selection](../../../images/shell-add-strategy-00.png)
 
 The window lists the four bundled strategies and everything that has been imported from [Designer](../run_strategies_from_designer.md). The **Import** button adds a scheme exported from Designer to this list; the **Create** button adds a blank for your own strategy; the **Remove** button removes the selected entry from the list.
 

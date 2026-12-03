@@ -45,7 +45,7 @@ Where:
   - If price rises while BV falls, a quick downward reversal may be imminent
   - If price falls while BV rises, a quick upward reversal may be imminent
 
-![indicator_balance_volume](../../../../images/indicator_balance_volume.png)
+![indicator_balance_volume](../../../../images/indicator-balance-volume.png)
 
 ## See Also
 

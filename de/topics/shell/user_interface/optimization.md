@@ -2,7 +2,7 @@
 
 Die Registerkarte **Optimierung** wählt die Parameter einer Strategie durch Durchlaufen aus: Sie startet dieselbe Strategie auf derselben Historie so oft, wie es Kombinationen von Parametern gibt, und zeigt das Ergebnis jedes Laufs.
 
-![Registerkarte Optimierung von Shell](../../../images/shell_optimization_00.png)
+![Registerkarte Optimierung von Shell](../../../images/shell-optimization-00.png)
 
 Die Optimierung ist nur im Bereich [Emulation](emulation.md) verfügbar. Im Bereich [Echtzeit](real_time.md) gibt es diese Registerkarte nicht: Auf einer Live-Verbindung lassen sich Parameter nicht durchlaufen.
 

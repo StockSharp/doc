@@ -4,7 +4,7 @@ Interpretation of the **Linear Regression Slope** indicator shows the slope valu
 
 To use the indicator, you must use the [LinearRegSlope](xref:StockSharp.Algo.Indicators.LinearRegSlope) class. 
 
-![IndicatorLinearRegSlope](../../../../images/indicatorlinearregslope.png)
+![IndicatorLinearRegSlope](../../../../images/indicator-linear-regression-slope.png)
 
 ## Recommended content
 

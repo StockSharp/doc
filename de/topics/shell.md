@@ -4,7 +4,7 @@
 
 Sie müssen keine Zeit mit der Erstellung einer GUI (grafische Benutzeroberfläche) verbringen: die Verbindung zu Datenquellen, Tabellen für Portfolios, Instrumente, Orders und Trades, Charts, Tests auf historischen Daten, die Optimierung von Parametern und das Arbeitsprotokoll sind bereits enthalten. Es bleibt nur, die Strategie selbst zu schreiben.
 
-![Shell Bildschirmfoto](../images/shell_title_00.png)
+![Shell Bildschirmfoto](../images/shell-title-00.png)
 
 ## Hauptfunktionen
 

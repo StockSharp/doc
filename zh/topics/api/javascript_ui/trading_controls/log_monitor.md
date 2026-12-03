@@ -2,7 +2,7 @@
 
 `LogMonitorWidget` 显示运行日志：左侧是来源树，右侧是所选来源及其整个子树的消息表格。每条消息只存储一次，并带有写入它的来源的标识符，同时保存的行数是有上限的。
 
-![带有来源树、级别筛选和消息表格的日志](../../../../images/javascript_controls_log_monitor.png)
+![带有来源树、级别筛选和消息表格的日志](../../../../images/javascript-controls-log-monitor.png)
 
 ## 创建和更新
 

@@ -1,6 +1,6 @@
 # Importeinstellungen
 
-![Bildschirmfoto: Panel der Einstellungen für den Dateiimport](../../../../images/gui_importsettingspanel.png)
+![Bildschirmfoto: Panel der Einstellungen für den Dateiimport](../../../../images/gui-import-settings-panel.png)
 
 [ImportSettingsPanel](xref:StockSharp.Xaml.ImportSettingsPanel) - ein Panel zur Konfiguration des Datenimports aus einer Textdatei. Es legt Trennzeichen, Datums\- und Zeitformat, Kodierung und vor allem die Auswahl und Reihenfolge der Spalten fest.
 

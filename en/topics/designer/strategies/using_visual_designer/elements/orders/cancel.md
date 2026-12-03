@@ -1,6 +1,6 @@
 # Order Cancellation
 
-![Designer Cancellations 00](../../../../../../images/designer_cancellations_00.png)
+![Designer Cancellations 00](../../../../../../images/designer-cancellations-00.png)
 
 This block is used to cancel an order for an instrument.
 

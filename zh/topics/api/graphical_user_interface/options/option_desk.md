@@ -4,7 +4,7 @@
 
 下面是 **OptionCalculator** 示例，该示例使用了此组件。示例的源代码可以在 *Samples/06_Strategies/09_LiveOptionsQuoting* 文件夹中找到。
 
-![期权报价表](../../../../images/option_desk.png)
+![期权报价表](../../../../images/option-desk.png)
 
 ## 期权计算器示例
 

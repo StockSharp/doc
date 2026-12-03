@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [PriceVolumeTrend](xref:StockSharp.Algo.Indicators.PriceVolumeTrend) class.
 
-![IndicatorPVT](../../../../images/indicatorpvt.png)
+![IndicatorPVT](../../../../images/indicator-pvt.png)
 
 ## Recommended content
 

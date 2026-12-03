@@ -2,7 +2,7 @@
 
 `EquityWidget` 把一次运行的累计 P&L 绘制成随时间变化的图表。该面板以标识符 `equity`（`ControlTypes.Equity`）注册，曲线本身由 `@stocksharp/chart` 引擎绘制，该包作为对等依赖引入。
 
-![按运行结果绘制的权益曲线](../../../../images/javascript_controls_equity.png)
+![按运行结果绘制的权益曲线](../../../../images/javascript-controls-equity.png)
 
 ## 创建和更新
 

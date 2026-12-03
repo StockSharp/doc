@@ -2,9 +2,9 @@
 
 Die Komponente **Chart** ermöglicht das Zeichnen von Kerzen und Indikatoren für das ausgewählte Instrument.
 
-![Terminal Grafik-Panel 00](../../../../images/terminal_panel_graphics_00.png)
+![Terminal Grafik-Panel 00](../../../../images/terminal-panel-graphics-00.png)
 
-Um einen neuen Bereich hinzuzufügen, klicken Sie auf die Schaltfläche ![Designer Schaltfläche Hinzufügen 00](../../../../images/designer_creation_tool_00.png).
+Um einen neuen Bereich hinzuzufügen, klicken Sie auf die Schaltfläche ![Designer Schaltfläche Hinzufügen 00](../../../../images/designer-creation-tool-00.png).
 
 Um dem Chart ein neues Element hinzuzufügen, klicken Sie mit der rechten Maustaste an eine beliebige Stelle im Chart-Bereich und wählen Sie das benötigte Element aus; verfügbar sind unter anderem Kerzen, Indikatoren, Orders und eigene Trades.
 
@@ -12,7 +12,7 @@ In der oberen linken Ecke jedes Charts werden alle grafischen Elemente angezeigt
 
 Ein Klick auf das Zahnradsymbol öffnet die Einstellungen für das grafische Element.
 
-![Einstellungen der Kerzenserie](../../../../images/terminal_candle_series_settings.png)
+![Einstellungen der Kerzenserie](../../../../images/terminal-candle-series-settings.png)
 
 ## Handel aus dem Chart
 
@@ -22,7 +22,7 @@ Aus dem Chart können Orders platziert, verschoben und storniert werden. Zuerst 
 - Die eigenen aktiven Orders sind im Chart als Linien auf ihren Preisen gezeichnet. Eine Linie kann gegriffen und zu einem anderen Preis gezogen werden — die Order wird verschoben; das Kreuz an der Linie storniert die Order. Die Schaltfläche **Orders stornieren** storniert alle Orders des Charts.
 - Die Schaltfläche **Quick-Orders-Panel anzeigen** blendet über dem Chart ein Panel mit der Schaltfläche **Verkaufen** zum besten Geldkurs und der Schaltfläche **Kaufen** zum besten Briefkurs, dem Spread dazwischen und dem Ordervolumen ein. Das Panel kann an eine beliebige Stelle des Charts gezogen werden.
 
-![Terminal Grafik-Panel 01](../../../../images/terminal_panel_graphics_01.png)
+![Terminal Grafik-Panel 01](../../../../images/terminal-panel-graphics-01.png)
 
 > [!WARNING]
 > Orders aus dem Chart werden sofort und ohne Bestätigung an den Handelsplatz gesendet.
@@ -41,21 +41,21 @@ Das Mausrad zoomt um den Zeiger. Mit **Umschalt** und Mausrad verschiebst du den
 
 Ein Doppelklick in die freie Chartfläche oder auf die Zeitachse zeigt den gesamten geladenen Zeitraum. Ein Doppelklick auf die Preisachse passt sie an die sichtbaren Daten an und behält den Zeitraum bei.
 
-![Einstellungsfenster des Charts im Terminal](../../../../images/terminal_panel_graphics_02.png)
+![Einstellungsfenster des Charts im Terminal](../../../../images/terminal-panel-graphics-02.png)
 
 In den Einstellungen des grafischen Elements können Sie den benötigten Chartstil festlegen: japanische Kerzen, Balken, Box-Chart, Cluster-Profil usw.
 
 Aktivieren Sie für den Box-Chart und das Cluster-Profil beim Hinzufügen der Kerzenreihe die Option **Volumenprofil**. Die aus einzelnen Trades gebildete Reihe enthält dann das Volumen je Preisstufe.
 
-![Kerzenstile in Terminal](../../../../images/designer_schedule_04.png)
+![Kerzenstile in Terminal](../../../../images/designer-schedule-04.png)
 
 Bei einem Box-Chart können Kerzen zusätzlich gruppiert werden; die Gruppierungsreihenfolge wird in den Feldern für den Multiplikator des 2. Zeitrahmens und den Multiplikator des 3. Zeitrahmens festgelegt.
 
-![Gruppierung für den Box-Chart](../../../../images/designer_schedule_05.png)
+![Gruppierung für den Box-Chart](../../../../images/designer-schedule-05.png)
 
 Über dem Chart befindet sich eine Symbolleiste, in der Sie automatisches Scrollen, automatischen Zoom, Legendenmodi und andere allgemeine Chart-Einstellungen auswählen können. Außerdem können Sie die Elemente auswählen, die im Chart gezeichnet werden sollen: Linien, Niveaus, Zeiger, Rechteck, Text.
 
-![Zeichnungen im Terminal-Chart](../../../../images/terminal_chart_annotations.png)
+![Zeichnungen im Terminal-Chart](../../../../images/terminal-chart-annotations.png)
 
 ## Siehe auch
 

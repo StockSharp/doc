@@ -8,48 +8,48 @@
 
 2. Создайте канал или группу (закрытую или открытую).
 
-   ![Алерты 01](../../images/telegramchannelcreating.png)
-   ![Алерты 02](../../images/telegramchanneltype.png)
+   ![Алерты 01](../../images/telegram-create-channel.png)
+   ![Алерты 02](../../images/telegram-channel-type.png)
 
 3. Добавьте бота [StockSharpBot](https://t.me/StockSharpBot)
 
-   ![Алерты 03](../../images/telegramaddbot.png)
+   ![Алерты 03](../../images/telegram-add-bot.png)
 
 4. Сделайте его администратором
 
-   ![Алерты 04](../../images/telegrammakeadmin.png)
+   ![Алерты 04](../../images/telegram-make-admin.png)
 
 5. Необходимые разрешения для корректной работы
 
-   ![Алерты 05](../../images/telegrambotpermissions.png)
+   ![Алерты 05](../../images/telegram-bot-permissions.png)
 
 6. Напишите в канал или группу специальное слово **activate**
 
-   ![Алерты 06](../../images/telegramchannelactivate.png)
+   ![Алерты 06](../../images/telegram-activate-channel.png)
 
 7. В случае успеха вы получите ответ
 
-   ![Алерты 07](../../images/telegramchannelactivated.png)
+   ![Алерты 07](../../images/telegram-channel-activated.png)
 
 Созданный канал доступен для ваших стратегий и торговых роботов:
 
 - В случае использования [Designer](../designer.md) нажмите на список каналов в панели вверху:
 
-  ![Алерты 08](../../images/designerribbonchannels.png)
+  ![Алерты 08](../../images/designer-ribbon-channels.png)
 
   В появившемся окне вы увидите списки всех каналов и групп, где вы активировали бота:
 
-  ![Алерты 09](../../images/telegramlistchannels.png)
+  ![Алерты 09](../../images/telegram-list-channels.png)
 
   Нажав на кнопку с иконкой Телеграм, будет отправлено тестовое сообщение. Если вы его получите, это будет означать, что всё сделано верно.
 
-  ![Алерты 10](../../images/designertestmessage.png)
+  ![Алерты 10](../../images/designer-test-message.png)
 
   *В бесплатном тарифе добавляется строчка, упоминающая сайт StockSharp. В случае платных тарифов эта строчка убирается.*
 
   Откройте настройки боевой стратегии и в разделе удалённых настроек выберите канал уведомлений. Для каждой стратегии можно указать свой канал Telegram.
 
-  ![Алерты 11](../../images/designerremotesettings.png)
+  ![Алерты 11](../../images/designer-remote-settings.png)
 
 - В других программах настройки сделаны аналогично [Designer](../designer.md). К примеру, в программе [Hydra](../hydra.md) вы можете настроить логирование ошибок закачки маркет-данных, если [Hydra](../hydra.md) расположена на сервере и вам необходимо оперативно получать информацию о нерабочем подключении.
 - В случае [Shell](../shell.md) или [S\#](../api.md) вы можете посмотреть код, интегрирующий ваши стратегии с сервисом Телеграм.

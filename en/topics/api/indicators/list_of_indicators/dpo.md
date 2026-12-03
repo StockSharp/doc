@@ -6,7 +6,7 @@ To use the indicator, the [DetrendedPriceOscillator](xref:StockSharp.Algo.Indica
 
 The Detrended Price Oscillator is calculated by subtracting a simple moving average (SMA) from the current price value. The length of the moving average is determined by the user.
 
-![IndicatorDetrendedPriceOscillator](../../../../images/indicatordetrendedpriceoscillator.png)
+![IndicatorDetrendedPriceOscillator](../../../../images/indicator-detrended-price-oscillator.png)
 
 ## See Also
 

@@ -1,6 +1,6 @@
 # Licenças
 
-![Captura de tela: painel de licenças instaladas](../../../../images/gui_licensepanel.png)
+![Captura de tela: painel de licenças instaladas](../../../../images/gui-license-panel.png)
 
 [LicensePanel](xref:StockSharp.Xaml.LicensePanel) - um painel de licenças instaladas. A licença é escolhida na lista de cima; abaixo ficam seu número, para quem foi emitida, as datas de emissão e de expiração, quantos dias restam e os sistemas operacionais suportados, e à direita os recursos que ela permite.
 

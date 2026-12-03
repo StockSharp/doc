@@ -25,7 +25,7 @@ ConfigManager.RegisterService<IOAuthProvider>(new OAuthProvider());
 
 2. [TokenCredentialsProvider](xref:StockSharp.Configuration.TokenCredentialsProvider) - 直接从代码传递令牌。不需要在机器上使用密钥文件。令牌是从 [https://stocksharp.com/zh/profile/](https://stocksharp.com/zh/profile/) 获取的：
 
-   ![配置文件](../../../images/profile.png)
+   ![配置文件](../../../images/stocksharp-account-profile.png)
 
 有两种实现[IOAuthProvider](xref:Ecng.Net.IOAuthProvider)的选项:
 
@@ -33,4 +33,4 @@ ConfigManager.RegisterService<IOAuthProvider>(new OAuthProvider());
 
 2. [OAuthProvider](xref:StockSharp.Studio.Controls.OAuthProvider) - 用于需要显示授权窗口的 WPF 应用程序：
 
-   ![授权开始](../../../images/oauth_start.png)
+   ![授权开始](../../../images/oauth-start.png)

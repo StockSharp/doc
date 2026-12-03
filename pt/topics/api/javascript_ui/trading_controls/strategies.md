@@ -2,7 +2,7 @@
 
 `StrategiesWidget` apresenta a lista das estratégias em execução: uma linha por estratégia com o seu estado, modo de negociação, posição, contadores de ordens e negócios, lucro e botões de comando. O identificador do controlo é `strategies` (`ControlTypes.Strategies`), também disponível através da propriedade estática `StrategiesWidget.TYPE`.
 
-![Lista de estratégias com estado, posição, PnL e curva de rentabilidade](../../../../images/javascript_controls_strategies.png)
+![Lista de estratégias com estado, posição, PnL e curva de rentabilidade](../../../../images/javascript-controls-strategies.png)
 
 ## Criação e atualização
 

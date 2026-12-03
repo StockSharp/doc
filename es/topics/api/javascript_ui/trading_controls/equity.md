@@ -2,7 +2,7 @@
 
 `EquityWidget` dibuja el P&L acumulado de una ejecución como un gráfico en el tiempo. El panel está registrado con el identificador `equity` (`ControlTypes.Equity`) y la curva la construye el motor `@stocksharp/chart`, que se conecta como dependencia de pares (peer).
 
-![Curva de capital según los resultados de la ejecución](../../../../images/javascript_controls_equity.png)
+![Curva de capital según los resultados de la ejecución](../../../../images/javascript-controls-equity.png)
 
 ## Creación y actualización
 

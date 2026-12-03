@@ -8,4 +8,4 @@ Al crear contenido desde **Código fuente**, junto con las bibliotecas de la [AP
 
 La tabla de referencias muestra el nombre, la ruta y el estado de cada referencia, y la línea **Búsqueda** situada encima encuentra una referencia en una lista larga. Si no se puede añadir una referencia, la causa se escribe en rojo debajo de la tabla.
 
-![Captura de DLL externas](../../../../../images/designer_add_dll_lib.png)
+![Captura de DLL externas](../../../../../images/designer-add-dll-lib.png)

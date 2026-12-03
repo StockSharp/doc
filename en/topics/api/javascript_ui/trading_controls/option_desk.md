@@ -2,7 +2,7 @@
 
 `OptionDeskWidget` shows one series of an option chain: calls on the left, puts mirrored on the right, with the strike and the intrinsic value between them. Volume, open interest, and volatilities are rendered not only as a number but also as a bar, so the chain reads by shape and not by values alone.
 
-![Option desk with call and put sides around the strikes](../../../../images/javascript_controls_option_desk.png)
+![Option desk with call and put sides around the strikes](../../../../images/javascript-controls-option-desk.png)
 
 ## Creating and updating
 

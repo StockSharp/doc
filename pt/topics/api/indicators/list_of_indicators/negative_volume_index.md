@@ -70,7 +70,7 @@ O índice de volume negativo pode ser interpretado da seguinte forma:
    - Alguns operadores definem níveis de limiar para o NVI (por exemplo, 5% acima ou abaixo da média móvel)
    - O cruzamento destes limiares pode ser considerado um sinal mais forte do que cruzamentos simples
 
-![Gráfico do indicador NVI](../../../../images/indicator_negative_volume_index.png)
+![Gráfico do indicador NVI](../../../../images/indicator-negative-volume-index.png)
 
 ## Ver também
 

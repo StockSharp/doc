@@ -5,7 +5,7 @@
 
 このインジケーターを使用するには、[Envelope](xref:StockSharp.Algo.Indicators.Envelope) クラスを使用する必要があります。
 
-![エンベロープのチャート](../../../../images/indicatorenvelope.png)
+![エンベロープのチャート](../../../../images/indicator-envelope.png)
 
 ## 関連項目
 

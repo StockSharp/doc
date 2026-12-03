@@ -4,7 +4,7 @@ The **Order book** component is a table of limit orders for the purchase and sal
 
 In the strategy, you can use several different types of order books (or from different instruments) simultaneously, and display them in different panels. 
 
-![Designer Panel Market Depth](../../../../images/designer_panel_market_depth.png)
+![Designer Panel Market Depth](../../../../images/designer-panel-market-depth.png)
 
 The screenshot shows the `Raw book` source in a backtest on BTCUSDT history. The selector also offers the grouped book and the book with missing price levels filled in for the same strategy.
 

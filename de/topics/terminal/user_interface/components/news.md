@@ -4,7 +4,7 @@ Die Komponente **Nachrichten** zeigt Nachrichten an, die von Verbindungen empfan
 
 Um den Empfang von Nachrichten zu starten, klicken Sie auf die Schaltfläche **Nachrichten empfangen**.
 
-![Terminal Nachrichten 00](../../../../images/terminal_news_00.png)
+![Terminal Nachrichten 00](../../../../images/terminal-news-00.png)
 
 ## Empfohlene Inhalte
 

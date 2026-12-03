@@ -1,8 +1,8 @@
 # Basic and advanced properties
 
-![Screenshot: property panel in basic mode](../../../../images/gui_basicadvproperties_basic.png)
+![Screenshot: property panel in basic mode](../../../../images/gui-basic-advanced-properties-basic.png)
 
-![Screenshot: property panel in advanced mode](../../../../images/gui_basicadvproperties_advanced.png)
+![Screenshot: property panel in advanced mode](../../../../images/gui-basic-advanced-properties-advanced.png)
 
 [BasicAdvPropertiesPanel](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel) - a property panel with two modes. The basic mode shows a short list of required fields, the advanced one shows all properties of the object grouped by categories.
 

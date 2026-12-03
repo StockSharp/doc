@@ -65,7 +65,7 @@ Lunar Phase indicator interpretation can vary, as it is an unconventional techni
 
 Note that there is insufficient scientific evidence of direct lunar phase influence on financial markets, and many professional traders approach such tools skeptically. However, some market participants find value in including LP in their analytical arsenal.
 
-![indicator_lunar_phase](../../../../images/indicator_lunar_phase.png)
+![indicator_lunar_phase](../../../../images/indicator-lunar-phase.png)
 
 ## See Also
 

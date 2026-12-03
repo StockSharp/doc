@@ -4,7 +4,7 @@ Der **Richtungsbewegungsindex (DMI)**-Indikator ist ein technisches Instrument z
 
 Um den Indikator verwenden zu können, müssen Sie die Klasse [DirectionalIndex](xref:StockSharp.Algo.Indicators.DirectionalIndex) verwenden.
 
-![DMI Diagramm](../../../../images/indicatordirectionalindex.png)
+![DMI Diagramm](../../../../images/indicator-directional-index.png)
 
 ## Empfohlene Inhalte
 

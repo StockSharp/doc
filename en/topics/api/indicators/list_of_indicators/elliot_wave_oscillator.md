@@ -63,7 +63,7 @@ The Elliot Wave Oscillator can be interpreted as follows:
 6. **Wave 3 Identification**:
    - Wave 3, which is usually the strongest impulse wave in Elliott Wave Theory, is often characterized by the highest EWO values
 
-![indicator_elliot_wave_oscillator](../../../../images/indicator_elliot_wave_oscillator.png)
+![indicator_elliot_wave_oscillator](../../../../images/indicator-elliot-wave-oscillator.png)
 
 ## See Also
 

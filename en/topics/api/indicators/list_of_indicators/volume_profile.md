@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [VolumeProfileIndicator](xref:StockSharp.Algo.Indicators.VolumeProfileIndicator) class. 
 
-![Volume profile on the chart](../../../../images/indicator_volume_profile.png)
+![Volume profile on the chart](../../../../images/indicator-volume-profile.png)
 
 ## Recommended content
 

@@ -10,7 +10,7 @@ Das Fenster **Einstellungen** wird mit dem Eintrag **Einstellungen → Einstellu
   - **Dialoge** — ein Fenster mit einem Fehler anzeigen, den das Programm nicht selbst behandelt hat. Wenn das Kontrollkästchen deaktiviert ist, wird ein solcher Fehler nur ins Protokoll geschrieben.
 - **Benachrichtigung** — über welche Ereignisse von Orders und Verbindungen und auf welche Weise informiert wird, sowie der Telegram-Kanal für solche Meldungen. Ausführlich — im Abschnitt [Benachrichtigungen](../notifications.md).
 
-![Fenster mit den allgemeinen Einstellungen des Terminals](../../../images/terminal_common_settings_00.png)
+![Fenster mit den allgemeinen Einstellungen des Terminals](../../../images/terminal-common-settings-00.png)
 
 Das Design ändert sich sofort nach dem Klicken auf **OK**. Sprache und Zeitzone werden nach einem Neustart wirksam, deshalb fragt Terminal, ob es jetzt neu gestartet werden soll.
 

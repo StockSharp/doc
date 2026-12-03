@@ -38,7 +38,7 @@
 %D = SMA(%K, 3)
 ```
 
-![График индикатора Стохастик %K](../../../../images/indicatorstochastick.png)
+![График индикатора Стохастик %K](../../../../images/indicator-stochastic-k.png)
 
 ## См. также
 

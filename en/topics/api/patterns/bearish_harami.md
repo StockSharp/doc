@@ -9,7 +9,7 @@ Bearish Harami is a reversal candlestick pattern consisting of two candles that 
 - The body of the second candle is completely contained within the body of the first candle (O < pC) and (C > pO).
 - Forms in an uptrend.
 
-![Bearish Harami Pattern](../../../images/bearishharamipattern.png)
+![Bearish Harami Pattern](../../../images/candle-pattern-bearish-harami.png)
 
 ### Interpretation
 

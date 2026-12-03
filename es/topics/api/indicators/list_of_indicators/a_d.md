@@ -21,7 +21,7 @@ AO — Indicador [oscilador asombroso](ao.md).
 
 Los parámetros se establecen como valores de períodos SMA.
 
-![Gráfico del indicador A/D](../../../../images/indicatoracceleration.png)
+![Gráfico del indicador A/D](../../../../images/indicator-acceleration.png)
 
 ## Véase también
 

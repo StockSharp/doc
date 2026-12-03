@@ -10,7 +10,7 @@
 - 没有上影线或上影线很短。
 - 处于下降趋势的形态。
 
-![锤子形态](../../../images/hammerpattern.png)
+![锤子形态](../../../images/candle-pattern-hammer.png)
 
 ### 解释
 

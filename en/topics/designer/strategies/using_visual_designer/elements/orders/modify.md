@@ -1,6 +1,6 @@
 # Order Movement
 
-![Designer Moving applications 00](../../../../../../images/designer_moving_applications_00.png)
+![Designer Moving applications 00](../../../../../../images/designer-moving-applications-00.png)
 
 This block is used for modifying an order for an instrument.
 

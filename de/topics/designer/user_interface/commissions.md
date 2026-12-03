@@ -4,7 +4,7 @@ Im Panel [Rücktest-Einstellungen](components/backtesting_settings.md) können S
 
 Im Fenster **Provisionen** sollten Sie den Provisionstyp auswählen, den Provisionswert festlegen und die Bedingung angeben, unter der die Provision berechnet wird.
 
-![Designer Provisionsregel](../../../images/designer_commission_rule.png)
+![Designer Provisionsregel](../../../images/designer-commission-rule.png)
 
 ### Liste der Provisionstypen
 

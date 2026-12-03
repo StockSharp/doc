@@ -8,7 +8,7 @@
 
 1. 在 **市场数据** 菜单中选择 **K线** 项，打开以下面板：
 
-   ![Hydra K线 主界面](../../../images/hydra_candles_main.png)
+   ![Hydra K线 主界面](../../../images/hydra-candles-main.png)
 
 2. 在打开的窗口中配置K线生成参数：
 
@@ -22,7 +22,7 @@
      - 对于 [PnFCandleMessage](xref:StockSharp.Messages.PnFCandleMessage)，指定 **P&F 参数**。
    - 选择要为其生成K线的交易品种。
    - 根据需要指定时间范围。
-   - 单击 ![Hydra 查找按钮](../../../images/hydra_find.png) 按钮开始生成。
+   - 单击 ![Hydra 查找按钮](../../../images/hydra-find.png) 按钮开始生成。
 
 ### 生成时间周期K线的示例
 
@@ -35,7 +35,7 @@
 
 数据生成后会显示以下结果：
 
-![Hydra K线 tf](../../../images/hydra_candles_tf.png)
+![Hydra K线 tf](../../../images/hydra-candles-tf.png)
 
 ### 生成成交量K线的示例
 
@@ -49,7 +49,7 @@
 
 生成结果：
 
-![Hydra 成交量K线](../../../images/hydra_candles_volume.png)
+![Hydra 成交量K线](../../../images/hydra-candles-volume.png)
 
 ## 用于构建K线的数据源
 
@@ -64,11 +64,11 @@
 
 - 使用逐笔成交构建 10 分钟K线：
 
-  ![Hydra K线 tf 10](../../../images/hydra_candles_tf_10.png)
+  ![Hydra K线 tf 10](../../../images/hydra-candles-tf-10.png)
 
 - 使用 5 分钟K线构建 30 分钟K线：
 
-  ![Hydra K线 tf 01](../../../images/hydra_candles_tf_01.png)
+  ![Hydra K线 tf 01](../../../images/hydra-candles-tf-01.png)
 
 > [!TIP]
 > 如果在 **构建来源** 字段中选择 **不构建**，程序只会搜索直接通过数据源下载的现成K线。
@@ -77,12 +77,12 @@
 
 要以图形方式显示生成的K线：
 
-1. 单击 ![Hydra K线](../../../images/hydra_candles.png) 按钮。
+1. 单击 ![Hydra K线](../../../images/hydra-candles.png) 按钮。
 2. 程序会打开包含已构建K线的图表：
 
-   ![Hydra K线周期图表](../../../images/hydra_candles_tf_chart.png)
+   ![Hydra K线周期图表](../../../images/hydra-candles-tf-chart.png)
 
-   ![Hydra K线成交量图表](../../../images/hydra_candles_volume_chart.png)
+   ![Hydra K线成交量图表](../../../images/hydra-candles-volume-chart.png)
 
 ## 向图表添加指标
 
@@ -91,12 +91,12 @@
 1. 右键单击图表面板，打开上下文菜单。
 2. 选择 **指标**，然后从列表中选择所需指标。
 3. 要在单独的面板中显示指标：
-   - 使用 ![Hydra 添加按钮](../../../images/hydra_add.png) 按钮添加新面板。
+   - 使用 ![Hydra 添加按钮](../../../images/hydra-add.png) 按钮添加新面板。
    - 从上下文菜单中选择所需指标。
 
 添加指标后的图表示例：
 
-![Hydra K线指标图表](../../../images/hydra_candles_ind_chart.png)
+![Hydra K线指标图表](../../../images/hydra-candles-ind-chart.png)
 
 ## 导出数据
 

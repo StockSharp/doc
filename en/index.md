@@ -11,7 +11,7 @@ S# works with any broker, exchange, or data source supported by the available co
 
 ### Designer
 
-![StockSharpTitle 0](images/stocksharptitle_0.png)
+![StockSharpTitle 0](images/stocksharp-overview.png)
 
 [Designer](topics/designer.md) is a universal application for creating algorithmic trading strategies:
 
@@ -27,7 +27,7 @@ S# works with any broker, exchange, or data source supported by the available co
 
 ### Hydra
 
-![Hydra main window](images/hydra_main.png)
+![Hydra main window](images/hydra-main-window.png)
 
 [Hydra](topics/hydra.md) automatically downloads historical and real-time market data:
 
@@ -43,7 +43,7 @@ S# works with any broker, exchange, or data source supported by the available co
 
 ### Terminal
 
-![Terminal main 00](images/terminal_main_00.png)
+![Terminal main 00](images/terminal-main-window.png)
 
 [Terminal](topics/terminal.md) is a trading and charting application (trading terminal):
 

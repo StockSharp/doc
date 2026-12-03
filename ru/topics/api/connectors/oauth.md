@@ -25,7 +25,7 @@ ConfigManager.RegisterService<IOAuthProvider>(new OAuthProvider());
 
 2. [TokenCredentialsProvider](xref:StockSharp.Configuration.TokenCredentialsProvider) - передача токена напрямую из кода. Наличие файла с секретами не требуется на машине. Токен получается из [https://stocksharp.com/ru/profile/](https://stocksharp.com/ru/profile/):
 
-   ![Профиль](../../../images/profile.png)
+   ![Профиль](../../../images/stocksharp-account-profile.png)
 
 Для [IOAuthProvider](xref:Ecng.Net.IOAuthProvider) существует два варианта реализации:
 
@@ -33,4 +33,4 @@ ConfigManager.RegisterService<IOAuthProvider>(new OAuthProvider());
 
 2. [OAuthProvider](xref:StockSharp.Studio.Controls.OAuthProvider) - для WPF-приложений, где необходимо показать окно авторизации:
 
-   ![запуск OAuth](../../../images/oauth_start.png)
+   ![запуск OAuth](../../../images/oauth-start.png)

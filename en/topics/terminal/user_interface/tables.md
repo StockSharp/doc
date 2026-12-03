@@ -14,7 +14,7 @@ A right-click on the table rows opens a menu:
 - **Search columns...** — a window in which columns are shown and hidden;
 - **Reset** — return the table to its original look.
 
-![Terminal table menu](../../../images/terminal_tables_00.png)
+![Terminal table menu](../../../images/terminal-tables-00.png)
 
 ## Column menu
 
@@ -29,7 +29,7 @@ A right-click on a column header opens the menu of this column:
 - **Freeze left**, **Freeze right**, **Unfreeze** — a frozen column stays in place when the table is scrolled sideways;
 - **Reset** the column or the whole table.
 
-![Terminal column menu](../../../images/terminal_tables_01.png)
+![Terminal column menu](../../../images/terminal-tables-01.png)
 
 The look of the table — which columns are shown, their order and width — is saved together with the window layout.
 

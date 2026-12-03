@@ -1,6 +1,6 @@
 # Busca de instrumentos
 
-![Captura de tela: painel de busca de instrumentos](../../../../images/gui_securitylookuppanel.png)
+![Captura de tela: painel de busca de instrumentos](../../../../images/gui-security-lookup-panel.png)
 
 [SecurityLookupPanel](xref:StockSharp.Xaml.SecurityLookupPanel) - um painel de busca de instrumentos. Na caixa digita-se o código ou parte dele e, atrás do botão de filtro adicional, abre-se um editor de [Security](xref:StockSharp.BusinessEntities.Security) onde se definem o tipo, a praça, a moeda e a data de vencimento.
 

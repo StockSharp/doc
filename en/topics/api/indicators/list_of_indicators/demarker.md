@@ -28,7 +28,7 @@ The output is normalised between 0 and 1.
 
 DeMarker can be used for counter-trend entries as well as confirming signals from momentum oscillators.
 
-![indicator_demarker](../../../../images/indicator_demarker.png)
+![indicator_demarker](../../../../images/indicator-demarker.png)
 
 ## See also
 

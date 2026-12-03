@@ -2,7 +2,7 @@
 
 Das Skript "Größte Kerzen" dient dazu, Kerzen mit maximalem Volumen und der größten Körperlänge in den Charts ausgewählter Finanzinstrumente über einen bestimmten Zeitraum zu identifizieren. Dieses Werkzeug hilft Tradern und Analysten, wichtige Marktereignisse und die Reaktion der Marktteilnehmer zu erkennen.
 
-![Größte Kerzen](../../../../images/hydra_analytics_big_candle.png)
+![Größte Kerzen](../../../../images/hydra-analytics-big-candle.png)
 
 ## Hauptfunktionen
 

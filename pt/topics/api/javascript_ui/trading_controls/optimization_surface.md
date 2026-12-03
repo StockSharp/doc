@@ -2,7 +2,7 @@
 
 `SurfaceWidget` apresenta os resultados de um varrimento de parâmetros como uma paisagem tridimensional: uma métrica sobre dois eixos discretos, em que o valor da métrica define tanto a altura como a cor. O controlo aceita os mesmos dados que o [mapa de calor de otimização](optimization_heatmap.md), pelo que um mesmo conjunto de resultados pode ser visto como mapa plano, como superfície ou como ambos ao mesmo tempo.
 
-![Superfície de otimização: o resultado como paisagem sobre dois parâmetros](../../../../images/javascript_controls_optimization_surface.png)
+![Superfície de otimização: o resultado como paisagem sobre dois parâmetros](../../../../images/javascript-controls-optimization-surface.png)
 
 ## Criação e atualização
 

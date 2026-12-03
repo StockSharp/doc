@@ -4,13 +4,13 @@ El mismo instrumento puede llamarse de forma diferente en distintos sistemas de 
 
 ## Mapeo de códigos
 
-El botón **Mapeo de códigos** del panel de datos de mercado abre la ventana **Códigos de instrumentos <\-> Códigos de adaptadores**. En la lista situada sobre la tabla se selecciona la conexión, el botón ![Designer botón Añadir 00](../../../images/designer_creation_tool_00.png) añade una línea y el botón de eliminar quita la seleccionada. En las columnas **Código del instrumento** y **Código del mercado** se indica el instrumento tal como se llama en **Designer**, y en las columnas **Código en el adaptador** y **Código de mercado en el adaptador**, tal como lo llama la conexión seleccionada.
+El botón **Mapeo de códigos** del panel de datos de mercado abre la ventana **Códigos de instrumentos <\-> Códigos de adaptadores**. En la lista situada sobre la tabla se selecciona la conexión, el botón ![Designer botón Añadir 00](../../../images/designer-creation-tool-00.png) añade una línea y el botón de eliminar quita la seleccionada. En las columnas **Código del instrumento** y **Código del mercado** se indica el instrumento tal como se llama en **Designer**, y en las columnas **Código en el adaptador** y **Código de mercado en el adaptador**, tal como lo llama la conexión seleccionada.
 
 ## Instrumentos y conexiones
 
 La opción **Instrumentos y conexiones** de la lista desplegable del botón **Conectar** de la pestaña **Común** abre una ventana en la que, para un instrumento y un tipo de datos, se elige la conexión a través de la cual se reciben esos datos. El botón **Añadir** añade una línea en la que se rellenan las columnas **Instrumento**, **Tipo de datos** y **Conexión**; el botón **Eliminar** quita la línea seleccionada.
 
-![Designer asignación de instrumentos 01](../../../images/designer_security_mapping_01.png)
+![Designer asignación de instrumentos 01](../../../images/designer-security-mapping-01.png)
 
 ## Carteras y conexiones
 

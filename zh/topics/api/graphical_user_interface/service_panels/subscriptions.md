@@ -1,6 +1,6 @@
 # 订阅
 
-![屏幕截图: 按会话分组的订阅表格](../../../../images/gui_subscriptionpanel.png)
+![屏幕截图: 按会话分组的订阅表格](../../../../images/gui-subscription-panel.png)
 
 [SubscriptionPanel](xref:StockSharp.Xaml.SubscriptionPanel) - 按会话分组的活动订阅表格。对每个订阅显示数据类型、消息数量、最后一条消息的时间、错误数量以及传输的数据量。
 

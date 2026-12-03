@@ -10,7 +10,7 @@ Martillo invertido es un patrón de velas alcista que se forma durante una tende
 - Sin sombra inferior o con una muy corta.
 - Se forma en una tendencia bajista.
 
-![Patrón de martillo invertido](../../../images/invertedhammer.png)
+![Patrón de martillo invertido](../../../images/candle-pattern-inverted-hammer.png)
 
 ### Interpretación
 

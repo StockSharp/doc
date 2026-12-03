@@ -4,11 +4,11 @@ Die Aufgabe führt den automatischen Import von Börsendaten aus Dateien im ange
 
 Die Aufgabe wird mit der Schaltfläche **Tools** hinzugefügt: Markieren Sie im geöffneten Fenster den Eintrag **Import (Auto)** und klicken Sie auf die Schaltfläche **Ausgewählte hinzufügen**. Der Link **Erweiterte Einstellungen** zeigt alle Einstellungen der Aufgabe in einer Liste.
 
-![Automatischer Import Bildschirmfoto 1](../../../images/hydra_tasks_import.png)
+![Automatischer Import Bildschirmfoto 1](../../../images/hydra-tasks-import.png)
 
 Was und woher importiert wird, wird in der Zeile **Einstellungen** festgelegt. Die Lupenschaltfläche in dieser Zeile öffnet ein Fenster, in dem außer denselben Einstellungen die Spalten der Datei den S#-Feldern zugeordnet werden - genauso wie auf der Registerkarte [Import](../importing.md):
 
-![Automatischer Import Bildschirmfoto 2](../../../images/hydra_tasks_proper_import.png)
+![Automatischer Import Bildschirmfoto 2](../../../images/hydra-tasks-proper-import.png)
 
 **Einstellungen**
 
@@ -33,7 +33,7 @@ Was und woher importiert wird, wird in der Zeile **Einstellungen** festgelegt. D
 - **Format** - Format der konvertierten Daten: BIN\/CSV.
 - **Max. Fehler** - maximale Anzahl von Fehlern, bei deren Erreichen die Aufgabe gestoppt wird. Standardmäßig 0, die Anzahl der Fehler wird ignoriert.
 - **Kopfzeile** - Aufgabentitel.
-- **Arbeitszeiten** - der Zeitplan der Aufgabe. ![Hydra Aufgaben Sicherung](../../../images/hydra_tasks_backup_desk.png)
+- **Arbeitszeiten** - der Zeitplan der Aufgabe. ![Hydra Aufgaben Sicherung](../../../images/hydra-tasks-backup-desk.png)
 
 **Protokollierung**
 
@@ -44,4 +44,4 @@ Betrachten wir ein Beispiel für den automatischen Import von Ticks. In der Date
 1. Öffnen Sie mit der Lupenschaltfläche in der Zeile **Einstellungen** das Fenster mit den Importeinstellungen.
 2. Wählen Sie den Datentyp **Ticks** und geben Sie im Feld **Dateiname** den Pfad zur Datei an.
 3. Fügen Sie den S#-Feldern das Feld **Zeit** hinzu: Die Pflichtfelder - Instrument, Börsensegment, Datum, Preis und Volumen - stehen bereits in der Reihenfolge, in der die Spalten in der Datei folgen, und die Zeit wird danach angefügt. Klicken Sie auf **OK**.
-4. Aktivieren Sie die Aufgabe mit dem Schalter **Aktiviert** und starten Sie den Import mit der Schaltfläche **Start**. ![Gestartete Aufgabe für den automatischen Import](../../../images/hydra_tasks_import_run.png)
+4. Aktivieren Sie die Aufgabe mit dem Schalter **Aktiviert** und starten Sie den Import mit der Schaltfläche **Start**. ![Gestartete Aufgabe für den automatischen Import](../../../images/hydra-tasks-import-run.png)

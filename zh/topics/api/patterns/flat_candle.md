@@ -9,7 +9,7 @@
 - 表示市场的中立或犹豫不决。
 - 可能表示在现有趋势继续之前的整合，或可能的反转。
 
-![平K线形](../../../images/flatcandlepattern.png)
+![平K线形](../../../images/candle-pattern-flat-candle.png)
 
 ### 解释
 

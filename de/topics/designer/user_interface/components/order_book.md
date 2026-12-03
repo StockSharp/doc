@@ -4,7 +4,7 @@ Die Komponente **Orderbuch** ist eine Tabelle mit Limit-Orders für Kauf und Ver
 
 In der Strategie können Sie mehrere unterschiedliche Typen von Orderbüchern (oder Orderbücher aus verschiedenen Instrumenten) gleichzeitig verwenden und sie in verschiedenen Panels anzeigen.
 
-![Designer Markttiefe-Panel](../../../../images/designer_panel_market_depth.png)
+![Designer Markttiefe-Panel](../../../../images/designer-panel-market-depth.png)
 
 Die Abbildung zeigt die Quelle `Raw book` während eines Tests mit historischen BTCUSDT-Daten. Für dieselbe Strategie stehen im Auswahlfeld auch das gruppierte Orderbuch und das Orderbuch mit ergänzten Preisstufen zur Verfügung.
 

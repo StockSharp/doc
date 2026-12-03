@@ -9,7 +9,7 @@ Marubozu negro es un patrón de velas bajista caracterizado por la ausencia de s
 - El precio de apertura es igual al máximo de la vela, y el precio de cierre es igual al mínimo de la vela.
 - Representa un fuerte movimiento bajista, donde los vendedores controlaron el precio durante todo el período.
 
-![Patrón Marubozu negro](../../../images/blackmarubozu.png)
+![Patrón Marubozu negro](../../../images/candle-pattern-black-marubozu.png)
 
 ### Interpretación
 

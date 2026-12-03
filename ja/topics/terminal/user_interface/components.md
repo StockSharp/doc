@@ -2,7 +2,7 @@
 
 取引中は、市場、自分の注文、ポジションを把握する必要があります。そのために、[ワークスペース](workspace.md) には、領域の右端にある縦のバーのボタンでグラフィカルコンポーネントを追加します。ボタンを押すたびに、その種類のパネルがもう 1 つ開きます。
 
-![Terminal コンポーネント 00](../../../images/terminal_components_00.png)
+![Terminal コンポーネント 00](../../../images/terminal-components-00.png)
 
 - [銘柄](components/instruments.md) - 選択したすべての銘柄に関する情報を表示する銘柄テーブルです。
 - [Level 1](components/level_1.md) - 選択した銘柄の Level 1 の変更履歴を表示するテーブルです。

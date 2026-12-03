@@ -42,4 +42,4 @@ TWAP(current) = (TWAP(previous) * (n-1) + P(current)) / n
 
 where n is the number of observations in the TWAP window.
 
-![IndicatorTimeWeightedAveragePrice](../../../../images/indicator_time_weighted_average_price.png)
+![IndicatorTimeWeightedAveragePrice](../../../../images/indicator-time-weighted-average-price.png)

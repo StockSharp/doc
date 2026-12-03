@@ -1,8 +1,8 @@
 # Libro de órdenes agrupado
 
-![Designer Libro de órdenes agrupado 01](../../../../../../images/designer_grouped_orderbook_01.png)
+![Designer Libro de órdenes agrupado 01](../../../../../../images/designer-grouped-order-book-01.png)
 
-![Designer Libro de órdenes agrupado 00](../../../../../../images/designer_grouped_orderbook_00.png)
+![Designer Libro de órdenes agrupado 00](../../../../../../images/designer-grouped-order-book-00.png)
 
 El cubo agrupa los niveles de precio de cada lado del libro de órdenes y suma sus volúmenes. En el ejemplo, el rango de precios es 3. Las compras con volumen 1 a 100 y volumen 2 a 99 se muestran juntas con volumen 3 a 100.
 

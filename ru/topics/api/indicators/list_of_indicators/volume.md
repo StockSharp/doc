@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [VolumeIndicator](xref:StockSharp.Algo.Indicators.VolumeIndicator). 
 
-![График индикатора Объем](../../../../images/indicatorvolumeindicator.png)
+![График индикатора Объем](../../../../images/indicator-volume.png)
 
 ## См. также
 

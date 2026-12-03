@@ -2,7 +2,7 @@
 
 `LogMonitorWidget` zeigt das Arbeitsprotokoll an: links ein Baum der Quellen, rechts eine Tabelle der Meldungen der ausgewählten Quelle und ihres gesamten Teilbaums. Eine Meldung wird einmal gespeichert und trägt die Kennung der Quelle, die sie geschrieben hat; die Zahl der gespeicherten Zeilen ist begrenzt.
 
-![Protokoll mit Quellenbaum, Ebenenfilter und Meldungstabelle](../../../../images/javascript_controls_log_monitor.png)
+![Protokoll mit Quellenbaum, Ebenenfilter und Meldungstabelle](../../../../images/javascript-controls-log-monitor.png)
 
 ## Erstellen und aktualisieren
 

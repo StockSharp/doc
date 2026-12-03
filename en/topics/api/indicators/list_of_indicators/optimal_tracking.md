@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [OptimalTracking](xref:StockSharp.Algo.Indicators.OptimalTracking) class. 
 
-![IndicatorOptimalTracking](../../../../images/indicatoroptimaltracking.png)
+![IndicatorOptimalTracking](../../../../images/indicator-optimal-tracking.png)
 
 ## Recommended content
 

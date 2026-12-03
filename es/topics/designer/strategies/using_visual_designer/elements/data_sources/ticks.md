@@ -1,6 +1,6 @@
 # Ticks
 
-![Designer fuente de ticks](../../../../../../images/designer_ticks_00.png)
+![Designer fuente de ticks](../../../../../../images/designer-ticks-00.png)
 
 Este bloque se usa para recibir datos **Tick** para un instrumento.
 

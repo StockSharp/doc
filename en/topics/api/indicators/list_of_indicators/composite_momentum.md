@@ -55,7 +55,7 @@ The final CM value is an oscillator that can fluctuate in both positive and nega
 - **Momentum Loss**:
   - Decrease in the absolute value of CM in the trend direction may signal momentum loss and a potential reversal
 
-![indicator_composite_momentum](../../../../images/indicator_composite_momentum.png)
+![indicator_composite_momentum](../../../../images/indicator-composite-momentum.png)
 
 ## See Also
 

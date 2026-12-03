@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[GatorOscillator](xref:StockSharp.Algo.Indicators.GatorOscillator) クラスを使用する必要があります。
 
-![ゲーターオシレーターのチャート](../../../../images/indicatorgatoroscillator.png)
+![ゲーターオシレーターのチャート](../../../../images/indicator-gator-oscillator.png)
 
 ## 推奨コンテンツ
 

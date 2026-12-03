@@ -4,7 +4,7 @@
 
 Para utilizar o indicador, deve usar a classe [RelativeStrengthIndex](xref:StockSharp.Algo.Indicators.RelativeStrengthIndex).
 
-![Gráfico do indicador RSI](../../../../images/indicatorrelativestrengthindex.png)
+![Gráfico do indicador RSI](../../../../images/indicator-relative-strength-index.png)
 
 ## Conteúdo recomendado
 

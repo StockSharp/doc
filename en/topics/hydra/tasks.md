@@ -4,7 +4,7 @@ The tool is a repeating action at a specific time.
 
 The tools are collected in the **Tools** group on the **Tasks** panel on the left (see [User interface](user_interface.md)). Work with tools is the same as with sources - the tool can be added, deleted, edited, enabled\/disabled. To add the **Tool**, select the **Tools** item in the **File** menu. A corresponding window will appear in which you can select the required **Tool**.
 
-![hydra tasks](../../images/hydra_tasks.png)
+![hydra tasks](../../images/hydra-tasks.png)
 
 Currently, there are four classes of tasks in [Hydra](../hydra.md)
 

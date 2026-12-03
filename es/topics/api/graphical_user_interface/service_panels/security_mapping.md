@@ -1,6 +1,6 @@
 # Correspondencia de códigos de instrumentos
 
-![Captura de pantalla: tabla de correspondencias de códigos de instrumentos](../../../../images/gui_securitymappingpanel.png)
+![Captura de pantalla: tabla de correspondencias de códigos de instrumentos](../../../../images/gui-security-mapping-panel.png)
 
 [SecurityMappingPanel](xref:StockSharp.Xaml.SecurityMappingPanel) - una tabla de correspondencias entre el código del instrumento en el sistema y su código en un conector concreto. Resuelve el problema habitual: el mismo contrato se llama de forma distinta en cada proveedor de datos.
 

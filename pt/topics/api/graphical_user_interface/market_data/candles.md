@@ -1,6 +1,6 @@
 # Velas
 
-![Captura de tela: tabela de velas](../../../../images/gui_candlemessagegrid.png)
+![Captura de tela: tabela de velas](../../../../images/gui-candle-message-grid.png)
 
 [CandleMessageGrid](xref:StockSharp.Xaml.CandleMessageGrid) - uma tabela de velas. Mostra os preços de abertura, máxima, mínima e fechamento, os volumes, o open interest e o estado de cada vela.
 

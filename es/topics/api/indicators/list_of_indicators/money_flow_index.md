@@ -5,7 +5,7 @@ El indicador es un oscilador técnico para determinar las condiciones de sobreco
 
 Para utilizar el indicador, se debe utilizar la clase [MoneyFlowIndex](xref:StockSharp.Algo.Indicators.MoneyFlowIndex).
 
-![Gráfico del indicador Índice de flujo de dinero](../../../../images/indicatormoneyflowindex.png)
+![Gráfico del indicador Índice de flujo de dinero](../../../../images/indicator-money-flow-index.png)
 
 ## Véase también
 

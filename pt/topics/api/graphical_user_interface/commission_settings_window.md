@@ -2,7 +2,7 @@
 
 [CommissionWindow](xref:StockSharp.Xaml.CommissionWindow) - Uma janela especial para definir as regras de cobrança de comissão.
 
-![Captura de ecrã de Janela de definições de comissão](../../../images/api_comissionwindow.png)
+![Captura de ecrã de Janela de definições de comissão](../../../images/api-commission-settings-window.png)
 
 Abaixo está um exemplo do código para chamar uma janela para definir as regras de cobrança de comissão.
 

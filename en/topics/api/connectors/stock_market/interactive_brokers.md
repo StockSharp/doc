@@ -8,7 +8,7 @@ Before writing trading robots for this trading platform, read the links in [Conn
 
 1. You must allow connections from other programs (such as the trading algorithm on [S#](../../../api.md)). To do this, open the settings menu "File -\> Global configuration...". Select "Configuration -\> API -\> Settings" in the new window:
 
-   ![ib settings](../../../../images/ib_settings.png)
+   ![ib settings](../../../../images/interactive-brokers-settings.png)
 2. Turn on "Enable ActiveX and Socket Clients" mode.
 3. Also add the address of the computer that will run the algorithm (local address: 127.0.0.1). This eliminates the need to confirm the terminal connection permission each time you start the algorithm.
 

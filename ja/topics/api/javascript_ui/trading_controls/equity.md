@@ -2,7 +2,7 @@
 
 `EquityWidget` は、実行結果の累積 P&L を時系列のグラフとして描画します。パネルは識別子 `equity`（`ControlTypes.Equity`）で登録されており、カーブ自体は peer 依存関係として組み込まれる `@stocksharp/chart` のエンジンが描画します。
 
-![実行結果に基づくエクイティカーブ](../../../../images/javascript_controls_equity.png)
+![実行結果に基づくエクイティカーブ](../../../../images/javascript-controls-equity.png)
 
 ## 作成と更新
 

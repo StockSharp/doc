@@ -2,7 +2,7 @@
 
 Wenn Sie im Menü **Marktdaten** den Eintrag **Instrumente** wählen, erscheint das Panel **Instrumente**. Das Panel **Instrumente** zeigt alle verfügbaren Instrumente sowie deren Marktdaten an.
 
-![Instrumentenliste Bildschirmfoto](../../../images/hydra_securitiespanel_00.png)
+![Instrumentenliste Bildschirmfoto](../../../images/hydra-securities-panel-00.png)
 
 Am unteren Rand des Panels **Instrumente** befinden sich Schaltflächen, mit denen Sie Folgendes ausführen können:
 

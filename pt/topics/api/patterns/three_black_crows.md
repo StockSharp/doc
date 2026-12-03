@@ -10,7 +10,7 @@ Três corvos negros é um poderoso padrão de velas de reversão baixista, compo
 - Todas as três velas têm corpos relativamente longos e sombras curtas.
 - Forma-se numa tendência ascendente.
 
-![Padrão três corvos negros](../../../images/threeblackcrowspattern.png)
+![Padrão três corvos negros](../../../images/candle-pattern-three-black-crows.png)
 
 ### Interpretação
 

@@ -2,7 +2,7 @@
 
 `OptionDeskWidget` zeigt eine Serie einer Optionskette: links die Calls, rechts spiegelbildlich die Puts, dazwischen den Strike und den inneren Wert. Volumen, Open Interest und Volatilitäten werden nicht nur als Zahl, sondern auch als Balken ausgegeben, deshalb liest sich die Kette über ihre Form und nicht allein über die Werte.
 
-![Optionsdesk mit Call- und Put-Seite rund um die Strikes](../../../../images/javascript_controls_option_desk.png)
+![Optionsdesk mit Call- und Put-Seite rund um die Strikes](../../../../images/javascript-controls-option-desk.png)
 
 ## Erstellen und aktualisieren
 

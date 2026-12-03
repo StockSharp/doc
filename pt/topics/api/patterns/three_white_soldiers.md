@@ -10,7 +10,7 @@ Três soldados brancos é um poderoso padrão de velas de reversão altista, com
 - Todas as três velas têm corpos relativamente longos e sombras curtas.
 - Forma-se numa tendência descendente.
 
-![Padrão três soldados brancos](../../../images/threewhitesoldierspattern.png)
+![Padrão três soldados brancos](../../../images/candle-pattern-three-white-soldiers.png)
 
 ### Interpretação
 

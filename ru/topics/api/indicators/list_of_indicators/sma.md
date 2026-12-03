@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [SimpleMovingAverage](xref:StockSharp.Algo.Indicators.SimpleMovingAverage). 
 
-![График индикатора SMA](../../../../images/indicatorsimplemovingaverage.png)
+![График индикатора SMA](../../../../images/indicator-simple-moving-average.png)
 
 ## См. также
 

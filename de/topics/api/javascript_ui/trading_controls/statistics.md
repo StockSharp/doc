@@ -2,7 +2,7 @@
 
 `StatisticsWidget` ist eine Tabelle der Statistikparameter einer Strategie: Gewinn, Drawdown, Anzahl der Trades, Latenzen. Das Panel ist ausschließlich zum Lesen gedacht: eine Zeile je Parameter, wobei die Zeilen nach dem Bereich gruppiert sind, zu dem der jeweilige Parameter gehört.
 
-![Statistikpanel eines Laufs mit gruppierten Kennzahlen](../../../../images/javascript_controls_statistics.png)
+![Statistikpanel eines Laufs mit gruppierten Kennzahlen](../../../../images/javascript-controls-statistics.png)
 
 ## Erstellen und aktualisieren
 

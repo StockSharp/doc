@@ -85,7 +85,7 @@ R-Squared in Linear Regression can be interpreted as follows:
    - R² can yield different results on different timeframes
    - Comparing R² across timeframes can provide additional information about market structure
 
-![indicator_linear_reg_r_squared](../../../../images/indicator_linear_reg_rsquared.png)
+![indicator_linear_reg_r_squared](../../../../images/indicator-linear-reg-r-squared.png)
 
 ## See Also
 

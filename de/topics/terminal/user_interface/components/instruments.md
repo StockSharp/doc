@@ -2,9 +2,9 @@
 
 Die Komponente **Instrumente** (so lautet auch die Überschrift des Panels) ist eine Tabelle mit Instrumenten, die Informationen zu allen ausgewählten Instrumenten anzeigt.
 
-Um ein neues Instrument hinzuzufügen, klicken Sie auf die Schaltfläche ![Designer Schaltfläche Hinzufügen 00](../../../../images/designer_creation_tool_00.png). Es öffnet sich das Fenster zur Auswahl von Instrumenten: Es hat eine Suche und einen Filter nach Instrumenttyp und nach Börsensegment, und solange die Liste der Instrumente geladen wird, ist unter der Tabelle ein Ladebalken zu sehen. Die Schaltfläche **Instrumente löschen** entfernt die markierten Instrumente aus der Tabelle.
+Um ein neues Instrument hinzuzufügen, klicken Sie auf die Schaltfläche ![Designer Schaltfläche Hinzufügen 00](../../../../images/designer-creation-tool-00.png). Es öffnet sich das Fenster zur Auswahl von Instrumenten: Es hat eine Suche und einen Filter nach Instrumenttyp und nach Börsensegment, und solange die Liste der Instrumente geladen wird, ist unter der Tabelle ein Ladebalken zu sehen. Die Schaltfläche **Instrumente löschen** entfernt die markierten Instrumente aus der Tabelle.
 
-![Terminal Instrumente 00](../../../../images/terminal_securities_00.png)
+![Terminal Instrumente 00](../../../../images/terminal-securities-00.png)
 
 Das in der Tabelle markierte Instrument wird im Panel **Eigenschaften** desselben Arbeitsbereichs angezeigt. Wenn das Chart des Bereichs noch kein Instrument hat, für das es Orders platziert, wird das markierte Instrument dazu.
 

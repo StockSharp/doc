@@ -11,7 +11,7 @@ Suelo de pinzas es un patrón de velas de reversión alcista compuesto por dos v
 - Ambas velas tienen mínimos iguales o muy cercanos.
 - Se forma en una tendencia bajista.
 
-![Patrón de pinzas inferiores](../../../images/tweezerbottompattern.png)
+![Patrón de pinzas inferiores](../../../images/candle-pattern-tweezer-bottom.png)
 
 ### Interpretación
 

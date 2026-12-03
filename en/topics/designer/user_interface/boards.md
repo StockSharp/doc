@@ -2,7 +2,7 @@
 
 In the **Board editor** panel, you can create **Boards** and **Exchanges**, and view or customize existing ones.
 
-![Designer Boards](../../../images/designer_boards.png)
+![Designer Boards](../../../images/designer-boards.png)
 
 In [S#](../../api.md), instruments from different sources use a unified identifier consisting of the instrument code and the board code. The syntax is [**instrument code**]@[board code]. For example, for **AAPL** shares of the **NASDAQ** exchange, the identifier is **AAPL@NASDAQ**. Each instrument is attached to a specific board on which it is traded. However, the instrument can be traded on different boards. In this case, the board codes will be different. For each board, you can set up a work schedule with working days and weekends.
 

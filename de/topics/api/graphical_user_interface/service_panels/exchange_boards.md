@@ -1,6 +1,6 @@
 # Börsenplätze
 
-![Bildschirmfoto: Verzeichnis der Handelsplätze](../../../../images/gui_exchangeboardspanel.png)
+![Bildschirmfoto: Verzeichnis der Handelsplätze](../../../../images/gui-exchange-boards-panel.png)
 
 [ExchangeBoardsPanel](xref:StockSharp.Xaml.ExchangeBoardsPanel) - ein Verzeichnis der Handelsplätze [ExchangeBoard](xref:StockSharp.BusinessEntities.ExchangeBoard). Für jeden Platz werden Code, Börse, Zeitzone und Zeitplan festgelegt.
 

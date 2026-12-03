@@ -2,6 +2,6 @@
 
 Menú **Archivo \=\> Configuración del proxy**. (La opción **Servidor \=\> Configuración de red** corresponde a la configuración del [modo servidor](../server_mode/settings.md).)
 
-![Hydra configuración de proxy](../../../images/hydra_proxy_settings.png)
+![Hydra configuración de proxy](../../../images/hydra-proxy-settings.png)
 
 Permite configurar los ajustes del proxy.

@@ -2,7 +2,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed on the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings QuantFEED](../../../../../images/api_gui_settings_quantfeed.png)
+![API GUI Settings QuantFEED](../../../../../images/api-connector-quantfeed-settings.png)
 
 - **Address** - Server address.
 - **Login** - Login.

@@ -2,7 +2,7 @@
 
 [ContinuousSecurityWindow](xref:StockSharp.Xaml.ContinuousSecurityWindow) \- визуальный редактор для создания *непрерывных* ([ContinuousSecurity](xref:StockSharp.Algo.ContinuousSecurity)) инструментов. См. [Непрерывный фьючерс](../../instruments/continuous_futures.md). 
 
-![Снимок экрана: Непрерывный фьючерс](../../../../images/gui_continuoussecuritywindow.png)
+![Снимок экрана: Непрерывный фьючерс](../../../../images/gui-continuous-security-window.png)
 
 Этот компонент включает: 
 

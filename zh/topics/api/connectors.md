@@ -10,7 +10,7 @@
 
 让我们看看如何使用 [Connector](xref:StockSharp.Algo.Connector)。示例的源代码位于 Samples\/01\_Basic\/01\_ConnectAndDownloadInstruments 项目中。
 
-![MultiConnection 主界面](../../images/multiconnection_main.png)
+![MultiConnection 主界面](../../images/multi-connection-main.png)
 
 创建 [Connector](xref:StockSharp.Algo.Connector) 类的实例：
 
@@ -44,7 +44,7 @@ private void Setting_Click(object sender, RoutedEventArgs e)
 
 ```
 
-![API GUI 连接窗口](../../images/api_gui_connectorwindow.png)
+![API GUI 连接窗口](../../images/api-gui-connector-window.png)
 
 同样，你也可以直接从代码中添加连接（不使用图形窗口），方法是使用扩展方法 [TraderHelper.AddAdapter\<TAdapter\>](xref:StockSharp.Algo.TraderHelper.AddAdapter``1(StockSharp.Algo.Connector,System.Action{``0}))**(**[StockSharp.Algo.Connector](xref:StockSharp.Algo.Connector) connector, [System.Action\<TAdapter\>](xref:System.Action`1) init **)**：
 

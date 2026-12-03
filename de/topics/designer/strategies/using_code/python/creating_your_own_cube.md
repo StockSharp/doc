@@ -4,7 +4,7 @@
 
 Um einen Würfel aus Code zu erstellen, müssen Sie ihn im Ordner **Eigene Elemente** erstellen:
 
-![Designer Quellcode-Element 00](../../../../../images/designer_source_code_elem_00.png)
+![Designer Quellcode-Element 00](../../../../../images/designer-source-code-elem-00.png)
 
 Im folgenden Beispiel erbt der Würfel von der Klasse [DiagramExternalElement](xref:StockSharp.Diagram.DiagramExternalElement) und sieht so aus:
 
@@ -209,7 +209,7 @@ Wenn Sie die Auskommentierung der Eigenschaft entfernen, wird die Methode **Proz
 
 Um den resultierenden Würfel zum Schema hinzuzufügen, wählen Sie den erstellten Würfel in der Palette im Abschnitt **Eigene Elemente** aus:
 
-![Designer Quellcode-Element 01](../../../../../images/designer_source_code_elem_01.png)
+![Designer Quellcode-Element 01](../../../../../images/designer-source-code-elem-01.png)
 
 > [!WARNING]
 > Würfel aus Python-Code können nicht in Strategien verwendet werden, die in Python-Code erstellt wurden. Sie können nur in Strategien verwendet werden, die [aus Würfeln](../../using_visual_designer.md) erstellt wurden.

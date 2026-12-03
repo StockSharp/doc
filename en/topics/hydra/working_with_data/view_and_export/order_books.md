@@ -1,8 +1,8 @@
 # Order books
 
-In the window that appears, select the securities, the required time interval and click the ![hydra find](../../../../images/hydra_find.png) button:
+In the window that appears, select the securities, the required time interval and click the ![hydra find](../../../../images/hydra-find.png) button:
 
-![hydra export depth](../../../../images/hydra_export_depth.png)
+![hydra export depth](../../../../images/hydra-export-depth.png)
 
 The slider selects which of the loaded order books is shown. When it reaches the last loaded order book, the next ones are loaded.
 

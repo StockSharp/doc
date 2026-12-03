@@ -2,7 +2,7 @@
 
 Para todos los productos [S#](../../../../api.md), la configuración gráfica de la conexión se realiza en la [Ventana de configuración de conexión](../../../graphical_user_interface/connection_settings_window.md):
 
-![Configuración de API GUI Interactive Brokers](../../../../../images/api_gui_settings_interactivebrokers.png)
+![Configuración de API GUI Interactive Brokers](../../../../../images/api-connector-interactive-brokers-settings.png)
 
 - **dirección** - Dirección TWS.
 - **Identificador** - ID único. Se usa cuando varios clientes están conectados a un terminal o gateway.

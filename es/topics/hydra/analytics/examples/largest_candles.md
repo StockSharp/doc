@@ -2,7 +2,7 @@
 
 El script "Velas más grandes" está diseñado para identificar velas con el volumen máximo y la mayor longitud de cuerpo en los gráficos de instrumentos financieros seleccionados durante un período dado. Esta herramienta permite a operadores y analistas identificar eventos de mercado significativos y la reacción de los participantes del mercado.
 
-![Velas más grandes](../../../../images/hydra_analytics_big_candle.png)
+![Velas más grandes](../../../../images/hydra-analytics-big-candle.png)
 
 ## Funciones clave
 

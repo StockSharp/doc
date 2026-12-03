@@ -2,7 +2,7 @@
 
 `SurfaceWidget` shows the results of a parameter sweep as a three-dimensional landscape: one metric over two discrete axes, where the value of the metric sets both the height and the color. The control takes the same data as the [optimization heatmap](optimization_heatmap.md), so one set of results can be shown as a flat map, as a surface, or as both at once.
 
-![Optimization surface: the result as a landscape over two parameters](../../../../images/javascript_controls_optimization_surface.png)
+![Optimization surface: the result as a landscape over two parameters](../../../../images/javascript-controls-optimization-surface.png)
 
 ## Creating and updating
 

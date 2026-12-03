@@ -4,15 +4,15 @@
 
 1. Для того чтобы присоединиться к процессу и начать отладку DLL стратегии, необходимо, чтобы она была загружена в память. Загрузка DLL в память происходит после [добавления стратегии](../using_dll.md). После загрузки DLL в память можно будет присоединиться к процессу.
 
-![Designer создание DLL-стратегии 01](../../../../images/designer_creation_strategy_dll_01.png)
+![Designer создание DLL-стратегии 01](../../../../images/designer-creation-strategy-dll-01.png)
 
 2. В Visual Studio выбрать пункт **Отладка \-\> Присоединить к процессу**.
 
-![Designer отладка DLL-кубика в Visual Studio 00](../../../../images/designer_debugging_dll_using_visual_studio_00.png)
+![Designer отладка DLL-кубика в Visual Studio 00](../../../../images/designer-debugging-dll-using-visual-studio-00.png)
 
 3. В диалоговом окне **Присоединение к процессу** найти в списке **Доступные процессы** процесс **Designer.exe**, к которому требуется присоединиться.
 
-![Designer отладка DLL-кубика в Visual Studio 01](../../../../images/designer_debugging_dll_using_visual_studio_01.png)
+![Designer отладка DLL-кубика в Visual Studio 01](../../../../images/designer-debugging-dll-using-visual-studio-01.png)
 
 Если процесс выполняется с другой учетной записи пользователя, необходимо установить флажок **Показать процессы всех пользователей**.
 
@@ -22,15 +22,15 @@
 - В диалоговом окне **Выбор типа кода** нажать кнопку **Выполнять** отладку кода следующих типов и выберите типы для отладки.
 - Нажать кнопку ОК.
 
-![Designer отладка DLL-кубика в Visual Studio 02](../../../../images/designer_debugging_dll_using_visual_studio_02.png)
+![Designer отладка DLL-кубика в Visual Studio 02](../../../../images/designer-debugging-dll-using-visual-studio-02.png)
 
 5. Нажать кнопку Присоединить.
 
-6. В Visual Studio в коде необходимо расставить точки останова. Если точки останова красные и заполненные красным ![Designer отладка DLL-кубика в Visual Studio 03](../../../../images/designer_debugging_dll_using_visual_studio_03.png) (и Студия в режиме отладки) то значит загрузилась именно та версия dll. А если точки останова красные и заполненные белым ![Designer отладка DLL-кубика в Visual Studio 04](../../../../images/designer_debugging_dll_using_visual_studio_04.png) (и Студия в режиме отладки), то значит загрузилась не та версия dll.
+6. В Visual Studio в коде необходимо расставить точки останова. Если точки останова красные и заполненные красным ![Designer отладка DLL-кубика в Visual Studio 03](../../../../images/designer-debugging-dll-using-visual-studio-03.png) (и Студия в режиме отладки) то значит загрузилась именно та версия dll. А если точки останова красные и заполненные белым ![Designer отладка DLL-кубика в Visual Studio 04](../../../../images/designer-debugging-dll-using-visual-studio-04.png) (и Студия в режиме отладки), то значит загрузилась не та версия dll.
 
 7. В примере точка останова стоит в первой строчке метода **public void ProcessCandle(Candle candle)**. При запуске стратегии в [Designer](../../../designer.md), как только в DLL начнут передаваться значения свечей, в Visual Studio произойдет остановка в месте установки точки останова. Далее можно будет отследить ход выполнения кода:
 
-![Designer отладка DLL-кубика в Visual Studio 05](../../../../images/designer_debugging_dll_using_visual_studio_05.png)
+![Designer отладка DLL-кубика в Visual Studio 05](../../../../images/designer-debugging-dll-using-visual-studio-05.png)
 
 > [!WARNING] 
 > При остановке кода в отладчике происходит приостановка исполнения всех процессов внутри программы **Designer**. Если программа подключена к реальным торгам, то в случае длительной остановки под отладчиком будут происходить разрывы подключений.

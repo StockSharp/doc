@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [Trough](xref:StockSharp.Algo.Indicators.Trough) class. 
 
-![IndicatorTrough](../../../../images/indicatortrough.png)
+![IndicatorTrough](../../../../images/indicator-trough.png)
 
 ## Recommended content
 

@@ -2,7 +2,7 @@
 
 During trading, you need to see the market, your orders and positions. For this, graphical components are added to the [workspace](workspace.md) — with the buttons of the vertical strip at the right edge of the area. Each click opens one more panel of this kind.
 
-![Terminal component buttons](../../../images/terminal_components_00.png)
+![Terminal component buttons](../../../images/terminal-components-00.png)
 
 - [Instruments](components/instruments.md) - a table with instruments that displays information about all selected instruments.
 - [Level 1](components/level_1.md) - a table with a history of changing Level 1 for the selected instruments.

@@ -8,11 +8,11 @@ Tatsächlich erfolgt die Verbindung zur Quelle über [Hydra](../../hydra.md), mi
 
 Um den Servermodus von [Hydra](../../hydra.md) zu aktivieren, wählen Sie im Menü **Server** den Eintrag **Servermodus**.
 
-![Einstellungen Bildschirmfoto 1](../../../images/hydra_server_menu.png)
+![Einstellungen Bildschirmfoto 1](../../../images/hydra-server-menu.png)
 
 Wählen Sie danach im selben Menü den Eintrag **Netzwerkeinstellungen** — es öffnet sich das Einstellungsfenster für den Servermodus.
 
-![Einstellungen Bildschirmfoto 2](../../../images/hydra_server.png)
+![Einstellungen Bildschirmfoto 2](../../../images/hydra-server.png)
 
 **Hydra-Server**
 
@@ -40,7 +40,7 @@ Wählen Sie danach im selben Menü den Eintrag **Netzwerkeinstellungen** — es 
 
 Wenn Sie **Autorisierung** auf einen anderen Wert als **Anonym** setzen und den **Servermodus** einschalten, wird im Menü **Server** der Eintrag **Benutzer** verfügbar, der das Fenster **Benutzer** öffnet.
 
-![Einstellungen Bildschirmfoto 3](../../../images/hydra_users.png)
+![Einstellungen Bildschirmfoto 3](../../../images/hydra-users.png)
 
 Auf der linken Seite des Fensters befindet sich die Liste der Benutzer: **Hinzufügen** legt einen neuen an, **Löschen** entfernt den ausgewählten, **Speichern** schreibt die Änderungen. Rechts stehen die E-Mail-Adresse und das Passwort des ausgewählten Benutzers, die Adressen, von denen aus er sich verbinden darf, und seine Rechte: Jedes Recht wird mit einem Kontrollkästchen markiert, und **Alles auswählen** und **Alles abwählen** markieren alle auf einmal oder heben die Markierung auf.
 

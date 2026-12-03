@@ -2,7 +2,7 @@
 
 对于所有 [S#](../../../../api.md) 产品，连接的图形化配置在 [连接设置窗口](../../../graphical_user_interface/connection_settings_window.md) 上进行：
 
-![API GUI 设置融合 (Blackwood)](../../../../../images/api_gui_settings_fusion.png)
+![API GUI 设置融合 (Blackwood)](../../../../../images/api-connector-fusion-settings.png)
 
 - **登录名** \- 登录。
 - **密码** \- 密码。

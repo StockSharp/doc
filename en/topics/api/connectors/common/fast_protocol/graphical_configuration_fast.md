@@ -2,7 +2,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed on the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings FAST](../../../../../images/api_gui_settings_fast.png)
+![API GUI Settings FAST](../../../../../images/api-connector-fast-settings.png)
 
 - **Dialect** - Dialect FAST protocol. Must be set as a first parameter. After selecting, the next parameter (**FAST settings**) will contain the specified dialect IP addresses.
 - **FAST settings** - Dialect's (selected in prev param) IP addresses and ports. You can use the following option for quick settings load.

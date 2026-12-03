@@ -2,7 +2,7 @@
 
 [OrderWindow](xref:StockSharp.Xaml.OrderWindow) - Fenster zum Erstellen eines Auftrags.
 
-![Erstellen eines neuen Auftrags – Bildschirmfoto](../../../../images/gui_orderwindow.png)
+![Erstellen eines neuen Auftrags – Bildschirmfoto](../../../../images/gui-order-window.png)
 
 Wenn die Verbindung das Registrieren eines bedingten Auftrags (Stop-Loss, Take-Profit) unterstützt, können Sie in diesem Fenster einen bedingten Auftrag mit erweiterten Bedingungen registrieren, indem Sie das Flag **Erweiterte Bedingungen** setzen.
 

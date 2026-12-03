@@ -1,6 +1,6 @@
 ﻿# Random Value
 
-![Designer Random 00](../../../../../../images/designer_random_00.png)
+![Designer Random 00](../../../../../../images/designer-random-00.png)
 
 This block is used to generate a random value.
 
@@ -17,7 +17,7 @@ This block is used to generate a random value.
 - **Min** - the minimum permissible value boundary.
 - **Max** - the maximum permissible value boundary.
 
-![Designer Random 01](../../../../../../images/designer_random_01.png)
+![Designer Random 01](../../../../../../images/designer-random-01.png)
 
 ## See Also
 

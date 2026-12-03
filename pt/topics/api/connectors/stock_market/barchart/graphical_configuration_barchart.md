@@ -2,7 +2,7 @@
 
 Para todos os produtos [S#](../../../../api.md), a configuração gráfica da ligação é efetuada na [Janela de definições de ligação](../../../graphical_user_interface/connection_settings_window.md):
 
-![Configurações da API GUI Barchart](../../../../../images/api_gui_settings_barchart.png)
+![Configurações da API GUI Barchart](../../../../../images/api-connector-barchart-settings.png)
 
 - **nome de utilizador** - Nome de utilizador.
 - **palavra-passe** - Palavra-passe.

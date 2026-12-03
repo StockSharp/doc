@@ -9,7 +9,7 @@
 - 表示多方和空方之间的平衡。
 - 反映市场犹豫不决和潜在的趋势变化。
 
-![陀螺图案](../../../images/spinningtop.png)
+![陀螺图案](../../../images/candle-pattern-spinning-top.png)
 
 ### 解释
 

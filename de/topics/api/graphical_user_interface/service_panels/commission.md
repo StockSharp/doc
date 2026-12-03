@@ -1,6 +1,6 @@
 # Provisionsregeln
 
-![Bildschirmfoto: Tabelle der Provisionsregeln](../../../../images/gui_commissionpanel.png)
+![Bildschirmfoto: Tabelle der Provisionsregeln](../../../../images/gui-commission-panel.png)
 
 [CommissionPanel](xref:StockSharp.Xaml.CommissionPanel) - eine Tabelle der Provisionsregeln. Jede Zeile ist eine [ICommissionRule](xref:StockSharp.Algo.Commissions.ICommissionRule)\-Regel: je Abschluss, je Volumen, je Umsatz oder als Prozentsatz der Summe.
 

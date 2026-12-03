@@ -1,6 +1,6 @@
 # Ajustes de importación
 
-![Captura de pantalla: panel de ajustes de importación desde archivo](../../../../images/gui_importsettingspanel.png)
+![Captura de pantalla: panel de ajustes de importación desde archivo](../../../../images/gui-import-settings-panel.png)
 
 [ImportSettingsPanel](xref:StockSharp.Xaml.ImportSettingsPanel) - un panel que configura la importación de datos desde un archivo de texto. Define el separador, el formato de fecha y hora, la codificación y, sobre todo, el conjunto y el orden de las columnas.
 

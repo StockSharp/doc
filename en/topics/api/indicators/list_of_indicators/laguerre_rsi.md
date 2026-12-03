@@ -91,7 +91,7 @@ Laguerre RSI is interpreted similarly to traditional RSI, but with its increased
    - For faster signals - increase Gamma (closer to 0.9)
    - For smoother signals - decrease Gamma (closer to 0.1)
 
-![indicator_laguerre_rsi](../../../../images/indicator_laguerre_rsi.png)
+![indicator_laguerre_rsi](../../../../images/indicator-laguerre-rsi.png)
 
 ## See Also
 

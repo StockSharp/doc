@@ -2,7 +2,7 @@
 
 The [Hydra](../hydra.md) window consists of a menu, a command bar below it, the **Tasks** and **Analytics** panels on the left, the **Logs** panel at the bottom and documents in the center: panels of sources, tools and market data. At the bottom of the window is the status bar.
 
-![Hydra window with its main parts](../../images/hydra_user_interface_00.png)
+![Hydra window with its main parts](../../images/hydra-user-interface-00.png)
 
 ## Menu
 
@@ -23,7 +23,7 @@ Below the menu is the command bar with the most frequent actions: **Start / stop
 
 On the **Tasks** panel on the left, the tasks are arranged in the **Sources** and **Tools** groups. A group shows the number of its tasks and the **+** button that adds a new one. A task shows a dot (green if the task is enabled), an icon, a name, a line with its current state and a switch; the clock icon shows that the task has working time set. A double-click opens the task panel, and a right-click opens a menu with the **Open** and **Delete** items.
 
-![Tasks panel with sources and tools](../../images/hydra_user_interface_01.png)
+![Tasks panel with sources and tools](../../images/hydra-user-interface-01.png)
 
 While nothing is open in the center of the window, a welcome screen with the **Add sources** and **Add tools** buttons is shown there.
 
@@ -33,7 +33,7 @@ While a long operation is in progress — for example, a large storage is being 
 
 Above the instruments table of a source are the search, the **Enabled** switch, the buttons for adding, deleting and editing instruments, **Add ALL@** (all instruments of the source at once), date synchronization, going to the data and to the storage folder, collapsing and expanding rows. The settings tab has a connection check button and the source description, and the **Selected security** tab shows the properties of the instrument selected in the table.
 
-![Source panel with the instruments table](../../images/hydra_user_interface_02.png)
+![Source panel with the instruments table](../../images/hydra-user-interface-02.png)
 
 ## Status bar
 

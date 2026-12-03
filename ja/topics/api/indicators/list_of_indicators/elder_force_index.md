@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[ElderForceIndex](xref:StockSharp.Algo.Indicators.ElderForceIndex) クラスを使用する必要があります。
 
-![エルダー・フォース指数のチャート](../../../../images/indicatorelderforceindex.png)
+![エルダー・フォース指数のチャート](../../../../images/indicator-elder-force-index.png)
 
 ## 推奨コンテンツ
 

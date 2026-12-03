@@ -2,7 +2,7 @@
 
 Für alle [S#](../../../../api.md)-Produkte erfolgt die grafische Konfiguration der Verbindung im [Fenster für Verbindungseinstellungen](../../../graphical_user_interface/connection_settings_window.md):
 
-![API-GUI-Einstellungen Bitexbook](../../../../../images/api_gui_settings_bitexbook.png)
+![API-GUI-Einstellungen Bitexbook](../../../../../images/api-connector-bitexbook-settings.png)
 
 - **Schlüssel** - Schlüssel.
 - **Geheimnis** - Geheimnis.

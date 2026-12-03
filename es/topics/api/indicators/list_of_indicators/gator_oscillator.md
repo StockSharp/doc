@@ -4,7 +4,7 @@
 
 Para utilizar el indicador, debe utilizar la clase [GatorOscillator](xref:StockSharp.Algo.Indicators.GatorOscillator).
 
-![Gráfico del indicador oscilador Gator](../../../../images/indicatorgatoroscillator.png)
+![Gráfico del indicador oscilador Gator](../../../../images/indicator-gator-oscillator.png)
 
 ## Contenido recomendado
 

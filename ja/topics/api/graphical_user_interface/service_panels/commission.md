@@ -1,6 +1,6 @@
 # 手数料ルール
 
-![スクリーンショット: 手数料ルールのテーブル](../../../../images/gui_commissionpanel.png)
+![スクリーンショット: 手数料ルールのテーブル](../../../../images/gui-commission-panel.png)
 
 [CommissionPanel](xref:StockSharp.Xaml.CommissionPanel) - 手数料ルールのテーブルです。各行は [ICommissionRule](xref:StockSharp.Algo.Commissions.ICommissionRule) ルールで、約定ごと、数量ごと、売買代金ごと、金額に対する割合などを指定します。
 

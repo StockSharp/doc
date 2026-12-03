@@ -4,7 +4,7 @@ A página **Meus produtos** abre-se com o separador com o mesmo nome na parte su
 
 A página destina-se a quem publica os seus próprios produtos na [loja](https://stocksharp.com/pt/store/): robôs, indicadores, conectores. Um comprador não precisa dela: a instalação e a atualização estão descritas nas secções [Instalar e remover aplicações](install_and_remove_apps.md) e [Atualizar aplicações](update_apps.md).
 
-![instalador: os meus produtos](../../images/installer_my_products.png)
+![instalador: os meus produtos](../../images/installer-my-products.png)
 
 ## Ficha do produto
 

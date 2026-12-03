@@ -4,7 +4,7 @@
 
 Um den Indikator verwenden zu können, müssen Sie die Klasse [PriceVolumeTrend](xref:StockSharp.Algo.Indicators.PriceVolumeTrend) verwenden.
 
-![PVT Diagramm](../../../../images/indicatorpvt.png)
+![PVT Diagramm](../../../../images/indicator-pvt.png)
 
 ## Empfohlene Inhalte
 

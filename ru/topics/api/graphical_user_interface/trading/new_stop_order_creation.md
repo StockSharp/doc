@@ -5,7 +5,7 @@
 
 [OrderConditionalWindow](xref:StockSharp.Xaml.OrderConditionalWindow) \- окно для создания условной заявки. 
 
-![Снимок экрана: Ввод стоп\-заявки](../../../../images/gui_orderconditionalwindow.png)
+![Снимок экрана: Ввод стоп\-заявки](../../../../images/gui-conditional-order-window.png)
 
 **Основные свойства**
 

@@ -6,7 +6,7 @@
 
 在 **价值** 列表中选择要绘制的内容：**盈亏**、**Delta**、**伽玛**、**西塔**、**维加** 或 **罗**。图表下方是按标的资产价格列出的数值表：**价格**、当前盈亏、**到期** 时的盈亏以及希腊字母指标。
 
-![Terminal 持仓图表选项 00](../../../../images/terminal_graph_options_positions_00.png)
+![Terminal 持仓图表选项 00](../../../../images/terminal-graph-options-positions-00.png)
 
 ## 推荐内容
 

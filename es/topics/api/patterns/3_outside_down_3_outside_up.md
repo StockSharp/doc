@@ -17,7 +17,7 @@ Este patrón de velas alcista tiene las siguientes características:
 3. La segunda vela es alcista con un cuerpo largo y envuelve completamente a la primera vela.
 4. La tercera vela es alcista con un cierre más alto que el de la segunda vela.
 
-![Captura de Patrón Tres exteriores bajistas y Tres exteriores alcistas 1](../../../images/indicatorpattern3ou.png)
+![Captura de Patrón Tres exteriores bajistas y Tres exteriores alcistas 1](../../../images/indicator-pattern-three-outside-up.png)
 
 ### Tres exteriores bajistas
 
@@ -30,7 +30,7 @@ Esta variación del patrón es un modelo de velas bajista con las siguientes car
 
 La primera vela significa el comienzo del fin de la tendencia predominante, ya que la segunda vela envuelve a la primera. La tercera vela significa entonces una aceleración de la reversión.
 
-![Captura de Patrón Tres exteriores bajistas y Tres exteriores alcistas 2](../../../images/indicatorpattern3od.png)
+![Captura de Patrón Tres exteriores bajistas y Tres exteriores alcistas 2](../../../images/indicator-pattern-three-outside-down.png)
 
 ## Véase también
 

@@ -9,7 +9,7 @@ Harami baixista é um padrão de velas de reversão composto por duas velas que 
 - O corpo da segunda vela está completamente contido dentro do corpo da primeira vela (O < pC) e (C > pO).
 - Forma-se numa tendência ascendente.
 
-![Padrão harami de baixa](../../../images/bearishharamipattern.png)
+![Padrão harami de baixa](../../../images/candle-pattern-bearish-harami.png)
 
 ### Interpretação
 

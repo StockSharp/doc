@@ -2,7 +2,7 @@
 
 `OptimizationHeatmapWidget` draws one metric over two parameters: the values of the first parameter run horizontally, those of the second vertically, and at the intersection lies a cell colored by what that pair of parameters produced. The control knows nothing about the optimization itself — a map of a metric over two axes looks the same however the pairs were computed — so the pairs are supplied by the host together with the axis and metric captions.
 
-![Optimization heatmap over two parameters](../../../../images/javascript_controls_optimization_heatmap.png)
+![Optimization heatmap over two parameters](../../../../images/javascript-controls-optimization-heatmap.png)
 
 ## Creating and updating
 

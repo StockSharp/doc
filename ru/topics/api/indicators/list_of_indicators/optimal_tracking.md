@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [OptimalTracking](xref:StockSharp.Algo.Indicators.OptimalTracking).
 
-![График индикатора оптимальное отслеживание](../../../../images/indicatoroptimaltracking.png)
+![График индикатора оптимальное отслеживание](../../../../images/indicator-optimal-tracking.png)
 
 ## См. также
 

@@ -1,6 +1,6 @@
 # Hydra
 
-![hydra main](../images/hydra_main.png)
+![hydra main](../images/hydra-main-window.png)
 
 **Hydra** automatically downloads market data from different sources and stores it locally. It supports instruments, candles, tick trades, order books, and other data types. Data can be stored in the special **Hydra** binary format (BIN), which provides high compression, or in CSV format for analysis in other programs.
 

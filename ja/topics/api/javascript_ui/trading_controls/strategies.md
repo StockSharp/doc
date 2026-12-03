@@ -2,7 +2,7 @@
 
 `StrategiesWidget` は実行中のストラテジーの一覧を表示します。ストラテジー 1 つにつき 1 行で、状態、取引モード、ポジション、注文と約定のカウンター、損益、操作ボタンを並べます。コントロールの識別子は `strategies`（`ControlTypes.Strategies`）で、静的プロパティ `StrategiesWidget.TYPE` からも取得できます。
 
-![状態、ポジション、PnL、損益カーブを表示したストラテジー一覧](../../../../images/javascript_controls_strategies.png)
+![状態、ポジション、PnL、損益カーブを表示したストラテジー一覧](../../../../images/javascript-controls-strategies.png)
 
 ## 作成と更新
 

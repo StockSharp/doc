@@ -2,7 +2,7 @@
 
 [StockSharp JS トレーディングチャート](https://github.com/StockSharp/JS-Charts) は、依存関係のないスタンドアロンなブラウザ用チャートライブラリです。[@stocksharp/chart](https://www.npmjs.com/package/@stocksharp/chart) として npm に公開されており、StockSharp Web ターミナルで使用されている `sschart` キャンバスエンジンを同梱しています。動作するバージョンは[ライブデモ](https://stocksharp.github.io/JS-Charts/demo/)で確認できます。
 
-![StockSharp JavaScript トレーディングチャート](../../../images/javascript_charts.jpg)
+![StockSharp JavaScript トレーディングチャート](../../../images/javascript-charts.jpg)
 
 `StockSharp.Xaml.Charting` の Windows コンポーネントとは異なり、このライブラリはブラウザ上で動作し、HTML の `canvas` に直接描画します。エンジンは `SSChart` グローバル（`dist/sschart.js` から）を通じて公開され、npm パッケージから ECMAScript モジュールとしてインポートすることもできます（`import { createChart, CandlestickSeries } from '@stocksharp/chart'`）。
 

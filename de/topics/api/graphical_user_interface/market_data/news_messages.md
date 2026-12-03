@@ -1,8 +1,8 @@
 # Nachrichten als Meldungen
 
-![Bildschirmfoto: Tabelle der Nachrichtenmeldungen](../../../../images/gui_newsmessagegrid.png)
+![Bildschirmfoto: Tabelle der Nachrichtenmeldungen](../../../../images/gui-news-message-grid.png)
 
-![Bildschirmfoto: Nachrichtenpanel mit dem Text der ausgewählten Nachricht](../../../../images/gui_newsmessagepanel.png)
+![Bildschirmfoto: Nachrichtenpanel mit dem Text der ausgewählten Nachricht](../../../../images/gui-news-message-panel.png)
 
 [NewsMessageGrid](xref:StockSharp.Xaml.NewsMessageGrid) - eine Nachrichtentabelle, die mit [NewsMessage](xref:StockSharp.Messages.NewsMessage)\-Meldungen statt mit Geschäftsobjekten arbeitet. Sie zeigt Zeit, Quelle, Kennung, Überschrift und den Link auf den vollständigen Text.
 

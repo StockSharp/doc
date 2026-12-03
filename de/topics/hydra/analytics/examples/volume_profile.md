@@ -2,7 +2,7 @@
 
 Das Skript "Volumenprofil" dient als Werkzeug zur Analyse der Verteilung des Handelsvolumens über Preisniveaus in einem ausgewählten Zeitraum. Es ermöglicht Tradern und quantitativen Analysten, zu visualisieren und zu untersuchen, wo die wichtigste Handelsaktivität bezogen auf Preisniveaus konzentriert war.
 
-![Volumenprofil](../../../../images/hydra_analytics_volume_profile.png)
+![Volumenprofil](../../../../images/hydra-analytics-volume-profile.png)
 
 ## Funktionsbeschreibung
 

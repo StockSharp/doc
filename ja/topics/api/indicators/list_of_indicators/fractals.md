@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[Fractals](xref:StockSharp.Algo.Indicators.Fractals) クラスを使用する必要があります。
 
-![フラクタルのチャート](../../../../images/indicatorfractals.png)
+![フラクタルのチャート](../../../../images/indicator-fractals.png)
 
 ## 推奨コンテンツ
 

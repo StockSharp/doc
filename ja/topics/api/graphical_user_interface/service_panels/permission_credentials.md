@@ -1,6 +1,6 @@
 # アカウントと権限
 
-![スクリーンショット: アカウントと権限のテーブル](../../../../images/gui_permissioncredentialspanel.png)
+![スクリーンショット: アカウントと権限のテーブル](../../../../images/gui-permission-credentials-panel.png)
 
 [PermissionCredentialsPanel](xref:StockSharp.Xaml.PermissionCredentialsPanel) - アクセス権限付きのサーバーアカウント一覧です。各エントリについて、データのダウンロード、編集、発注、サーバー管理といった操作の可否を指定します。
 

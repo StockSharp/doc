@@ -11,7 +11,7 @@
 - 5 本目のローソク足は 1 本目のローソク足の高値を上抜け、より高い位置で引ける。
 - 上昇トレンドで形成される。
 
-![上昇三法 パターン](../../../images/risingthreemethodspattern.png)
+![上昇三法 パターン](../../../images/candle-pattern-rising-three-methods.png)
 
 ### 解釈
 

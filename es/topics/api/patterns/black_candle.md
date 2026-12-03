@@ -9,7 +9,7 @@ Vela negra (vela bajista) es un patrón de velas clásico que se forma cuando el
 - Indica el predominio de vendedores sobre compradores.
 - El tamaño del cuerpo de la vela muestra la fuerza del movimiento bajista.
 
-![Patrón de vela negra](../../../images/blackcandlepattern.png)
+![Patrón de vela negra](../../../images/candle-pattern-black-candle.png)
 
 ### Interpretación
 

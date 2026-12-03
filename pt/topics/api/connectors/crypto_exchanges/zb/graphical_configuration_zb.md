@@ -5,7 +5,7 @@
 
 Para todos os produtos [S#](../../../../api.md), a configuração gráfica da ligação é efetuada na [Janela de definições de ligação](../../../graphical_user_interface/connection_settings_window.md):
 
-![Configurações da API GUI ZBCOM](../../../../../images/api_gui_settings_zbcom.png)
+![Configurações da API GUI ZBCOM](../../../../../images/api-connector-zbcom-settings.png)
 
 - **chave** - Chave.
 - **segredo** - Segredo.

@@ -21,7 +21,7 @@ AO - Indikator [Awesome-Oszillator](ao.md).
 
 Die Parameter werden als Werte der SMA-Perioden festgelegt.
 
-![A/D Diagramm](../../../../images/indicatoracceleration.png)
+![A/D Diagramm](../../../../images/indicator-acceleration.png)
 
 ## Siehe auch
 

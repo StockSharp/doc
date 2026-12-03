@@ -1,6 +1,6 @@
 # Comparação
 
-![Captura de ecrã de Comparação](../../../../../../images/designer_comparison_00.png)
+![Captura de ecrã de Comparação](../../../../../../images/designer-comparison-00.png)
 
 Um elemento é usado para comparar dois objetos de entrada.
 

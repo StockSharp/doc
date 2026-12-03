@@ -1,6 +1,6 @@
 # Strategiestatistik
 
-![Bildschirmfoto: Tabelle der Statistikparameter](../../../../images/gui_statisticparametergrid.png)
+![Bildschirmfoto: Tabelle der Statistikparameter](../../../../images/gui-statistic-parameter-grid.png)
 
 [StatisticParameterGrid](xref:StockSharp.Xaml.StatisticParameterGrid) - eine Tabelle der Statistikparameter [IStatisticParameter](xref:StockSharp.Algo.Statistics.IStatisticParameter) einer einzelnen Strategie. Die Parameter sind nach Kategorien gruppiert (Trades, Orders, Rendite, Drawdown), und jede Zeile zeigt den Namen, den aktuellen Wert und die Beschreibung.
 

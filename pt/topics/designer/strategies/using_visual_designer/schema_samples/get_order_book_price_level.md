@@ -2,7 +2,7 @@
 
 Este esquema lê o preço do quinto nível de compra.
 
-![Designer modelo de eventos 00](../../../../../images/designer_event_model_00.png)
+![Designer modelo de eventos 00](../../../../../images/designer-event-model-00.png)
 
 Ligue a saída do [Livro de ofertas](../elements/market_depths/order_book.md) a um [Conversor](../elements/converters/converter.md) do tipo **Livro de ofertas**.
 

@@ -1,6 +1,6 @@
 # Order Log
 
-![GUI orderlog](../../../../images/gui_orderlog.png)
+![GUI orderlog](../../../../images/gui-order-log.png)
 
 [OrderLogGrid](xref:StockSharp.Xaml.OrderLogGrid) - a graphical component for displaying the order log ([OrderLogItem](xref:StockSharp.BusinessEntities.OrderLogItem)).
 

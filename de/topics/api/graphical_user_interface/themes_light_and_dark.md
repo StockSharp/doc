@@ -4,11 +4,11 @@ Alle grafischen S#-Komponenten sind in zwei Themes gestaltet \- einem hellen und
 
 Helles Theme:
 
-![API GUI Themen 01](../../../images/api_gui_thems_01.png)
+![API GUI Themen 01](../../../images/api-gui-light-theme.png)
 
 Dunkles Theme:
 
-![API GUI Themen 02](../../../images/api_gui_thems_02.png)
+![API GUI Themen 02](../../../images/api-gui-dark-theme.png)
 
 Zum Festlegen des Themes genügt eine Zeile:
 

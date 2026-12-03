@@ -2,7 +2,7 @@
 
 `StatisticsWidget` is a table of strategy statistics: profit, drawdown, trade counts, latencies. The panel is read-only: one row per parameter, with rows grouped by the area the parameter belongs to.
 
-![Run statistics panel with grouped metrics](../../../../images/javascript_controls_statistics.png)
+![Run statistics panel with grouped metrics](../../../../images/javascript-controls-statistics.png)
 
 ## Creating and updating
 

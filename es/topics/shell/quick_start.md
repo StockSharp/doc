@@ -12,7 +12,7 @@ No hace falta ninguna configuración previa: el proyecto se ejecuta tal cual y f
 
 Después del inicio se abre una ventana como esta:
 
-![Shell Inicio rápido 01](../../images/shell_quick_start_01.png)
+![Shell Inicio rápido 01](../../images/shell-quick-start-01.png)
 
 A la izquierda está la lista de áreas de trabajo entre las que cambia la aplicación. Arriba está la barra de comandos: el botón de configuración de la conexión, el botón **Conectar** y el guardado de la disposición actual de los paneles. Abajo está la barra de estado con el estado actual de la conexión.
 
@@ -26,17 +26,17 @@ Después pulse **Conectar**. El estado de la conexión se muestra en la barra de
 
 Después de conectarse, en la pestaña [Común](user_interface/common.md) aparecerán las carteras, instrumentos, órdenes y operaciones propias recibidos desde la conexión.
 
-![Shell Común 00](../../images/shell_common_00.png)
+![Shell Común 00](../../images/shell-common-00.png)
 
 ## Estrategia en negociación
 
 Vaya a la pestaña [Tiempo real](user_interface/real_time.md).
 
-![Shell Inicio rápido 03](../../images/shell_quick_start_03.png)
+![Shell Inicio rápido 03](../../images/shell-quick-start-03.png)
 
 Pulse **Añadir** y seleccione la estrategia en la ventana que se abre.
 
-![Shell selección de estrategia](../../images/shell_add_strategy_00.png)
+![Shell selección de estrategia](../../images/shell-add-strategy-00.png)
 
 La estrategia aparecerá en la tabla **Estrategias** y sus parámetros, en el panel **Estrategia** de la izquierda. Rellene **Instrumento**, **Cartera**, el volumen y los parámetros de la propia estrategia y después pulse **Iniciar**.
 
@@ -46,7 +46,7 @@ Mientras no se haya establecido la conexión, los botones para añadir e iniciar
 
 Lo mismo en la pestaña [Emulación](user_interface/emulation.md) inicia la estrategia sobre datos históricos en lugar de en la negociación.
 
-![Shell Inicio rápido 05](../../images/shell_quick_start_05.png)
+![Shell Inicio rápido 05](../../images/shell-quick-start-05.png)
 
 Para ello no hace falta conexión: cada ejecución lee el historial del disco a través de su propio conector de emulación.
 

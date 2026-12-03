@@ -4,7 +4,7 @@
 
 ## LogControl
 
-![панель журнала GUI](../../../../images/gui_logcontrol.png)
+![панель журнала GUI](../../../../images/gui-log-control.png)
 
 Пример кода
 

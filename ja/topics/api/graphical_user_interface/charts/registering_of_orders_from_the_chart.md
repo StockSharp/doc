@@ -2,7 +2,7 @@
 
 S# ではチャートから注文を登録できます。この機能を有効にするには、[Chart.OrderCreationMode](xref:StockSharp.Xaml.Charting.Chart.OrderCreationMode) プロパティを **"True"** に設定する必要があります。既定では無効になっています。
 
-![API GUI チャートからの取引](../../../../images/api_gui_trading_from_chart.png)
+![API GUI チャートからの取引](../../../../images/api-gui-trading-from-chart.png)
 
 買い注文は、**Ctrl + 左マウスボタン** の組み合わせで登録されます。
 

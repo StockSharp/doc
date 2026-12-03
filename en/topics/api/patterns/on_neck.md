@@ -9,7 +9,7 @@ On-Neck is a bearish trend continuation candlestick pattern consisting of two ca
 - Closing price of the second candle is around (or at the level of) the low of the first candle.
 - Forms in a downtrend.
 
-![On-Neck Pattern](../../../images/onneckpattern.png)
+![On-Neck Pattern](../../../images/candle-pattern-on-neck.png)
 
 ### Interpretation
 

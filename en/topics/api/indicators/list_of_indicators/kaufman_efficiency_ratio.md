@@ -75,7 +75,7 @@ The Kaufman Efficiency Ratio can be interpreted as follows:
    - Sharp KER changes often precede new price movements
    - KER decline after a period of high values may warn of a potential trend reversal
 
-![indicator_kaufman_efficiency_ratio](../../../../images/indicator_kaufman_efficiency_ratio.png)
+![indicator_kaufman_efficiency_ratio](../../../../images/indicator-kaufman-efficiency-ratio.png)
 
 ## See Also
 

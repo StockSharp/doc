@@ -11,7 +11,7 @@ Bullish Engulfing is a powerful bullish reversal candlestick pattern consisting 
 - The body of the second candle completely engulfs the body of the first candle.
 - Forms in a downtrend.
 
-![Bullish Engulfing Pattern](../../../images/bullishengulfingpattern.png)
+![Bullish Engulfing Pattern](../../../images/candle-pattern-bullish-engulfing.png)
 
 ### Interpretation
 

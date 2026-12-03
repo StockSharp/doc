@@ -1,6 +1,6 @@
 # Zeitplan
 
-![Bildschirmfoto: Editor des Zeitplans eines Handelsplatzes](../../../../images/gui_workingtimecontrol.png)
+![Bildschirmfoto: Editor des Zeitplans eines Handelsplatzes](../../../../images/gui-working-time-control.png)
 
 [WorkingTimeControl](xref:StockSharp.Xaml.WorkingTimeControl) - ein Editor für den Zeitplan [WorkingTime](xref:StockSharp.Messages.WorkingTime). Er legt die Gültigkeitszeiträume, die Arbeitszeiten je Wochentag und besondere Tage \- Feiertage und Verlegungen \- fest.
 

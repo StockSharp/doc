@@ -2,7 +2,7 @@
 
 **优化** 选项卡通过遍历来选择策略参数：它在相同的历史数据上运行同一策略，运行次数等于参数组合的数量，并显示每次运行的结果。
 
-![Shell 优化](../../../images/shell_optimization_00.png)
+![Shell 优化](../../../images/shell-optimization-00.png)
 
 优化只能在[模拟](emulation.md)区域中使用。[实盘](real_time.md)中没有此选项卡：在实时连接上无法遍历参数。
 

@@ -2,8 +2,8 @@
 
 Im Folgenden wird beschrieben, wie Sie eine Backup-Aufgabe erstellen und konfigurieren.
 
-1. Um eine Aufgabe zu erstellen, klicken Sie auf die Schaltfläche **Tools**, markieren im geöffneten Fenster den Eintrag **Amazon S3** und klicken auf die Schaltfläche **Ausgewählte hinzufügen**. Auf die Frage, ob die Aufgabe jetzt aktiviert werden soll, können Sie mit **Nein** antworten - die Aufgabe wird nach der Einrichtung mit ihrem Schalter aktiviert.![Hydra-Einstellungen Bildschirmfoto 1](../../../../images/hydra_tasks_backup_add.png)
-2. Danach müssen Sie die Aufgabe konfigurieren. Die Einstellungen sind auf Registerkarten verteilt, und der Link **Erweiterte Einstellungen** zeigt sie alle in einer Liste.![Hydra-Einstellungen Bildschirmfoto 2](../../../../images/hydra_tasks_backup.png)
+1. Um eine Aufgabe zu erstellen, klicken Sie auf die Schaltfläche **Tools**, markieren im geöffneten Fenster den Eintrag **Amazon S3** und klicken auf die Schaltfläche **Ausgewählte hinzufügen**. Auf die Frage, ob die Aufgabe jetzt aktiviert werden soll, können Sie mit **Nein** antworten - die Aufgabe wird nach der Einrichtung mit ihrem Schalter aktiviert.![Hydra-Einstellungen Bildschirmfoto 1](../../../../images/hydra-tasks-backup-add.png)
+2. Danach müssen Sie die Aufgabe konfigurieren. Die Einstellungen sind auf Registerkarten verteilt, und der Link **Erweiterte Einstellungen** zeigt sie alle in einer Liste.![Hydra-Einstellungen Bildschirmfoto 2](../../../../images/hydra-tasks-backup.png)
 
    **Amazon**
    - **Adresse** - die Region, die in den Bucket-Einstellungen angegeben ist. Siehe [Regionen und Endpunkte](https://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region).
@@ -23,7 +23,7 @@ Im Folgenden wird beschrieben, wie Sie eine Backup-Aufgabe erstellen und konfigu
    - **Format** - Format der konvertierten Daten: BIN\/CSV.
    - **Max. Fehler** - maximale Anzahl von Fehlern, bei deren Erreichen die Aufgabe gestoppt wird. Standardmäßig 0, die Anzahl der Fehler wird ignoriert.
    - **Kopfzeile** - Aufgabentitel.
-   - **Arbeitszeiten** - der Zeitplan der Aufgabe. Wenn das Häkchen im Feld gesetzt ist, wird die Schaltfläche **...** verfügbar, die den Zeitplan-Editor öffnet.![Hydra Aufgaben Sicherung](../../../../images/hydra_tasks_backup_desk.png)
+   - **Arbeitszeiten** - der Zeitplan der Aufgabe. Wenn das Häkchen im Feld gesetzt ist, wird die Schaltfläche **...** verfügbar, die den Zeitplan-Editor öffnet.![Hydra Aufgaben Sicherung](../../../../images/hydra-tasks-backup-desk.png)
 
    **Protokollierung**
    - **Protokollierungsstufe** - die Protokollierungsstufe.

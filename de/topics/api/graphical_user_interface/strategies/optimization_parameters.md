@@ -1,6 +1,6 @@
 # Optimierungsparameter
 
-![Bildschirmfoto: Editor der Optimierungsparameter](../../../../images/gui_optimizationparameterspanel.png)
+![Bildschirmfoto: Editor der Optimierungsparameter](../../../../images/gui-optimization-parameters-panel.png)
 
 [OptimizationParametersPanel](xref:StockSharp.Xaml.OptimizationParametersPanel) \- ein Editor für die Parameter, die durchlaufen werden. Eine Zeile \- ein Strategieparameter: Das Kontrollkästchen nimmt ihn in den Durchlauf auf, danach folgen Grenzen und Schritt oder eine Werteliste, und unter der Tabelle steht das Ergebnis: wie viele Läufe der aktuelle Satz ergibt.
 

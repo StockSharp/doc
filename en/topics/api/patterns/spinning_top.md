@@ -9,7 +9,7 @@ Spinning Top is a candlestick pattern characterized by a small candle body and l
 - Indicates balance between bulls and bears.
 - Reflects market indecision and potential trend change.
 
-![Spinning Top Pattern](../../../images/spinningtop.png)
+![Spinning Top Pattern](../../../images/candle-pattern-spinning-top.png)
 
 ### Interpretation
 

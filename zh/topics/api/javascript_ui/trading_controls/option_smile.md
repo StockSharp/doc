@@ -2,7 +2,7 @@
 
 `OptionSmileWidget` 绘制某一期权系列的波动率微笑：看涨和看跌的隐含波动率按行权价展开，两条线共用一把标尺。图表由 `@stocksharp/chart` 包中的引擎绘制，该包声明为对等依赖。
 
-![按期权链行权价展开的波动率微笑](../../../../images/javascript_controls_option_smile.png)
+![按期权链行权价展开的波动率微笑](../../../../images/javascript-controls-option-smile.png)
 
 ## 创建和更新
 

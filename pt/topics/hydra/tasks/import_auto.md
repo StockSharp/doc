@@ -4,11 +4,11 @@ A tarefa executa a importação automática de dados da bolsa a partir de fichei
 
 A tarefa adiciona-se com o botão **Ferramentas**: na janela que se abre, é preciso assinalar o item **Importação (automática)** e premir o botão **Adicionar selecionados**. A ligação **Configurações avançadas** mostra todas as definições da tarefa numa única lista.
 
-![Captura de ecrã de Importação (automática) 1](../../../images/hydra_tasks_import.png)
+![Captura de ecrã de Importação (automática) 1](../../../images/hydra-tasks-import.png)
 
 O que importar e de onde define-se na linha **Definições**. O botão da lupa desta linha abre uma janela na qual, além dessas mesmas definições, as colunas do ficheiro são associadas aos campos do S#, tal como no separador [Importação](../importing.md):
 
-![Captura de ecrã de Importação (automática) 2](../../../images/hydra_tasks_proper_import.png)
+![Captura de ecrã de Importação (automática) 2](../../../images/hydra-tasks-proper-import.png)
 
 **Definições**
 
@@ -33,7 +33,7 @@ O que importar e de onde define-se na linha **Definições**. O botão da lupa d
 - **Formato** - o formato dos dados convertidos: BIN\/CSV.
 - **Máx. erros** - o número máximo de erros; ao atingi-lo, a tarefa será parada. Por predefinição, 0 - o número de erros é ignorado.
 - **Cabeçalho** - título da tarefa.
-- **Horário de trabalho** - horário de funcionamento da tarefa. ![Hydra tarefas de cópia de segurança](../../../images/hydra_tasks_backup_desk.png)
+- **Horário de trabalho** - horário de funcionamento da tarefa. ![Hydra tarefas de cópia de segurança](../../../images/hydra-tasks-backup-desk.png)
 
 **Registo**
 
@@ -44,4 +44,4 @@ Consideremos um exemplo de importação automática de ticks. No ficheiro `ticks
 1. Com o botão da lupa na linha **Definições**, abrimos a janela de definições da importação.
 2. Selecionamos o tipo de dados **Ticks** e indicamos o caminho para o ficheiro no campo **Nome do ficheiro**.
 3. Acrescentamos aos campos do S# o campo **Hora**: os campos obrigatórios (instrumento, mercado, data, preço e volume) já estão na ordem em que as colunas aparecem no ficheiro, e a hora acrescenta-se a seguir a eles. Premimos **OK**.
-4. Ativamos a tarefa com o interruptor **Ativado** e iniciamos a importação com o botão **Iniciar**. ![Captura de ecrã de Importação (automática) 3](../../../images/hydra_tasks_import_run.png)
+4. Ativamos a tarefa com o interruptor **Ativado** e iniciamos a importação com o botão **Iniciar**. ![Captura de ecrã de Importação (automática) 3](../../../images/hydra-tasks-import-run.png)

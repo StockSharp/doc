@@ -10,17 +10,17 @@ To match instruments and connections you need:
 
 1. Open **Securities** on the toolbar. In the Securities panel, click **Mappings**.
 
-   ![Mappings in the Securities panel](../../../images/hydra_security_mappings_open.png)
+   ![Mappings in the Securities panel](../../../images/hydra-security-mappings-open.png)
 
 2. Select the adapter from the list, such as **ByBit**.
 
-   ![Adapter selector for instrument mappings](../../../images/hydra_security_mappings_selector.png)
+   ![Adapter selector for instrument mappings](../../../images/hydra-security-mappings-selector.png)
 
 3. Click **+**. Enter the StockSharp identifier in **Security code** and **Board Code**. Enter the identifier for the selected connection in **Adapter code** and **Adapter board code**. The example maps `BTC-USD@CRYPTO` to `BTCUSDT@BBITLIN` on ByBit.
 4. Click **Save**. Repeat for every other connection that needs a mapping.
 
-   ![Completed instrument mapping for ByBit](../../../images/hydra_security_mappings_example.png)
+   ![Completed instrument mapping for ByBit](../../../images/hydra-security-mappings-example.png)
 
 For **Hydra server** mappings, open **Market Data** → **Securities and connections**.
 
-![Instrument mappings for the Hydra server](../../../images/designer_security_mapping_01_00.png)
+![Instrument mappings for the Hydra server](../../../images/designer-security-mapping-01-00.png)

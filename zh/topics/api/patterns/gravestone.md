@@ -9,7 +9,7 @@
 - 没有下影线 (BS == 0)。
 - 类似流星，但主体为中性（十字星）。
 
-![墓碑图案](../../../images/gravestonepattern.png)
+![墓碑图案](../../../images/candle-pattern-gravestone.png)
 
 ### 解释
 

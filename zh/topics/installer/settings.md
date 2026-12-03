@@ -2,7 +2,7 @@
 
 **设置** 页面可以通过[安装程序](../installer.md)窗口顶部的同名选项卡打开。
 
-![安装程序：设置](../../images/installer_settings.png)
+![安装程序：设置](../../images/installer-settings.png)
 
 ## 可以在此修改的内容
 

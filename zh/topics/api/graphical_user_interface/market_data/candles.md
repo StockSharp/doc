@@ -1,6 +1,6 @@
 # K线
 
-![屏幕截图: K线表格](../../../../images/gui_candlemessagegrid.png)
+![屏幕截图: K线表格](../../../../images/gui-candle-message-grid.png)
 
 [CandleMessageGrid](xref:StockSharp.Xaml.CandleMessageGrid) - K线表格。显示每根K线的开盘价、最高价、最低价、收盘价、成交量、持仓量和状态。
 

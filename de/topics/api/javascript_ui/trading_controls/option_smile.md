@@ -2,7 +2,7 @@
 
 `OptionSmileWidget` zeichnet den Volatilitäts-Smile einer Optionsserie: die implizite Volatilität von Calls und Puts über die Strikes, zwei Linien auf einer Skala. Das Diagramm baut die Engine aus dem Paket `@stocksharp/chart` auf, das als Peer-Abhängigkeit deklariert ist.
 
-![Volatilitäts-Smile über die Strikes einer Optionskette](../../../../images/javascript_controls_option_smile.png)
+![Volatilitäts-Smile über die Strikes einer Optionskette](../../../../images/javascript-controls-option-smile.png)
 
 ## Erstellen und aktualisieren
 

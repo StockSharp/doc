@@ -2,7 +2,7 @@
 
 Diese Schaltung ermittelt den Preis der fünften Geldkursstufe.
 
-![Designer Ereignismodell 00](../../../../../images/designer_event_model_00.png)
+![Designer Ereignismodell 00](../../../../../images/designer-event-model-00.png)
 
 Verbinden Sie den Ausgang von [Orderbuch](../elements/market_depths/order_book.md) mit einem [Konverter](../elements/converters/converter.md) vom Typ **Orderbuch**.
 

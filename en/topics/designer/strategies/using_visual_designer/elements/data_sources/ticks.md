@@ -1,6 +1,6 @@
 # Ticks
 
-![Designer Ticks](../../../../../../images/designer_ticks_00.png)
+![Designer Ticks](../../../../../../images/designer-ticks-00.png)
 
 This block is used to receive **Tick** data for an instrument.
 

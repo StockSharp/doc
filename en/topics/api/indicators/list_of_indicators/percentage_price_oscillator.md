@@ -85,7 +85,7 @@ The Percentage Price Oscillator can be interpreted as follows:
    - Signal line crossover signals are more reliable when PPO is in line with the main trend
    - For example, bullish signals are more reliable when PPO is positive, and bearish signals are more reliable when PPO is negative
 
-![indicator_percentage_price_oscillator](../../../../images/indicator_percentage_price_oscillator.png)
+![indicator_percentage_price_oscillator](../../../../images/indicator-percentage-price-oscillator.png)
 
 ## See Also
 

@@ -4,15 +4,15 @@ Visual Studio には、Visual Studio デバッガーを使用して実行中の�
 
 1. プロセスにアタッチして DLL ストラテジーのデバッグを開始するには、DLL がメモリに読み込まれている必要があります。DLL は[ストラテジーを追加](../using_dll.md)した後にメモリへ読み込まれます。DLL がメモリに読み込まれたら、プロセスにアタッチできます。
 
-![Designer DLL 戦略の作成 01](../../../../images/designer_creation_strategy_dll_01.png)
+![Designer DLL 戦略の作成 01](../../../../images/designer-creation-strategy-dll-01.png)
 
 2. Visual Studio で **デバッグ -> プロセスにアタッチ** を選択します。
 
-![Designer Visual Studio を使用した DLL キューブのデバッグ 00](../../../../images/designer_debugging_dll_using_visual_studio_00.png)
+![Designer Visual Studio を使用した DLL キューブのデバッグ 00](../../../../images/designer-debugging-dll-using-visual-studio-00.png)
 
 3. **プロセスにアタッチ** ダイアログボックスで、アタッチしたい **Designer.exe** プロセスを **利用可能なプロセス** リストから探します。
 
-![Designer Visual Studio を使用した DLL キューブのデバッグ 01](../../../../images/designer_debugging_dll_using_visual_studio_01.png)
+![Designer Visual Studio を使用した DLL キューブのデバッグ 01](../../../../images/designer-debugging-dll-using-visual-studio-01.png)
 
 プロセスが別のユーザーアカウントで実行されている場合は、**すべてのユーザーのプロセスを表示** チェックボックスをオンにする必要があります。
 
@@ -22,15 +22,15 @@ Visual Studio には、Visual Studio デバッガーを使用して実行中の�
 - **コードタイプを選択** ダイアログボックスで **これらのコードタイプをデバッグ** ボタンをクリックし、デバッグ対象の型を選択します。
 - OK をクリックします。
 
-![Designer Visual Studio を使用した DLL キューブのデバッグ 02](../../../../images/designer_debugging_dll_using_visual_studio_02.png)
+![Designer Visual Studio を使用した DLL キューブのデバッグ 02](../../../../images/designer-debugging-dll-using-visual-studio-02.png)
 
 5. **アタッチ** ボタンをクリックします。
 
-6. Visual Studio でコードにブレークポイントを設定します。ブレークポイントが赤く、赤で塗りつぶされている場合 ![Designer Visual Studio を使用した DLL キューブのデバッグ 03](../../../../images/designer_debugging_dll_using_visual_studio_03.png)（かつ Studio がデバッグモードの場合）、正確なバージョンの DLL が読み込まれたことを意味します。ブレークポイントが赤く、白で塗りつぶされている場合 ![Designer Visual Studio を使用した DLL キューブのデバッグ 04](../../../../images/designer_debugging_dll_using_visual_studio_04.png)（かつ Studio がデバッグモードの場合）、誤ったバージョンの DLL が読み込まれたことを意味します。
+6. Visual Studio でコードにブレークポイントを設定します。ブレークポイントが赤く、赤で塗りつぶされている場合 ![Designer Visual Studio を使用した DLL キューブのデバッグ 03](../../../../images/designer-debugging-dll-using-visual-studio-03.png)（かつ Studio がデバッグモードの場合）、正確なバージョンの DLL が読み込まれたことを意味します。ブレークポイントが赤く、白で塗りつぶされている場合 ![Designer Visual Studio を使用した DLL キューブのデバッグ 04](../../../../images/designer-debugging-dll-using-visual-studio-04.png)（かつ Studio がデバッグモードの場合）、誤ったバージョンの DLL が読み込まれたことを意味します。
 
 7. この例では、ブレークポイントは **public void ProcessCandle(Candle candle)** メソッドの最初の行に設定されています。ストラテジーが [Designer](../../../designer.md) で実行され、ローソク足の値が DLL に渡され始めるとすぐに、Visual Studio はブレークポイントで停止します。そこから、コードの実行を追跡できます。
 
-![Designer Visual Studio を使用した DLL キューブのデバッグ 05](../../../../images/designer_debugging_dll_using_visual_studio_05.png)
+![Designer Visual Studio を使用した DLL キューブのデバッグ 05](../../../../images/designer-debugging-dll-using-visual-studio-05.png)
 
 > [!WARNING]
 > デバッガー下でコードが停止している間、**Designer** プログラム内のすべてのプロセスは一時停止します。プログラムが実取引に接続されている場合、デバッガーで長時間停止すると切断が発生します。

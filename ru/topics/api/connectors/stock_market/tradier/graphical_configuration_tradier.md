@@ -2,7 +2,7 @@
 
 Для всех продуктов StockSharp графическая настройка подключения выполняется в экранной форме [Окно настройки подключений](../../../graphical_user_interface/connection_settings_window.md):
 
-![Настройки GUI API Tradier](../../../../../images/api_gui_settings_tradier.png)
+![Настройки GUI API Tradier](../../../../../images/api-connector-tradier-settings.png)
 
 - **Токен** - Токен для авторизации.
 - **Демо** - Демо режим.
@@ -16,15 +16,15 @@
 
 1. При нажатии кнопки "Проверить" откроется окно:
 
-   ![запуск OAuth](../../../../../images/oauth_start.png)
+   ![запуск OAuth](../../../../../images/oauth-start.png)
 
 2. После нажатия "Старт" пользователь будет перенаправлен на сайт Tradier для входа:
 
-   ![Вход в Tradier](../../../../../images/api_gui_settings_tradier_2.png)
+   ![Вход в Tradier](../../../../../images/api-connector-tradier-settings-2.png)
 
 3. На сайте Tradier нужно разрешить приложению StockSharp доступ к торговым операциям:
 
-   ![Разрешения Tradier](../../../../../images/api_gui_settings_tradier_3.png)
+   ![Разрешения Tradier](../../../../../images/api-connector-tradier-settings-3.png)
 
 4. После этого произойдет перенаправление обратно на сайт StockSharp, и программа автоматически выполнит вход.
 

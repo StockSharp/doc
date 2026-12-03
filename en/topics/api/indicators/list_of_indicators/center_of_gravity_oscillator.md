@@ -48,7 +48,7 @@ In this formula, each price is weighted by its position in the time series and t
 
 Since CGO is a leading indicator, its signals often appear before corresponding changes on the price chart, giving traders an advantage in making trading decisions.
 
-![indicator_center_of_gravity_oscillator](../../../../images/indicator_center_of_gravity_oscillator.png)
+![indicator_center_of_gravity_oscillator](../../../../images/indicator-center-of-gravity-oscillator.png)
 
 ## See Also
 

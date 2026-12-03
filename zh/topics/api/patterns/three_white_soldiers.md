@@ -10,7 +10,7 @@
 - 所有三根K线的实体都相对较长，而影线较短。
 - 处于下降趋势的形态。
 
-![三白兵形态](../../../images/threewhitesoldierspattern.png)
+![三白兵形态](../../../images/candle-pattern-three-white-soldiers.png)
 
 ### 解释
 

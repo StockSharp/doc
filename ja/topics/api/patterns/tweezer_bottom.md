@@ -11,7 +11,7 @@
 - 両方のローソク足が同じ、または非常に近い安値を持つ。
 - 下降トレンドで形成される。
 
-![毛抜き底 パターン](../../../images/tweezerbottompattern.png)
+![毛抜き底 パターン](../../../images/candle-pattern-tweezer-bottom.png)
 
 ### 解釈
 

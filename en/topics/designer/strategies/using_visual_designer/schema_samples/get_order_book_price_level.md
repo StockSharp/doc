@@ -2,7 +2,7 @@
 
 This scheme reads the price of the fifth bid level.
 
-![Designer Event model 00](../../../../../images/designer_event_model_00.png)
+![Designer Event model 00](../../../../../images/designer-event-model-00.png)
 
 Connect the output of [Order book](../elements/market_depths/order_book.md) to a [Converter](../elements/converters/converter.md) set to **Market depth**.
 

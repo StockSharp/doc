@@ -1,6 +1,6 @@
 # Level1
 
-![Vista GUI nivel1Grid](../../../../images/gui_leve1grid.png)
+![Vista GUI nivel1Grid](../../../../images/gui-level-1-grid.png)
 
 [Level1Grid](xref:StockSharp.Xaml.Level1Grid) - tabla para mostrar campos Level1. Esta tabla usa datos en forma de mensajes [Level1ChangeMessage](xref:StockSharp.Messages.Level1ChangeMessage).
 

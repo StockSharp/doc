@@ -9,7 +9,7 @@ Morning Star is a bullish reversal candlestick pattern consisting of three candl
 - Third candle is white (bullish) with opening price lower than closing price (O < C), which closes deep inside the body of the first candle.
 - Forms in a downtrend.
 
-![Morning Star Pattern](../../../images/morningstarpattern.png)
+![Morning Star Pattern](../../../images/candle-pattern-morning-star.png)
 
 ### Interpretation
 

@@ -4,11 +4,11 @@
 
 连接时使用 **服务器** 数据源：在 **来源** 部分旁的 **+** 按钮打开的窗口中勾选该数据源，然后单击 **添加所选**。
 
-![Hydra 服务器任务 (1)](../../../images/hydratasksserver_1.png)
+![Hydra 服务器任务 (1)](../../../images/hydra-server-task-1.png)
 
 **设置**
 
-![Hydra 服务器任务 (2)](../../../images/hydratasksserver_2.png)
+![Hydra 服务器任务 (2)](../../../images/hydra-server-task-2.png)
 
 **服务器**
 

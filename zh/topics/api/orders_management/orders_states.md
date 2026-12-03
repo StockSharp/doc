@@ -18,7 +18,7 @@ StockSharp API 提供通过内置订阅机制接收订单信息的能力。与�
 
 在其生命周期内，订单会经历以下状态：
 
-![订单状态](../../../images/orderstates.png)
+![订单状态](../../../images/order-states.png)
 
 - [OrderStates.None](xref:StockSharp.Messages.OrderStates.None) - 订单已在交易算法中创建，但尚未发送注册。
 - [OrderStates.Pending](xref:StockSharp.Messages.OrderStates.Pending) - 订单已发送以进行注册 ([RegisterOrder](xref:StockSharp.BusinessEntities.ITransactionProvider.RegisterOrder(StockSharp.BusinessEntities.Order))。系统正在等待交易所确认其接受。如果接受成功，将触发 [OrderReceived](xref:StockSharp.BusinessEntities.ISubscriptionProvider.OrderReceived) 事件，订单将被转移到 [OrderStates.Active](xref:StockSharp.Messages.OrderStates.Active) 状态。[Order.Id](xref:StockSharp.BusinessEntities.Order.Id) 和 [Order.ServerTime](xref:StockSharp.BusinessEntities.Order.ServerTime) 属性也将被初始化。如果订单被拒绝，将触发带有错误描述的 [OrderRegisterFailReceived](xref:StockSharp.BusinessEntities.ISubscriptionProvider.OrderRegisterFailReceived) 事件，订单将转移到 [OrderStates.Failed](xref:StockSharp.Messages.OrderStates.Failed) 状态。

@@ -10,7 +10,7 @@ Hanging Man is a bearish reversal candlestick pattern that forms in an uptrend. 
 - No upper shadow or a very short one (TS == 0).
 - Forms in an uptrend.
 
-![Hanging Man Pattern](../../../images/hangingmanpattern.png)
+![Hanging Man Pattern](../../../images/candle-pattern-hanging-man.png)
 
 ### Interpretation
 

@@ -2,7 +2,7 @@
 
 La pestaña **Registros** muestra todo lo que la aplicación comunica sobre su funcionamiento: mensajes de la conexión, de las estrategias, de la emulación y del propio Shell.
 
-![Shell registro](../../../images/shell_log_00.png)
+![Shell registro](../../../images/shell-log-00.png)
 
 Cada entrada consta de la hora, el nivel (depuración, información, advertencia, error), el origen y el texto. Las entradas de las estrategias están marcadas con el identificador de la estrategia, por lo que, con varias estrategias funcionando a la vez, se ve de quién es cada mensaje.
 

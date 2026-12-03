@@ -20,7 +20,7 @@ shorter than the required offset, the value is considered undefined.
 - Build custom indicators and strategies that require delayed inputs.
 - Create synthetic series, for example, to compute the difference between current prices and past values.
 
-![indicator_shift](../../../../images/indicator_shift.png)
+![indicator_shift](../../../../images/indicator-shift.png)
 
 ## See also
 

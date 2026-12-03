@@ -1,6 +1,6 @@
 # Black-Scholes
 
-![Black-Scholes-Optionsmodellblock im Designer](../../../../../../images/designer_black_scholes_00.png)
+![Black-Scholes-Optionsmodellblock im Designer](../../../../../../images/designer-black-scholes-00.png)
 
 Dieser Block wird verwendet, um ein Optionspreismodell zu erstellen.
 

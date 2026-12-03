@@ -4,7 +4,7 @@
 
 Para utilizar el indicador, debe utilizar la clase [NickRypockTrailingReverse](xref:StockSharp.Algo.Indicators.NickRypockTrailingReverse).
 
-![Gráfico del indicador NRTR](../../../../images/indicatornickrypocktrailingreverse.png)
+![Gráfico del indicador NRTR](../../../../images/indicator-nick-rypock-trailing-reverse.png)
 
 ## Contenido recomendado
 

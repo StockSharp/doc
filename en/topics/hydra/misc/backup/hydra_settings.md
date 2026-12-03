@@ -2,8 +2,8 @@
 
 The following describes how to create and configure a backup task.
 
-1. To create a task, click the **Tools** button, in the window that opens, select the **Amazon S3** item and click the **Add selected** button. When asked whether to enable the task now, you can answer **No** - the task is enabled with its switch after it is configured.![hydra tasks backup add](../../../../images/hydra_tasks_backup_add.png)
-2. Next, you need to configure the task. The settings are divided into tabs, and the **Advanced settings** link shows all of them as one list.![hydra tasks backup](../../../../images/hydra_tasks_backup.png)
+1. To create a task, click the **Tools** button, in the window that opens, select the **Amazon S3** item and click the **Add selected** button. When asked whether to enable the task now, you can answer **No** - the task is enabled with its switch after it is configured.![hydra tasks backup add](../../../../images/hydra-tasks-backup-add.png)
+2. Next, you need to configure the task. The settings are divided into tabs, and the **Advanced settings** link shows all of them as one list.![hydra tasks backup](../../../../images/hydra-tasks-backup.png)
 
    **Amazon**
    - **Address** - the region specified in the bucket settings. See [Regions and Endpoints](https://docs.aws.amazon.com/general/latest/gr/rande.html#s3_region).
@@ -23,7 +23,7 @@ The following describes how to create and configure a backup task.
    - **Format** - the converted data format: BIN\/CSV.
    - **Max. errors** - the maximum number of errors, upon which the task will be stopped. By default, 0 - the number of errors is ignored.
    - **Header** - task title.
-   - **Working hours** - the work schedule of the task. When the check box in the field is selected, the **...** button becomes available, which opens the schedule editor.![hydra tasks backup desk](../../../../images/hydra_tasks_backup_desk.png)
+   - **Working hours** - the work schedule of the task. When the check box in the field is selected, the **...** button becomes available, which opens the schedule editor.![hydra tasks backup desk](../../../../images/hydra-tasks-backup-desk.png)
 
    **Logging**
    - **Logging level** - the logging level.

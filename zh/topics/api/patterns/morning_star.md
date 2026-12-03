@@ -9,7 +9,7 @@
 - 第三根K线是白色的（看涨），开盘价低于收盘价（O < C），并且收盘价深入第一根K线的实体内部。
 - 处于下降趋势的形态。
 
-![晨星形态](../../../images/morningstarpattern.png)
+![晨星形态](../../../images/candle-pattern-morning-star.png)
 
 ### 解释
 

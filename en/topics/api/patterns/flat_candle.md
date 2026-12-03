@@ -9,7 +9,7 @@ Flat (neutral) candle is a candlestick pattern that forms when the opening and c
 - Indicates neutrality or indecision in the market.
 - May signal consolidation before continuation of the existing trend or a possible reversal.
 
-![Flat Candle Pattern](../../../images/flatcandlepattern.png)
+![Flat Candle Pattern](../../../images/candle-pattern-flat-candle.png)
 
 ### Interpretation
 

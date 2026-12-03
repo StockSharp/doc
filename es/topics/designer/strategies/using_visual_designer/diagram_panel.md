@@ -2,7 +2,7 @@
 
 El proceso principal de diseño de una estrategia y sus elementos componentes se realiza en el panel **Esquema**, combinando bloques y líneas de conexión. El panel Esquema consta de los paneles **Paleta**, **Diseñador** y **Parámetros de elemento**.
 
-![Designer Esquemas, estrategias y elementos de componentes de Designer 00](../../../../images/designer_designer_schemes_strategies_and_component_elements_00.png)
+![Designer Esquemas, estrategias y elementos de componentes de Designer 00](../../../../images/designer-designer-schemes-strategies-and-component-elements-00.png)
 
 ## Panel Paleta
 
@@ -10,7 +10,7 @@ El panel **Paleta** contiene bloques a partir de los cuales se crean estrategias
 
 La línea de búsqueda situada encima de la paleta encuentra un bloque por su nombre, por su descripción y por el nombre de su categoría. La tecla **Enter** coloca en el panel **Diseñador** el bloque seleccionado o, si no hay ninguno seleccionado, el primero encontrado.
 
-![Designer Paleta 00](../../../../images/designer_palette_search_00.png)
+![Designer Paleta 00](../../../../images/designer-palette-search-00.png)
 
 ## Panel Diseñador
 
@@ -34,13 +34,13 @@ La escala del esquema se cambia con el control deslizante **Escala** situado deb
 
 El botón con una marca de verificación de la barra del esquema (su descripción emergente es **Validar el diagrama generando y compilando su código**) comprueba el esquema sin iniciar la estrategia. Si el esquema tiene un error, su texto se muestra en rojo sobre el panel **Diseñador**; allí también se muestran los errores del depurador.
 
-![Designer comprobación del esquema 00](../../../../images/designer_check_scheme_00.png)
+![Designer comprobación del esquema 00](../../../../images/designer-check-scheme-00.png)
 
 ## Panel Parámetros de elemento
 
 El panel **Parámetros de elemento** muestra los parámetros del bloque seleccionado en el panel **Diseñador**. El bloque seleccionado se resalta con un marco.
 
-![Designer Panel de propiedades 00 (1)](../../../../images/designer_properties_panel_00.png)
+![Designer Panel de propiedades 00 (1)](../../../../images/designer-properties-panel-00.png)
 
 El panel **Parámetros de elemento** puede mostrarse en dos modos: *Configuración básica* y *Configuración avanzada*.
 
@@ -50,7 +50,7 @@ En el modo *configuración básica*, solo se muestran las propiedades más neces
 
 En el modo *configuración avanzada*, se mostrarán todas las propiedades del bloque disponibles para cambio y configuración.
 
-![Designer Panel de propiedades 00 (2)](../../../../images/designer_properties_panel_01.png)
+![Designer Panel de propiedades 00 (2)](../../../../images/designer-properties-panel-01.png)
 
 Todos los bloques contienen un conjunto de propiedades predefinidas que se hacen visibles en el modo *configuración avanzada*:
 

@@ -13,9 +13,9 @@ Die Arbeit mit Kerzen wird im Beispiel im Ordner *Samples\/02\_Candles\/01\_Real
 
 Die folgenden Bilder zeigen [TimeFrameCandleMessage](xref:StockSharp.Messages.TimeFrameCandleMessage)- und [RangeCandleMessage](xref:StockSharp.Messages.RangeCandleMessage)-Charts:
 
-![Beispiel Zeitrahmen-Kerzen](../../images/sample_timeframecandles.png)
+![Beispiel Zeitrahmen-Kerzen](../../images/sample-time-frame-candles.png)
 
-![Beispiel Range-Kerzen](../../images/sample_rangecandles.png)
+![Beispiel Range-Kerzen](../../images/sample-range-candles.png)
 
 ## Beginn des Datenabrufs
 

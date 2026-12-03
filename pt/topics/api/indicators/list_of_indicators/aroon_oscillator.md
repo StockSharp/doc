@@ -33,7 +33,7 @@ Quanto mais o valor se afasta de zero, mais forte é o movimento direcional.
 
 O oscilador é frequentemente analisado em conjunto com o indicador base [Aroon](aroon.md) para observar tanto os níveis absolutos como a sua diferença.
 
-![Gráfico do indicador oscilador Aroon](../../../../images/indicator_aroon_oscillator.png)
+![Gráfico do indicador oscilador Aroon](../../../../images/indicator-aroon-oscillator.png)
 
 ## Ver também
 

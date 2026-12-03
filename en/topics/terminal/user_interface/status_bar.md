@@ -12,7 +12,7 @@ At the bottom of the [Terminal](../../terminal.md) window is the status bar. Fro
 - **the uptime** of the program since its start;
 - the **Log directory** button — opens the folder to which Terminal writes the log.
 
-![Terminal status bar](../../../images/terminal_status_bar_00.png)
+![Terminal status bar](../../../images/terminal-status-bar-00.png)
 
 While Terminal is not connected, ticks and latency are not counted: the bar shows **0 tps** and **— ms**.
 

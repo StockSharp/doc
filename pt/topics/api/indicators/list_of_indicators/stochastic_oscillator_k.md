@@ -40,7 +40,7 @@ No oscilador estocástico completo, a linha %D é calculada como uma média móv
 %D = SMA(%K, 3)
 ```
 
-![Gráfico do indicador Oscilador Estocástico %K](../../../../images/indicatorstochastick.png)
+![Gráfico do indicador Oscilador Estocástico %K](../../../../images/indicator-stochastic-k.png)
 
 ## Ver também
 

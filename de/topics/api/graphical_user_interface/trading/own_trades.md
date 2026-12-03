@@ -2,7 +2,7 @@
 
 [MyTradeGrid](xref:StockSharp.Xaml.MyTradeGrid) - eine Tabelle zur Anzeige eigener Trades.
 
-![Eigene Trades Bildschirmfoto](../../../../images/gui_mytradegrid.png)
+![Eigene Trades Bildschirmfoto](../../../../images/gui-own-trades-grid.png)
 
 **Wichtigste Member**
 

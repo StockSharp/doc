@@ -2,7 +2,7 @@
 
 En modo servidor, el programa permite trabajar en modo de emulación. Sus parámetros se definen en el menú **Servidor**, opción **Configuración del emulador**.
 
-![Captura de Configuración de emulación 1](../../../images/hydra_emulator_start.png)
+![Captura de Configuración de emulación 1](../../../images/hydra-emulator-start.png)
 
 En modo de emulación, el programa [Hydra](../../hydra.md) permite realizar las siguientes funciones:
 
@@ -15,7 +15,7 @@ Este modo se utiliza al [probar estrategias](../../shell/user_interface/emulatio
 
 ## Configuración de emulación.
 
-![Captura de Configuración de emulación 2](../../../images/hydra_emulator_prop.png)
+![Captura de Configuración de emulación 2](../../../images/hydra-emulator-prop.png)
 
 - **Coincidir al tocar** - al emular la coincidencia de operaciones, hacer coincidir órdenes cuando el precio de la operación sea igual al precio de la orden.
 - **Libro de órdenes (vigencia)** - período máximo de vigencia del libro de órdenes en el emulador. Si el libro de órdenes no se ha actualizado durante el período especificado, su valor se borra. Se usa para eliminar datos antiguos del libro de órdenes si hay huecos en los datos.

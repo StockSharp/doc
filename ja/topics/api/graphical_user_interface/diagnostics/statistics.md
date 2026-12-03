@@ -1,6 +1,6 @@
 # 戦略の統計
 
-![スクリーンショット: 統計パラメーターのテーブル](../../../../images/gui_statisticparametergrid.png)
+![スクリーンショット: 統計パラメーターのテーブル](../../../../images/gui-statistic-parameter-grid.png)
 
 [StatisticParameterGrid](xref:StockSharp.Xaml.StatisticParameterGrid) - 1 つの戦略の統計パラメーター [IStatisticParameter](xref:StockSharp.Algo.Statistics.IStatisticParameter) のテーブルです。パラメーターはカテゴリ (約定、注文、収益、ドローダウン) ごとにまとめられ、各行には名称、現在値、説明が並びます。
 

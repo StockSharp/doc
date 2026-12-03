@@ -1,6 +1,6 @@
 # Variable
 
-![Captura de Variable](../../../../../../images/designer_variable_00.png)
+![Captura de Variable](../../../../../../images/designer-variable-00.png)
 
 El cubo se usa para almacenar valores y pasar el valor previamente almacenado más adelante por la cadena de elementos.
 

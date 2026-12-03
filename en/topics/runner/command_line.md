@@ -3,7 +3,7 @@
 
 **Runner**, being a console application, offers the ability to launch in different modes by specifying parameters on the command line. Launching the program without parameters will display a help message showing the available parameters:
 
-![Runner_command_line_1](../../images/runner_command_line_1.png)
+![Runner_command_line_1](../../images/runner-command-line-1.png)
 
 Launching **Runner** for historical data testing:
 

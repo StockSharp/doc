@@ -10,7 +10,7 @@ Coeficiente de correlación
 3. El valor absoluto indica la fuerza de la relación.
 4. Siempre basado en pares de números.
 
-![Gráfico del indicador Correlation](../../../../images/indicatorcorrelation.png)
+![Gráfico del indicador Correlation](../../../../images/indicator-correlation.png)
 
 ## Véase también
 

@@ -9,7 +9,7 @@ Bärischer Harami ist ein Umkehr-Candlestick-Muster aus zwei Kerzen, das in eine
 - Der Körper der zweiten Kerze ist vollständig im Körper der ersten Kerze enthalten (O < pC) und (C > pO).
 - Entsteht in einem Aufwärtstrend.
 
-![Bärisches Harami-Muster](../../../images/bearishharamipattern.png)
+![Bärisches Harami-Muster](../../../images/candle-pattern-bearish-harami.png)
 
 ### Interpretation
 

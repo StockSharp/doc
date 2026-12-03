@@ -4,4 +4,4 @@
 
 ダウンロードが終わると、このボタンの横にその結果が表示されます。**完了**、**操作がキャンセルされました**、またはエラーの原因付きの **失敗** のいずれかです。
 
-![Designer クイックスタート 02](../../../images/designer_quick_start_02.png)
+![Designer クイックスタート 02](../../../images/designer-quick-start-02.png)

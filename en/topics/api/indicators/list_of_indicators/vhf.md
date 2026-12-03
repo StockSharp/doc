@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [VerticalHorizontalFilter](xref:StockSharp.Algo.Indicators.VerticalHorizontalFilter) class. 
 
-![IndicatorVerticalHorizontalFilter](../../../../images/indicatorverticalhorizontalfilter.png)
+![IndicatorVerticalHorizontalFilter](../../../../images/indicator-vertical-horizontal-filter.png)
 
 ## Recommended content
 

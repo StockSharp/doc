@@ -2,7 +2,7 @@
 
 `TradingLayer` ist die brokerunabhängige Schicht des Handelszustands eines Charts: Sie hält normalisierte Aufträge, Positionen, Ausführungen und die Quotierung und gibt Benutzeraktionen als Absichten (`TradingIntent`) nach außen. Die Schicht sendet nichts selbst — sie enthält weder Transport noch Konto noch Wiederholungen, die Verbindung zum Broker bleibt beim Host.
 
-![Auftragslinien, Position und Schutzaufträge über dem Chart](../../../../images/javascript_charts_trading.png)
+![Auftragslinien, Position und Schutzaufträge über dem Chart](../../../../images/javascript-charts-trading.png)
 
 ## Einbinden
 

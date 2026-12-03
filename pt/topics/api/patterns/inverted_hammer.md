@@ -10,7 +10,7 @@ Martelo invertido é um padrão de velas altista que se forma durante uma tendê
 - Sem sombra inferior ou com uma sombra muito curta.
 - Forma-se numa tendência descendente.
 
-![Padrão martelo invertido](../../../images/invertedhammer.png)
+![Padrão martelo invertido](../../../images/candle-pattern-inverted-hammer.png)
 
 ### Interpretação
 

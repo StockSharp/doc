@@ -4,7 +4,7 @@ In the [Backtesting settings](components/backtesting_settings.md) panel, you can
 
 In the **Commissions** window, you should select the type of commission, set the commission value and the condition under which the commission will be charged.
 
-![Designer Commission Rule](../../../images/designer_commission_rule.png)
+![Designer Commission Rule](../../../images/designer-commission-rule.png)
 
 ### List of commission types
 

@@ -10,8 +10,8 @@ Si la fuente no contiene información extendida para un instrumento, las columna
 
 Para seleccionar la información extendida necesaria, debe:
 
-1. En el panel **Instrumentos**, hacer clic en el botón **Información extendida**![Captura de Información extendida del instrumento 1](../../../images/hydra_extensioninfo_securities.png)
-2. Aparecerá una ventana en la que debe seleccionar la ruta al archivo CSV requerido![Captura de Información extendida del instrumento 2](../../../images/hydra_extensioninfo_window.png)
+1. En el panel **Instrumentos**, hacer clic en el botón **Información extendida**![Captura de Información extendida del instrumento 1](../../../images/hydra-extended-instrument-info-securities.png)
+2. Aparecerá una ventana en la que debe seleccionar la ruta al archivo CSV requerido![Captura de Información extendida del instrumento 2](../../../images/hydra-extended-instrument-info-window.png)
 
 A continuación se muestra un ejemplo de archivo **CSV** de información extendida. Los valores se separan con punto y coma: la primera línea contiene los nombres de las propiedades, la segunda, sus tipos, y cada una de las siguientes, el identificador del instrumento y los valores de sus propiedades:
 

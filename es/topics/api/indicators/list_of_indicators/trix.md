@@ -4,7 +4,7 @@
 
 Para utilizar el indicador, debe utilizar la clase [Trix](xref:StockSharp.Algo.Indicators.Trix). 
 
-![Gráfico del indicador TRIX](../../../../images/indicatortrix.png)
+![Gráfico del indicador TRIX](../../../../images/indicator-trix.png)
 
 ## Contenido recomendado
 

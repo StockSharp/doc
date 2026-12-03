@@ -10,7 +10,7 @@ Martillo es un patrón de velas alcista que se forma durante una tendencia bajis
 - Sin sombra superior o con una muy corta.
 - Se forma en una tendencia bajista.
 
-![Patrón de martillo](../../../images/hammerpattern.png)
+![Patrón de martillo](../../../images/candle-pattern-hammer.png)
 
 ### Interpretación
 

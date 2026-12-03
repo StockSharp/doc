@@ -4,7 +4,7 @@ Die Komponente **Orderprotokoll** ist eine Tabelle mit Orders, die vollständige
 
 **Orderprotokoll** verfügt über einen Filter zur Auswahl der benötigten Instrumente.
 
-![Terminal Auftragsprotokoll 00](../../../../images/terminal_orderlog_00.png)
+![Terminal Auftragsprotokoll 00](../../../../images/terminal-order-log-00.png)
 
 ## Empfohlene Inhalte
 

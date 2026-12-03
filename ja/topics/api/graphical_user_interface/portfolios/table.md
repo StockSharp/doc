@@ -2,7 +2,7 @@
 
 [PortfolioGrid](xref:StockSharp.Xaml.PortfolioGrid) は、ポートフォリオとポジションの状態を表示するコンポーネントです。 
 
-![テーブル のスクリーンショット](../../../../images/gui_portfoliogrid.png)
+![テーブル のスクリーンショット](../../../../images/gui-portfolio-grid.png)
 
 **主なプロパティ**
 

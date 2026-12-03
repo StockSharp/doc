@@ -4,7 +4,7 @@
 
 [ExpressionIndexSecurity](xref:StockSharp.Algo.Expressions.ExpressionIndexSecurity) - is a special type of index security based on a combination of several securities using mathematical formulas. This type has the [ExpressionIndexSecurity.Expression](xref:StockSharp.Algo.Expressions.ExpressionIndexSecurity.Expression), property, which stores the formula in text form and the list of underlying [ExpressionIndexSecurity.InnerSecurityIds](xref:StockSharp.Algo.Expressions.ExpressionIndexSecurity.InnerSecurityIds) securities. 
 
-![GUI IndexSecurityWindow](../../../../images/gui_indexsecuritywindow.png)
+![GUI IndexSecurityWindow](../../../../images/gui-index-security-window.png)
 
 **Basic properties**
 

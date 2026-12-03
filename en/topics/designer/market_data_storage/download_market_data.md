@@ -4,4 +4,4 @@ To get the historical data for the security, select the required security from t
 
 When the download is finished, its result appears next to the **Start** button: **Done**, **Operation canceled** or **Failed** with the reason of the error.
 
-![Designer Quick start 02](../../../images/designer_quick_start_02.png)
+![Designer Quick start 02](../../../images/designer-quick-start-02.png)

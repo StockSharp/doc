@@ -17,7 +17,7 @@ Dieses bullische Candlestick-Muster hat folgende Merkmale:
 3. Die zweite Kerze ist bullisch mit langem Körper und umschließt die erste Kerze vollständig.
 4. Die dritte Kerze ist bullisch und schließt höher als die zweite Kerze.
 
-![Drei außen abwärts und Drei außen aufwärts Bildschirmfoto 1](../../../images/indicatorpattern3ou.png)
+![Drei außen abwärts und Drei außen aufwärts Bildschirmfoto 1](../../../images/indicator-pattern-three-outside-up.png)
 
 ### Drei außen abwärts
 
@@ -30,7 +30,7 @@ Diese Mustervariante ist ein bärisches Candlestick-Muster mit folgenden Merkmal
 
 Die erste Kerze signalisiert den Beginn des Endes des vorherrschenden Trends, da die zweite Kerze die erste umschließt. Die dritte Kerze signalisiert anschließend eine Beschleunigung der Umkehr.
 
-![Drei außen abwärts und Drei außen aufwärts Bildschirmfoto 2](../../../images/indicatorpattern3od.png)
+![Drei außen abwärts und Drei außen aufwärts Bildschirmfoto 2](../../../images/indicator-pattern-three-outside-down.png)
 
 ## Siehe auch
 

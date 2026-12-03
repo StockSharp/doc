@@ -1,6 +1,6 @@
 # Livro de ofertas
 
-![Captura de ecrã de Livro de ofertas](../../../../images/gui_marketdepthcontrol.png)
+![Captura de ecrã de Livro de ofertas](../../../../images/gui-market-depth-control.png)
 
 [MarketDepthControl](xref:StockSharp.Xaml.MarketDepthControl) - um componente gráfico para apresentar o livro de ofertas. O componente permite apresentar cotações e ordens próprias.
 

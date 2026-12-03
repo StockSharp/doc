@@ -2,7 +2,7 @@
 
 La página **Registros** se abre con la pestaña del mismo nombre de la parte superior de la ventana de [Installer](../installer.md).
 
-![instalador: registros](../../images/installer_logs.png)
+![instalador: registros](../../images/installer-logs.png)
 
 Aquí [Installer](../installer.md) escribe lo que ha hecho: a qué servidor se ha dirigido, qué paquetes ha descargado, dónde ha instalado y en qué se ha detenido. Es el primer sitio donde mirar si la instalación o la actualización ha terminado con un error.
 

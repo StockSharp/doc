@@ -2,7 +2,7 @@
 
 S# allows to register orders from the chart, to activate this feature, you need to set the [Chart.OrderCreationMode](xref:StockSharp.Xaml.Charting.Chart.OrderCreationMode) property to **"True"**, it is disabled by default.
 
-![API GUI Trading from chart](../../../../images/api_gui_trading_from_chart.png)
+![API GUI Trading from chart](../../../../images/api-gui-trading-from-chart.png)
 
 Orders for purchase will be registered using the **Ctrl + Left Mouse Button** combination.
 

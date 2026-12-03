@@ -8,11 +8,11 @@ Actually, the connection to the source occurs via [Hydra](../../hydra.md), to wh
 
 To enable [Hydra](../../hydra.md) server mode, select the **Server mode** item in the **Server** menu.
 
-![hydra server menu](../../../images/hydra_server_menu.png)
+![hydra server menu](../../../images/hydra-server-menu.png)
 
 After that, select the **Network settings** item in the same menu to open the server mode settings window.
 
-![hydra server](../../../images/hydra_server.png)
+![hydra server](../../../images/hydra-server.png)
 
 **Hydra Server**
 
@@ -40,7 +40,7 @@ After that, select the **Network settings** item in the same menu to open the se
 
 If you set **Authorization** other than **Anonymous** and enable **Server mode**, the **Users** item becomes available in the **Server** menu, which opens the **Users** window.
 
-![hydra users](../../../images/hydra_users.png)
+![hydra users](../../../images/hydra-users.png)
 
 The left side of the window has the list of users: **Add** creates a new one, **Delete** removes the selected one, **Save** writes the changes. On the right are the email and password of the selected user, the addresses from which the user is allowed to connect, and the user's rights: each is marked with a check box, and **Select all** and **Unselect all** mark or clear all of them at once.
 

@@ -6,7 +6,7 @@ Die Optionen werden mit demselben Filter ausgewählt wie im [Optionsdesk](option
 
 Das Chart zeigt sieben Kurven: die implizite Volatilität der Calls und Puts zum besten Geldkurs, zum besten Briefkurs und zum Preis des letzten Trades sowie gestrichelt den **Durchschnitt** der Volatilität von Call und Put an jedem Strike. Unter dem Chart befindet sich eine Tabelle: **Strike**, die Volatilität von **Call** und **Put-Option** (zum Preis des letzten Trades oder, wenn es keine Trades gab, zum besten Geld- oder Briefkurs) und ihr **Durchschnitt**.
 
-![Terminal Volatilitäts-Smile 00](../../../../images/terminal_smile_of_volatility_00.png)
+![Terminal Volatilitäts-Smile 00](../../../../images/terminal-smile-of-volatility-00.png)
 
 ## Empfohlene Inhalte
 

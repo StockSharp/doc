@@ -6,7 +6,7 @@
 
 このインジケーターを使用するには、[MovingAverageConvergenceDivergenceSignal](xref:StockSharp.Algo.Indicators.MovingAverageConvergenceDivergenceSignal) クラスを使用する必要があります。
 
-![シグナルライン付き MACD のチャート](../../../../images/indicatormovingaverageconvergencedivergencesignal.png)
+![シグナルライン付き MACD のチャート](../../../../images/indicator-macd-signal.png)
 
 ## 関連項目
 

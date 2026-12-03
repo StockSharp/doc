@@ -78,7 +78,7 @@ O Oscilador Bastante Bom pode ser interpretado da seguinte forma:
    - Valores extremos do PGO podem ser usados como sinais para realizar lucros
    - Por exemplo, sair de posições longas quando o PGO excede +2, e de posições curtas quando o PGO cai abaixo de -2
 
-![Gráfico do indicador PGO](../../../../images/indicator_pretty_good_oscillator.png)
+![Gráfico do indicador PGO](../../../../images/indicator-pretty-good-oscillator.png)
 
 ## Ver também
 

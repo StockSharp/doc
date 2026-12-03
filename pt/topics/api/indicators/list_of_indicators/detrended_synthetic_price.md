@@ -68,7 +68,7 @@ O indicador DSP oscila em torno da linha zero e pode ser interpretado da seguint
 5. **Formação de padrões**:
    - Padrões técnicos (cabeça e ombros, fundo duplo, etc.) podem formar-se no gráfico do DSP, fornecendo potencialmente sinais adicionais de negociação
 
-![Gráfico do indicador DSP](../../../../images/indicator_detrended_synthetic_price.png)
+![Gráfico do indicador DSP](../../../../images/indicator-detrended-synthetic-price.png)
 
 ## Ver também
 

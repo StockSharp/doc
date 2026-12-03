@@ -38,8 +38,8 @@ Subscribe(bookSubscription);
 
 4. 打开[订单簿](../../../user_interface/components/order_book.md)面板，在数据源列表中选择 `Book from C#`。
 
-  ![Designer 源代码订单簿 00](../../../../../images/designer_source_code_orderbook_00.png)
+  ![Designer 源代码订单簿 00](../../../../../images/designer-source-code-order-book-00.png)
 
 5. 启动策略测试后，订单簿中会显示数据：
 
-  ![Designer 源代码订单簿 01](../../../../../images/designer_source_code_orderbook_01.png)
+  ![Designer 源代码订单簿 01](../../../../../images/designer-source-code-order-book-01.png)

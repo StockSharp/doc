@@ -2,7 +2,7 @@
 
 打开用于历史测试或优化的策略时，可以通过功能区 **回测** 选项卡上的 **仿真器** 按钮打开仿真设置。选中某个属性后，窗口底部会显示该属性的详细说明。属性按以下分组排列：
 
-![Designer 仿真属性 00](../../../../images/designer_properties_emulation_00.png)
+![Designer 仿真属性 00](../../../../images/designer-properties-emulation-00.png)
 
 **回测**
 

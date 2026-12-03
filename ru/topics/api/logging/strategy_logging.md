@@ -68,7 +68,7 @@
    logManager.Listeners.Add(guiListener);
    logManager.Sources.Add(lkohSmaStrategy);
    ```
-2. Вот как выглядит окно логов при работе стратегии: ![Снимок экрана: Логирование стратегии](../../../images/strategy_logging.png)
+2. Вот как выглядит окно логов при работе стратегии: ![Снимок экрана: Логирование стратегии](../../../images/strategy-logging.png)
 
 ## См. также
 

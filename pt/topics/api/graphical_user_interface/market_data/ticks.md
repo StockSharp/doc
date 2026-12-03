@@ -1,6 +1,6 @@
 # Negócios tick
 
-![Captura de ecrã de Negócios tick](../../../../images/gui_tradegrid.png)
+![Captura de ecrã de Negócios tick](../../../../images/gui-trade-grid.png)
 
 [TradeGrid](xref:StockSharp.Xaml.TradeGrid) - uma tabela de negócios.
 

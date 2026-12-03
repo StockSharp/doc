@@ -5,7 +5,7 @@
 
 Para todos los productos [S#](../../../../api.md), la configuración gráfica de la conexión se realiza en la [Ventana de configuración de conexión](../../../graphical_user_interface/connection_settings_window.md):
 
-![Configuración de API GUI FatBTC](../../../../../images/api_gui_settings_fatbtc.png)
+![Configuración de API GUI FatBTC](../../../../../images/api-connector-fatbtc-settings.png)
 
 - **clave** - Clave.
 - **secreto** - Secreto.

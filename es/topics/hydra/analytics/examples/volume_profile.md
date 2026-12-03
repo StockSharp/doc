@@ -2,7 +2,7 @@
 
 El script "Perfil de volumen" sirve como herramienta para analizar la distribución del volumen de negociación por niveles de precio durante un período seleccionado. Permite a operadores y analistas cuantitativos visualizar y examinar dónde se concentró la principal actividad de negociación en términos de niveles de precio.
 
-![Perfil de volumen](../../../../images/hydra_analytics_volume_profile.png)
+![Perfil de volumen](../../../../images/hydra-analytics-volume-profile.png)
 
 ## Descripción de funcionalidad
 

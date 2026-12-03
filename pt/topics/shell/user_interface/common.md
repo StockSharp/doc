@@ -2,7 +2,7 @@
 
 O separador **Comum** mostra o que chegou através da ligação: carteiras, posições, ordens, negócios próprios e instrumentos.
 
-![Shell comum 00](../../../images/shell_common_00.png)
+![Shell comum 00](../../../images/shell-common-00.png)
 
 A área é composta por painéis independentes. Qualquer um deles pode ser arrastado pelo título para outro sítio, dividir a área na vertical ou na horizontal, desacoplar o painel numa janela à parte e voltar a acoplá-lo. A disposição é guardada com o botão **Salvar layout** da barra de comandos e restaurada no arranque seguinte.
 

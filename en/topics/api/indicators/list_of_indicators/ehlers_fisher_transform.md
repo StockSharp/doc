@@ -71,7 +71,7 @@ The Ehlers Fisher Transform can be interpreted as follows:
 
 The Ehlers Fisher Transform differs from many other oscillators in that it can reach extreme values and remain there for some time without necessarily reversing immediately. This makes it useful for identifying strong trend movements.
 
-![indicator_ehlers_fisher_transform](../../../../images/indicator_ehlers_fisher_transform.png)
+![indicator_ehlers_fisher_transform](../../../../images/indicator-ehlers-fisher-transform.png)
 
 ## See Also
 

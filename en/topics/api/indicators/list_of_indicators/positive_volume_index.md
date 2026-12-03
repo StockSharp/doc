@@ -70,7 +70,7 @@ The Positive Volume Index can be interpreted as follows:
    - Some traders set threshold levels for PVI (e.g., 5% above or below the moving average)
    - Crossing these thresholds may be considered a stronger signal than simple crossovers
 
-![indicator_positive_volume_index](../../../../images/indicator_positive_volume_index.png)
+![indicator_positive_volume_index](../../../../images/indicator-positive-volume-index.png)
 
 ## See Also
 

@@ -4,7 +4,7 @@
 
 Para usar o indicador, deve ser usada a classe [DoubleExponentialMovingAverage](xref:StockSharp.Algo.Indicators.DoubleExponentialMovingAverage). 
 
-![Gráfico do indicador DEMA](../../../../images/indicatordoubleexponentialmovingaverage.png)
+![Gráfico do indicador DEMA](../../../../images/indicator-double-exponential-moving-average.png)
 
 ## Conteúdo recomendado
 

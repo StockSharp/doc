@@ -6,7 +6,7 @@ O [Shell](../shell.md) consegue pôr as suas estratégias sob o controlo do site
 
 Na barra de comandos da janela principal há um interruptor **Remotamente**.
 
-![Shell título](../../images/shell_title_00.png)
+![Shell título](../../images/shell-title-00.png)
 
 Enquanto está desativado, o [Shell](../shell.md) não se liga a lado nenhum e não aparece no site. O estado ativado é memorizado e restaurado no arranque seguinte do programa.
 

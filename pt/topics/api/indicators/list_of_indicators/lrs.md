@@ -4,7 +4,7 @@ A interpretação do indicador **inclinação da regressão linear** mostra o va
 
 Para utilizar o indicador, deve usar a classe [LinearRegSlope](xref:StockSharp.Algo.Indicators.LinearRegSlope).
 
-![Gráfico do indicador inclinação da regressão linear](../../../../images/indicatorlinearregslope.png)
+![Gráfico do indicador inclinação da regressão linear](../../../../images/indicator-linear-regression-slope.png)
 
 ## Conteúdo recomendado
 

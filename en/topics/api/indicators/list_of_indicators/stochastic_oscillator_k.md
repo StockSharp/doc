@@ -40,7 +40,7 @@ In the full stochastic oscillator, the %D line is calculated as a simple moving 
 %D = SMA(%K, 3)
 ```
 
-![IndicatorStochasticK](../../../../images/indicatorstochastick.png)
+![IndicatorStochasticK](../../../../images/indicator-stochastic-k.png)
 
 ## See also
 

@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [RangeActionVerificationIndex](xref:StockSharp.Algo.Indicators.RangeActionVerificationIndex).
 
-![График индикатора RAVI](../../../../images/indicatorrangeactionverificationindex.png)
+![График индикатора RAVI](../../../../images/indicator-range-action-verification-index.png)
 
 ## См. также
 

@@ -1,6 +1,6 @@
 # Position changes
 
-![Screenshot: table of position changes](../../../../images/gui_positionchangegrid.png)
+![Screenshot: table of position changes](../../../../images/gui-position-change-grid.png)
 
 [PositionChangeGrid](xref:StockSharp.Xaml.PositionChangeGrid) - a table of [PositionChangeMessage](xref:StockSharp.Messages.PositionChangeMessage) messages. Unlike the portfolio table it shows not the current state but the stream of changes: every row is a separate message with the set of changed values.
 

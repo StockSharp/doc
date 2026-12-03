@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [TypicalPrice](xref:StockSharp.Algo.Indicators.TypicalPrice) class.
 
-![IndicatorTypicalPrice](../../../../images/indicatortypicalprice.png)
+![IndicatorTypicalPrice](../../../../images/indicator-typical-price.png)
 
 ## Recommended content
 

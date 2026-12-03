@@ -4,7 +4,7 @@ The **Order log** component is a table with orders that displays complete inform
 
 The **Order log** has a filter for selecting the necessary instruments.
 
-![Terminal orderlog 00](../../../../images/terminal_orderlog_00.png)
+![Terminal orderlog 00](../../../../images/terminal-order-log-00.png)
 
 ## Recommended content
 

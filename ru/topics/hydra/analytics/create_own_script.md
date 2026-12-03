@@ -101,4 +101,4 @@ namespace StockSharp.Algo.Analytics
 
 ## Результат выполнения
 
-![Создание скрипта](../../../images/hydra_analytics_chart.png)
+![Создание скрипта](../../../images/hydra-analytics-chart.png)

@@ -101,4 +101,4 @@ By implementing [IAnalyticsScript](xref:StockSharp.Algo.Analytics.IAnalyticsScri
 
 ## Execution Result
 
-![hydra_analytics_chart](../../../images/hydra_analytics_chart.png)
+![hydra_analytics_chart](../../../images/hydra-analytics-chart.png)

@@ -1,6 +1,6 @@
 # Quick order panel
 
-![Screenshot: quick order panel](../../../../images/gui_quickorderpanel.png)
+![Screenshot: quick order panel](../../../../images/gui-quick-order-panel.png)
 
 [QuickOrderPanel](xref:StockSharp.Xaml.QuickOrderPanel) - a compact one click order panel. It shows the best bid and ask, the spread and the order volume; clicking a side immediately builds an order.
 

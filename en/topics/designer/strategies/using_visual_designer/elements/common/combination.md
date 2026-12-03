@@ -1,6 +1,6 @@
 # Combination
 
-![Designer Association 00](../../../../../../images/designer_association_00.png)
+![Designer Association 00](../../../../../../images/designer-association-00.png)
 
 The cube is used to combine the same type of data coming from different cubes into one output parameter for passing to another element or to divide the received data into several elements.
 

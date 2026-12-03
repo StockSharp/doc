@@ -1,6 +1,6 @@
 # Greeks
 
-![Designer Greek 00](../../../../../../images/designer_greek_00.png)
+![Designer Greek 00](../../../../../../images/designer-greek-00.png)
 
 This block is used to calculate the main "Greeks": Delta, Gamma, Vega, Theta, Rho at the current moment.
 

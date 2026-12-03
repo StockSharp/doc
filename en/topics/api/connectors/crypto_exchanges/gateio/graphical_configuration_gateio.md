@@ -2,7 +2,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed in the [Connection Settings Window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings Gate.io](../../../../../images/api_gui_settings_gateio.png)
+![API GUI Settings Gate.io](../../../../../images/api-connector-gateio-settings.png)
 
 - **Key** - Key.
 - **Secret** - Secret.

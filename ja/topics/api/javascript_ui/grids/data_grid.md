@@ -127,7 +127,7 @@ grid.groupBy(null);
 
 ## コンテキストメニューとフィルターダイアログ
 
-![並べ替え、フィルタリング、グループ化、アプリケーション操作を備えた DataGrid のコンテキストメニュー](../../../../images/javascript_grids_context_menu.jpg)
+![並べ替え、フィルタリング、グループ化、アプリケーション操作を備えた DataGrid のコンテキストメニュー](../../../../images/javascript-grids-context-menu.jpg)
 
 `contextMenu: true` の場合、組み込みの `GridContextMenu` から、並べ替え、グループ化、値によるフィルタリング、列の非表示と復元、セルまたは行のコピー、`.xlsx` へのエクスポートを実行できます。`contextMenu` オブジェクトを使用すると、CSS クラス、ラベル、操作一覧を変更できます。
 
@@ -155,7 +155,7 @@ contextMenu: {
 
 `labels` のフィールドは省略可能です。指定しなかったラベルには英語の既定値が残ります。完全な日本語インターフェイスにするには、アプリケーションから表示可能な `GridMenuLabels` と `GridFilterDialogLabels` のラベルをすべて渡してください。
 
-![列の値一覧を備えた DataGrid の詳細フィルターダイアログ](../../../../images/javascript_grids_filter_dialog.jpg)
+![列の値一覧を備えた DataGrid の詳細フィルターダイアログ](../../../../images/javascript-grids-filter-dialog.jpg)
 
 `GridFilterDialog` はメニューから、または `openFilterDialog(key, x, y)` メソッドで開きます。クイックフィルター行とは異なり、演算子とそのオペランドを選択できます。`set` フィルターでは、実際に存在する値の一覧が表示されます。ページ上で同時に開ける組み込みダイアログとコンテキストメニューは、それぞれ 1 つだけです。
 
@@ -194,7 +194,7 @@ if (saved)
 
 ## ローカライズとインスタンスの破棄
 
-![中国語のヘッダー、メニュー、グループを表示した同じ DataGrid テーブル](../../../../images/javascript_grids_chinese.jpg)
+![中国語のヘッダー、メニュー、グループを表示した同じ DataGrid テーブル](../../../../images/javascript-grids-chinese.jpg)
 
 パッケージ自体はヘッダーや値を翻訳しません。アプリケーションから、ローカライズ済みの `header`、`emptyText`、`text`、`groupHeader`、メニューとダイアログのラベルを渡します。状態にはキーと元の値が保存されるため、言語を切り替えた後、新しいインスタンスへ移行できます。
 

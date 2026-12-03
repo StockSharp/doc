@@ -1,6 +1,6 @@
 # Изменения позиций
 
-![Снимок экрана: таблица изменений позиций](../../../../images/gui_positionchangegrid.png)
+![Снимок экрана: таблица изменений позиций](../../../../images/gui-position-change-grid.png)
 
 [PositionChangeGrid](xref:StockSharp.Xaml.PositionChangeGrid) - таблица сообщений [PositionChangeMessage](xref:StockSharp.Messages.PositionChangeMessage). В отличие от таблицы портфелей показывает не текущее состояние, а поток изменений: каждая строка \- отдельное сообщение с набором изменившихся значений.
 

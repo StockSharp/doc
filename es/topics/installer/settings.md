@@ -2,7 +2,7 @@
 
 La página **Configuraciones** se abre con la pestaña del mismo nombre de la parte superior de la ventana de [Installer](../installer.md).
 
-![instalador: configuraciones](../../images/installer_settings.png)
+![instalador: configuraciones](../../images/installer-settings.png)
 
 ## Qué se puede cambiar aquí
 

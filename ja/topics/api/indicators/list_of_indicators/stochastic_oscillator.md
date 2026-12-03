@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[StochasticOscillator](xref:StockSharp.Algo.Indicators.StochasticOscillator) クラスを使用する必要があります。
 
-![ストキャスティクスオシレーターのチャート](../../../../images/indicatorstochasticoscillator.png)
+![ストキャスティクスオシレーターのチャート](../../../../images/indicator-stochastic-oscillator.png)
 
 ## 推奨コンテンツ
 

@@ -2,7 +2,7 @@
 
 If you select the **Securities** item in the **Market Data** menu, the **Instruments** panel appears. The **Instruments** panel displays all available instruments, as well as the market data for them.
 
-![hydra securitiesPanel 00](../../../images/hydra_securitiespanel_00.png)
+![hydra securitiesPanel 00](../../../images/hydra-securities-panel-00.png)
 
 At the bottom of the **Instruments** panel are buttons that allow you to:
 

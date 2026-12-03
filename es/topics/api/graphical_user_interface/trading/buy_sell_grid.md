@@ -1,6 +1,6 @@
 # Conjunto de paneles Comprar\/Vender
 
-![Captura de pantalla: conjunto de paneles de órdenes rápidas](../../../../images/gui_buysellgrid.png)
+![Captura de pantalla: conjunto de paneles de órdenes rápidas](../../../../images/gui-buy-sell-grid.png)
 
 [BuySellGrid](xref:StockSharp.Xaml.BuySellGrid) - un contenedor de varios paneles [BuySellPanel](xref:StockSharp.Xaml.BuySellPanel), uno por instrumento. Permite operar varios instrumentos desde una sola pantalla.
 

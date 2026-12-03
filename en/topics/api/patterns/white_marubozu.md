@@ -9,7 +9,7 @@ White Marubozu is a bullish candlestick pattern characterized by the absence of 
 - Opening price equals the low of the candle, and closing price equals the high of the candle.
 - Represents a strong bullish movement, where buyers controlled the price throughout the period.
 
-![White Marubozu Pattern](../../../images/whitemarubozu.png)
+![White Marubozu Pattern](../../../images/candle-pattern-white-marubozu.png)
 
 ### Interpretation
 

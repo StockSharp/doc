@@ -9,7 +9,7 @@ Bullischer Harami ist ein Umkehr-Candlestick-Muster aus zwei Kerzen, das in eine
 - Der Körper der zweiten Kerze liegt vollständig innerhalb des Körpers der ersten Kerze (O > pC) und (C < pO).
 - Entsteht in einem Abwärtstrend.
 
-![Bullisches Harami-Muster](../../../images/bullishharamipattern.png)
+![Bullisches Harami-Muster](../../../images/candle-pattern-bullish-harami.png)
 
 ### Interpretation
 

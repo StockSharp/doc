@@ -1,8 +1,8 @@
 # Propriedades básicas e avançadas
 
-![Captura de tela: painel de propriedades no modo básico](../../../../images/gui_basicadvproperties_basic.png)
+![Captura de tela: painel de propriedades no modo básico](../../../../images/gui-basic-advanced-properties-basic.png)
 
-![Captura de tela: painel de propriedades no modo avançado](../../../../images/gui_basicadvproperties_advanced.png)
+![Captura de tela: painel de propriedades no modo avançado](../../../../images/gui-basic-advanced-properties-advanced.png)
 
 [BasicAdvPropertiesPanel](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel) - um painel de propriedades com dois modos. O modo básico mostra uma lista curta de campos obrigatórios e o avançado todas as propriedades do objeto agrupadas por categorias.
 

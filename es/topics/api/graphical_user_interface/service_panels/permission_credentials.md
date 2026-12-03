@@ -1,6 +1,6 @@
 # Cuentas y permisos
 
-![Captura de pantalla: tabla de cuentas y sus permisos](../../../../images/gui_permissioncredentialspanel.png)
+![Captura de pantalla: tabla de cuentas y sus permisos](../../../../images/gui-permission-credentials-panel.png)
 
 [PermissionCredentialsPanel](xref:StockSharp.Xaml.PermissionCredentialsPanel) - una tabla de cuentas del servidor con permisos de acceso. Para cada entrada se marca qué operaciones se permiten: descarga de datos, edición, registro de órdenes, administración del servidor.
 

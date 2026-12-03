@@ -4,7 +4,7 @@ Die Komponente **Level 2** zeigt die Kurse eines Instruments an allen Handelspl�
 
 Unter den Tabellen stehen Geld, Brief, letzter Preis und Spread der in der Tabelle ausgewählten Zeile. Die Schaltflächen **Bid** und **Ask** setzen diesen Preis in eine Limit-Order ein, und darunter befindet sich dasselbe Ticket wie in der Komponente [Kaufen/Verkaufen](buy_sell.md): Limit- und Marktorders.
 
-![Panel Level 2 mit den Kursen eines Instruments an allen Handelsplätzen](../../../../images/terminal_level2_00.png)
+![Panel Level 2 mit den Kursen eines Instruments an allen Handelsplätzen](../../../../images/terminal-level-2-00.png)
 
 ## Siehe auch
 

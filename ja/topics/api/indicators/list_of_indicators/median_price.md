@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[MedianPrice](xref:StockSharp.Algo.Indicators.MedianPrice) クラスを使用する必要があります。
 
-![中央値価格のチャート](../../../../images/indicatormedianprice.png)
+![中央値価格のチャート](../../../../images/indicator-median-price.png)
 
 ## 推奨コンテンツ
 

@@ -62,7 +62,7 @@ Chande Kroll Stop calculation involves the following steps:
 
 - **Use with other indicators**: CKS works best in combination with other trend and momentum indicators that help determine market entry direction.
 
-![indicator_chande_kroll_stop](../../../../images/indicator_chande_kroll_stop.png)
+![indicator_chande_kroll_stop](../../../../images/indicator-chande-kroll-stop.png)
 
 ## See Also
 

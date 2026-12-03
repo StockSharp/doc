@@ -2,7 +2,7 @@
 
 The **Optimization** tab selects the strategy parameters by iteration: it runs the same strategy on the same history as many times as there are combinations of parameters, and shows the result of each run.
 
-![Shell optimization tab](../../../images/shell_optimization_00.png)
+![Shell optimization tab](../../../images/shell-optimization-00.png)
 
 Optimization is available only in the [Emulation](emulation.md) area. [Real-time](real_time.md) does not have this tab: there is nothing to iterate parameters with on a live connection.
 

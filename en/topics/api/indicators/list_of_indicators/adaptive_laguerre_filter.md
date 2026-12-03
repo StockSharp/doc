@@ -39,7 +39,7 @@ Where:
 - price(t) - current price
 - L0, L1, L2, L3 - intermediate filter values
 
-![indicator_adaptive_laguerre_filter](../../../../images/indicator_adaptive_laguerre_filter.png)
+![indicator_adaptive_laguerre_filter](../../../../images/indicator-adaptive-laguerre-filter.png)
 
 ## See Also
 

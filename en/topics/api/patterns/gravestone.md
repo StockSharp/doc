@@ -9,7 +9,7 @@ Gravestone is a candlestick pattern characterized by equal opening and closing p
 - No lower shadow (BS == 0).
 - Similar to a Shooting Star, but with a neutral body (doji).
 
-![Gravestone Pattern](../../../images/gravestonepattern.png)
+![Gravestone Pattern](../../../images/candle-pattern-gravestone.png)
 
 ### Interpretation
 

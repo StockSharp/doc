@@ -61,7 +61,7 @@ Dabei gilt:
   - 30-60: mäßige Unruhe (Übergangszustand)
   - Unter 30: geringe Unruhe (starker Trend)
 
-![CHOP Diagramm](../../../../images/indicator_choppiness_index.png)
+![CHOP Diagramm](../../../../images/indicator-choppiness-index.png)
 
 ## Siehe auch
 

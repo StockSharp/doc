@@ -4,7 +4,7 @@ Below the window title of [Terminal](../../terminal.md) is the menu bar: **Conne
 
 In the window title, next to the minimize and close buttons, are the buttons for changing the theme, help, **Report a problem** and **Contact us**.
 
-![Terminal main menu bar](../../../images/terminal_main_menu_00.png)
+![Terminal main menu bar](../../../images/terminal-main-menu-00.png)
 
 ## Menu items
 
@@ -14,7 +14,7 @@ In the window title, next to the minimize and close buttons, are the buttons for
 - **Tools** — **Create new security**, **New index instrument** made of several instruments and **Continuous security** made of futures with different expirations; the created instrument appears at once in the [Instruments](components/instruments.md) of the open area.
 - **Help** — **Documentation**, **Bug report**, contacting the StockSharp team and the **About** window.
 
-![Terminal main menu items](../../../images/terminal_main_menu_01.png)
+![Terminal main menu items](../../../images/terminal-main-menu-01.png)
 
 ## Hotkeys
 

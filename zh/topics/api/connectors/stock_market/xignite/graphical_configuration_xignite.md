@@ -2,7 +2,7 @@
 
 对于所有[S#](../../../../api.md) 产品，连接的图形化配置在[连接设置窗口](../../../graphical_user_interface/connection_settings_window.md) 上进行：
 
-![API GUI 设置 Xignite](../../../../../images/api_gui_settings_xignite.png)
+![API GUI 设置 Xignite](../../../../../images/api-connector-xignite-settings.png)
 
 - **令牌** - 代币。
 - **心跳** - 服务器检查间隔，用于跟踪连接是否处于活动状态。默认值为 1 分钟。

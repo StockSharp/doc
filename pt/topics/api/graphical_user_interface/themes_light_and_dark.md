@@ -4,11 +4,11 @@ Todos os componentes gráficos S# estão desenhados em dois temas \- o claro e o
 
 Tema claro:
 
-![temas da API GUI 01](../../../images/api_gui_thems_01.png)
+![temas da API GUI 01](../../../images/api-gui-light-theme.png)
 
 Tema escuro:
 
-![temas da API GUI 02](../../../images/api_gui_thems_02.png)
+![temas da API GUI 02](../../../images/api-gui-dark-theme.png)
 
 Para definir o tema basta uma linha:
 

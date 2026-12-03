@@ -70,7 +70,7 @@ The Force Index can be interpreted in various ways:
    - In an upward trend, days with negative Force Index may indicate temporary corrections
    - In a downward trend, days with positive Force Index may indicate temporary bounces
 
-![indicator_force_index](../../../../images/indicator_force_index.png)
+![indicator_force_index](../../../../images/indicator-force-index.png)
 
 ## See Also
 

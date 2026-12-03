@@ -1,6 +1,6 @@
 # Index
 
-![Designer Index 00](../../../../../../images/designer_index_00.png)
+![Designer Index 00](../../../../../../images/designer-index-00.png)
 
 The cube is used to create your own index. 
 

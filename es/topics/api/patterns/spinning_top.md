@@ -9,7 +9,7 @@ Peonza es un patrón de velas caracterizado por un cuerpo pequeño y largas somb
 - Indica equilibrio entre alcistas y bajistas.
 - Refleja indecisión del mercado y posible cambio de tendencia.
 
-![Patrón de peonza](../../../images/spinningtop.png)
+![Patrón de peonza](../../../images/candle-pattern-spinning-top.png)
 
 ### Interpretación
 

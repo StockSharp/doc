@@ -86,7 +86,7 @@ The Percentage Volume Oscillator can be interpreted as follows:
    - Sharp PVO jumps indicate significant volume changes, often accompanying important market events
    - Such spikes may precede or accompany breakouts of key price levels
 
-![indicator_percentage_volume_oscillator](../../../../images/indicator_percentage_volume_oscillator.png)
+![indicator_percentage_volume_oscillator](../../../../images/indicator-percentage-volume-oscillator.png)
 
 ## See Also
 

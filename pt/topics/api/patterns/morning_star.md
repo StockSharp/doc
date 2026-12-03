@@ -9,7 +9,7 @@ Estrela da manhã é um padrão de velas de reversão altista composto por três
 - A terceira vela é branca (altista), com preço de abertura inferior ao preço de fecho (O < C), que fecha profundamente dentro do corpo da primeira vela.
 - Forma-se numa tendência descendente.
 
-![Padrão estrela da manhã](../../../images/morningstarpattern.png)
+![Padrão estrela da manhã](../../../images/candle-pattern-morning-star.png)
 
 ### Interpretação
 

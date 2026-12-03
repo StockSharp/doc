@@ -6,15 +6,15 @@ To enable **Genetic** optimization, you need to:
 
 - switch the mode:
 
-  ![Designer_Optimization_Genetic_00](../../../images/designer_optimization_genetic_00.png)
+  ![Designer_Optimization_Genetic_00](../../../images/designer-optimization-genetic-00.png)
 
 - set the optimization parameters:
 
-  ![Designer_Optimization_Genetic_01](../../../images/designer_optimization_genetic_01.png)
+  ![Designer_Optimization_Genetic_01](../../../images/designer-optimization-genetic-01.png)
 
 - as the target function (Fitness), you can specify an extended formula:
 
-  ![Designer_Optimization_Genetic_02](../../../images/designer_optimization_genetic_02.png)
+  ![Designer_Optimization_Genetic_02](../../../images/designer-optimization-genetic-02.png)
 
   For example, make calculations not only by **Profit** but also relative to its **Maximum Drawdown**. Available mathematical functions are similar to the [Formula](../strategies/using_visual_designer/elements/common/formula.md) block.
 

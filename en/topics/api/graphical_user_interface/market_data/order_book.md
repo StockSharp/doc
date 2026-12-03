@@ -1,6 +1,6 @@
 # Order Book
 
-![GUI MarketDepthControl](../../../../images/gui_marketdepthcontrol.png)
+![GUI MarketDepthControl](../../../../images/gui-market-depth-control.png)
 
 [MarketDepthControl](xref:StockSharp.Xaml.MarketDepthControl) - a graphical component for displaying the order book. The component allows displaying quotes and own orders.
 

@@ -16,13 +16,13 @@
 
 [Designer](../designer.md) 内置了可用于交易策略的预设K线图形。可以通过 [指标](../designer/strategies/using_visual_designer/elements/common/indicator.md) 立方体调用这些图形，然后选择相应的值。图形本身可以在右侧窗口的下拉列表中选择。
 
-![通用模式](../../images/indicatorpatterncommon00.png)
+![通用模式](../../images/indicator-pattern-overview-00.png)
 
-也可以编辑已有图形并添加自定义图形。为此，需要点击 ![Designer 编辑按钮](../../images/designer_creating_repository_of_historical_data_01.png)，之后将显示图形编辑窗口。
+也可以编辑已有图形并添加自定义图形。为此，需要点击 ![Designer 编辑按钮](../../images/designer-creating-repository-of-historical-data-01.png)，之后将显示图形编辑窗口。
 
-![模式 截图](../../images/indicatorpatterncommon01.png)
+![模式 截图](../../images/indicator-pattern-overview-01.png)
 
-要创建您自己的图案，请点击窗口顶部的 ![Designer 加号按钮](../../images/designer_panel_circuits_01_button.png) 按钮。点击 ![Designer 删除按钮](../../images/designer_delete_button.png) 按钮可以删除图案。
+要创建您自己的图案，请点击窗口顶部的 ![Designer 加号按钮](../../images/designer-panel-circuits-01-button.png) 按钮。点击 ![Designer 删除按钮](../../images/designer-delete-button.png) 按钮可以删除图案。
 
 ### 在 Terminal
 
@@ -89,7 +89,7 @@ if (result.GetValue<bool>())
 
 ## 标准模式
 
-为了快速基于现有模式创建新模式，您可以使用模式编辑器窗口底部的部分。点击窗口底部的 ![Designer 加号按钮](../../images/designer_panel_circuits_01_button.png) 按钮，会在编辑窗口对面的下拉列表中选择的模式逻辑添加到编辑窗口中。窗口底部的 ![Designer 删除按钮](../../images/designer_delete_button.png) 按钮会删除编辑窗口中选定的行。
+为了快速基于现有模式创建新模式，您可以使用模式编辑器窗口底部的部分。点击窗口底部的 ![Designer 加号按钮](../../images/designer-panel-circuits-01-button.png) 按钮，会在编辑窗口对面的下拉列表中选择的模式逻辑添加到编辑窗口中。窗口底部的 ![Designer 删除按钮](../../images/designer-delete-button.png) 按钮会删除编辑窗口中选定的行。
 
 ## 高级功能
 

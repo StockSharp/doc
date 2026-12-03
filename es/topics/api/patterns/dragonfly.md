@@ -9,7 +9,7 @@ Libélula es un patrón de velas caracterizado por precios de apertura y cierre 
 - Larga sombra inferior.
 - Similar a Martillo, pero con cuerpo neutral (doji).
 
-![Patrón de libélula](../../../images/dragonflypattern.png)
+![Patrón de libélula](../../../images/candle-pattern-dragonfly.png)
 
 ### Interpretación
 

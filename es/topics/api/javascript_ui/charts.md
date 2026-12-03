@@ -2,7 +2,7 @@
 
 [Gráficos de negociación JS de StockSharp](https://github.com/StockSharp/JS-Charts) es una biblioteca de gráficos para navegador, autónoma y sin dependencias. Se publica en npm como [@stocksharp/chart](https://www.npmjs.com/package/@stocksharp/chart) e incluye el motor de canvas `sschart` que utiliza el terminal web de StockSharp. Hay una versión funcional disponible en la [demo en vivo](https://stocksharp.github.io/JS-Charts/demo/).
 
-![Gráfico de negociación en JavaScript de StockSharp](../../../images/javascript_charts.jpg)
+![Gráfico de negociación en JavaScript de StockSharp](../../../images/javascript-charts.jpg)
 
 A diferencia de los componentes de Windows de `StockSharp.Xaml.Charting`, esta biblioteca se ejecuta en un navegador y dibuja directamente sobre un `canvas` HTML. El motor se expone a través del objeto global `SSChart` (desde `dist/sschart.js`) y también puede importarse como módulos ECMAScript desde el paquete npm (`import { createChart, CandlestickSeries } from '@stocksharp/chart'`).
 

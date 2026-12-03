@@ -2,7 +2,7 @@
 
 [StockSharp JS-Handelssteuerelemente](https://github.com/StockSharp/JS-TradingControls) ist eine Sammlung von Browserpanels für ein Handelsterminal. Das Paket ist als [`@stocksharp/trading-controls`](https://www.npmjs.com/package/@stocksharp/trading-controls) auf npm veröffentlicht; alle Steuerelemente können in der [Online-Demo](https://stocksharp.github.io/JS-TradingControls/demo/) betrachtet werden.
 
-![Handelsoberfläche mit Handelsstrom, Orderbuch, Instrumentenliste, Auftragseingabe und Tabellen](../../../images/javascript_trading_controls.jpg)
+![Handelsoberfläche mit Handelsstrom, Orderbuch, Instrumentenliste, Auftragseingabe und Tabellen](../../../images/javascript-trading-controls.jpg)
 
 Die Abbildung zeigt außerdem ein Kerzendiagramm aus dem separaten Paket `@stocksharp/chart`. `@stocksharp/trading-controls` enthält fünfzehn eigenständige Steuerelemente:
 

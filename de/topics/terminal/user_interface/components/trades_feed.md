@@ -2,7 +2,7 @@
 
 Der Trade-Feed in Terminal zeigt Marktgeschäfte für ausgewählte Instrumente. Die gemeinsame Anleitung zu Tick-Trades erklärt den Instrumentenfilter dieser Komponente.
 
-![Trade-Feed im Terminal](../../../../images/terminal_trades_feed_00.png)
+![Trade-Feed im Terminal](../../../../images/terminal-trades-feed-00.png)
 
 Siehe
 

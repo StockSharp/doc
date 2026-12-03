@@ -8,11 +8,11 @@
 
 - 选择所需策略，然后单击下载按钮：
 
-  ![Designer 策略库 00](../../images/designer_gallery_of_strategies_00.png)
+  ![Designer 策略库 00](../../images/designer-gallery-of-strategies-00.png)
 
 - 该策略将添加到 **回测** 区域的策略树中：
 
-  ![Designer 策略库 01](../../images/designer_gallery_of_strategies_01.png)
+  ![Designer 策略库 01](../../images/designer-gallery-of-strategies-01.png)
 
 ## 另请参阅
 

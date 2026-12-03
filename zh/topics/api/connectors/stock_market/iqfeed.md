@@ -18,11 +18,11 @@
 
 安装完成后，必须启动 **IQ Feed Client, IQLink Launcher**。
 
-![IQFeed 截图 2](../../../../images/iqfeediqlinklauncher.png)
+![IQFeed 截图 2](../../../../images/iqfeed-iqlink-launcher.png)
 
 在打开的 **IQLink Launcher** 窗口中，点击 **启动 IQLink**。
 
-![IQFeed 截图 3](../../../../images/iqfeediqconnectlogin.png)
+![IQFeed 截图 3](../../../../images/iqfeed-iqconnect-login.png)
 
 在打开的 **IQ Connect 登录** 窗口中，输入从 **iQFeed** 服务获取的 **登录名** 和 **密码**（或 PIN）。这些凭据不同于 **iQFeed** 网站上的登录名和密码。输入凭据后，点击 **连接**。
 

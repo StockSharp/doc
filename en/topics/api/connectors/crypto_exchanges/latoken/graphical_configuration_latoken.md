@@ -2,7 +2,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed on the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings LATOKEN](../../../../../images/api_gui_settings_latoken.png)
+![API GUI Settings LATOKEN](../../../../../images/api-connector-latoken-settings.png)
 
 - **Key** - Key.
 - **Secret** - Secret.

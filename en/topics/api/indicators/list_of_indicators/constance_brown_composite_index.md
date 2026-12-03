@@ -64,7 +64,7 @@ This combined index can then be smoothed to reduce noise.
   - If CBCI consistently remains above 50, it may indicate uptrend strength
   - If CBCI consistently remains below 50, it may indicate downtrend strength
 
-![indicator_constance_brown_composite_index](../../../../images/indicator_constance_brown_composite_index.png)
+![indicator_constance_brown_composite_index](../../../../images/indicator-constance-brown-composite-index.png)
 
 ## See Also
 

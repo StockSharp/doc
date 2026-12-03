@@ -17,7 +17,7 @@ SMA — média móvel simples
 
 Os valores são apresentados para o indicador clássico e, nas definições, é sempre possível especificar os seus próprios parâmetros.
 
-![Gráfico do indicador AO](../../../../images/indicatorawesomeoscillator.png)
+![Gráfico do indicador AO](../../../../images/indicator-awesome-oscillator.png)
 
 ## Ver também
 

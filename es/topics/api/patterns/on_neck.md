@@ -9,7 +9,7 @@ En el cuello es un patrón de velas bajista de continuación de tendencia compue
 - El precio de cierre de la segunda vela está alrededor (o al nivel) del mínimo de la primera vela.
 - Se forma en una tendencia bajista.
 
-![Patrón En el cuello](../../../images/onneckpattern.png)
+![Patrón En el cuello](../../../images/candle-pattern-on-neck.png)
 
 ### Interpretación
 

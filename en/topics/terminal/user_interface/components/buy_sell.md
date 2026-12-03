@@ -1,8 +1,8 @@
 # Buy\/Sell
 
-The **Buy\/Sell** component is a group of tickets. Each ticket shows the best prices of one instrument and places orders on it for the selected portfolio. A ticket is added with the ![Designer Creation tool 00](../../../../images/designer_creation_tool_00.png) button; at the first connection, the panel creates tickets for the first instruments of the venue by itself.
+The **Buy\/Sell** component is a group of tickets. Each ticket shows the best prices of one instrument and places orders on it for the selected portfolio. A ticket is added with the ![Designer Creation tool 00](../../../../images/designer-creation-tool-00.png) button; at the first connection, the panel creates tickets for the first instruments of the venue by itself.
 
-![Terminal Buy Sell 00](../../../../images/terminal_buy_sell_00.png)
+![Terminal Buy Sell 00](../../../../images/terminal-buy-sell-00.png)
 
 ## Ticket settings
 
@@ -12,7 +12,7 @@ The gear button under a ticket opens its settings: **Security**, **Portfolio**, 
 - **Market Orders** — **Buy**, **Sell**, **Close position** and **Reverse position** at market;
 - **Cancel all** — a button that cancels all orders for the instrument of the ticket.
 
-![Terminal ticket settings](../../../../images/terminal_buy_sell_01.png)
+![Terminal ticket settings](../../../../images/terminal-buy-sell-01.png)
 
 The instrument of the ticket can be changed by dragging a row from [Instruments](instruments.md) onto the ticket; if you drag a row from [Positions](positions.md), the ticket takes its instrument and portfolio.
 

@@ -61,7 +61,7 @@ Onde:
   - 30-60: irregularidade moderada (estado de transição)
   - Abaixo de 30: irregularidade baixa (tendência forte)
 
-![Gráfico do indicador CHOP](../../../../images/indicator_choppiness_index.png)
+![Gráfico do indicador CHOP](../../../../images/indicator-choppiness-index.png)
 
 ## Ver também
 

@@ -2,7 +2,7 @@
 
 クラウドでストラテジーをテストするには、まず関心のあるすべての銘柄を見つける必要があります。そのためには、**Designer** で **クラウド** タブにある、テストに利用可能な銘柄検索パネルを開く必要があります。
 
-![クラウドテスト 01](../../../images/designer_backtest_cloud_01.png)
+![クラウドテスト 01](../../../images/designer-backtest-cloud-01.png)
 
 検索フィールドに銘柄名を入力して **検索** をクリックする (または **エンターキー** を押す) と、StockSharp サーバーが適切な検索結果を返します。履歴データの日付範囲も、銘柄名の右側に表示されます。
 
@@ -10,16 +10,16 @@
 
 その後、ストラテジーに戻り、**バックテスト** タブでクラウドオプションを有効にする必要があります。
 
-![クラウドテスト 00](../../../images/designer_backtest_cloud_00.png)
+![クラウドテスト 00](../../../images/designer-backtest-cloud-00.png)
 
 テストを開始すると、ストラテジーはローカルでテストされる代わりに StockSharp クラウドへ送信されます。
 
-![クラウドテスト 02](../../../images/designer_backtest_cloud_02.png)
+![クラウドテスト 02](../../../images/designer-backtest-cloud-02.png)
 
 テストが完了すると、結果を含むレポートがタスク待機タブに表示されます。
 
-![クラウドテスト 03](../../../images/designer_backtest_cloud_03.png)
+![クラウドテスト 03](../../../images/designer-backtest-cloud-03.png)
 
 クラウドでのテスト履歴を表示し、現在アクティブなタスクも確認したい場合は、**クラウド** タブの **タスク** パネルを開きます。
 
-![クラウドテスト 04](../../../images/designer_backtest_cloud_04.png)
+![クラウドテスト 04](../../../images/designer-backtest-cloud-04.png)

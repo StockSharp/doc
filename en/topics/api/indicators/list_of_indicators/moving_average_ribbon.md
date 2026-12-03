@@ -76,7 +76,7 @@ The Moving Average Ribbon can be interpreted as follows:
    - Exit a position when moving averages begin to cross in the opposite direction
    - Use ribbon width to set stop-losses and take-profits
 
-![indicator_moving_average_ribbon](../../../../images/indicator_moving_average_ribbon.png)
+![indicator_moving_average_ribbon](../../../../images/indicator-moving-average-ribbon.png)
 
 ## See Also
 

@@ -70,7 +70,7 @@ On-Balance Volume can be interpreted as follows:
 
 It's important to note that OBV is a cumulative indicator, so its absolute value is not of great significance. The direction of OBV movement and its relationship to price movement are what matter.
 
-![indicator_on_balance_volume](../../../../images/indicator_on_balance_volume.png)
+![indicator_on_balance_volume](../../../../images/indicator-on-balance-volume.png)
 
 ## See Also
 

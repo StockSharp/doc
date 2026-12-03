@@ -1,8 +1,8 @@
 # メッセージ形式のニュース
 
-![スクリーンショット: ニュースメッセージのテーブル](../../../../images/gui_newsmessagegrid.png)
+![スクリーンショット: ニュースメッセージのテーブル](../../../../images/gui-news-message-grid.png)
 
-![スクリーンショット: 選択したニュースの本文を表示するニュースパネル](../../../../images/gui_newsmessagepanel.png)
+![スクリーンショット: 選択したニュースの本文を表示するニュースパネル](../../../../images/gui-news-message-panel.png)
 
 [NewsMessageGrid](xref:StockSharp.Xaml.NewsMessageGrid) - ビジネスエンティティではなく [NewsMessage](xref:StockSharp.Messages.NewsMessage) メッセージを扱うニューステーブルです。時刻、ソース、識別子、見出し、本文へのリンクを表示します。
 

@@ -2,7 +2,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed on the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings Quandl](../../../../../images/api_gui_settings_quandl.png)
+![API GUI Settings Quandl](../../../../../images/api-connector-quandl-settings.png)
 
 - **Token** - Token.
 - **Database** - The database Quandl identifier.

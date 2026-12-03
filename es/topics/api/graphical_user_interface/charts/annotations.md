@@ -2,7 +2,7 @@
 
 [S#](../../../api.md) proporciona la posibilidad de agregar anotaciones al gráfico en forma de texto, líneas, etc.
 
-![Captura de Anotaciones](../../../../images/chartannotations.png)
+![Captura de Anotaciones](../../../../images/chart-annotations.png)
 
 Las anotaciones se agregan de la misma manera que cualquier otra información al gráfico. Primero debe crear [ChartAnnotation](xref:StockSharp.Xaml.Charting.ChartAnnotation) y agregarlo al área del gráfico:
 

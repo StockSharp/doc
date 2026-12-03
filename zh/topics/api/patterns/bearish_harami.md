@@ -9,7 +9,7 @@
 - 第二根K线的实体完全包含在第一根K线的实体内（O < pC）且（C > pO）。
 - 处于上升趋势的形态。
 
-![看跌孕线形态](../../../images/bearishharamipattern.png)
+![看跌孕线形态](../../../images/candle-pattern-bearish-harami.png)
 
 ### 解释
 

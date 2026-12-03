@@ -4,7 +4,7 @@
 
 インジケーターを使用するには、[OptimalTracking](xref:StockSharp.Algo.Indicators.OptimalTracking) クラスを使用する必要があります。
 
-![最適追跡のチャート](../../../../images/indicatoroptimaltracking.png)
+![最適追跡のチャート](../../../../images/indicator-optimal-tracking.png)
 
 ## 推奨コンテンツ
 

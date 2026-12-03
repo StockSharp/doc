@@ -4,7 +4,7 @@
 
 インジケーターを使用するには、[LinearReg](xref:StockSharp.Algo.Indicators.LinearReg) クラスを使用する必要があります。
 
-![LRC のチャート](../../../../images/indicatorlinearreg.png)
+![LRC のチャート](../../../../images/indicator-linear-regression.png)
 
 ## 推奨コンテンツ
 

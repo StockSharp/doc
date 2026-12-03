@@ -9,7 +9,7 @@ Libélula é um padrão de velas caracterizado por preços de abertura e fecho i
 - Sombra inferior longa.
 - Semelhante a um Martelo, mas com corpo neutro (doji).
 
-![Padrão Libélula](../../../images/dragonflypattern.png)
+![Padrão Libélula](../../../images/candle-pattern-dragonfly.png)
 
 ### Interpretação
 

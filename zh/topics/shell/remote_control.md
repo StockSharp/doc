@@ -6,7 +6,7 @@
 
 主窗口的命令栏中有 **远程** 开关。
 
-![Shell 标题栏](../../images/shell_title_00.png)
+![Shell 标题栏](../../images/shell-title-00.png)
 
 开关关闭时，[Shell](../shell.md) 不会连接任何地方，也不会出现在网站上。开启状态会被记住，并在下次启动程序时恢复。
 

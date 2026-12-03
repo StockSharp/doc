@@ -9,7 +9,7 @@ Das Profil wird über die jeweils sichtbaren Bars neu berechnet — scrollen und
 ```chart-demo volume-profile
 ```
 
-![Volumenprofil mit Point of Control und Value Area](../../../../images/chart_volume_profile.png)
+![Volumenprofil mit Point of Control und Value Area](../../../../images/chart-volume-profile.png)
 
 ## Einrichtung
 

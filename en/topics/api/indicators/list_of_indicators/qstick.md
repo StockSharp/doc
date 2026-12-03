@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [QStick](xref:StockSharp.Algo.Indicators.QStick) class. 
 
-![IndicatorQStick](../../../../images/indicatorqstick.png)
+![IndicatorQStick](../../../../images/indicator-qstick.png)
 
 ## Recommended content
 

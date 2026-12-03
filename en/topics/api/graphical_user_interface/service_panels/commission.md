@@ -1,6 +1,6 @@
 # Commission rules
 
-![Screenshot: table of commission rules](../../../../images/gui_commissionpanel.png)
+![Screenshot: table of commission rules](../../../../images/gui-commission-panel.png)
 
 [CommissionPanel](xref:StockSharp.Xaml.CommissionPanel) - a table of commission rules. Every row is an [ICommissionRule](xref:StockSharp.Algo.Commissions.ICommissionRule) rule: per trade, per volume, per turnover, a percentage of the amount.
 

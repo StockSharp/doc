@@ -4,4 +4,4 @@
 
 To use the indicator, you must use the [RelativeVigorIndex](xref:StockSharp.Algo.Indicators.RelativeVigorIndex) class. 
 
-![IndicatorRelativeVigorIndex](../../../../images/indicatorrelativevigorindex.png)
+![IndicatorRelativeVigorIndex](../../../../images/indicator-relative-vigor-index.png)

@@ -1,6 +1,6 @@
 # Valor anterior
 
-![Designer Valor anterior 00](../../../../../../images/designer_previous_value_00.png)
+![Designer Valor anterior 00](../../../../../../images/designer-previous-value-00.png)
 
 El cubo se usa para obtener el valor anterior pasado a la entrada, con el desplazamiento especificado.
 

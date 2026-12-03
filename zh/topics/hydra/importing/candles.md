@@ -2,7 +2,7 @@
 
 要导入K线，请在应用程序主菜单中选择 **导入 \=\> K线**。
 
-![Hydra 导入K线](../../../images/hydra_import_candles.png)
+![Hydra 导入K线](../../../images/hydra-import-candles.png)
 
 ## K线导入过程
 
@@ -37,7 +37,7 @@
 
      ```
 
-     则应使用以下设置：![Hydra 导入 K线属性](../../../images/hydra_import_prop_candles.png)
+     则应使用以下设置：![Hydra 导入 K线属性](../../../images/hydra-import-prop-candles.png)
 
      其中：
 
@@ -51,5 +51,5 @@
    - **零** — 某些数据在保存时可能会错误地将属性值保存为“0”。例如，由于各种原因，价格可能等于 0，但这是无效值，之后会导致数据读取错误，进而使使用这些数据的策略产生错误结果。勾选此项后，如果本字段的数据等于 0，程序会将其写为空值，即视为不存在。之后在测试等操作中，用户会看到缺少数据的错误，从而发现导入过程有误。此功能用于防止“损坏”数据影响后续工作。
 
    用户可以为导入的数据配置大量属性。需要根据导入文件模板指定属性，并为其分配对应的排列序号。
-3. 要预览数据，请单击 **预览** 按钮。![Hydra 导入 K线预览](../../../images/hydra_import_preview_candles.png)
+3. 要预览数据，请单击 **预览** 按钮。![Hydra 导入 K线预览](../../../images/hydra-import-preview-candles.png)
 4. 单击 **导入** 按钮。

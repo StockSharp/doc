@@ -2,7 +2,7 @@
 
 `OptimizationHeatmapWidget` zeichnet eine Kennzahl über zwei Parameter: Die Werte des ersten Parameters verlaufen waagerecht, die des zweiten senkrecht, und im Schnittpunkt liegt eine Zelle, eingefärbt nach dem, was dieser Parametersatz geliefert hat. Über die Optimierung selbst weiß das Steuerelement nichts — die Karte einer Kennzahl über zwei Achsen sieht gleich aus, womit auch immer die Paare berechnet wurden —, deshalb übergibt der Host die Paare zusammen mit den Bezeichnungen der Achsen und der Kennzahl.
 
-![Optimierungs-Heatmap über zwei Parameter](../../../../images/javascript_controls_optimization_heatmap.png)
+![Optimierungs-Heatmap über zwei Parameter](../../../../images/javascript-controls-optimization-heatmap.png)
 
 ## Erstellen und aktualisieren
 

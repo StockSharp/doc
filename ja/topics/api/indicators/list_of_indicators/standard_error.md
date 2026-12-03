@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[StandardError](xref:StockSharp.Algo.Indicators.StandardError) クラスを使用する必要があります。
 
-![標準誤差のチャート](../../../../images/indicatorstandarderror.png)
+![標準誤差のチャート](../../../../images/indicator-standard-error.png)
 
 ## 推奨コンテンツ
 

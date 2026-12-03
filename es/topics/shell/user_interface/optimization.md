@@ -2,7 +2,7 @@
 
 La pestaña **Optimización** elige los parámetros de la estrategia por búsqueda exhaustiva: ejecuta la misma estrategia sobre el mismo historial tantas veces como combinaciones de parámetros resultan y muestra el resultado de cada ejecución.
 
-![Shell optimización](../../../images/shell_optimization_00.png)
+![Shell optimización](../../../images/shell-optimization-00.png)
 
 La optimización solo está disponible en el área [Emulación](emulation.md). En [Tiempo real](real_time.md) esta pestaña no existe: con una conexión real no hay con qué iterar los parámetros.
 

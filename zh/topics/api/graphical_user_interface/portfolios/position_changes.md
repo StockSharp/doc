@@ -1,6 +1,6 @@
 # 持仓变化
 
-![屏幕截图: 持仓变化表格](../../../../images/gui_positionchangegrid.png)
+![屏幕截图: 持仓变化表格](../../../../images/gui-position-change-grid.png)
 
 [PositionChangeGrid](xref:StockSharp.Xaml.PositionChangeGrid) - [PositionChangeMessage](xref:StockSharp.Messages.PositionChangeMessage) 消息的表格。与投资组合表格不同，它显示的不是当前状态而是变化流：每一行都是一条包含已变更值集合的消息。
 

@@ -1,6 +1,6 @@
 # Candles
 
-![Designer Candles 00](../../../../../../images/designer_candles_00.png)
+![Designer Candles 00](../../../../../../images/designer-candles-00.png)
 
 This block is used to construct candles for a specified instrument.
 

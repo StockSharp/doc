@@ -1,6 +1,6 @@
 # Panel de órdenes rápidas
 
-![Captura de pantalla: panel de órdenes rápidas](../../../../images/gui_quickorderpanel.png)
+![Captura de pantalla: panel de órdenes rápidas](../../../../images/gui-quick-order-panel.png)
 
 [QuickOrderPanel](xref:StockSharp.Xaml.QuickOrderPanel) - un panel compacto para registrar órdenes con un clic. Muestra los mejores precios de compra y venta, el spread y el volumen de la orden; al pulsar un lado se forma la orden de inmediato.
 

@@ -11,7 +11,7 @@ By default, all parameters with these types appear in the [optimizer parameters 
 
 - For a [diagram](../strategies/using_visual_designer.md), select the required cube, open its properties, switch to **Advanced settings**, and turn off the **Parameters** checkbox:
 
-![Designer Optimization 01](../../../images/designer_optimization_01.png)
+![Designer Optimization 01](../../../images/designer-optimization-01.png)
 
 - In the case of [code](../strategies/using_code.md), you need to write code when defining a parameter and change the [CanOptimize](xref:StockSharp.Algo.Strategies.IStrategyParam.CanOptimize) property:
 

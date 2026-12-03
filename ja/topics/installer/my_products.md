@@ -4,7 +4,7 @@
 
 このページは、[ストア](https://stocksharp.com/ja/store/) で自分の製品（ロボット、インジケーター、コネクター）を公開するユーザー向けです。購入者には必要ありません。インストールと更新については、[アプリのインストールと削除](install_and_remove_apps.md) と [アプリの更新](update_apps.md) で説明しています。
 
-![インストーラー: 私の製品](../../images/installer_my_products.png)
+![インストーラー: 私の製品](../../images/installer-my-products.png)
 
 ## 製品カード
 

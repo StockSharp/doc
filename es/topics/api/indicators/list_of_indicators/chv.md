@@ -16,7 +16,7 @@ Principales parámetros del indicador:
 - **Período del ROC** — el número de período relativo al cual se realizará el cálculo. Inicialmente fijado en 5.
 - **Período de suavizado** — el período de la media móvil. Por defecto, está configurado en 32.
 
-![Gráfico del indicador CHV](../../../../images/indicatorchaikinvolatility.png)
+![Gráfico del indicador CHV](../../../../images/indicator-chaikin-volatility.png)
 
 ## Véase también
 

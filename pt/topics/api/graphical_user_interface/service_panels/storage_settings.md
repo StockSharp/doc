@@ -1,6 +1,6 @@
 # Configurações do armazenamento
 
-![Captura de tela: painel de configurações do armazenamento de dados](../../../../images/gui_storagesettingspanel.png)
+![Captura de tela: painel de configurações do armazenamento de dados](../../../../images/gui-storage-settings-panel.png)
 
 [StorageSettingsPanel](xref:StockSharp.Xaml.StorageSettingsPanel) - um painel para escolher o armazenamento de dados de mercado. Alterna entre uma pasta local e um servidor remoto e define os parâmetros da opção escolhida.
 

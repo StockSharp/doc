@@ -2,7 +2,7 @@
 
 El script "Indicador" está destinado a demostrar el trabajo con indicadores de análisis técnico dentro de la plataforma StockSharp. Permite cargar datos históricos, aplicarles distintos indicadores y mostrar los resultados en un gráfico. Este enfoque ayuda a analizar tendencias del mercado y tomar decisiones de negociación informadas.
 
-![Indicadores](../../../../images/hydra_analytics_indicator.png)
+![Indicadores](../../../../images/hydra-analytics-indicator.png)
 
 ## Capacidades funcionales
 

@@ -134,7 +134,7 @@ settings.Latency = TimeSpan.FromMilliseconds(100);
 
 The SampleRealTimeEmulation example demonstrates the ability to simultaneously display data from both the real connector and the emulation connector:
 
-![sample realtime emulation](../../../images/sample_realtime_emulation.png)
+![sample realtime emulation](../../../images/sample-real-time-emulation.png)
 
 The application interface contains the following elements:
 - Charts for displaying candles and orders

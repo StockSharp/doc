@@ -40,7 +40,7 @@
 %D = SMA(%K, 3)
 ```
 
-![ストキャスティクス・オシレーター %K のチャート](../../../../images/indicatorstochastick.png)
+![ストキャスティクス・オシレーター %K のチャート](../../../../images/indicator-stochastic-k.png)
 
 ## 関連項目
 

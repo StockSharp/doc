@@ -4,23 +4,23 @@
 
 これを行うには、**マーケットデータ** メニューで **銘柄** 項目を選択します。すると、**銘柄** パネルが表示されます。データを結合する前に、どのマーケット データが利用可能かを確認します。データが配置されているパスを選択し、結合する予定の銘柄を確認します。欠落がある場合は、不足しているマーケット データをダウンロードします（たとえば、サポートされているデータ ソースから）。
 
-![Hydra 連続先物データ確認](../../../images/hydragluingcheckdata.png)
+![Hydra 連続先物データ確認](../../../images/hydra-continuous-futures-check-data.png)
 
 例として、E-mini S&P 500 先物の結合を考えます。
 
-1. 連続先物契約を作成するには、**銘柄** パネルで **新しい連続** ボタンをクリックします。![Hydra 結合データチェック 00](../../../images/hydragluingcheckdata_00.png)
+1. 連続先物契約を作成するには、**銘柄** パネルで **新しい連続** ボタンをクリックします。![Hydra 結合データチェック 00](../../../images/hydra-continuous-futures-check-data-results.png)
 
-   その後、次のウィンドウが表示されます。![連続先物 のスクリーンショット 1](../../../images/hydragluingwindow.png)
+   その後、次のウィンドウが表示されます。![連続先物 のスクリーンショット 1](../../../images/hydra-continuous-futures-window.png)
 2. 連続先物を作成するには、名前を指定して限月を追加する必要があります。
 
    限月を追加する方法は 2 つあります。
-   - 手動: **銘柄** リストで限月を選択し、**追加** ボタンをクリックします。![Hydra カスタム連続先物](../../../images/hydragluingcscustom.png)
-   - **原資産コード** フィールドに限月の先頭 2 文字（たとえば RI）を入力して **自動入力** ボタンをクリックすると、データベース内で見つかったすべての限月が満期日とともに追加されます。![連続先物 のスクリーンショット 2](../../../images/hydragluingcsauto.png)
-3. 必要な限月を選択し、その移行日を設定します。 ![連続先物 のスクリーンショット 3](../../../images/hydragluingcsauto_00.png)
+   - 手動: **銘柄** リストで限月を選択し、**追加** ボタンをクリックします。![Hydra カスタム連続先物](../../../images/hydra-continuous-futures-custom.png)
+   - **原資産コード** フィールドに限月の先頭 2 文字（たとえば RI）を入力して **自動入力** ボタンをクリックすると、データベース内で見つかったすべての限月が満期日とともに追加されます。![連続先物 のスクリーンショット 2](../../../images/hydra-continuous-futures-automatic.png)
+3. 必要な限月を選択し、その移行日を設定します。 ![連続先物 のスクリーンショット 3](../../../images/hydra-continuous-futures-automatic-settings.png)
 4. 次に、銘柄識別子 **ES\_continuous@CME** を割り当て、**OK** ボタンをクリックします。その後、新しい銘柄が作成されます。
-5. 次に、**マーケットデータ** メニューの [ローソク足](../working_with_data/view_and_export/candles.md) 項目を選択し、作成された銘柄とデータ期間を選択し、**作成元** フィールドで **複合要素** の値を設定してから、![Hydra 検索ボタン](../../../images/hydra_find.png) ボタンをクリックします。 ![Hydra 連続先物の約定](../../../images/hydragluingtrades.png)
+5. 次に、**マーケットデータ** メニューの [ローソク足](../working_with_data/view_and_export/candles.md) 項目を選択し、作成された銘柄とデータ期間を選択し、**作成元** フィールドで **複合要素** の値を設定してから、![Hydra 検索ボタン](../../../images/hydra-find.png) ボタンをクリックします。 ![Hydra 連続先物の約定](../../../images/hydra-continuous-futures-trades.png)
 
 生成されたデータは、Excel、XML、JSON、または TXT 形式にエクスポートできます。エクスポートはドロップダウン リストを使用して実行されます。
 
-![Hydra エクスポート](../../../images/hydra_export.png)
+![Hydra エクスポート](../../../images/hydra-export.png)
 

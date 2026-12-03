@@ -2,7 +2,7 @@
 
 `StrategiesWidget` shows the list of running strategies: one row per strategy with its state, trading mode, position, order and trade counters, profit, and control buttons. The control identifier is `strategies` (`ControlTypes.Strategies`), also available through the static `StrategiesWidget.TYPE` property.
 
-![Strategy list with state, position, PnL and the equity curve](../../../../images/javascript_controls_strategies.png)
+![Strategy list with state, position, PnL and the equity curve](../../../../images/javascript-controls-strategies.png)
 
 ## Creating and updating
 

@@ -9,7 +9,7 @@
 ```chart-demo footprint
 ```
 
-![フットプリントチャート](../../../../images/chart_footprint.png)
+![フットプリントチャート](../../../../images/chart-footprint.png)
 
 ## セットアップ
 

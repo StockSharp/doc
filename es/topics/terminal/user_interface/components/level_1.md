@@ -4,7 +4,7 @@ El componente **Level 1** es una tabla con el historial de cambios de **Level 1*
 
 **Level 1** tiene un filtro para seleccionar los instrumentos necesarios.
 
-![Terminal Vista nivel1 00](../../../../images/terminal_level1_00.png)
+![Terminal Vista nivel1 00](../../../../images/terminal-level-1-00.png)
 
 ## Contenido recomendado
 

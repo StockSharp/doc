@@ -10,7 +10,7 @@ Enforcado é um padrão de velas de reversão baixista que se forma numa tendên
 - Sem sombra superior ou com uma sombra muito curta (TS == 0).
 - Forma-se numa tendência ascendente.
 
-![Padrão homem enforcado](../../../images/hangingmanpattern.png)
+![Padrão homem enforcado](../../../images/candle-pattern-hanging-man.png)
 
 ### Interpretação
 

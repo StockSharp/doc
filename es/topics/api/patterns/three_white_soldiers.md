@@ -10,7 +10,7 @@ Tres soldados blancos es un potente patrón de velas de reversión alcista compu
 - Las tres velas tienen cuerpos relativamente largos y sombras cortas.
 - Se forma en una tendencia bajista.
 
-![Patrón de tres soldados blancos](../../../images/threewhitesoldierspattern.png)
+![Patrón de tres soldados blancos](../../../images/candle-pattern-three-white-soldiers.png)
 
 ### Interpretación
 

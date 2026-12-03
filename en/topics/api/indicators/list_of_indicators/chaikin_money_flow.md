@@ -68,7 +68,7 @@ CMF oscillates around the zero line and is typically within the range of -1 to +
   - Values above +0.25 may indicate strong accumulation
   - Values below -0.25 may indicate strong distribution
 
-![indicator_chaikin_money_flow](../../../../images/indicator_chaikin_money_flow.png)
+![indicator_chaikin_money_flow](../../../../images/indicator-chaikin-money-flow.png)
 
 ## See Also
 

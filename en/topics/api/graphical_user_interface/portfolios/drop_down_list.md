@@ -2,7 +2,7 @@
 
 [PortfolioComboBox](xref:StockSharp.Xaml.PortfolioComboBox) is a combo box for portfolio selection.
 
-![Gui PortfolioComboBox](../../../../images/gui_portfoliocombobox.png)
+![Gui PortfolioComboBox](../../../../images/gui-portfolio-combo-box.png)
 
 **Main properties**
 

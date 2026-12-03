@@ -4,7 +4,7 @@
 
 Um den Indikator verwenden zu können, müssen Sie die Klasse [ChandeMomentumOscillator](xref:StockSharp.Algo.Indicators.ChandeMomentumOscillator) verwenden.
 
-![CMO Diagramm](../../../../images/indicatorchandemomentumoscillator.png)
+![CMO Diagramm](../../../../images/indicator-chande-momentum-oscillator.png)
 
 ## Empfohlene Inhalte
 

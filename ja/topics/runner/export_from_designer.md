@@ -7,11 +7,11 @@
 
 - ツリーで目的のストラテジーを選択し、右クリックして **Runner** メニュー項目を選択します。
 
-  ![Designer Runner へのエクスポート (1)](../../images/designer_runner_1.png)
+  ![Designer Runner へのエクスポート (1)](../../images/designer-runner-1.png)
 
 - 開いたウィンドウで、空のエクスポート先フォルダーと少なくとも1つの接続を選択します。必要に応じて、[Telegram](../telegram_services.md) の通知と操作を設定できます。
 
-  ![Designer の Runner エクスポート設定](../../images/designer_runner_2.png)
+  ![Designer の Runner エクスポート設定](../../images/designer-runner-2.png)
 
   **アラート** チェックボックスをオンにすると、その下で選択した Telegram チャネルに取引の進行状況に関するメッセージが送信されます。**ボット** チェックボックスを使うと、Telegram ボットでストラテジーを管理できます（アカウントにロボットがある場合に使用できます）。その下の **注文**、**約定**、**ポジション**、**エクイティ** チェックボックスで、このストラテジーについてボットが送信する内容を選択します。
 

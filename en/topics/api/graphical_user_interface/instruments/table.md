@@ -2,7 +2,7 @@
 
 The [SecurityGrid](xref:StockSharp.Xaml.SecurityGrid) component is designed to display financial information (level1 fields) and its changes relating to instruments in a tabular form. The component allows you to select one or more instruments. 
 
-![GUI SecurityPicker2](../../../../images/gui_securitypicker2.png)
+![GUI SecurityPicker2](../../../../images/gui-security-picker.png)
 
 **Main properties**
 

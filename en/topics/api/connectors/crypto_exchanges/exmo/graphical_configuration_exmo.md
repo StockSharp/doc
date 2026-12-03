@@ -2,7 +2,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed on the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings EXMO](../../../../../images/api_gui_settings_exmo.png)
+![API GUI Settings EXMO](../../../../../images/api-connector-exmo-settings.png)
 
 - **Key** - Key.
 - **Secret** - Secret.

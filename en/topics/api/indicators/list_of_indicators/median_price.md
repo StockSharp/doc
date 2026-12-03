@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [MedianPrice](xref:StockSharp.Algo.Indicators.MedianPrice) class. 
 
-![IndicatorMedianPrice](../../../../images/indicatormedianprice.png)
+![IndicatorMedianPrice](../../../../images/indicator-median-price.png)
 
 ## Recommended content
 

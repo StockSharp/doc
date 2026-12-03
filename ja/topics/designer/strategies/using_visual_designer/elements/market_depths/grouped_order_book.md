@@ -1,8 +1,8 @@
 # グループ化された板情報
 
-![Designer グループ化された板情報 01](../../../../../../images/designer_grouped_orderbook_01.png)
+![Designer グループ化された板情報 01](../../../../../../images/designer-grouped-order-book-01.png)
 
-![Designer グループ化された板情報 00](../../../../../../images/designer_grouped_orderbook_00.png)
+![Designer グループ化された板情報 00](../../../../../../images/designer-grouped-order-book-00.png)
 
 このキューブは、買い板と売り板のそれぞれで価格レベルをまとめ、数量を合計します。例では価格範囲を 3 に設定しています。価格 100 の買い数量 1 と価格 99 の買い数量 2 は、価格 100 の数量 3 にまとめられます。
 

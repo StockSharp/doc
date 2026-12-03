@@ -1,6 +1,6 @@
 # Площадки
 
-![Снимок экрана: справочник торговых площадок](../../../../images/gui_exchangeboardspanel.png)
+![Снимок экрана: справочник торговых площадок](../../../../images/gui-exchange-boards-panel.png)
 
 [ExchangeBoardsPanel](xref:StockSharp.Xaml.ExchangeBoardsPanel) - справочник торговых площадок [ExchangeBoard](xref:StockSharp.BusinessEntities.ExchangeBoard). Для каждой площадки задаются код, биржа, часовой пояс и расписание работы.
 

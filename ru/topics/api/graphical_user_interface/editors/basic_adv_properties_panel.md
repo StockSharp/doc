@@ -1,8 +1,8 @@
 # Основные и дополнительные свойства
 
-![Снимок экрана: панель свойств в основном режиме](../../../../images/gui_basicadvproperties_basic.png)
+![Снимок экрана: панель свойств в основном режиме](../../../../images/gui-basic-advanced-properties-basic.png)
 
-![Снимок экрана: панель свойств в расширенном режиме](../../../../images/gui_basicadvproperties_advanced.png)
+![Снимок экрана: панель свойств в расширенном режиме](../../../../images/gui-basic-advanced-properties-advanced.png)
 
 [BasicAdvPropertiesPanel](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel) - панель свойств с двумя режимами. В основном режиме показывается короткий список обязательных полей, в расширенном \- все свойства объекта, сгруппированные по категориям.
 

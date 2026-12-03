@@ -1,6 +1,6 @@
 # オーダーブック
 
-![オーダーブック のスクリーンショット](../../../../images/gui_marketdepthcontrol.png)
+![オーダーブック のスクリーンショット](../../../../images/gui-market-depth-control.png)
 
 [MarketDepthControl](xref:StockSharp.Xaml.MarketDepthControl) は、オーダーブックを表示するためのグラフィカルコンポーネントです。このコンポーネントでは、気配と自分の注文を表示できます。
 

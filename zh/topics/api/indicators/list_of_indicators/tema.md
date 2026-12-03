@@ -4,7 +4,7 @@
 
 要使用该指标，您必须使用 [TripleExponentialMovingAverage](xref:StockSharp.Algo.Indicators.TripleExponentialMovingAverage) 类。
 
-![TEMA 指标图表](../../../../images/indicatortripleexponentialmovingaverage.png)
+![TEMA 指标图表](../../../../images/indicator-triple-exponential-moving-average.png)
 
 ## 推荐内容
 

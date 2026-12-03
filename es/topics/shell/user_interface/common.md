@@ -2,7 +2,7 @@
 
 La pestaña **Común** muestra lo que ha llegado desde la conexión: carteras, posiciones, órdenes, operaciones propias e instrumentos.
 
-![Shell común 00](../../../images/shell_common_00.png)
+![Shell común 00](../../../images/shell-common-00.png)
 
 El área está formada por paneles independientes. Cualquiera de ellos se puede arrastrar por el título a otro sitio, dividir el área en vertical o en horizontal, desacoplar el panel en una ventana aparte y volver a acoplarlo. La disposición se guarda con el botón **Guardar diseño** de la barra de comandos y se restaura en el siguiente inicio.
 

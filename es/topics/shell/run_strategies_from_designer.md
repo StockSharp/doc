@@ -6,7 +6,7 @@
 
 Abra el área [Tiempo real](user_interface/real_time.md) o [Emulación](user_interface/emulation.md), pulse **Añadir** y, en la ventana que se abre, **Importar**.
 
-![Shell selección de estrategia](../../images/shell_add_strategy_00.png)
+![Shell selección de estrategia](../../images/shell-add-strategy-00.png)
 
 Seleccione el archivo del esquema exportado desde Designer. Aparecerá en la lista junto a las estrategias incluidas, con el nombre que tenía en Designer. Junto a la lista se muestra cómo ha terminado la importación: esquema importado, importación cancelada o importación fallida con la causa.
 

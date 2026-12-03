@@ -2,7 +2,7 @@
 
 **Terminal** 是一款免费的交易终端。它的主要优势是可以同时连接多个交易所、经纪商和数据源，包括未提供自有交易终端的交易场所。
 
-![Terminal 主界面 00](../images/terminal_main_00.png)
+![Terminal 主界面 00](../images/terminal-main-window.png)
 
 ## Terminal 的优势和功能
 

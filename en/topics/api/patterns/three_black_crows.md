@@ -10,7 +10,7 @@ Three Black Crows is a powerful bearish reversal candlestick pattern consisting 
 - All three candles have relatively long bodies and short shadows.
 - Forms in an uptrend.
 
-![Three Black Crows Pattern](../../../images/threeblackcrowspattern.png)
+![Three Black Crows Pattern](../../../images/candle-pattern-three-black-crows.png)
 
 ### Interpretation
 

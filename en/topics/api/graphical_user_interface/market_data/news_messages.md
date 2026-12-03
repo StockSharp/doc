@@ -1,8 +1,8 @@
 # News as messages
 
-![Screenshot: news message table](../../../../images/gui_newsmessagegrid.png)
+![Screenshot: news message table](../../../../images/gui-news-message-grid.png)
 
-![Screenshot: news panel with the story of the selected news](../../../../images/gui_newsmessagepanel.png)
+![Screenshot: news panel with the story of the selected news](../../../../images/gui-news-message-panel.png)
 
 [NewsMessageGrid](xref:StockSharp.Xaml.NewsMessageGrid) - a news table that works with [NewsMessage](xref:StockSharp.Messages.NewsMessage) messages instead of business entities. It shows the time, source, identifier, headline and the link to the full story.
 

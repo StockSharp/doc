@@ -44,7 +44,7 @@ Woodies-CCI wird in mehreren Schritten berechnet:
 
 Woodies-CCI verwendet die Kombination dieser beiden Linien, um Handelssignale zu erzeugen. Im klassischen Woodies-System bilden das Kreuzen dieser Linien, ihre Interaktion mit Schlüsselniveaus und verschiedene Muster die Grundlage für Handelsentscheidungen.
 
-![WCCI Diagramm](../../../../images/indicator_woodies_cci.png)
+![WCCI Diagramm](../../../../images/indicator-woodies-cci.png)
 
 ## Siehe auch
 

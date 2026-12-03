@@ -11,7 +11,7 @@ Engolfo baixista é um poderoso padrão de velas de reversão baixista composto 
 - O corpo da segunda vela engloba completamente o corpo da primeira vela.
 - Forma-se numa tendência ascendente.
 
-![Padrão de engolfo de baixa](../../../images/bearishengulfingpattern.png)
+![Padrão de engolfo de baixa](../../../images/candle-pattern-bearish-engulfing.png)
 
 ### Interpretação
 

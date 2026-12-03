@@ -1,6 +1,6 @@
 # Order Registration
 
-![Designer Position opening 00](../../../../../../images/designer_position_opening_00.png)
+![Designer Position opening 00](../../../../../../images/designer-position-opening-00.png)
 
 The "Order Registration" component is used for placing trading orders for a selected instrument.
 
@@ -34,7 +34,7 @@ The "Order Registration" component is used for placing trading orders for a sele
 
 Open **Extra conditions** in the element parameters. This example uses **Take + stop** for **QUIK LUA. Transactions** with a stop price of 123.
 
-![Designer Conditional Application](../../../../../../images/designer_conditional_application.png)
+![Designer Conditional Application](../../../../../../images/designer-conditional-application.png)
 
 - **Connection** – The connection where the order will be placed.
 - **Stop Order Type** – The type of stop order.

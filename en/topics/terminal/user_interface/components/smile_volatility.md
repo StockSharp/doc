@@ -6,7 +6,7 @@ The options are selected with the same filter as on the [option desk](option_des
 
 The chart has seven curves: the implied volatility of calls and puts by the best bid, by the best ask and by the last trade price, and, dashed, the **Average** of the call and put volatility at each strike. Under the chart is a table: **Strike**, the **Call** and **Put** volatility (by the last trade price, and if there were no trades, by the best bid or ask) and their **Average**.
 
-![Terminal smile of volatility 00](../../../../images/terminal_smile_of_volatility_00.png)
+![Terminal smile of volatility 00](../../../../images/terminal-smile-of-volatility-00.png)
 
 ## Recommended content
 

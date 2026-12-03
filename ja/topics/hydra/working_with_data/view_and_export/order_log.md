@@ -1,7 +1,7 @@
 # 注文ログ
 
-表示されるウィンドウで、銘柄と必要な時間間隔を選択し、![Hydra 検索ボタン](../../../../images/hydra_find.png) ボタンをクリックします。
+表示されるウィンドウで、銘柄と必要な時間間隔を選択し、![Hydra 検索ボタン](../../../../images/hydra-find.png) ボタンをクリックします。
 
-![Hydra エクスポート 注文ログ](../../../../images/hydra_export_order_log.png)
+![Hydra エクスポート 注文ログ](../../../../images/hydra-export-order-log.png)
 
 取得した値は、[必要な形式にエクスポート](../export_data.md)できます。

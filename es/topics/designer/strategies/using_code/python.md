@@ -4,13 +4,13 @@ La creación de estrategias desde código está pensada para usuarios que prefie
 
 El proceso de creación de una estrategia se realiza directamente en [Designer](../../../designer.md) o en un entorno de desarrollo **Python** (los entornos de desarrollo más populares son **Visual Studio** y **JetBrains Rider**), usando la biblioteca para el desarrollo profesional de robots de negociación en **Python** y la [API](../../../api.md).
 
-Puede añadir una nueva estrategia haciendo clic en el botón **Añadir** ![Designer Panel de circuitos 01](../../../../images/designer_panel_circuits_01_button.png) en la pestaña **Común** y seleccionando **Estrategia**. O haciendo clic con el botón derecho en la carpeta **Backtest** del panel **Esquemas** y pulsando el botón **Añadir** ![Designer Panel de circuitos 01](../../../../images/designer_panel_circuits_01_button.png) en el menú desplegable:
+Puede añadir una nueva estrategia haciendo clic en el botón **Añadir** ![Designer Panel de circuitos 01](../../../../images/designer-panel-circuits-01-button.png) en la pestaña **Común** y seleccionando **Estrategia**. O haciendo clic con el botón derecho en la carpeta **Backtest** del panel **Esquemas** y pulsando el botón **Añadir** ![Designer Panel de circuitos 01](../../../../images/designer-panel-circuits-01-button.png) en el menú desplegable:
 
-![Designer Creación de una estrategia 00](../../../../images/designer_creation_of_strategy_00.png)
+![Designer Creación de una estrategia 00](../../../../images/designer-creation-of-strategy-00.png)
 
-Después de hacer clic en el botón **Añadir** ![Designer Panel de circuitos 01](../../../../images/designer_panel_circuits_01_button.png), aparecerá una ventana con la elección del tipo de contenido sobre el que crear la estrategia:
+Después de hacer clic en el botón **Añadir** ![Designer Panel de circuitos 01](../../../../images/designer-panel-circuits-01-button.png), aparecerá una ventana con la elección del tipo de contenido sobre el que crear la estrategia:
 
-![Designer creación de elemento con código fuente 00](../../../../images/designer_python_create_strategy_00.png)
+![Designer creación de elemento con código fuente 00](../../../../images/designer-python-create-strategy-00.png)
 
 Para crear una estrategia desde código Python, seleccione la segunda pestaña. También puede elegir una plantilla que se usará como código inicial.
 
@@ -18,13 +18,13 @@ Después de hacer clic en **Aceptar**, aparecerá una nueva estrategia en la car
 
 Pero en lugar de un esquema, se mostrará un editor de código Python:
 
-![Designer creación de elemento con código fuente 01](../../../../images/designer_python_create_strategy_01.png)
+![Designer creación de elemento con código fuente 01](../../../../images/designer-python-create-strategy-01.png)
 
 La pestaña del editor de código consta de los paneles **Código fuente** y **Lista de errores**. El panel **Código fuente** contiene el propio editor de código Python. En la parte superior hay una barra de herramientas donde puede activar o desactivar el resaltado de elementos como **Línea actual**, **Número de línea**, etc. Para aumentar el tamaño de fuente, puede usar la combinación CTRL+MouseWheel.
 
 El panel **Lista de errores** es una tabla con la lista de errores de código; al hacer doble clic en una línea, el cursor se moverá automáticamente en el panel **Código fuente** a la ubicación del error. Además, los errores y advertencias de compilación se subrayan con una línea ondulada directamente en el texto del código.
 
-Al modificar el código, aparece el icono ![Designer Creación del cubo con código fuente 03](../../../../images/designer_creation_of_element_containing_source_code_03.png) en la esquina inferior derecha de la **Lista de errores**. Indica que la compilación anterior ha quedado desactualizada. Designer compila el código automáticamente tras una pausa en la edición. El icono desaparece al compilar correctamente.
+Al modificar el código, aparece el icono ![Designer Creación del cubo con código fuente 03](../../../../images/designer-creation-of-element-containing-source-code-03.png) en la esquina inferior derecha de la **Lista de errores**. Indica que la compilación anterior ha quedado desactualizada. Designer compila el código automáticamente tras una pausa en la edición. El icono desaparece al compilar correctamente.
 
 La ejecución de la estrategia en [prueba histórica](../../backtesting/user_interface.md), en [modo en vivo](../../live_execution/getting_started.md) y otras operaciones funcionan de forma similar a las estrategias creadas desde esquemas.
 

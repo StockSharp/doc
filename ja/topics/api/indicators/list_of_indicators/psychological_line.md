@@ -67,7 +67,7 @@ PSY = (Length 期間における上昇期間数 / Length) * 100
    - PSY はシグナルを確認するために、他のインジケーターと組み合わせて使用されることがよくあります
    - トレンドインジケーターやボリュームインジケーターと組み合わせると特に有用です
 
-![PSY のチャート](../../../../images/indicator_psychological_line.png)
+![PSY のチャート](../../../../images/indicator-psychological-line.png)
 
 ## 関連項目
 

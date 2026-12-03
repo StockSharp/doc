@@ -7,7 +7,7 @@ Vela alcista es un patrón de velas caracterizado por un precio de cierre superi
 - El precio de apertura es menor que el precio de cierre (O < C).
 - Indica presión alcista en el mercado.
 
-![Patrón de vela alcista](../../../images/bullishcandlepattern.png)
+![Patrón de vela alcista](../../../images/candle-pattern-bullish-candle.png)
 
 ### Interpretación
 

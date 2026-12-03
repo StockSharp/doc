@@ -4,13 +4,13 @@
 
 To check for available updates manually, click the button with a circular arrow in the top left corner of the window.
 
-![force update installer](../../images/force_update_installer.png)
+![force update installer](../../images/installer-force-update.png)
 
 If updates are available for the program, [Installer](../installer.md) will notify you accordingly. 
 
 Then you need to click the button.
 
-![update installer](../../images/updat_installer.png)
+![update installer](../../images/installer-update-app.png)
 
 [Installer](../installer.md) is not closed by clicking on the **"X"** in the program window, but is closed using the toolbar.
 

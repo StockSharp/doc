@@ -10,7 +10,7 @@ Umgekehrter Hammer ist ein bullisches Candlestick-Muster, das während eines Abw
 - Kein unterer Schatten oder nur ein sehr kurzer.
 - Entsteht in einem Abwärtstrend.
 
-![Inverted-Hammer-Muster](../../../images/invertedhammer.png)
+![Inverted-Hammer-Muster](../../../images/candle-pattern-inverted-hammer.png)
 
 ### Interpretation
 

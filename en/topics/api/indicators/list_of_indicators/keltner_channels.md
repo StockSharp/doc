@@ -80,7 +80,7 @@ Keltner Channels can be interpreted as follows:
    - Breakout strategy: opening a position when price breaks the upper or lower band, expecting continued movement in the same direction
    - "Middle to Edge" strategy: opening a position when price bounces from the middle line, targeting the upper or lower band
 
-![indicator_keltner_channels](../../../../images/indicator_keltner_channels.png)
+![indicator_keltner_channels](../../../../images/indicator-keltner-channels.png)
 
 ## See Also
 

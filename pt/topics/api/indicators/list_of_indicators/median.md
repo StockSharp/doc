@@ -23,7 +23,7 @@ Um filtro de mediana ordena os preços dentro da janela móvel e seleciona o val
 - Cruzamentos entre o preço e a mediana podem ser tratados como sinais de alteração de tendência.
 - Combine a mediana com outros filtros para extrair tendências mantendo saltos importantes do preço.
 
-![Gráfico do indicador Mediana móvel](../../../../images/indicator_median.png)
+![Gráfico do indicador Mediana móvel](../../../../images/indicator-median.png)
 
 ## Ver também
 

@@ -10,7 +10,7 @@ Topo em pinça é um padrão de velas de reversão baixista composto por duas ve
 - O corpo da segunda vela é significativamente maior do que o corpo da primeira vela (B > (pB * 3)).
 - Forma-se numa tendência ascendente.
 
-![Padrão topo em pinça](../../../images/tweezertoppattern.png)
+![Padrão topo em pinça](../../../images/candle-pattern-tweezer-top.png)
 
 ### Interpretação
 

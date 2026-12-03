@@ -68,7 +68,7 @@ Die Klasse [Strategy](xref:StockSharp.Algo.Strategies.Strategy) implementiert da
    logManager.Listeners.Add(guiListener);
    logManager.Sources.Add(lkohSmaStrategy);
    ```
-2. So sieht das Logfenster während der Arbeit der Strategie aus: ![Strategieprotokollierung Bildschirmfoto](../../../images/strategy_logging.png)
+2. So sieht das Logfenster während der Arbeit der Strategie aus: ![Strategieprotokollierung Bildschirmfoto](../../../images/strategy-logging.png)
 
 ## Empfohlene Inhalte
 

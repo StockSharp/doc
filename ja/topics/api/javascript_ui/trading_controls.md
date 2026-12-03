@@ -2,7 +2,7 @@
 
 [StockSharp JavaScript トレーディングコントロール](https://github.com/StockSharp/JS-TradingControls) は、トレーディングターミナル向けのブラウザーパネル集です。パッケージは [`@stocksharp/trading-controls`](https://www.npmjs.com/package/@stocksharp/trading-controls) として npm に公開されており、すべてのコントロールを[オンラインデモ](https://stocksharp.github.io/JS-TradingControls/demo/)で確認できます。
 
-![歩み値、板、銘柄一覧、注文入力、各種テーブルを備えた取引画面](../../../images/javascript_trading_controls.jpg)
+![歩み値、板、銘柄一覧、注文入力、各種テーブルを備えた取引画面](../../../images/javascript-trading-controls.jpg)
 
 画像には、別パッケージ `@stocksharp/chart` のローソク足チャートも表示されています。`@stocksharp/trading-controls` には、独立した 15 種類のコントロールが含まれます。
 

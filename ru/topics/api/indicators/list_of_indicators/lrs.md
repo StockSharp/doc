@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [LinearRegSlope](xref:StockSharp.Algo.Indicators.LinearRegSlope).
 
-![График индикатора наклон линейной регрессии](../../../../images/indicatorlinearregslope.png)
+![График индикатора наклон линейной регрессии](../../../../images/indicator-linear-regression-slope.png)
 
 ## См. также
 

@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [VolumeProfileIndicator](xref:StockSharp.Algo.Indicators.VolumeProfileIndicator). 
 
-![Профиль объёма на графике](../../../../images/indicator_volume_profile.png)
+![Профиль объёма на графике](../../../../images/indicator-volume-profile.png)
 
 ## См. также
 

@@ -10,7 +10,7 @@
 - 没有上影线或上影线非常短（TS == 0）。
 - 处于上升趋势的形态。
 
-![上吊线形态](../../../images/hangingmanpattern.png)
+![上吊线形态](../../../images/candle-pattern-hanging-man.png)
 
 ### 解释
 

@@ -6,7 +6,7 @@ Each [Designer](../../../designer.md) cube that has an output parameter is the e
 
 In the example, the [Order book](elements/market_depths/order_book.md) cube sends each update to the connected [Converter](elements/converters/converter.md). The converter reads `Bids[4].Price` from the update and passes the fifth bid price to any cubes connected to its output.
 
-![Designer Event model 00](../../../../images/designer_event_model_00.png)
+![Designer Event model 00](../../../../images/designer-event-model-00.png)
 
 ## Recommended content
 

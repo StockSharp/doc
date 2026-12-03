@@ -9,7 +9,7 @@ Para utilizar o indicador, deve ser usada a classe [JurikMovingAverage](xref:Sto
 - Phase - determina a velocidade a que a média móvel se irá desenvolver;
 - Period - determina o período da média móvel.
 
-![Gráfico do indicador JMA](../../../../images/indicatorjurikmovingaverage.png)
+![Gráfico do indicador JMA](../../../../images/indicator-jurik-moving-average.png)
 
 ## Ver Também
 

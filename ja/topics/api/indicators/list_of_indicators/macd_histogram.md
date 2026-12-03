@@ -16,7 +16,7 @@ Signal = EMA_a(EMA_s(P) - EMA_l(P))
 
 MACD ヒストグラムを構築する際、ヒストグラムのバーはシグナルラインと MACD ラインの差を示し、インジケーターの把握をさらに簡単にします。
 
-![MACD ヒストグラムのチャート](../../../../images/indicatormovingaverageconvergencedivergencehistogram.png)
+![MACD ヒストグラムのチャート](../../../../images/indicator-macd-histogram.png)
 
 ## 関連項目
 

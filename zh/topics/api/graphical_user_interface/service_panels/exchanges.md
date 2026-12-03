@@ -1,6 +1,6 @@
 # 交易所
 
-![屏幕截图: 交易所目录](../../../../images/gui_exchangespanel.png)
+![屏幕截图: 交易所目录](../../../../images/gui-exchanges-panel.png)
 
 [ExchangesPanel](xref:StockSharp.Xaml.ExchangesPanel) - 交易所目录。显示带名称和国家的 [Exchange](xref:StockSharp.BusinessEntities.Exchange) 列表，并允许添加自定义交易所。
 

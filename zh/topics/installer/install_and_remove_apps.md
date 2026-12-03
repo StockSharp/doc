@@ -6,7 +6,7 @@
 
 列表分为两部分：**已安装**（此计算机上已安装的产品）和 **可用**（可以安装的产品）。如果某一部分没有内容，则显示 **空的**。
 
-![安装程序：目录](../../images/choose_installer.png)
+![安装程序：目录](../../images/installer-select-app.png)
 
 以下功能可帮助查找所需产品：
 
@@ -34,15 +34,15 @@
 
 未安装的产品只有一个选择，即安装：
 
-![安装程序：已标记安装](../../images/download_installer.png)
+![安装程序：已标记安装](../../images/installer-download.png)
 
 已安装的产品可以选择修复：
 
-![安装程序：已标记修复](../../images/repair_installer.png)
+![安装程序：已标记修复](../../images/installer-repair-app.png)
 
 以及卸载：
 
-![安装程序：已标记卸载](../../images/del_installer.png)
+![安装程序：已标记卸载](../../images/installer-remove-app.png)
 
 只要至少标记了一项操作，右下角的 **继续** 按钮就会变为可用。可以同时为多个产品标记操作，例如更新一个产品，同时卸载另一个产品。全部标记完成后，单击右下角的 **继续**。
 
@@ -51,7 +51,7 @@
 随后窗口会显示一个包含三个步骤的向导，取代产品列表。
 
 1. **产品** — 将要执行的具体操作。检查列表，然后单击 **继续**。
-2. **安装设置** ![安装程序：安装设置](../../images/direction_installer.png)
+2. **安装设置** ![安装程序：安装设置](../../images/installer-installation-directory.png)
 
    每项操作都有各自的设置：
 

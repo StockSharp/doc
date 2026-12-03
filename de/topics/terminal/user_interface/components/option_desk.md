@@ -2,7 +2,7 @@
 
 Die Komponente **Optionsdesk** ist eine Tabelle mit den wichtigsten Parametern der Optionen für den Basiswert: Eine Zeile der Tabelle ist ein Strike, links stehen die Parameter des Calls, rechts die des Puts.
 
-![Terminal Optionsboard 00](../../../../images/terminal_option_desk_00.png)
+![Terminal Optionsboard 00](../../../../images/terminal-option-desk-00.png)
 
 ## Filter der Optionen
 

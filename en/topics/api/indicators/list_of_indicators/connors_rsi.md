@@ -65,7 +65,7 @@ Connors RSI oscillates between 0 and 100, similar to standard RSI:
 
 Connors RSI works best on charts with timeframes from daily to weekly and in mean reversion-oriented trading strategies.
 
-![indicator_connors_rsi](../../../../images/indicator_connors_rsi.png)
+![indicator_connors_rsi](../../../../images/indicator-connors-rsi.png)
 
 ## See Also
 

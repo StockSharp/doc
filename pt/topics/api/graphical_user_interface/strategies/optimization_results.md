@@ -1,6 +1,6 @@
 # Resultados da otimização
 
-![Captura de tela: resultados da otimização](../../../../images/gui_optimizationresultspanel.png)
+![Captura de tela: resultados da otimização](../../../../images/gui-optimization-results-panel.png)
 
 [OptimizationResultsPanel](xref:StockSharp.Xaml.Charting.OptimizationResultsPanel) \- três formas de ler os resultados do varrimento, reunidas num só componente:
 

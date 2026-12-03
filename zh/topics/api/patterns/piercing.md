@@ -9,7 +9,7 @@
 - 第二根K线的收盘价深度穿透第一根K线的实体，收盘价高于第一根K线的中点 (C > (pB / 2 + pC))。
 - 处于下降趋势的形态。
 
-![穿透形态](../../../images/piercingpattern.png)
+![穿透形态](../../../images/candle-pattern-piercing.png)
 
 ### 解释
 

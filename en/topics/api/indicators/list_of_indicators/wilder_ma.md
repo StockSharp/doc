@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [WilderMovingAverage](xref:StockSharp.Algo.Indicators.WilderMovingAverage) class. 
 
-![IndicatorWilderMovingAverage](../../../../images/indicatorwildermovingaverage.png)
+![IndicatorWilderMovingAverage](../../../../images/indicator-wilder-moving-average.png)
 
 ## Recommended content
 

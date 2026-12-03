@@ -2,7 +2,7 @@
 
 This scheme reads the best bid price of the selected instrument.
 
-![Designer Get the best rates for the tool 00](../../../../../images/designer_get_best_quote_for_instrument_00.png)
+![Designer Get the best rates for the tool 00](../../../../../images/designer-get-best-quote-for-instrument-00.png)
 
 The [Order book](../elements/market_depths/order_book.md) cube receives updates for the instrument selected in the strategy when its instrument input is left unconnected. Connect its order book output to a [Converter](../elements/converters/converter.md).
 

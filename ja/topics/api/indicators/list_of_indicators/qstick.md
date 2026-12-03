@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[QStick](xref:StockSharp.Algo.Indicators.QStick) クラスを使用する必要があります。
 
-![QStick のチャート](../../../../images/indicatorqstick.png)
+![QStick のチャート](../../../../images/indicator-qstick.png)
 
 ## 推奨コンテンツ
 

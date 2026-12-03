@@ -6,7 +6,7 @@ As opções escolhem-se com o mesmo filtro que no [painel de opções](option_de
 
 Na lista **Valor** escolhe-se o que representar: **Lucro/Prejuízo**, **Delta**, **Gama**, **Teta**, **Vega** ou **Rho**. Por baixo do gráfico há uma tabela de valores segundo os preços do ativo subjacente: **Preço**, Lucro/Prejuízo atual, Lucro/Prejuízo na **Expiração** e as gregas.
 
-![Terminal opções do gráfico de posições 00](../../../../images/terminal_graph_options_positions_00.png)
+![Terminal opções do gráfico de posições 00](../../../../images/terminal-graph-options-positions-00.png)
 
 ## Conteúdo recomendado
 

@@ -2,7 +2,7 @@
 
 Die Registerkarte **Protokolle** zeigt alles, was die Anwendung über ihre Arbeit meldet: Meldungen der Verbindung, der Strategien, der Emulation und der Shell selbst.
 
-![Registerkarte mit den Protokolleinträgen von Shell](../../../images/shell_log_00.png)
+![Registerkarte mit den Protokolleinträgen von Shell](../../../images/shell-log-00.png)
 
 Jeder Eintrag besteht aus Zeit, Stufe (Debug, Information, Warnung, Fehler), Quelle und Text. Einträge von Strategien sind mit der Kennung der Strategie markiert, deshalb ist bei mehreren gleichzeitig laufenden Strategien zu sehen, von wem eine Meldung stammt.
 

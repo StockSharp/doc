@@ -8,4 +8,4 @@ Ao criar conteúdo a partir de **Código-fonte**, juntamente com as bibliotecas 
 
 A tabela de referências mostra o nome, o caminho e o estado de cada referência, e a linha **Pesquisa** por cima dela encontra uma referência numa lista longa. Se não for possível adicionar uma referência, a causa é escrita a vermelho por baixo da tabela.
 
-![Captura de ecrã de DLLs externas](../../../../../images/designer_add_dll_lib.png)
+![Captura de ecrã de DLLs externas](../../../../../images/designer-add-dll-lib.png)

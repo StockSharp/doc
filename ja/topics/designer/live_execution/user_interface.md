@@ -2,13 +2,13 @@
 
 **ライブ** フォルダーでストラテジーの取引用コピーを開きます。リボンの **ライブ** タブで **ポートフォリオ** と **銘柄** を指定します。**スタート** で実行し、**停止** で終了します。
 
-![Designer の取引用コピー](../../../images/designer_interface_live_trade_00.png)
+![Designer の取引用コピー](../../../images/designer-interface-live-trade-00.png)
 
 ストラテジータブには、チャート、注文、約定、ポジション、統計が表示されます。コンポーネントのグループから追加のパネルを開けます。[ライブ設定](../user_interface/components/live_settings.md)も参照してください。
 
 ストラテジーを **ライブ** に追加すると、Designer は元の[スキーム](../strategies/using_visual_designer.md)または[コード](../strategies/using_code.md)をコピーします。元のストラテジーは **バックテスト** フォルダーで編集します。元の内容を変更してから取引用コピーを開始すると、Designer が更新するかどうかを確認します。
 
-![取引用コピーの更新確認](../../../images/designer_interface_live_trade_01.png)
+![取引用コピーの更新確認](../../../images/designer-interface-live-trade-01.png)
 
 - **はい** を選ぶと、元の変更を適用し、更新したコピーを開始します。
 - **いいえ** を選ぶと、保存済みの取引用コピーを開始します。

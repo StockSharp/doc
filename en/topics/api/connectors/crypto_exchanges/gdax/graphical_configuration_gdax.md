@@ -5,7 +5,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed on the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings GDAX](../../../../../images/api_gui_settings_gdax.png)
+![API GUI Settings GDAX](../../../../../images/api-connector-gdax-settings.png)
 
 - **Key** - Key.
 - **Secret** - Secret.

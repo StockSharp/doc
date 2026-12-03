@@ -9,7 +9,7 @@ Zoomen Sie hinein, um die einzelnen Zellen zu lesen — ein Footprint ist nur be
 ```chart-demo footprint
 ```
 
-![Footprint-Chart](../../../../images/chart_footprint.png)
+![Footprint-Chart](../../../../images/chart-footprint.png)
 
 ## Einrichtung
 

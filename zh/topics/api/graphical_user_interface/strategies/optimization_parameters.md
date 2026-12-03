@@ -1,6 +1,6 @@
 # 优化参数
 
-![屏幕截图: 优化参数编辑器](../../../../images/gui_optimizationparameterspanel.png)
+![屏幕截图: 优化参数编辑器](../../../../images/gui-optimization-parameters-panel.png)
 
 [OptimizationParametersPanel](xref:StockSharp.Xaml.OptimizationParametersPanel) \- 用于设置遍历所依据的参数的编辑器。一行对应策略的一个参数：勾选框把它纳入遍历，后面是边界和步长或者取值列表，表格下方是汇总：当前这组设置会产生多少次运行。
 

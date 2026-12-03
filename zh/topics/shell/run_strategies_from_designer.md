@@ -6,7 +6,7 @@
 
 打开[实盘](user_interface/real_time.md)或[模拟](user_interface/emulation.md)区域，单击 **添加**，然后在打开的窗口中单击 **导入**。
 
-![Shell 选择策略](../../images/shell_add_strategy_00.png)
+![Shell 选择策略](../../images/shell-add-strategy-00.png)
 
 选择从 Designer 导出的策略图文件。它会以在 Designer 中的名称显示在列表中，位于自带策略旁边。列表旁边会显示导入结果：策略图已导入、导入已取消，或导入失败及其原因。
 

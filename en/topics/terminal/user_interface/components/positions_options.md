@@ -6,7 +6,7 @@ The options are selected with the same filter as on the [option desk](option_des
 
 The **Value** list selects what to plot: **P&L**, **Delta**, **Gamma**, **Theta**, **Vega** or **Rho**. Under the chart is a table of values by the prices of the underlying asset: **Price**, the P&L now, the P&L at **Expiration** and the Greeks.
 
-![Terminal Graph options positions 00](../../../../images/terminal_graph_options_positions_00.png)
+![Terminal Graph options positions 00](../../../../images/terminal-graph-options-positions-00.png)
 
 ## Recommended content
 

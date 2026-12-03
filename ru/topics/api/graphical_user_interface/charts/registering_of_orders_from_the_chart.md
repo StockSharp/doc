@@ -2,7 +2,7 @@
 
 S\# позволяет выставлять заявки с графика, для активации этой возможности необходимо свойство [Chart.OrderCreationMode](xref:StockSharp.Xaml.Charting.Chart.OrderCreationMode) установить в True, по умолчанию оно отключено.
 
-![GUI API: торговля с графика](../../../../images/api_gui_trading_from_chart.png)
+![GUI API: торговля с графика](../../../../images/api-gui-trading-from-chart.png)
 
 Заявки на покупку будут выставляться по сочетанию клавиш Ctrl + ЛКМ. 
 

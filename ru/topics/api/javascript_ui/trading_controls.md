@@ -2,7 +2,7 @@
 
 [JavaScript-контролы StockSharp для торговли](https://github.com/StockSharp/JS-TradingControls) — набор браузерных панелей для торгового терминала. Пакет [опубликован в npm](https://www.npmjs.com/package/@stocksharp/trading-controls) под именем `@stocksharp/trading-controls`, а все контролы можно увидеть в [онлайн-демо](https://stocksharp.github.io/JS-TradingControls/demo/).
 
-![Торговый экран с лентой сделок, стаканом, списком инструментов, вводом заявки и таблицами](../../../images/javascript_trading_controls.jpg)
+![Торговый экран с лентой сделок, стаканом, списком инструментов, вводом заявки и таблицами](../../../images/javascript-trading-controls.jpg)
 
 На снимке также показан свечной график из отдельного пакета `@stocksharp/chart`. В `@stocksharp/trading-controls` входят пятнадцать самостоятельных контролов:
 

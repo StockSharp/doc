@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [Sum](xref:StockSharp.Algo.Indicators.Sum) class. 
 
-![IndicatorSum](../../../../images/indicatorsum.png)
+![IndicatorSum](../../../../images/indicator-sum.png)
 
 ## Recommended content
 

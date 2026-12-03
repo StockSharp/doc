@@ -2,7 +2,7 @@
 
 El panel DLL muestra la metainformación de un ensamblado .NET:
 
-![Panel DLL](../../../../images/designer_panel_dll_00.png)
+![Panel DLL](../../../../images/designer-panel-dll-00.png)
 
 En el panel puede ver la hora de modificación del archivo, su versión y la ruta. La hora de modificación es la forma más sencilla de determinar qué versión del ensamblado usa **Designer**.
 

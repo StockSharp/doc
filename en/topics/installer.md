@@ -10,7 +10,7 @@
 - Monitor the program update process
 - Download the [API](api.md) library and automatically track its updates
 
-![first win installer](../images/first_win_installer.png)
+![first win installer](../images/installer-first-launch.png)
 
 ## Recommended content
 

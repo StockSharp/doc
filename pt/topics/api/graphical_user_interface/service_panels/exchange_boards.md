@@ -1,6 +1,6 @@
 # Praças
 
-![Captura de tela: catálogo de praças de negociação](../../../../images/gui_exchangeboardspanel.png)
+![Captura de tela: catálogo de praças de negociação](../../../../images/gui-exchange-boards-panel.png)
 
 [ExchangeBoardsPanel](xref:StockSharp.Xaml.ExchangeBoardsPanel) - um catálogo de praças [ExchangeBoard](xref:StockSharp.BusinessEntities.ExchangeBoard). Para cada praça define-se o código, a bolsa, o fuso horário e o horário de funcionamento.
 

@@ -81,7 +81,7 @@ Pivot Points can be interpreted as follows:
    - Monthly Pivot Points are calculated based on the previous month
    - Timeframe selection depends on trading style and time horizon
 
-![indicator_pivot_points](../../../../images/indicator_pivot_points.png)
+![indicator_pivot_points](../../../../images/indicator-pivot-points.png)
 
 ## See Also
 

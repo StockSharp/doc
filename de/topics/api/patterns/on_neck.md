@@ -9,7 +9,7 @@ Auf-Hals-Linie ist ein bärisches Trendfortsetzungs-Candlestick-Muster aus zwei 
 - Der Schlusskurs der zweiten Kerze liegt ungefähr am Tief der ersten Kerze oder auf dessen Niveau.
 - Entsteht in einem Abwärtstrend.
 
-![Auf-Hals-Linie-Muster](../../../images/onneckpattern.png)
+![Auf-Hals-Linie-Muster](../../../images/candle-pattern-on-neck.png)
 
 ### Interpretation
 

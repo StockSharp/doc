@@ -11,7 +11,7 @@ S# 可与可用连接器支持的任何经纪商、交易所或数据源配合�
 
 ### Designer
 
-![关于 StockSharp 截图 1](images/stocksharptitle_0.png)
+![关于 StockSharp 截图 1](images/stocksharp-overview.png)
 
 [Designer](topics/designer.md) 是一款通用的算法策略应用程序，可简化策略的创建：
 
@@ -27,7 +27,7 @@ S# 可与可用连接器支持的任何经纪商、交易所或数据源配合�
 
 ### Hydra
 
-![Hydra 主窗口](images/hydra_main.png)
+![Hydra 主窗口](images/hydra-main-window.png)
 
 [Hydra](topics/hydra.md) 是一款用于自动下载历史及实时市场数据的应用程序：
 
@@ -43,7 +43,7 @@ S# 可与可用连接器支持的任何经纪商、交易所或数据源配合�
 
 ### 终端
 
-![Terminal 主界面 00](images/terminal_main_00.png)
+![Terminal 主界面 00](images/terminal-main-window.png)
 
 [Terminal](topics/terminal.md) 是一款交易和图表应用程序（交易终端）：
 

@@ -2,7 +2,7 @@
 
 O componente **Painel de opções** é uma tabela dos principais parâmetros das opções para o instrumento subjacente: cada linha da tabela é um strike; à esquerda, os parâmetros da call e, à direita, os da put.
 
-![Terminal painel de opções 00](../../../../images/terminal_option_desk_00.png)
+![Terminal painel de opções 00](../../../../images/terminal-option-desk-00.png)
 
 ## Filtro de opções
 

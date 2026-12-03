@@ -15,7 +15,7 @@ Additionally, [S#](../../api.md) includes two types of charts for volume analysi
 
 The following figure shows the main elements of the graphical component.
 
-![Gui ChartElements](../../../images/gui_chartelements.png)
+![Gui ChartElements](../../../images/gui-chart-elements.png)
 
 ## Graphical Component Elements
 

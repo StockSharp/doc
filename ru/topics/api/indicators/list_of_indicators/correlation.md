@@ -10,7 +10,7 @@
 3. Абсолютная величина показывает силу связи.
 4. Всегда основан на парах чисел.
 
-![График индикатора Correlation](../../../../images/indicatorcorrelation.png)
+![График индикатора Correlation](../../../../images/indicator-correlation.png)
 
 ## См. также
 

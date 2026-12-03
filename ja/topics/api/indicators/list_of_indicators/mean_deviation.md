@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[MeanDeviation](xref:StockSharp.Algo.Indicators.MeanDeviation) クラスを使用する必要があります。
 
-![平均偏差のチャート](../../../../images/indicatormeandeviation.png)
+![平均偏差のチャート](../../../../images/indicator-mean-deviation.png)
 
 ## 関連項目
 

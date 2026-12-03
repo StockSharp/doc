@@ -2,7 +2,7 @@
 
 `StrategiesWidget` 显示正在运行的策略列表：每个策略一行，包含其状态、交易模式、持仓、订单和成交计数、盈利以及控制按钮。控件标识符为 `strategies`（`ControlTypes.Strategies`），也可通过静态属性 `StrategiesWidget.TYPE` 获取。
 
-![带有状态、持仓、PnL 和收益曲线的策略列表](../../../../images/javascript_controls_strategies.png)
+![带有状态、持仓、PnL 和收益曲线的策略列表](../../../../images/javascript-controls-strategies.png)
 
 ## 创建和更新
 

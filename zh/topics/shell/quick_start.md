@@ -12,7 +12,7 @@ dotnet run --project Shell.Avalonia/Shell.Avalonia/Shell.Avalonia.csproj
 
 启动后会打开类似以下内容的窗口：
 
-![Shell 快速入门 01](../../images/shell_quick_start_01.png)
+![Shell 快速入门 01](../../images/shell-quick-start-01.png)
 
 左侧是工作区列表，应用程序在这些工作区之间切换。顶部是命令栏：连接设置按钮、**连接** 按钮以及保存当前面板布局的按钮。底部是显示当前连接状态的状态栏。
 
@@ -26,17 +26,17 @@ Shell 写入的所有内容（连接设置、窗口布局、策略列表、导�
 
 连接成功后，[常规](user_interface/common.md)选项卡中会显示通过连接接收到的投资组合、交易品种、订单和自有成交。
 
-![Shell 常规 00](../../images/shell_common_00.png)
+![Shell 常规 00](../../images/shell-common-00.png)
 
 ## 实盘中的策略
 
 打开[实盘](user_interface/real_time.md)选项卡。
 
-![Shell 快速入门 03](../../images/shell_quick_start_03.png)
+![Shell 快速入门 03](../../images/shell-quick-start-03.png)
 
 单击 **添加**，然后在打开的窗口中选择策略。
 
-![Shell 选择策略](../../images/shell_add_strategy_00.png)
+![Shell 选择策略](../../images/shell-add-strategy-00.png)
 
 策略会显示在 **策略** 表格中，其参数显示在左侧的 **策略** 面板中。填写 **交易品种**、**组合**、数量以及策略本身的参数，然后单击 **开始**。
 
@@ -46,7 +46,7 @@ Shell 写入的所有内容（连接设置、窗口布局、策略列表、导�
 
 在[模拟](user_interface/emulation.md)选项卡上执行同样的操作，策略将在历史数据上运行，而不是用于交易。
 
-![Shell 快速入门 05](../../images/shell_quick_start_05.png)
+![Shell 快速入门 05](../../images/shell-quick-start-05.png)
 
 这不需要连接：每次运行都通过自己的模拟连接器从磁盘读取历史数据。
 

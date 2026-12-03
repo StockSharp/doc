@@ -10,4 +10,4 @@ Para utilizar el indicador, se debe utilizar la clase [KaufmanAdaptiveMovingAver
 - MA lenta: la constante de suavizado lento;
 - Period: el período de la media móvil de Kaufman.
 
-![Gráfico del indicador KAMA](../../../../images/indicatorkaufmanadaptivemovingaverage.png)
+![Gráfico del indicador KAMA](../../../../images/indicator-kaufman-adaptive-moving-average.png)

@@ -2,7 +2,7 @@
 
 El componente **Mesa de opciones** es una tabla con los principales parámetros de las opciones para el instrumento subyacente: cada fila de la tabla es un strike; a la izquierda, los parámetros de la opción call y, a la derecha, los de la put.
 
-![Terminal panel de opciones 00](../../../../images/terminal_option_desk_00.png)
+![Terminal panel de opciones 00](../../../../images/terminal-option-desk-00.png)
 
 ## Filtro de opciones
 

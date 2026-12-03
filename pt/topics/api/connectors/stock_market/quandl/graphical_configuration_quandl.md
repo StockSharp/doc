@@ -2,7 +2,7 @@
 
 Para todos os produtos [S#](../../../../api.md), a configuração gráfica da ligação é efetuada na [Janela de definições de ligação](../../../graphical_user_interface/connection_settings_window.md):
 
-![Configurações da API GUI Quandl](../../../../../images/api_gui_settings_quandl.png)
+![Configurações da API GUI Quandl](../../../../../images/api-connector-quandl-settings.png)
 
 - **Token** - Token.
 - **Base de dados** - Identificador da base de dados Quandl.

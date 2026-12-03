@@ -9,7 +9,7 @@ Piercing is a bullish reversal candlestick pattern consisting of two candles tha
 - Closing price of the second candle penetrates deeply into the body of the first candle, closing above the midpoint of the first candle (C > (pB / 2 + pC)).
 - Forms in a downtrend.
 
-![Piercing Pattern](../../../images/piercingpattern.png)
+![Piercing Pattern](../../../images/candle-pattern-piercing.png)
 
 ### Interpretation
 

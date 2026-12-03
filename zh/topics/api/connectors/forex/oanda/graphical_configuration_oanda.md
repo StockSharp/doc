@@ -2,7 +2,7 @@
 
 对于所有 [S#](../../../../api.md) 产品，连接的图形化配置都在[连接设置窗口](../../../graphical_user_interface/connection_settings_window.md)中完成：
 
-![API GUI 设置 OANDA](../../../../../images/api_gui_settings_oanda.png)
+![API GUI 设置 OANDA](../../../../../images/api-connector-oanda-settings.png)
 
 - **服务器** - 服务器。
 - **令牌** - 令牌。

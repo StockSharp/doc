@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [HullMovingAverage](xref:StockSharp.Algo.Indicators.HullMovingAverage) class. 
 
-![IndicatorHullMovingAverage](../../../../images/indicatorhullmovingaverage.png)
+![IndicatorHullMovingAverage](../../../../images/indicator-hull-moving-average.png)
 
 ## Recommended content
 

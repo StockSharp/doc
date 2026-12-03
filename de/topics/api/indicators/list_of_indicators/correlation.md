@@ -10,7 +10,7 @@ Korrelationskoeffizient
 3. Der absolute Wert gibt die Stärke der Beziehung an.
 4. Immer basierend auf Zahlenpaaren.
 
-![Correlation Diagramm](../../../../images/indicatorcorrelation.png)
+![Correlation Diagramm](../../../../images/indicator-correlation.png)
 
 ## Siehe auch
 

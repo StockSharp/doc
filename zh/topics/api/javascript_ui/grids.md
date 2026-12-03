@@ -2,7 +2,7 @@
 
 [StockSharp JS Grids](https://github.com/StockSharp/JS-Grids) 是一套用于显示表格数据的浏览器组件。该包以 [@stocksharp/grids](https://www.npmjs.com/package/@stocksharp/grids) 的名称发布在 npm 上，不依赖任何第三方运行时库，既可与 TypeScript 配合使用，也可直接在浏览器中使用。
 
-![带有筛选器、选中行和固定汇总行的 StockSharp 交易日志](../../../images/javascript_grids_blotter.jpg)
+![带有筛选器、选中行和固定汇总行的 StockSharp 交易日志](../../../images/javascript-grids-blotter.jpg)
 
 可在[在线演示](https://stocksharp.github.io/JS-Grids/demo/)中试用现成版本：单击表头可对行进行排序，列可以拖动和隐藏，筛选与分组会改变显示结果，导出功能则会生成真正的 `.xlsx` 文件。
 

@@ -15,7 +15,7 @@ The indicator consists of three differently colored lines:
 
 The values are taken for the classic indicator, and in the settings, it is always possible to specify your own parameters.
 
-![IndicatorAlligator](../../../../images/indicatoralligator.png)
+![IndicatorAlligator](../../../../images/indicator-alligator.png)
 
 ## See Also
 

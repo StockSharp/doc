@@ -123,7 +123,7 @@ _longSmaLength = Param(nameof(LongSmaLength), 80)
 					.SetBasic(true);
 ```
 
-![策略 参数 基础 高级](../../../images/strategy_parameters_basic_advanced.png)
+![策略 参数 基础 高级](../../../images/strategy-parameters-basic-advanced.png)
 
 ### 设置为只读
 

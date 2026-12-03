@@ -1,6 +1,6 @@
 # Horario de funcionamiento
 
-![Captura de pantalla: editor del horario de una plaza](../../../../images/gui_workingtimecontrol.png)
+![Captura de pantalla: editor del horario de una plaza](../../../../images/gui-working-time-control.png)
 
 [WorkingTimeControl](xref:StockSharp.Xaml.WorkingTimeControl) - un editor del horario [WorkingTime](xref:StockSharp.Messages.WorkingTime). Define los periodos de vigencia, las horas de funcionamiento por día de la semana y los días especiales \- festivos y traslados.
 

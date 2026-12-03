@@ -2,7 +2,7 @@
 
 Um Ihre eigenen Transaktionen zu importieren, wählen Sie im Hauptmenü der Anwendung **Importieren \=\> Eigene Transaktionen**.
 
-![Transaktionen Bildschirmfoto](../../../images/hydra_import_executions.png)
+![Transaktionen Bildschirmfoto](../../../images/hydra-import-executions.png)
 
 ## Prozess zum Importieren eigener Transaktionen
 

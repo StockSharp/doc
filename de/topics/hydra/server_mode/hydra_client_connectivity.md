@@ -4,11 +4,11 @@ Im Servermodus kann ein weiteres Hydra-Programm verbunden werden, das als Client
 
 Für die Verbindung wird die Quelle **Server** verwendet: Markieren Sie sie in dem Fenster, das mit der Schaltfläche **+** des Abschnitts **Quellen** geöffnet wird, und klicken Sie auf **Ausgewählte hinzufügen**.
 
-![Hydra Serveraufgabe (1)](../../../images/hydratasksserver_1.png)
+![Hydra Serveraufgabe (1)](../../../images/hydra-server-task-1.png)
 
 **Einstellungen**
 
-![Hydra Serveraufgabe (2)](../../../images/hydratasksserver_2.png)
+![Hydra Serveraufgabe (2)](../../../images/hydra-server-task-2.png)
 
 **Server**
 

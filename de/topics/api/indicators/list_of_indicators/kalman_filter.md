@@ -21,7 +21,7 @@ Bei jedem Schritt führt der Filter Folgendes aus:
 
 Dadurch entsteht eine optimierte Schätzung, die schnell auf Preisänderungen reagiert und gleichzeitig kurzfristige Schwankungen herausfiltert.
 
-![KalmanFilter Diagramm](../../../../images/indicator_kalman_filter.png)
+![KalmanFilter Diagramm](../../../../images/indicator-kalman-filter.png)
 
 ## Siehe auch
 

@@ -16,13 +16,13 @@ Patterns are conventionally divided into:
 
 [Designer](../designer.md) has built-in preset candlestick patterns that can be used in your trading strategy. Patterns are called through the [indicator](../designer/strategies/using_visual_designer/elements/common/indicator.md) cube with the subsequent selection of the corresponding value. The pattern itself is selected from the drop-down list in the window on the right.
 
-![IndicatorPatternCommon](../../images/indicatorpatterncommon00.png)
+![IndicatorPatternCommon](../../images/indicator-pattern-overview-00.png)
 
-It is also possible to edit existing and add your own custom patterns. To do this, you need to click on the button ![Designer edit button](../../images/designer_creating_repository_of_historical_data_01.png) after which the pattern editing window will be shown.
+It is also possible to edit existing and add your own custom patterns. To do this, you need to click on the button ![Designer edit button](../../images/designer-creating-repository-of-historical-data-01.png) after which the pattern editing window will be shown.
 
-![IndicatorPatternCommon01](../../images/indicatorpatterncommon01.png)
+![IndicatorPatternCommon01](../../images/indicator-pattern-overview-01.png)
 
-To create your own pattern, click the ![DesignerPlusButton](../../images/designer_panel_circuits_01_button.png) button at the top of the window. Clicking the ![DesignerDeleteButton](../../images/designer_delete_button.png) button deletes the pattern.
+To create your own pattern, click the ![DesignerPlusButton](../../images/designer-panel-circuits-01-button.png) button at the top of the window. Clicking the ![DesignerDeleteButton](../../images/designer-delete-button.png) button deletes the pattern.
 
 ### In Terminal
 
@@ -89,7 +89,7 @@ When using [ExpressionCandlePattern](xref:StockSharp.Algo.Candles.Patterns.Expre
 
 ## Standard Patterns
 
-For quick creation of patterns based on existing ones, you can use the section at the bottom of the pattern editor window. Clicking the ![DesignerPlusButton](../../images/designer_panel_circuits_01_button.png) button at the bottom of the window adds the logic of the pattern selected from the drop-down list opposite to the editing window. The ![DesignerDeleteButton](../../images/designer_delete_button.png) button at the bottom of the window deletes the selected line in the editing window.
+For quick creation of patterns based on existing ones, you can use the section at the bottom of the pattern editor window. Clicking the ![DesignerPlusButton](../../images/designer-panel-circuits-01-button.png) button at the bottom of the window adds the logic of the pattern selected from the drop-down list opposite to the editing window. The ![DesignerDeleteButton](../../images/designer-delete-button.png) button at the bottom of the window deletes the selected line in the editing window.
 
 ## Advanced Features
 

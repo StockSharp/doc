@@ -10,7 +10,7 @@ Correlation Coefficient
 3. The absolute value indicates the strength of the relationship.
 4. Always based on pairs of numbers.
 
-![IndicatorCorrelation](../../../../images/indicatorcorrelation.png)
+![IndicatorCorrelation](../../../../images/indicator-correlation.png)
 
 ## See Also
 

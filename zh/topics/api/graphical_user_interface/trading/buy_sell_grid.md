@@ -1,6 +1,6 @@
 # 买卖面板集合
 
-![屏幕截图: 快速交易面板集合](../../../../images/gui_buysellgrid.png)
+![屏幕截图: 快速交易面板集合](../../../../images/gui-buy-sell-grid.png)
 
 [BuySellGrid](xref:StockSharp.Xaml.BuySellGrid) - 由多个 [BuySellPanel](xref:StockSharp.Xaml.BuySellPanel) 组成的容器，每个标的一个面板，可在一个界面上交易多个标的。
 

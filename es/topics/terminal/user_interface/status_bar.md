@@ -12,7 +12,7 @@ En la parte inferior de la ventana de [Terminal](../../terminal.md) está la bar
 - **tiempo de funcionamiento** del programa desde su inicio;
 - el botón **Directorio de registros**: abre la carpeta en la que Terminal escribe el registro.
 
-![Terminal barra de estado 00](../../../images/terminal_status_bar_00.png)
+![Terminal barra de estado 00](../../../images/terminal-status-bar-00.png)
 
 Mientras Terminal no está conectado, los ticks y la latencia no se cuentan: en la barra aparecen **0 tps** y **— ms**.
 

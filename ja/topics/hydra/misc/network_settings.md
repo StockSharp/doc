@@ -2,6 +2,6 @@
 
 **ファイル \=\> プロキシ設定** メニュー。（**サーバー \=\> ネットワーク設定** 項目は [サーバーモード](../server_mode/settings.md) の設定です。）
 
-![Hydra プロキシ設定](../../../images/hydra_proxy_settings.png)
+![Hydra プロキシ設定](../../../images/hydra-proxy-settings.png)
 
 これにより、プロキシ設定を構成できます。

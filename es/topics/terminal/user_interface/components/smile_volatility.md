@@ -6,7 +6,7 @@ Las opciones se eligen con el mismo filtro que en la [mesa de opciones](option_d
 
 En el gráfico hay siete curvas: la volatilidad implícita de las call y de las put según el mejor precio de compra, según el mejor precio de venta y según el precio de la última operación y, con línea discontinua, el **Promedio** de la volatilidad de la call y de la put en cada strike. Debajo del gráfico hay una tabla: **Strike**, la volatilidad de la **Call** y de la **Opción de venta** (según el precio de la última operación o, si no hubo operaciones, según el mejor precio de compra o de venta) y su **Promedio**.
 
-![Terminal sonrisa de volatilidad 00](../../../../images/terminal_smile_of_volatility_00.png)
+![Terminal sonrisa de volatilidad 00](../../../../images/terminal-smile-of-volatility-00.png)
 
 ## Contenido recomendado
 

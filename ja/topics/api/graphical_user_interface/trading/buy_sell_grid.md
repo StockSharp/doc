@@ -1,6 +1,6 @@
 # 売買パネルのセット
 
-![スクリーンショット: クイック取引パネルのセット](../../../../images/gui_buysellgrid.png)
+![スクリーンショット: クイック取引パネルのセット](../../../../images/gui-buy-sell-grid.png)
 
 [BuySellGrid](xref:StockSharp.Xaml.BuySellGrid) - 銘柄ごとに 1 つずつ配置した複数の [BuySellPanel](xref:StockSharp.Xaml.BuySellPanel) のコンテナです。1 画面から複数銘柄を取引できます。
 

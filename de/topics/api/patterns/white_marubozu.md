@@ -9,7 +9,7 @@ Weißer Marubozu ist ein bullisches Candlestick-Muster, das durch das Fehlen von
 - Der Eröffnungskurs entspricht dem Tief der Kerze, und der Schlusskurs entspricht dem Hoch der Kerze.
 - Stellt eine starke bullische Bewegung dar, bei der Käufer während der gesamten Periode den Preis kontrollierten.
 
-![Weißes Marubozu-Muster](../../../images/whitemarubozu.png)
+![Weißes Marubozu-Muster](../../../images/candle-pattern-white-marubozu.png)
 
 ### Interpretation
 

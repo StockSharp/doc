@@ -50,7 +50,7 @@ Where:
 - **Extreme values** (above or below certain levels) may indicate market overbought or oversold conditions
 - **Divergences** between BMP and price may signal a potential trend reversal
 
-![indicator_balance_of_market_power](../../../../images/indicator_balance_of_market_power.png)
+![indicator_balance_of_market_power](../../../../images/indicator-balance-of-market-power.png)
 
 ## See Also
 

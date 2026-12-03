@@ -4,7 +4,7 @@
 
 Для использования индикатора необходимо использовать класс [SmoothedMovingAverage](xref:StockSharp.Algo.Indicators.SmoothedMovingAverage). 
 
-![График индикатора сглаженная скользящая средняя](../../../../images/indicatorsmoothedmovingaverage.png)
+![График индикатора сглаженная скользящая средняя](../../../../images/indicator-smoothed-moving-average.png)
 
 ## См. также
 

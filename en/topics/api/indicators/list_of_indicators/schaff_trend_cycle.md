@@ -45,7 +45,7 @@ The STC calculation is performed in several steps:
 
 The result is an oscillator that is smoother than the classic Stochastic and reacts faster to trend changes than MACD.
 
-![IndicatorSchaffTrendCycle](../../../../images/indicator_schaff_trend_cycle.png)
+![IndicatorSchaffTrendCycle](../../../../images/indicator-schaff-trend-cycle.png)
 
 ## See Also
 

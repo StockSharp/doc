@@ -4,7 +4,7 @@
 
 Para utilizar el indicador, debe utilizar la clase [LinearRegressionForecast](xref:StockSharp.Algo.Indicators.LinearRegressionForecast).
 
-![Gráfico del indicador Pronóstico de regresión lineal](../../../../images/indicatorlinearregressionforecast.png)
+![Gráfico del indicador Pronóstico de regresión lineal](../../../../images/indicator-linear-regression-forecast.png)
 
 ## Contenido recomendado
 

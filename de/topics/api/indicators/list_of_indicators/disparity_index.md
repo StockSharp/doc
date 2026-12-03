@@ -60,7 +60,7 @@ Der Disparitätsindex kann wie folgt interpretiert werden:
 5. **Strategien zur Rückkehr zum Mittelwert**:
    - Extreme DPI-Werte können verwendet werden, um Positionen gegen die aktuelle Preisbewegung zu eröffnen und eine Rückkehr zum Mittelwert zu erwarten
 
-![DPI Diagramm](../../../../images/indicator_disparity_index.png)
+![DPI Diagramm](../../../../images/indicator-disparity-index.png)
 
 ## Siehe auch
 

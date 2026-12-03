@@ -10,7 +10,7 @@ Hammer ist ein bullisches Candlestick-Muster, das während eines Abwärtstrends 
 - Kein oberer Schatten oder nur ein sehr kurzer.
 - Entsteht in einem Abwärtstrend.
 
-![Hammer-Muster](../../../images/hammerpattern.png)
+![Hammer-Muster](../../../images/candle-pattern-hammer.png)
 
 ### Interpretation
 

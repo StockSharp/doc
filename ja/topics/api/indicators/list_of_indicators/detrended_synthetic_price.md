@@ -68,7 +68,7 @@ DSP インジケーターはゼロラインを中心に振動し、次のよう�
 5. **パターン形成**:
    - DSP チャート上にテクニカルパターン（ヘッドアンドショルダー、ダブルボトムなど）が形成され、追加の取引シグナルを提供する可能性があります
 
-![DSP のチャート](../../../../images/indicator_detrended_synthetic_price.png)
+![DSP のチャート](../../../../images/indicator-detrended-synthetic-price.png)
 
 ## 関連項目
 

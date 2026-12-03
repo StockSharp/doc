@@ -2,7 +2,7 @@
 
 [StockSharp JS Grids](https://github.com/StockSharp/JS-Grids) is a set of browser components for displaying tabular data. The package is published on npm as [@stocksharp/grids](https://www.npmjs.com/package/@stocksharp/grids), has no third-party runtime dependencies, and can be used both with TypeScript and directly in the browser.
 
-![StockSharp trading blotter with filters, selected rows, and pinned totals](../../../images/javascript_grids_blotter.jpg)
+![StockSharp trading blotter with filters, selected rows, and pinned totals](../../../images/javascript-grids-blotter.jpg)
 
 You can try the ready-made version in the [online demo](https://stocksharp.github.io/JS-Grids/demo/): headers sort rows, columns can be dragged and hidden, filters and grouping change the view, and export creates a real `.xlsx` file.
 

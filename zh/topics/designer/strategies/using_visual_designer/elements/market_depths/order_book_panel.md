@@ -1,6 +1,6 @@
 # 订单簿面板
 
-![Designer 订单簿面板](../../../../../../images/designer_orderbook_panel.png)
+![Designer 订单簿面板](../../../../../../images/designer-order-book-panel.png)
 
 该模块用于在专用图形组件 [订单簿](../../../../user_interface/components/order_book.md) 中显示市场深度。
 

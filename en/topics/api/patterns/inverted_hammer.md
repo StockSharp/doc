@@ -10,7 +10,7 @@ Inverted Hammer is a bullish candlestick pattern that forms during a downtrend. 
 - No lower shadow or a very short one.
 - Forms in a downtrend.
 
-![Inverted Hammer Pattern](../../../images/invertedhammer.png)
+![Inverted Hammer Pattern](../../../images/candle-pattern-inverted-hammer.png)
 
 ### Interpretation
 

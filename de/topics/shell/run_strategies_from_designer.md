@@ -6,7 +6,7 @@
 
 Öffnen Sie den Bereich [Echtzeit](user_interface/real_time.md) oder [Emulation](user_interface/emulation.md), klicken Sie auf **Hinzufügen** und im geöffneten Fenster auf **Importieren**.
 
-![Auswahl einer Strategie in Shell](../../images/shell_add_strategy_00.png)
+![Auswahl einer Strategie in Shell](../../images/shell-add-strategy-00.png)
 
 Wählen Sie die Datei eines aus dem Designer exportierten Schemas aus. Es erscheint in der Liste neben den mitgelieferten Strategien unter dem Namen, den es im Designer hatte. Neben der Liste wird angezeigt, wie der Import ausgegangen ist: Das Schema ist importiert, der Import ist abgebrochen, oder der Import ist mit Angabe des Grundes fehlgeschlagen.
 

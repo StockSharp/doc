@@ -4,7 +4,7 @@ The **Level 1** component is a table with a history of changing **Level 1** for 
 
 **Level 1** has a filter to select the necessary instruments.
 
-![Terminal Level1 00](../../../../images/terminal_level1_00.png)
+![Terminal Level1 00](../../../../images/terminal-level-1-00.png)
 
 ## Recommended content
 

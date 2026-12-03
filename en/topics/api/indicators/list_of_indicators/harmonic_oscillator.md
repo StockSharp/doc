@@ -79,7 +79,7 @@ The Harmonic Oscillator can be interpreted as follows:
    - HO works best in combination with trend indicators
    - In trending markets, HO signals can be used to determine entry points in the trend direction
 
-![indicator_harmonic_oscillator](../../../../images/indicator_harmonic_oscillator.png)
+![indicator_harmonic_oscillator](../../../../images/indicator-harmonic-oscillator.png)
 
 ## See Also
 

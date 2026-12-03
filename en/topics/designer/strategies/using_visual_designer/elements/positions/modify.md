@@ -1,6 +1,6 @@
 # Modify Position
 
-![Designer position modify 00](../../../../../../images/designer_position_modify_00.png)
+![Designer position modify 00](../../../../../../images/designer-position-modify-00.png)
 
 The "Modify Position" component is used to change a trading position based on specified conditions.
 

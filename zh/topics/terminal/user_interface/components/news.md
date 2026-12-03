@@ -4,7 +4,7 @@
 
 要开始接收新闻，请单击 **接收新闻** 按钮。
 
-![Terminal 新闻 00](../../../../images/terminal_news_00.png)
+![Terminal 新闻 00](../../../../images/terminal-news-00.png)
 
 ## 推荐内容
 

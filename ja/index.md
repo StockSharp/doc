@@ -11,7 +11,7 @@ S# は、利用可能なコネクタでサポートされている任意のブ�
 
 ### Designer
 
-![StockSharp について のスクリーンショット 1](images/stocksharptitle_0.png)
+![StockSharp について のスクリーンショット 1](images/stocksharp-overview.png)
 
 [Designer](topics/designer.md) は、アルゴリズム取引戦略を作成するための汎用アプリケーションです:
 
@@ -27,7 +27,7 @@ S# は、利用可能なコネクタでサポートされている任意のブ�
 
 ### Hydra
 
-![Hydra のメインウィンドウ](images/hydra_main.png)
+![Hydra のメインウィンドウ](images/hydra-main-window.png)
 
 [Hydra](topics/hydra.md) は、過去およびリアルタイムのマーケットデータを自動的にダウンロードします:
 
@@ -43,7 +43,7 @@ S# は、利用可能なコネクタでサポートされている任意のブ�
 
 ### Terminal
 
-![Terminal メイン 00](images/terminal_main_00.png)
+![Terminal メイン 00](images/terminal-main-window.png)
 
 [Terminal](topics/terminal.md) は、取引およびチャート表示用のアプリケーション (トレーディングターミナル) です:
 

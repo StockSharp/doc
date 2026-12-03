@@ -4,4 +4,4 @@
 
 下载结束后，**启动** 按钮旁会显示下载结果：**完成**、**操作已取消**，或带有错误原因的 **失败**。
 
-![Designer 快速入门 02](../../../images/designer_quick_start_02.png)
+![Designer 快速入门 02](../../../images/designer-quick-start-02.png)

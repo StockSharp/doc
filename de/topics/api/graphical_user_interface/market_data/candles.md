@@ -1,6 +1,6 @@
 # Kerzen
 
-![Bildschirmfoto: Kerzentabelle](../../../../images/gui_candlemessagegrid.png)
+![Bildschirmfoto: Kerzentabelle](../../../../images/gui-candle-message-grid.png)
 
 [CandleMessageGrid](xref:StockSharp.Xaml.CandleMessageGrid) - eine Kerzentabelle. Sie zeigt Eröffnungs-, Höchst-, Tiefst- und Schlusskurse, die Volumina, das Open Interest und den Zustand jeder Kerze.
 

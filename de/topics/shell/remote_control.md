@@ -6,7 +6,7 @@
 
 In der Befehlsleiste des Hauptfensters gibt es den Schalter **Ferngesteuert**.
 
-![Titelzeile des Hauptfensters von Shell](../../images/shell_title_00.png)
+![Titelzeile des Hauptfensters von Shell](../../images/shell-title-00.png)
 
 Solange er ausgeschaltet ist, verbindet sich [Shell](../shell.md) nirgendwohin und erscheint nicht auf der Website. Der eingeschaltete Zustand wird gespeichert und beim nächsten Start des Programms wiederhergestellt.
 

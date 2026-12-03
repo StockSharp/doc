@@ -2,18 +2,18 @@
 
 Para mudar para o modo de otimização de estratégia, no separador **Backtest** abra a lista pendente **Abrir** e selecione **Otimização**. O exemplo de otimização será considerado usando a estratégia SMA criada [a partir de cubos](../strategies/using_visual_designer/first_strategy.md).
 
-![Designer Otimização 00](../../../images/designer_optimization_00.png)
+![Designer Otimização 00](../../../images/designer-optimization-00.png)
 
 Será aberto no espaço de trabalho um separador chamado Otimização + 'Nome da estratégia'. O separador **Otimização** está dividido em duas áreas: à esquerda, o que e como otimizar; à direita, o resultado da otimização:
 
-![Designer Otimização 02](../../../images/designer_optimization_02.png)
+![Designer Otimização 02](../../../images/designer-optimization-02.png)
 
 - No canto superior esquerdo está **Modo**: **Força bruta** ou **Genético**. Por baixo há separadores: **Parâmetros**, com os parâmetros da estratégia que são [iterados](optimization_parameters.md); **Genético**, com as definições da [Genética](genetic.md); **Configurações**, com as definições da emulação e do próprio otimizador, por exemplo, quantas execuções são feitas em simultâneo (**Paralelo**) e quantas iterações são permitidas (**Iterações**).
 - À direita está **Progresso**: quanto tempo passou, quanto falta aproximadamente e quantas iterações foram concluídas das planeadas. Por baixo estão o separador **Tabela**, em que cada linha é o resultado do teste da estratégia com parâmetros únicos, e o separador **Gráfico**, que mostra os resultados sob a forma de [gráfico 3D](3d_chart.md).
 
 O exemplo testa dois valores para cada um dos dois períodos da SMA. O painel de progresso apresenta as iterações concluídas e o tempo restante estimado. A tabela de resultados contém uma linha por combinação.
 
-![Designer Otimização 03](../../../images/designer_optimization_03.png)
+![Designer Otimização 03](../../../images/designer-optimization-03.png)
 
 ## Tabela de parâmetros e botões do painel
 
@@ -21,7 +21,7 @@ Na tabela de parâmetros, cada linha mostra quantos valores produz com os valore
 
 Os botões **Iniciar**, **Parar** e **Redefinir** estão diretamente no painel do otimizador e, por baixo deles, está a barra de progresso da execução atual. Na tabela de resultados existe uma coluna **Instrumento**, com o instrumento em que a execução foi feita.
 
-![Designer Otimização 04](../../../images/designer_optimization_04.png)
+![Designer Otimização 04](../../../images/designer-optimization-04.png)
 
 ## Consulte também
 

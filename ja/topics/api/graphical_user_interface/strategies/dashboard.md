@@ -1,6 +1,6 @@
 # 戦略モニター
 
-![スクリーンショット: 稼働中の戦略のモニター](../../../../images/gui_strategiesdashboard.png)
+![スクリーンショット: 稼働中の戦略のモニター](../../../../images/gui-strategies-dashboard.png)
 
 [StrategiesDashboard](xref:StockSharp.Xaml.StrategiesDashboard) - 同時に稼働している戦略の一覧表です。1 行で銘柄、ポートフォリオ、状態、ポジション、損益、注文数・約定数、操作ボタンを表示します。
 

@@ -4,7 +4,7 @@
 
 ## LogControl
 
-![GUI ログパネル](../../../../images/gui_logcontrol.png)
+![GUI ログパネル](../../../../images/gui-log-control.png)
 
 サンプルコード
 

@@ -2,7 +2,7 @@
 
 [Monitor](xref:StockSharp.Xaml.Monitor) ist ein visuelles Element, in dem [LogControl](log_panel.md) zusammen mit dem hierarchischen **TreeView**-Baum verwendet wird, in dem Protokollquellen angezeigt werden. Ursprünglich wurde die Komponente zur Überwachung von Handelsstrategien entwickelt. Daher enthält der "Baum" standardmäßig den Knoten **Strategie**. Gleichzeitig können mit dieser Komponente auch andere Quellen verwendet werden.
 
-![Erweitertes Protokoll-Panel Bildschirmfoto](../../../../images/gui_monitor.png)
+![Erweitertes Protokoll-Panel Bildschirmfoto](../../../../images/gui-monitor.png)
 
 Beispielcode
 

@@ -2,7 +2,7 @@
 
 [Controles de negociación JavaScript de StockSharp](https://github.com/StockSharp/JS-TradingControls) es un conjunto de paneles para terminales de negociación que se ejecutan en el navegador. El paquete se publica en npm como [`@stocksharp/trading-controls`](https://www.npmjs.com/package/@stocksharp/trading-controls), y todos los controles pueden verse en la [demostración en línea](https://stocksharp.github.io/JS-TradingControls/demo/).
 
-![Pantalla de negociación con flujo de operaciones, libro de órdenes, lista de instrumentos, entrada de órdenes y tablas](../../../images/javascript_trading_controls.jpg)
+![Pantalla de negociación con flujo de operaciones, libro de órdenes, lista de instrumentos, entrada de órdenes y tablas](../../../images/javascript-trading-controls.jpg)
 
 La captura también muestra un gráfico de velas del paquete independiente `@stocksharp/chart`. `@stocksharp/trading-controls` incluye quince controles independientes:
 

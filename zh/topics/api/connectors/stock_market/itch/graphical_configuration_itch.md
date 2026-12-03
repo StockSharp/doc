@@ -2,7 +2,7 @@
 
 对于所有[S#](../../../../api.md) 产品，连接的图形化配置在[连接设置窗口](../../../graphical_user_interface/connection_settings_window.md) 上进行：
 
-![API GUI 设置 ITCH](../../../../../images/api_gui_settings_itch.png)
+![API GUI 设置 ITCH](../../../../../images/api-connector-itch-settings.png)
 
 - **主连接** - 主要的 UDP 组。
 - **备份** - 复制 UDP 组。

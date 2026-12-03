@@ -1,8 +1,8 @@
 # Proteção de posição
 
-![Designer proteção de posições 00](../../../../../../images/designer_protect_positions_00.png)
+![Designer proteção de posições 00](../../../../../../images/designer-protect-positions-00.png)
 
-![Designer proteção de posições 01](../../../../../../images/designer_protect_positions_01.png)
+![Designer proteção de posições 01](../../../../../../images/designer-protect-positions-01.png)
 
 Este bloco é utilizado para proteger automaticamente negócios abertos com stop-loss e take-profit.
 
@@ -30,7 +30,7 @@ Parâmetros de Take e Stop
 - **Tempo limite** - o valor do tempo limite após o qual a proteção é acionada à força ao preço de mercado.
 - **Ordens de mercado** - utilizar ordens de mercado (sem preço) para fechar rapidamente a posição.
 
-![Designer proteção de posições 02](../../../../../../images/designer_protect_positions_02.png)
+![Designer proteção de posições 02](../../../../../../images/designer-protect-positions-02.png)
 
 > [!WARNING]
 > As transações de entrada NÃO PODEM ser transações de toda a estratégia (o bloco [Negócios por estratégia](../common/trades_by_strategy.md)), pois isso levará ao cálculo incorreto da posição atual: as transações de proteção também se tornarão transações da estratégia. O bloco **Proteção de posição** deve receber transações do conector de saída **Transação** dos cubos [Registo de ordem](../orders/register.md) e [Modificar posição](modify.md), ou de componentes semelhantes que alterem diretamente a posição.

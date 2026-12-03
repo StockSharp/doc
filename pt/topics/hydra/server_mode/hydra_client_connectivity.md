@@ -4,11 +4,11 @@ No modo de servidor, é possível ligar outro programa Hydra, que atuará como c
 
 Para a ligação utiliza-se a fonte **Servidor**: é preciso assinalá-la na janela que se abre com o botão **+** da secção **Fontes** e premir **Adicionar selecionados**.
 
-![Hydra tarefa do servidor (1)](../../../images/hydratasksserver_1.png)
+![Hydra tarefa do servidor (1)](../../../images/hydra-server-task-1.png)
 
 **Definições**
 
-![Hydra tarefa do servidor (2)](../../../images/hydratasksserver_2.png)
+![Hydra tarefa do servidor (2)](../../../images/hydra-server-task-2.png)
 
 **Servidor**
 

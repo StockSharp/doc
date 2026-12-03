@@ -10,5 +10,5 @@ To use the indicator, the [KaufmanAdaptiveMovingAverage](xref:StockSharp.Algo.In
 - Slow MA - the slow smoothing constant;
 - Period - the period of Kaufman's moving average.
 
-![IndicatorKaufmanAdaptiveMovingAverage](../../../../images/indicatorkaufmanadaptivemovingaverage.png)
+![IndicatorKaufmanAdaptiveMovingAverage](../../../../images/indicator-kaufman-adaptive-moving-average.png)
 

@@ -6,7 +6,7 @@ Alles, was der [Installer](../installer.md) mit Programmen macht, geschieht auf 
 
 Die Liste ist in zwei Teile geteilt: **Installiert** — was bereits auf diesem Computer vorhanden ist, und **Verfügbar** — was installiert werden kann. Wenn ein Teil nichts enthält, steht dort stattdessen **Leer**.
 
-![Katalog des Installers](../../images/choose_installer.png)
+![Katalog des Installers](../../images/installer-select-app.png)
 
 Beim Finden des Gewünschten helfen:
 
@@ -34,15 +34,15 @@ Jede Zeile hat rechts eine Gruppe von Schaltflächen, von denen eine ausgewählt
 
 Bei einem nicht installierten Produkt gibt es nur eine Wahl — es zu installieren:
 
-![Installer: Installation markiert](../../images/download_installer.png)
+![Installer: Installation markiert](../../images/installer-download.png)
 
 Bei einem installierten — die Wiederherstellung:
 
-![Installer: Wiederherstellung markiert](../../images/repair_installer.png)
+![Installer: Wiederherstellung markiert](../../images/installer-repair-app.png)
 
 und das Entfernen:
 
-![Installer: Entfernen markiert](../../images/del_installer.png)
+![Installer: Entfernen markiert](../../images/installer-remove-app.png)
 
 Die Schaltfläche **Fortsetzen** unten rechts wird aktiv, sobald mindestens eine Aktion markiert ist. Sie können mehrere Produkte auf einmal markieren — zum Beispiel eines aktualisieren und ein anderes entfernen. Wenn alles markiert ist, klicken Sie unten rechts auf **Fortsetzen**.
 
@@ -51,7 +51,7 @@ Die Schaltfläche **Fortsetzen** unten rechts wird aktiv, sobald mindestens eine
 Danach zeigt das Fenster statt der Liste einen Assistenten mit drei Schritten.
 
 1. **Anwendungen** — was genau getan wird. Prüfen Sie die Liste und klicken Sie auf **Fortsetzen**.
-2. **Installationseinstellungen** ![Installer: Installationseinstellungen](../../images/direction_installer.png)
+2. **Installationseinstellungen** ![Installer: Installationseinstellungen](../../images/installer-installation-directory.png)
 
    Jede Aktion hat hier ihre eigenen Einstellungen:
 

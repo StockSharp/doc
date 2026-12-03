@@ -2,7 +2,7 @@
 
 **設定** ページは、[インストーラー](../installer.md) ウィンドウ上部の同名のタブで開きます。
 
-![インストーラー: 設定](../../images/installer_settings.png)
+![インストーラー: 設定](../../images/installer-settings.png)
 
 ## 変更できる項目
 

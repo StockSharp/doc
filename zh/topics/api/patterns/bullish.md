@@ -7,7 +7,7 @@
 - 开盘价低于收盘价（O < C）。
 - 表示市场上的看涨压力。
 
-![看涨K线形态](../../../images/bullishcandlepattern.png)
+![看涨K线形态](../../../images/candle-pattern-bullish-candle.png)
 
 ### 解释
 

@@ -67,7 +67,7 @@ The Psychological Line can be interpreted as follows:
    - PSY is often used in combination with other indicators to confirm signals
    - Particularly useful when combined with trend indicators and volume indicators
 
-![indicator_psychological_line](../../../../images/indicator_psychological_line.png)
+![indicator_psychological_line](../../../../images/indicator-psychological-line.png)
 
 ## See Also
 

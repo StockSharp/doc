@@ -9,7 +9,7 @@ The profile recomputes over whatever bars are in view — scroll and zoom to wat
 ```chart-demo volume-profile
 ```
 
-![Volume profile with point of control and value area](../../../../images/chart_volume_profile.png)
+![Volume profile with point of control and value area](../../../../images/chart-volume-profile.png)
 
 ## Setup
 

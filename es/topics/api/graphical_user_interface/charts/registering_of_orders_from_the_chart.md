@@ -2,7 +2,7 @@
 
 S# permite registrar órdenes desde el gráfico. Para activar esta función, debe establecer la propiedad [Chart.OrderCreationMode](xref:StockSharp.Xaml.Charting.Chart.OrderCreationMode) en **"True"**; está deshabilitada de forma predeterminada.
 
-![Negociación desde el gráfico en API GUI](../../../../images/api_gui_trading_from_chart.png)
+![Negociación desde el gráfico en API GUI](../../../../images/api-gui-trading-from-chart.png)
 
 Las órdenes de compra se registrarán usando la combinación **Ctrl + botón izquierdo del ratón**.
 

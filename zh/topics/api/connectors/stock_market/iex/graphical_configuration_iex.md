@@ -5,7 +5,7 @@
 
 对于所有[S#](../../../../api.md) 产品，连接的图形化配置在[连接设置窗口](../../../graphical_user_interface/connection_settings_window.md) 上进行：
 
-![API GUI 设置 IEX](../../../../../images/api_gui_settings_iex.png)
+![API GUI 设置 IEX](../../../../../images/api-connector-iex-settings.png)
 
 - **令牌** - 代币。
 - **心跳** - 用于跟踪连接是否处于活动状态的服务器检查间隔。默认值为 1 分钟。

@@ -2,7 +2,7 @@
 
 Для всех продуктов [S\#](../../../../api.md) графическая настройка подключения выполняется в экранной форме [Окно настройки подключений](../../../graphical_user_interface/connection_settings_window.md):
 
-![Настройки GUI API DigiFinex](../../../../../images/api_gui_settings_digifinex.png)
+![Настройки GUI API DigiFinex](../../../../../images/api-connector-digifinex-settings.png)
 
 - **Ключ** \- Ключ. 
 - **Секрет** \- Секрет. 

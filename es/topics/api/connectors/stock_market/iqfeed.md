@@ -18,11 +18,11 @@ Después de instalar **IQ Feed Client**, se recomienda reiniciar el equipo.
 
 Después de instalar **IQ Feed Client, IQLink Launcher** debe iniciarse.
 
-![Captura de IQFeed 2](../../../../images/iqfeediqlinklauncher.png)
+![Captura de IQFeed 2](../../../../images/iqfeed-iqlink-launcher.png)
 
 En la ventana **IQLink Launcher** que se abre, haga clic en **Start IQLink**.
 
-![Captura de IQFeed 3](../../../../images/iqfeediqconnectlogin.png)
+![Captura de IQFeed 3](../../../../images/iqfeed-iqconnect-login.png)
 
 En la ventana **IQ Connect Login** abierta, introduzca **usuario** y **contraseña** (o PIN) recibidos del servicio **iQFeed**. Estas credenciales no son las mismas que el usuario y la contraseña del sitio web **iQFeed**. Después de introducir las credenciales, haga clic en **Connect**.
 

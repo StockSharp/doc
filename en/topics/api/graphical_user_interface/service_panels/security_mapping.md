@@ -1,6 +1,6 @@
 # Security code mapping
 
-![Screenshot: table of security code mappings](../../../../images/gui_securitymappingpanel.png)
+![Screenshot: table of security code mappings](../../../../images/gui-security-mapping-panel.png)
 
 [SecurityMappingPanel](xref:StockSharp.Xaml.SecurityMappingPanel) - a table of correspondences between the security code in the system and its code at a particular connector. It solves the usual problem: the same contract is named differently by different data providers.
 

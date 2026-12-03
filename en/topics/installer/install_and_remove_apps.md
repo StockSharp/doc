@@ -6,7 +6,7 @@ Everything [Installer](../installer.md) does with programs is done on the **Appl
 
 The list is split into two parts: **Installed** — what is already on this computer, and **Available** — what can be installed. If a part has nothing in it, **Empty** is shown instead.
 
-![Installer catalog](../../images/choose_installer.png)
+![Installer catalog](../../images/installer-select-app.png)
 
 The following help you find what you need:
 
@@ -34,15 +34,15 @@ Each row has a set of buttons on the right, of which one is selected. Which of t
 
 A product that is not installed has a single choice — to install it:
 
-![Installer: installation marked](../../images/download_installer.png)
+![Installer: installation marked](../../images/installer-download.png)
 
 An installed one has repair:
 
-![Installer: repair marked](../../images/repair_installer.png)
+![Installer: repair marked](../../images/installer-repair-app.png)
 
 and removal:
 
-![Installer: removal marked](../../images/del_installer.png)
+![Installer: removal marked](../../images/installer-remove-app.png)
 
 The **Continue** button at the bottom right becomes active as soon as at least one action is marked. You can mark several products at once — for example, update one and remove another. When everything is marked, click **Continue** at the bottom right.
 
@@ -51,7 +51,7 @@ The **Continue** button at the bottom right becomes active as soon as at least o
 Next, the window shows a three-step wizard instead of the list.
 
 1. **Applications** — what exactly will be done. Check the list and click **Continue**.
-2. **Install options** ![Installer: install options](../../images/direction_installer.png)
+2. **Install options** ![Installer: install options](../../images/installer-installation-directory.png)
 
    Each action has its own settings here:
 

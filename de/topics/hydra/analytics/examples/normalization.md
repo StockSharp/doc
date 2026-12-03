@@ -2,7 +2,7 @@
 
 Das Skript "Normalisierung des Schlusskurses" dient zur Standardisierung der Schlusskurse von Finanzinstrumenten und ermöglicht den Vergleich und die Analyse unterschiedlicher Assets auf einer einheitlichen Skala. Dies ist besonders nützlich beim Vergleich von Instrumenten mit unterschiedlichen Preisen und unterschiedlicher Volatilität.
 
-![Normalisierung des Schlusskurses](../../../../images/hydra_analytics_normalize.png)
+![Normalisierung des Schlusskurses](../../../../images/hydra-analytics-normalize.png)
 
 ## Beschreibung der Skriptausführung
 

@@ -10,7 +10,7 @@ Cada diretório de conector de nível superior contém o seu próprio projeto .N
 
 Vamos examinar o trabalho com [Connector](xref:StockSharp.Algo.Connector). O código-fonte do exemplo pode ser encontrado no projeto Samples\/01\_Basic\/01\_ConnectAndDownloadInstruments.
 
-![MultiConnection principal](../../images/multiconnection_main.png)
+![MultiConnection principal](../../images/multi-connection-main.png)
 
 Crie uma instância da classe [Connector](xref:StockSharp.Algo.Connector):
 
@@ -44,7 +44,7 @@ private void Setting_Click(object sender, RoutedEventArgs e)
 
 ```
 
-![Janela de conexão da API GUI](../../images/api_gui_connectorwindow.png)
+![Janela de conexão da API GUI](../../images/api-gui-connector-window.png)
 
 Da mesma forma, você pode adicionar conexões diretamente pelo código (sem janelas gráficas) usando o método de extensão [TraderHelper.AddAdapter\<TAdapter\>](xref:StockSharp.Algo.TraderHelper.AddAdapter``1(StockSharp.Algo.Connector,System.Action{``0}))**(**[StockSharp.Algo.Connector](xref:StockSharp.Algo.Connector) connector, [System.Action\<TAdapter\>](xref:System.Action`1) init **)**:
 

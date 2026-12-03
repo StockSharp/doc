@@ -2,7 +2,7 @@
 
 [PortfolioGrid](xref:StockSharp.Xaml.PortfolioGrid) is a component that displays the status of portfolios and positions. 
 
-![GUI PortfolioGrid](../../../../images/gui_portfoliogrid.png)
+![GUI PortfolioGrid](../../../../images/gui-portfolio-grid.png)
 
 **Main properties**
 

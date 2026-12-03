@@ -2,7 +2,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed on the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings OpenECry GainFutures](../../../../../images/api_gui_settings_openecry_gainfutures.png)
+![API GUI Settings OpenECry GainFutures](../../../../../images/api-connector-openecry-gainfutures-settings.png)
 
 - **Address** - Server address.
 - **Login** - Login.

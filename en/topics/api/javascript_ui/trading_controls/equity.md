@@ -2,7 +2,7 @@
 
 `EquityWidget` draws the cumulative P&L of a run as a chart over time. The panel is registered under the `equity` identifier (`ControlTypes.Equity`), and the curve itself is built by the `@stocksharp/chart` engine, which is wired in as a peer dependency.
 
-![Equity curve of a run](../../../../images/javascript_controls_equity.png)
+![Equity curve of a run](../../../../images/javascript-controls-equity.png)
 
 ## Creating and updating
 

@@ -2,7 +2,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed on the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings LBank](../../../../../images/api_gui_settings_lbank.png)
+![API GUI Settings LBank](../../../../../images/api-connector-lbank-settings.png)
 
 - **Key** - Key.
 - **Secret** - Secret.

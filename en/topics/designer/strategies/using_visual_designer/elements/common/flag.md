@@ -1,6 +1,6 @@
 # Flag
 
-![Designer Flag](../../../../../../images/designer_flag_00.png)
+![Designer Flag](../../../../../../images/designer-flag-00.png)
 
 The "Flag" component is used to manage a binary flag, which can be set or reset based on incoming signals.
 

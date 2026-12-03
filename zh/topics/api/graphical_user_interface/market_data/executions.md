@@ -1,6 +1,6 @@
 # 交易事务与成交
 
-![屏幕截图: 执行消息表格](../../../../images/gui_executiongrid.png)
+![屏幕截图: 执行消息表格](../../../../images/gui-execution-grid.png)
 
 [ExecutionGrid](xref:StockSharp.Xaml.ExecutionGrid) - [ExecutionMessage](xref:StockSharp.Messages.ExecutionMessage) 消息的通用表格。一个控件即可显示逐笔成交、订单日志和自有交易事务，数据类型由 [ExecutionMessage.DataTypeEx](xref:StockSharp.Messages.ExecutionMessage.DataTypeEx) 决定。
 

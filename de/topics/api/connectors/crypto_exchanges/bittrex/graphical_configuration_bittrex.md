@@ -5,7 +5,7 @@
 
 Für alle [S#](../../../../api.md)-Produkte erfolgt die grafische Konfiguration der Verbindung im [Fenster für Verbindungseinstellungen](../../../graphical_user_interface/connection_settings_window.md):
 
-![API-GUI-Einstellungen Bittrex](../../../../../images/api_gui_settings_bittrex.png)
+![API-GUI-Einstellungen Bittrex](../../../../../images/api-connector-bittrex-settings.png)
 
 - **Schlüssel** - Key.
 - **Geheimnis** - Geheimer Schlüssel.

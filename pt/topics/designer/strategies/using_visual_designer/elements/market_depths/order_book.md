@@ -1,6 +1,6 @@
 # Livro de ordens
 
-![Designer Livro de ordens 00](../../../../../../images/designer_orderbook_00.png)
+![Designer Livro de ordens 00](../../../../../../images/designer-order-book-00.png)
 
 O cubo é usado para obter o livro de ordens pelo instrumento especificado.
 

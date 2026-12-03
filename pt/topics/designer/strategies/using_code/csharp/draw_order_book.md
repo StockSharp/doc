@@ -38,8 +38,8 @@ No manipulador Do, é feita uma chamada ao método [DrawOrderBook](xref:StockSha
 
 4. Abra o painel [Livro de ordens](../../../user_interface/components/order_book.md) e selecione `Book from C#` na lista de fontes.
 
-  ![Designer livro de ordens com código-fonte 00](../../../../../images/designer_source_code_orderbook_00.png)
+  ![Designer livro de ordens com código-fonte 00](../../../../../images/designer-source-code-order-book-00.png)
 
 5. Depois de lançar a estratégia para teste, o livro de ordens será preenchido com dados:
 
-  ![Designer livro de ordens com código-fonte 01](../../../../../images/designer_source_code_orderbook_01.png)
+  ![Designer livro de ordens com código-fonte 01](../../../../../images/designer-source-code-order-book-01.png)

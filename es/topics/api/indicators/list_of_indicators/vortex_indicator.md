@@ -59,7 +59,7 @@ El cálculo del indicador Vortex se realiza en varios pasos:
 
 El cruce de estas dos líneas genera señales de negociación: cuando VI+ sube por encima de VI-, indica una tendencia alcista y, a la inversa, cuando VI- sube por encima de VI+, indica una tendencia bajista.
 
-![Gráfico del indicador VI](../../../../images/indicator_vortex_indicator.png)
+![Gráfico del indicador VI](../../../../images/indicator-vortex-indicator.png)
 
 ## Véase también
 

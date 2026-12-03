@@ -10,7 +10,7 @@
 - 下ヒゲがない、または非常に短い (BS == 0)。
 - 上昇トレンドで形成される。
 
-![流れ星 パターン](../../../images/shootingstarpattern.png)
+![流れ星 パターン](../../../images/candle-pattern-shooting-star.png)
 
 ### 解釈
 

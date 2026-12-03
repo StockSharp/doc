@@ -2,7 +2,7 @@
 
 [OrderConditionalWindow](xref:StockSharp.Xaml.OrderConditionalWindow) - the window for creating a conditional order. 
 
-![GUI OrderConditionalWindow](../../../../images/gui_orderconditionalwindow.png)
+![GUI OrderConditionalWindow](../../../../images/gui-conditional-order-window.png)
 
 **Main properties**
 

@@ -2,7 +2,7 @@
 
 El script "Normalización del precio de cierre" está diseñado para estandarizar los precios de cierre de instrumentos financieros, permitiendo comparar y analizar distintos activos en una escala unificada. Esto es especialmente útil al comparar instrumentos con distintos costes y volatilidad.
 
-![Normalización del precio de cierre](../../../../images/hydra_analytics_normalize.png)
+![Normalización del precio de cierre](../../../../images/hydra-analytics-normalize.png)
 
 ## Descripción del funcionamiento del script
 

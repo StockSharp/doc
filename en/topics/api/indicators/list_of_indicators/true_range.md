@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [TrueRange](xref:StockSharp.Algo.Indicators.TrueRange) class. 
 
-![IndicatorTrueRange](../../../../images/indicatortruerange.png)
+![IndicatorTrueRange](../../../../images/indicator-true-range.png)
 
 ## Recommended content
 

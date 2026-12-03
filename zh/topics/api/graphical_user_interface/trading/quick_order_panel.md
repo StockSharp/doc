@@ -1,6 +1,6 @@
 # 快速交易面板
 
-![屏幕截图: 快速交易面板](../../../../images/gui_quickorderpanel.png)
+![屏幕截图: 快速交易面板](../../../../images/gui-quick-order-panel.png)
 
 [QuickOrderPanel](xref:StockSharp.Xaml.QuickOrderPanel) - 用于一键下单的紧凑面板。显示最优买价、最优卖价、价差和下单数量；点击任一方向即可立即生成订单。
 

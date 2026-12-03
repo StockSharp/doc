@@ -9,7 +9,7 @@
 - 长下影线。
 - 类似锤子，但主体中性（十字星）。
 
-![蜻蜓图案](../../../images/dragonflypattern.png)
+![蜻蜓图案](../../../images/candle-pattern-dragonfly.png)
 
 ### 解释
 

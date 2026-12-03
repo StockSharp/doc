@@ -4,7 +4,7 @@
 
 このインジケーターを使用するには、[ExponentialMovingAverage](xref:StockSharp.Algo.Indicators.ExponentialMovingAverage) クラスを使用する必要があります。 
 
-![EMA のチャート](../../../../images/indicatorexponentialmovingaverage.png)
+![EMA のチャート](../../../../images/indicator-exponential-moving-average.png)
 
 ## 推奨コンテンツ
 

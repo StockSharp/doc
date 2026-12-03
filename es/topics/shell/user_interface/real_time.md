@@ -2,7 +2,7 @@
 
 La pestaña **Tiempo real** gestiona las estrategias lanzadas en negociación.
 
-![Captura de Tiempo real](../../../images/shell_realtime_00.png)
+![Captura de Tiempo real](../../../images/shell-real-time-00.png)
 
 El área consta de tres partes:
 
@@ -44,7 +44,7 @@ Cada fila es una estrategia. Las columnas muestran su estado y su resultado:
 
 El botón **Añadir** abre una ventana con la lista de estrategias disponibles.
 
-![Shell selección de estrategia](../../../images/shell_add_strategy_00.png)
+![Shell selección de estrategia](../../../images/shell-add-strategy-00.png)
 
 La ventana enumera las cuatro estrategias incluidas y todo lo que se ha importado de [Designer](../run_strategies_from_designer.md). El botón **Importar** añade a esta lista un esquema exportado desde Designer; el botón **Nuevo**, una plantilla para una estrategia propia; el botón **Eliminar** quita de la lista la entrada seleccionada.
 

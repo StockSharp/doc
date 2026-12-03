@@ -4,15 +4,15 @@ O Visual Studio fornece um mecanismo para anexar a processos em execução usand
 
 1. Para anexar a um processo e iniciar a depuração de uma estratégia DLL, esta tem de ser carregada em memória. A DLL é carregada em memória depois de [adicionar a estratégia](../using_dll.md). Assim que a DLL estiver carregada em memória, pode anexar ao processo.
 
-![Designer criação de estratégia DLL 01](../../../../images/designer_creation_strategy_dll_01.png)
+![Designer criação de estratégia DLL 01](../../../../images/designer-creation-strategy-dll-01.png)
 
 2. No Visual Studio, selecione **Depurar -> Anexar ao processo**.
 
-![Designer Depuração de um cubo DLL com Visual Studio 00](../../../../images/designer_debugging_dll_using_visual_studio_00.png)
+![Designer Depuração de um cubo DLL com Visual Studio 00](../../../../images/designer-debugging-dll-using-visual-studio-00.png)
 
 3. Na caixa de diálogo **Anexar ao processo**, encontre o processo **Designer.exe** na lista **Processos disponíveis** ao qual pretende anexar.
 
-![Designer Depuração de um cubo DLL com Visual Studio 01](../../../../images/designer_debugging_dll_using_visual_studio_01.png)
+![Designer Depuração de um cubo DLL com Visual Studio 01](../../../../images/designer-debugging-dll-using-visual-studio-01.png)
 
 Se o processo estiver em execução com outra conta de utilizador, tem de marcar a caixa **Mostrar processos de todos os utilizadores**.
 
@@ -22,15 +22,15 @@ Se o processo estiver em execução com outra conta de utilizador, tem de marcar
 - Na caixa de diálogo **Selecionar tipo de código**, clique no botão **Depurar estes tipos de código** e selecione os tipos para depuração.
 - Clique em OK.
 
-![Designer Depuração de um cubo DLL com Visual Studio 02](../../../../images/designer_debugging_dll_using_visual_studio_02.png)
+![Designer Depuração de um cubo DLL com Visual Studio 02](../../../../images/designer-debugging-dll-using-visual-studio-02.png)
 
 5. Clique no botão **Anexar**.
 
-6. No Visual Studio, defina pontos de interrupção no código. Se os pontos de interrupção estiverem vermelhos e preenchidos a vermelho ![Designer Depuração de um cubo DLL com Visual Studio 03](../../../../images/designer_debugging_dll_using_visual_studio_03.png) (e o Studio estiver em modo de depuração), isso significa que foi carregada a versão exata da DLL. Se os pontos de interrupção estiverem vermelhos e preenchidos a branco ![Designer Depuração de um cubo DLL com Visual Studio 04](../../../../images/designer_debugging_dll_using_visual_studio_04.png) (e o Studio estiver em modo de depuração), isso significa que foi carregada a versão errada da DLL.
+6. No Visual Studio, defina pontos de interrupção no código. Se os pontos de interrupção estiverem vermelhos e preenchidos a vermelho ![Designer Depuração de um cubo DLL com Visual Studio 03](../../../../images/designer-debugging-dll-using-visual-studio-03.png) (e o Studio estiver em modo de depuração), isso significa que foi carregada a versão exata da DLL. Se os pontos de interrupção estiverem vermelhos e preenchidos a branco ![Designer Depuração de um cubo DLL com Visual Studio 04](../../../../images/designer-debugging-dll-using-visual-studio-04.png) (e o Studio estiver em modo de depuração), isso significa que foi carregada a versão errada da DLL.
 
 7. No exemplo, o ponto de interrupção é definido na primeira linha do método **public void ProcessCandle(Candle candle)**. Quando a estratégia é executada no [Designer](../../../designer.md), assim que os valores das velas começarem a ser passados para a DLL, o Visual Studio irá parar no ponto de interrupção. A partir daí, pode acompanhar a execução do código:
 
-![Designer Depuração de um cubo DLL com Visual Studio 05](../../../../images/designer_debugging_dll_using_visual_studio_05.png)
+![Designer Depuração de um cubo DLL com Visual Studio 05](../../../../images/designer-debugging-dll-using-visual-studio-05.png)
 
 > [!WARNING]
 > Quando o código está parado no depurador, todos os processos dentro do programa **Designer** ficam suspensos. Se o programa estiver ligado a negociação real, então, no caso de uma paragem longa no depurador, ocorrerão perdas de ligação.

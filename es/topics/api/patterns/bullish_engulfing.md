@@ -11,7 +11,7 @@ Envolvente alcista es un potente patrón de velas de reversión alcista compuest
 - El cuerpo de la segunda vela envuelve completamente el cuerpo de la primera vela.
 - Se forma en una tendencia bajista.
 
-![Patrón envolvente alcista](../../../images/bullishengulfingpattern.png)
+![Patrón envolvente alcista](../../../images/candle-pattern-bullish-engulfing.png)
 
 ### Interpretación
 

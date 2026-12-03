@@ -1,6 +1,6 @@
 # Suscripciones
 
-![Captura de pantalla: tabla de suscripciones agrupadas por sesiones](../../../../images/gui_subscriptionpanel.png)
+![Captura de pantalla: tabla de suscripciones agrupadas por sesiones](../../../../images/gui-subscription-panel.png)
 
 [SubscriptionPanel](xref:StockSharp.Xaml.SubscriptionPanel) - una tabla de suscripciones activas agrupada por sesiones. Para cada suscripción muestra el tipo de datos, el número de mensajes, la hora del último mensaje, el número de errores y el volumen de datos transferidos.
 

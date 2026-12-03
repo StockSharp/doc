@@ -59,7 +59,7 @@ The Vortex Indicator calculation is performed in several steps:
 
 The crossing of these two lines generates trading signals: when VI+ rises above VI-, it signals a bullish trend, and conversely, when VI- rises above VI+, it signals a bearish trend.
 
-![IndicatorVortexIndicator](../../../../images/indicator_vortex_indicator.png)
+![IndicatorVortexIndicator](../../../../images/indicator-vortex-indicator.png)
 
 ## See Also
 

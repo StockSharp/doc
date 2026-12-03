@@ -4,7 +4,7 @@
 
 Um den Indikator zu verwenden, nutzen Sie die Klasse [VariableMovingAverage](xref:StockSharp.Algo.Indicators.VariableMovingAverage).
 
-![variabler gleitender Durchschnitt Diagramm](../../../../images/indicatorvariablemovingaverage.png)
+![variabler gleitender Durchschnitt Diagramm](../../../../images/indicator-variable-moving-average.png)
 
 ## Empfohlene Inhalte
 

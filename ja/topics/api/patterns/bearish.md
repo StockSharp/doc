@@ -7,7 +7,7 @@
 - 始値が終値より高い (O > C)。
 - 市場における弱気圧力を示します。
 
-![弱気ローソク足パターン](../../../images/bearishcandlepattern.png)
+![弱気ローソク足パターン](../../../images/candle-pattern-bearish-candle.png)
 
 ### 解釈
 

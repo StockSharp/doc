@@ -80,7 +80,7 @@ The KST indicator can be interpreted as follows:
    - Positive KST values indicate predominance of bullish sentiment
    - Negative KST values indicate predominance of bearish sentiment
 
-![indicator_kst](../../../../images/indicator_kst.png)
+![indicator_kst](../../../../images/indicator-kst.png)
 
 ## See Also
 

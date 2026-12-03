@@ -12,7 +12,7 @@ Unten im Fenster von [Terminal](../../terminal.md) befindet sich die Statusleist
 - **die Laufzeit** des Programms seit dem Start;
 - die Schaltfläche **Logverzeichnis** — öffnet den Ordner, in den Terminal das Protokoll schreibt.
 
-![Statusleiste des Terminals](../../../images/terminal_status_bar_00.png)
+![Statusleiste des Terminals](../../../images/terminal-status-bar-00.png)
 
 Solange Terminal nicht verbunden ist, werden Ticks und Verzögerung nicht gezählt: In der Leiste stehen **0 tps** und **— ms**.
 

@@ -9,7 +9,7 @@ Estrella matinal es un patrón de velas de reversión alcista compuesto por tres
 - La tercera vela es blanca (alcista) con precio de apertura menor que el de cierre (O < C), que cierra profundamente dentro del cuerpo de la primera vela.
 - Se forma en una tendencia bajista.
 
-![Patrón de estrella matutina](../../../images/morningstarpattern.png)
+![Patrón de estrella matutina](../../../images/candle-pattern-morning-star.png)
 
 ### Interpretación
 

@@ -11,7 +11,7 @@
 - 第五根K线突破了第一根K线的低点并收于更低的位置。
 - 处于下降趋势的形态。
 
-![下跌三法形态](../../../images/fallingthreemethodspattern.png)
+![下跌三法形态](../../../images/candle-pattern-falling-three-methods.png)
 
 ### 解释
 

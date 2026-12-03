@@ -4,7 +4,7 @@ O **Oscilador Definitivo (UO)** é um indicador técnico desenvolvido por Larry 
 
 Para usar o indicador, deve usar a classe [UltimateOscillator](xref:StockSharp.Algo.Indicators.UltimateOscillator).
 
-![Gráfico do indicador UO](../../../../images/indicatorultimateoscillator.png)
+![Gráfico do indicador UO](../../../../images/indicator-ultimate-oscillator.png)
 
 ## Conteúdo recomendado
 

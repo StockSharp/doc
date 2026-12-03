@@ -12,7 +12,7 @@ dotnet run --project Shell.Avalonia/Shell.Avalonia/Shell.Avalonia.csproj
 
 起動すると、次のようなウィンドウが開きます。
 
-![Shell クイックスタート 01](../../images/shell_quick_start_01.png)
+![Shell クイックスタート 01](../../images/shell-quick-start-01.png)
 
 左側には、アプリケーションで切り替える作業領域の一覧があります。上部はコマンドバーで、接続設定ボタン、**接続する** ボタン、現在のパネルレイアウトの保存があります。下部は、現在の接続状態を示すステータスバーです。
 
@@ -26,17 +26,17 @@ Shell が書き込むもの（接続設定、ウィンドウのレイアウト�
 
 接続後、[共通](user_interface/common.md) タブに、接続から受信したポートフォリオ、銘柄、注文、および自己約定が表示されます。
 
-![Shell 共通 00](../../images/shell_common_00.png)
+![Shell 共通 00](../../images/shell-common-00.png)
 
 ## 取引でのストラテジー
 
 [リアルタイム](user_interface/real_time.md) タブに移動します。
 
-![Shell クイックスタート 03](../../images/shell_quick_start_03.png)
+![Shell クイックスタート 03](../../images/shell-quick-start-03.png)
 
 **追加** をクリックし、開いたウィンドウでストラテジーを選択します。
 
-![Shell ストラテジーの選択](../../images/shell_add_strategy_00.png)
+![Shell ストラテジーの選択](../../images/shell-add-strategy-00.png)
 
 ストラテジーは **ストラテジー** テーブルに表示され、そのパラメーターは左側の **ストラテジー** パネルに表示されます。**銘柄**、**ポートフォリオ**、数量、およびストラテジー自体のパラメーターを入力して、**スタート** をクリックします。
 
@@ -46,7 +46,7 @@ Shell が書き込むもの（接続設定、ウィンドウのレイアウト�
 
 [エミュレーション](user_interface/emulation.md) タブで同じ操作を行うと、ストラテジーは取引ではなく履歴データで実行されます。
 
-![Shell クイックスタート 05](../../images/shell_quick_start_05.png)
+![Shell クイックスタート 05](../../images/shell-quick-start-05.png)
 
 これには接続は必要ありません。各実行は、独自のエミュレーションコネクターを通じてディスクから履歴を読み込みます。
 

@@ -2,7 +2,7 @@
 
 For all [S#](../../../../api.md) products, graphical configuration of the connection is performed in the [Connection settings window](../../../graphical_user_interface/connection_settings_window.md):
 
-![API GUI Settings CSV](../../../../../images/api_gui_settings_csv.png)
+![API GUI Settings CSV](../../../../../images/api-connector-csv-settings.png)
 
 - **Settings** - Import settings
 - **Reconnection settings** - Mechanism for tracking the connection with the trading system. ([Reconnection settings](../../reconnection_settings.md))

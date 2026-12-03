@@ -1,6 +1,6 @@
 # Orderverschiebung
 
-![Designer Anwendungen verschieben 00](../../../../../../images/designer_moving_applications_00.png)
+![Designer Anwendungen verschieben 00](../../../../../../images/designer-moving-applications-00.png)
 
 Dieser Block wird verwendet, um eine Order für ein Instrument zu ändern.
 

@@ -4,7 +4,7 @@ El componente **Level 2** muestra las cotizaciones de un instrumento en todos lo
 
 Debajo de las tablas están el precio de compra, el precio de venta, el último precio y el spread de la fila seleccionada en la tabla. Los botones **Precio de compra** y **Precio de venta** ponen ese precio en la orden limitada, y más abajo está el mismo ticket que en el componente [Comprar/Vender](buy_sell.md): órdenes limitadas y de mercado.
 
-![Panel Level 2 con las cotizaciones de un instrumento en todos los mercados](../../../../images/terminal_level2_00.png)
+![Panel Level 2 con las cotizaciones de un instrumento en todos los mercados](../../../../images/terminal-level-2-00.png)
 
 ## Contenido recomendado
 

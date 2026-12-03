@@ -1,6 +1,6 @@
 # 有効なルール
 
-![スクリーンショット: 有効なルールのテーブル](../../../../images/gui_marketrulegrid.png)
+![スクリーンショット: 有効なルールのテーブル](../../../../images/gui-market-rule-grid.png)
 
 [MarketRuleGrid](xref:StockSharp.Xaml.MarketRuleGrid) - 戦略やコネクタが作成した [IMarketRule](xref:StockSharp.Algo.IMarketRule) ルールのテーブルです。ルール名、一時停止フラグ、有効フラグを表示します。
 

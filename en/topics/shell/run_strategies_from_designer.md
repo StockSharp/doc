@@ -6,7 +6,7 @@
 
 Open the [Real-time](user_interface/real_time.md) or [Emulation](user_interface/emulation.md) area, click **Add** and, in the window that opens, **Import**.
 
-![Shell strategy selection](../../images/shell_add_strategy_00.png)
+![Shell strategy selection](../../images/shell-add-strategy-00.png)
 
 Select the file of a scheme exported from Designer. It appears in the list next to the bundled strategies, under the name it had in Designer. Next to the list, the result of the import is shown: the scheme is imported, the import is canceled, or the import has failed, with the reason.
 

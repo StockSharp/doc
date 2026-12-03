@@ -2,7 +2,7 @@
 
 O componente P/L é um gráfico de lucro/prejuízo (não realizado), lucro/prejuízo (realizado) e comissão. No canto superior esquerdo do gráfico são apresentados todos os elementos gráficos adicionados ao gráfico; se desmarcar a caixa de verificação no elemento gráfico, o elemento fica oculto. Clicar no ícone de engrenagem abrirá as definições do elemento gráfico.
 
-![Designer gráfico de P/L 00](../../../../images/designer_schedule_pu_00.png)
+![Designer gráfico de P/L 00](../../../../images/designer-schedule-pu-00.png)
 
 ## Conteúdo recomendado
 

@@ -18,7 +18,7 @@ Die aufwärtsgerichtete Variante des Musters ist bullisch und zeigt an, dass die
 3. Die zweite Kerze ist eine weiße (aufwärtsgerichtete) Kerze mit kleinem Körper, die innerhalb des Körpers der ersten Kerze eröffnet und schließt.
 4. Die dritte Kerze ist eine weiße (aufwärtsgerichtete) Kerze, die über dem Schlusskurs der zweiten Kerze schließt.
 
-![Drei innen abwärts und Drei innen aufwärts Bildschirmfoto 1](../../../images/indicatorpattern3iu.png)
+![Drei innen abwärts und Drei innen aufwärts Bildschirmfoto 1](../../../images/indicator-pattern-three-inside-up.png)
 
 ### Drei innen abwärts
 
@@ -31,7 +31,7 @@ Die abwärtsgerichtete Variante des Musters ist bärisch. Sie zeigt, dass die Au
 
 Diese Muster sind im Kern Harami-Muster, denen eine bestätigende Kerze folgt, auf die viele Trader bei Haramis warten.
 
-![Drei innen abwärts und Drei innen aufwärts Bildschirmfoto 2](../../../images/indicatorpattern3id.png)
+![Drei innen abwärts und Drei innen aufwärts Bildschirmfoto 2](../../../images/indicator-pattern-three-inside-down.png)
 
 ## Siehe auch
 

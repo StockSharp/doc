@@ -11,7 +11,7 @@ Três métodos descendentes é um padrão de continuação de tendência baixist
 - A quinta vela rompe o mínimo da primeira vela e fecha mais abaixo.
 - Forma-se numa tendência descendente.
 
-![Padrão três métodos de queda](../../../images/fallingthreemethodspattern.png)
+![Padrão três métodos de queda](../../../images/candle-pattern-falling-three-methods.png)
 
 ### Interpretação
 

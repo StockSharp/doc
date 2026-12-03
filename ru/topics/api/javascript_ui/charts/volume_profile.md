@@ -9,7 +9,7 @@
 ```chart-demo volume-profile
 ```
 
-![Профиль объёма с point of control и зоной стоимости](../../../../images/chart_volume_profile.png)
+![Профиль объёма с point of control и зоной стоимости](../../../../images/chart-volume-profile.png)
 
 ## Настройка
 

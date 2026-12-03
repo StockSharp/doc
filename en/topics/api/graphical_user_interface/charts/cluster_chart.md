@@ -2,7 +2,7 @@
 
 ClusterChart - is the special type of chart to display the volumes in the form of clusters with the bar charts. To use this type of the chart you need to set the special style [IChartCandleElement.DrawStyle](xref:StockSharp.Charting.IChartCandleElement.DrawStyle) \= [ChartCandleDrawStyles.ClusterProfile](xref:StockSharp.Charting.ChartCandleDrawStyles.ClusterProfile). This chart uses the information from the [PriceLevels](xref:StockSharp.Messages.CandleMessage.PriceLevels) property as source data.
 
-![Gui ClasterChart](../../../../images/gui_clasterchart.png)
+![Gui ClasterChart](../../../../images/gui-cluster-chart.png)
 
 **Main properties**
 

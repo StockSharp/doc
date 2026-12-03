@@ -2,7 +2,7 @@
 
 对于所有 [S#](../../../../api.md) 产品，连接的图形化配置在 [连接设置窗口](../../../graphical_user_interface/connection_settings_window.md) 上进行：
 
-![API GUI 设置 OpenECry GainFutures](../../../../../images/api_gui_settings_openecry_gainfutures.png)
+![API GUI 设置 OpenECry GainFutures](../../../../../images/api-connector-openecry-gainfutures-settings.png)
 
 - **地址** - 服务器地址。
 - **登录名** \- 登录。

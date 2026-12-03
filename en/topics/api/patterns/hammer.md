@@ -10,7 +10,7 @@ Hammer is a bullish candlestick pattern that forms during a downtrend. The candl
 - No upper shadow or a very short one.
 - Forms in a downtrend.
 
-![Hammer Pattern](../../../images/hammerpattern.png)
+![Hammer Pattern](../../../images/candle-pattern-hammer.png)
 
 ### Interpretation
 

@@ -55,7 +55,7 @@ Where:
 - Offset - offset parameter (from 0 to 1)
 - Sigma - sigma parameter (usually from 2 to 8)
 
-![indicator_arnaud_legoux_moving_average](../../../../images/indicator_arnaud_legoux_moving_average.png)
+![indicator_arnaud_legoux_moving_average](../../../../images/indicator-arnaud-legoux-moving-average.png)
 
 ## See Also
 

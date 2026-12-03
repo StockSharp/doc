@@ -2,7 +2,7 @@
 
 O separador **Otimização** escolhe os parâmetros da estratégia por pesquisa exaustiva: executa a mesma estratégia no mesmo histórico tantas vezes quantas as combinações de parâmetros e mostra o resultado de cada execução.
 
-![Shell otimização](../../../images/shell_optimization_00.png)
+![Shell otimização](../../../images/shell-optimization-00.png)
 
 A otimização só está disponível na área [Emulação](emulation.md). Em [Tempo real](real_time.md) este separador não existe: com uma ligação real não há com que iterar os parâmetros.
 

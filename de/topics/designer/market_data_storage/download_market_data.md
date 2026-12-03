@@ -4,4 +4,4 @@ Um historische Daten für ein Instrument zu erhalten, wählen Sie das erforderli
 
 Wenn das Herunterladen abgeschlossen ist, erscheint neben der Schaltfläche **Starten** sein Ergebnis: **Ausgeführt**, **Vorgang abgebrochen** oder **Fehlgeschlagen** mit dem Grund des Fehlers.
 
-![Designer Schnellstart 02](../../../images/designer_quick_start_02.png)
+![Designer Schnellstart 02](../../../images/designer-quick-start-02.png)

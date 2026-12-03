@@ -2,7 +2,7 @@
 
 `TradingLayer` is the broker-agnostic trading-state layer of the chart: it keeps normalized orders, positions, executions, and the quote, and hands user actions out as intents (`TradingIntent`). The layer sends nothing itself — it has no transport, no account, and no retries; the connection to the broker stays with the host.
 
-![Order lines, position and protective orders over the chart](../../../../images/javascript_charts_trading.png)
+![Order lines, position and protective orders over the chart](../../../../images/javascript-charts-trading.png)
 
 ## Wiring in
 

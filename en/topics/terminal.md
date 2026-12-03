@@ -2,7 +2,7 @@
 
 **Terminal** is a free trading terminal. Its main advantage is the ability to connect to multiple exchanges, brokers, and data sources at the same time, including venues that do not provide their own terminal.
 
-![Terminal main 00](../images/terminal_main_00.png)
+![Terminal main 00](../images/terminal-main-window.png)
 
 ## Advantages and features of Terminal:
 

@@ -18,11 +18,11 @@
 
 **IQ Feed Client, IQLink Launcher** をインストールした後は、起動する必要があります。
 
-![IQFeed のスクリーンショット 2](../../../../images/iqfeediqlinklauncher.png)
+![IQFeed のスクリーンショット 2](../../../../images/iqfeed-iqlink-launcher.png)
 
 開いた **IQLink Launcher** ウィンドウで、**Start IQLink** をクリックします。
 
-![IQFeed のスクリーンショット 3](../../../../images/iqfeediqconnectlogin.png)
+![IQFeed のスクリーンショット 3](../../../../images/iqfeed-iqconnect-login.png)
 
 開いた **IQ Connect Login** ウィンドウで、**iQFeed** サービスから受け取った **ログイン** と **パスワード** (または PIN) を入力します。これらの認証情報は、**iQFeed** Web サイトのログインとパスワードとは同じではありません。認証情報を入力した後、**Connect** をクリックします。
 

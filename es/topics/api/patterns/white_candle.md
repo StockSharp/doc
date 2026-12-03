@@ -9,7 +9,7 @@ Vela blanca (vela alcista) es un patrón de velas clásico que se forma cuando e
 - Indica el predominio de compradores sobre vendedores.
 - El tamaño del cuerpo de la vela muestra la fuerza del movimiento alcista.
 
-![Patrón de vela blanca](../../../images/whitecandlepattern.png)
+![Patrón de vela blanca](../../../images/candle-pattern-white-candle.png)
 
 ### Interpretación
 

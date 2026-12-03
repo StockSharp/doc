@@ -4,7 +4,7 @@
 
 Um den Indikator zu verwenden, nutzen Sie die Klasse [WeightedClosePrice](xref:StockSharp.Algo.Indicators.WeightedClosePrice).
 
-![Gewichteter Schlusskurs Diagramm](../../../../images/indicatorweightedcloseprice.png)
+![Gewichteter Schlusskurs Diagramm](../../../../images/indicator-weighted-close-price.png)
 
 ## Empfohlene Inhalte
 

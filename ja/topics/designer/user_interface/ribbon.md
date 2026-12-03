@@ -4,19 +4,19 @@
 
 1. **共通** タブは起動後に既定で開き、作業の初期段階で必要になる可能性のある要素が含まれています。**共通** タブから、[接続設定](../connections_settings.md)、[スキームパネル](schemas.md)、[ログパネル](logs.md)、[ポートフォリオ](portfolios.md)、[ボードエディター](boards.md)、[履歴データリポジトリの作成](../market_data_storage/getting_started.md)を開くことができます。また、**共通** タブでは、ストラテジーの追加、開く、削除、インポート、エクスポートができます。自分のストラテジーをコミュニティと共有したい場合は、*公開* ボタンをクリックして行えます。隣のボタンである *利用可能なストラテジー* は、自分や他のユーザーが公開したアルゴリズムを開きます。右側には、ヘルプの呼び出しや問い合わせ用のサービス ボタンがあります。問題を報告したり、Telegram チャットで問い合わせたりできます。
 
-![Designer リボン 00](../../../images/designer_tape_00.png)
+![Designer リボン 00](../../../images/designer-tape-00.png)
 
 2. **バックテスト** タブは、[スキーム](schemas.md) パネルでストラテジーを選択すると自動的に開きます。**バックテスト** タブには、ストラテジーの作成、デバッグ、テスト、最適化のための主要な要素が含まれています ([ストラテジーの作成](../strategies/using_visual_designer.md)、[バックテストの例](../backtesting/getting_started.md))。また、このタブでは、実取引向けにストラテジーを起動し、チャート、板情報、約定など、ストラテジーに必要なコンポーネントを選択します。
 
-![Designer リボン 01](../../../images/designer_tape_01.png)
+![Designer リボン 01](../../../images/designer-tape-01.png)
 
 3. **ライブ** タブは、特に実取引用です。接続設定の詳細は、[接続設定](../connections_settings.md)に記載されています。[Designer](../../designer.md) を使用した実取引については、[実取引](../live_execution/getting_started.md)で説明されています。
 
-![Designer リボン 02](../../../images/designer_tape_02.png)
+![Designer リボン 02](../../../images/designer-tape-02.png)
 
 4. **クラウド** タブ。[Designer](../../designer.md) はクラウド サービスと連携するように設計されています。**タスク** ボタンは実行済みの *クラウドタスク* を、**銘柄** ボタンはクラウドで利用可能な銘柄を表示します。**リモートで** グループでは、スイッチで Telegram ボットによるストラテジーのリモート管理を有効にでき（[コントロールパネル](../../telegram_services/control_panel.md)）、**チャネル** ボタンで Designer がメッセージを送信する Telegram チャネルの一覧が開きます。オフラインモードではリモート管理は有効になりません。また、Telegram ボットでプロファイルがまだ有効化されていない場合、Designer はボットへの移動を提案し、そのページを開きます。
 
-![Designer リボン 03](../../../images/designer_tape_03.png)
+![Designer リボン 03](../../../images/designer-tape-03.png)
 
 macOS では、[Designer](../../designer.md) の主なコマンドがシステムのメニューバーにも用意されています。ストラテジーの作成と読み込み、パネル、接続、設定、ビルド、デバッグ、そして **プログラムについて** ウィンドウを含むヘルプです。
 

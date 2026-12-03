@@ -8,7 +8,7 @@ Antes de escribir robots de negociación para esta plataforma, lea los enlaces e
 
 1. Debe permitir conexiones desde otros programas (por ejemplo, el algoritmo de negociación en [S#](../../../api.md)). Para ello, abra el menú de configuración "File -\> Global configuration...". Seleccione "Configuration -\> API -\> Settings" en la nueva ventana:
 
-   ![Configuración de Interactive Brokers](../../../../images/ib_settings.png)
+   ![Configuración de Interactive Brokers](../../../../images/interactive-brokers-settings.png)
 2. Active el modo "Enable ActiveX and Socket Clients".
 3. Añada también la dirección del equipo que ejecutará el algoritmo (dirección local: 127.0.0.1). Esto elimina la necesidad de confirmar el permiso de conexión del terminal cada vez que inicia el algoritmo.
 

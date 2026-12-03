@@ -10,7 +10,7 @@
 - 上ヒゲがない、または非常に短い (TS == 0)。
 - 上昇トレンドで形成される。
 
-![首吊り線 パターン](../../../images/hangingmanpattern.png)
+![首吊り線 パターン](../../../images/candle-pattern-hanging-man.png)
 
 ### 解釈
 

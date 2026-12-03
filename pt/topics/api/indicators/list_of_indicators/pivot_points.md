@@ -81,7 +81,7 @@ pontos pivô podem ser interpretados da seguinte forma:
    - pontos pivô mensais são calculados com base no mês anterior
    - A seleção do período depende do estilo de negociação e do horizonte temporal
 
-![Gráfico do indicador PP](../../../../images/indicator_pivot_points.png)
+![Gráfico do indicador PP](../../../../images/indicator-pivot-points.png)
 
 ## Ver também
 

@@ -11,7 +11,7 @@ Bearish Engulfing is a powerful bearish reversal candlestick pattern consisting 
 - The body of the second candle completely engulfs the body of the first candle.
 - Forms in an uptrend.
 
-![Bearish Engulfing Pattern](../../../images/bearishengulfingpattern.png)
+![Bearish Engulfing Pattern](../../../images/candle-pattern-bearish-engulfing.png)
 
 ### Interpretation
 

@@ -4,7 +4,7 @@ En el panel [Configuración de pruebas históricas](components/backtesting_setti
 
 En la ventana **Comisiones**, debe seleccionar el tipo de comisión, establecer el valor de comisión y la condición bajo la cual se cobrará.
 
-![Designer Regla de comisión](../../../images/designer_commission_rule.png)
+![Designer Regla de comisión](../../../images/designer-commission-rule.png)
 
 ### Lista de tipos de comisión
 

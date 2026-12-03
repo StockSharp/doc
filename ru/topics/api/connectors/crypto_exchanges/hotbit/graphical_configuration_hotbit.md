@@ -5,7 +5,7 @@
 
 Для всех продуктов [S\#](../../../../api.md) графическая настройка подключения выполняется в окне [Окно настройки подключений](../../../graphical_user_interface/connection_settings_window.md):
 
-![Настройки GUI API Hotbit](../../../../../images/api_gui_settings_hotbit.png)
+![Настройки GUI API Hotbit](../../../../../images/api-connector-hotbit-settings.png)
 
 - **Ключ** \- Ключ. 
 - **Секрет** \- Секрет. 

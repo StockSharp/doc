@@ -8,7 +8,7 @@ This allows you to use the generated data in any technical analysis programs (We
 
 1. In the **Market Data** menu, select the **Candles** item, and the following panel will open:
 
-   ![hydra candles main](../../../images/hydra_candles_main.png)
+   ![hydra candles main](../../../images/hydra-candles-main.png)
 
 2. In the opened window, you need to configure the candle generation parameters:
 
@@ -22,7 +22,7 @@ This allows you to use the generated data in any technical analysis programs (We
      - For [PnFCandleMessage](xref:StockSharp.Messages.PnFCandleMessage) - specify **P&F Parameters**
    - Select the instrument for which candles will be generated
    - Specify a time range (if necessary)
-   - Click the ![hydra find](../../../images/hydra_find.png) button to start generation
+   - Click the ![hydra find](../../../images/hydra-find.png) button to start generation
 
 ### Example of Timeframe Candle Generation
 
@@ -35,7 +35,7 @@ To generate 5-minute candles for the AAPL@NASDAQ instrument:
 
 After data generation, you will see the result:
 
-![hydra candles tf](../../../images/hydra_candles_tf.png)
+![hydra candles tf](../../../images/hydra-candles-tf.png)
 
 ### Example of Volume Candle Generation
 
@@ -49,7 +49,7 @@ To generate volume candles:
 
 Generation result:
 
-![hydra candles volume](../../../images/hydra_candles_volume.png)
+![hydra candles volume](../../../images/hydra-candles-volume.png)
 
 ## Data Sources for Building Candles
 
@@ -64,11 +64,11 @@ If market data could not be obtained directly from the source, you can generate 
 
 - 10-minute candles from ticks:
 
-  ![hydra candles tf 10](../../../images/hydra_candles_tf_10.png)
+  ![hydra candles tf 10](../../../images/hydra-candles-tf-10.png)
 
 - 30-minute candles from 5-minute candles:
 
-  ![hydra candles tf 01](../../../images/hydra_candles_tf_01.png)
+  ![hydra candles tf 01](../../../images/hydra-candles-tf-01.png)
 
 > [!TIP]
 > If you select **don't build** in the **Build from** field, only ready-made candles that were downloaded directly through the data source will be searched.
@@ -77,12 +77,12 @@ If market data could not be obtained directly from the source, you can generate 
 
 For graphical display of generated candles:
 
-1. Click the ![hydra candles](../../../images/hydra_candles.png) button
+1. Click the ![hydra candles](../../../images/hydra-candles.png) button
 2. A chart with the built candles will open:
 
-   ![hydra candles tf chart](../../../images/hydra_candles_tf_chart.png)
+   ![hydra candles tf chart](../../../images/hydra-candles-tf-chart.png)
 
-   ![hydra candles volume chart](../../../images/hydra_candles_volume_chart.png)
+   ![hydra candles volume chart](../../../images/hydra-candles-volume-chart.png)
 
 ## Adding Indicators to the Chart
 
@@ -91,12 +91,12 @@ Technical indicators can be added to the candle chart:
 1. Open the context menu by right-clicking on the chart panel
 2. Select the **Indicator** item and the desired indicator from the list
 3. To display the indicator on a separate panel:
-   - Add a new panel using the ![hydra add](../../../images/hydra_add.png) button
+   - Add a new panel using the ![hydra add](../../../images/hydra-add.png) button
    - Select the desired indicator from the context menu
 
 Example of a chart with added indicators:
 
-![hydra candles ind chart](../../../images/hydra_candles_ind_chart.png)
+![hydra candles ind chart](../../../images/hydra-candles-ind-chart.png)
 
 ## Data Export
 

@@ -4,7 +4,7 @@
 
 To use the indicator, you must use the [GatorOscillator](xref:StockSharp.Algo.Indicators.GatorOscillator) class. 
 
-![IndicatorGatorOscillator](../../../../images/indicatorgatoroscillator.png)
+![IndicatorGatorOscillator](../../../../images/indicator-gator-oscillator.png)
 
 ## Recommended content
 

@@ -1,6 +1,6 @@
 # ストラテジーの P&L
 
-![ストラテジーの P&L のスクリーンショット](../../../../../../images/designer_strategypnldiagramelement_00.png)
+![ストラテジーの P&L のスクリーンショット](../../../../../../images/designer-strategypnldiagramelement-00.png)
 
 この要素はストラテジーの P\/L 情報を提供します。
 

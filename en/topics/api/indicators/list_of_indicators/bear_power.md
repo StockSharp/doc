@@ -29,7 +29,7 @@ Bear Power inherits the configuration of [ExponentialMovingAverage](xref:StockSh
 - Crossing the zero line may confirm a change in the prevailing trend.
 - Combine Bear Power with [Bull Power](bull_power.md) and the price EMA to build the full [Elder Ray](elder_ray.md) indicator.
 
-![indicator_bear_power](../../../../images/indicator_bear_power.png)
+![indicator_bear_power](../../../../images/indicator-bear-power.png)
 
 ## See also
 

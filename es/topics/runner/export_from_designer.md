@@ -7,11 +7,11 @@ Para exportar una estrategia desde [Designer](../designer.md):
 
 - Seleccione la estrategia deseada en el árbol, haga clic derecho sobre ella y elija el elemento de menú **Runner**:
 
-  ![Designer exportación a Runner (1)](../../images/designer_runner_1.png)
+  ![Designer exportación a Runner (1)](../../images/designer-runner-1.png)
 
 - En la ventana que se abre, elija una carpeta de exportación vacía y al menos una conexión. También puede configurar los avisos y el control mediante [Telegram](../telegram_services.md).
 
-  ![Opciones de exportación a Runner en Designer](../../images/designer_runner_2.png)
+  ![Opciones de exportación a Runner en Designer](../../images/designer-runner-2.png)
 
   La casilla **Alertas** activa los mensajes sobre la marcha de la negociación en el canal de Telegram seleccionado debajo. La casilla **Robot** permite gestionar la estrategia mediante el bot de Telegram (está disponible si la cuenta tiene robots), y con las casillas **Órdenes**, **Operaciones**, **Posiciones** y **Capital** situadas debajo se elige qué envía el bot sobre esta estrategia.
 

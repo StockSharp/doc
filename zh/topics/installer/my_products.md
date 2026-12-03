@@ -4,7 +4,7 @@
 
 此页面供自行在[商店](https://stocksharp.com/zh/store/)中发布产品（机器人、指标、连接器）的用户使用。购买者不需要此页面：安装和更新请参阅[安装和卸载应用程序](install_and_remove_apps.md)和[更新应用程序](update_apps.md)。
 
-![安装程序：我的产品](../../images/installer_my_products.png)
+![安装程序：我的产品](../../images/installer-my-products.png)
 
 ## 产品卡片
 

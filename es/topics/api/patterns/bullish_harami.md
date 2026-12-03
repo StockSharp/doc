@@ -9,7 +9,7 @@ Harami alcista es un patrón de velas de reversión compuesto por dos velas que 
 - El cuerpo de la segunda vela está completamente contenido dentro del cuerpo de la primera vela (O > pC) y (C < pO).
 - Se forma en una tendencia bajista.
 
-![Patrón Harami alcista](../../../images/bullishharamipattern.png)
+![Patrón Harami alcista](../../../images/candle-pattern-bullish-harami.png)
 
 ### Interpretación
 

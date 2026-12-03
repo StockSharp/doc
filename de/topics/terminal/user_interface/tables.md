@@ -14,7 +14,7 @@ Ein Rechtsklick auf die Zeilen einer Tabelle öffnet ein Menü:
 - **Spalten suchen...** — ein Fenster, in dem Spalten ein- und ausgeblendet werden;
 - **Zurücksetzen** — der Tabelle ihr ursprüngliches Aussehen zurückgeben.
 
-![Menü einer Tabelle im Terminal](../../../images/terminal_tables_00.png)
+![Menü einer Tabelle im Terminal](../../../images/terminal-tables-00.png)
 
 ## Menü der Spalte
 
@@ -29,7 +29,7 @@ Ein Rechtsklick auf die Überschrift einer Spalte öffnet das Menü dieser Spalt
 - **Links fixieren**, **Rechts fixieren**, **Fixierung aufheben** — eine fixierte Spalte bleibt beim seitlichen Scrollen der Tabelle an ihrem Platz;
 - **Zurücksetzen** der Spalte oder der ganzen Tabelle.
 
-![Menü einer Spalte im Terminal](../../../images/terminal_tables_01.png)
+![Menü einer Spalte im Terminal](../../../images/terminal-tables-01.png)
 
 Das Aussehen der Tabelle — welche Spalten angezeigt werden, ihre Reihenfolge und Breite — wird zusammen mit der Anordnung des Fensters gespeichert.
 

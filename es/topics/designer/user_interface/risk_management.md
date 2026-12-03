@@ -6,7 +6,7 @@ En la ventana Riesgos, es necesario seleccionar una **Regla de riesgo**, configu
 
 Puede configurar varias reglas del mismo tipo con distintas acciones. Para cada mensaje que comprueba, la estrategia ejecuta la acción de la primera regla aplicable de la lista guardada. En el ejemplo de abajo, un volumen de orden de al menos 20 activa la primera regla, que cancela órdenes.
 
-![Designer Regla de riesgo](../../../images/designer_risk_rule.png)
+![Designer Regla de riesgo](../../../images/designer-risk-rule.png)
 
 ### Lista de reglas de riesgo
 

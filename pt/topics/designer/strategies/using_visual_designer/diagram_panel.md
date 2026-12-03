@@ -2,7 +2,7 @@
 
 O principal processo de conceção de uma estratégia e dos seus elementos componentes decorre no painel **Esquema**, através da combinação de blocos e linhas de ligação. O painel Esquema é composto pelos painéis: **Paleta**, **Designer** e **Parâmetros de elemento**.
 
-![Designer Esquemas, estratégias e elementos de componentes do Designer 00](../../../../images/designer_designer_schemes_strategies_and_component_elements_00.png)
+![Designer Esquemas, estratégias e elementos de componentes do Designer 00](../../../../images/designer-designer-schemes-strategies-and-component-elements-00.png)
 
 ## Painel Paleta
 
@@ -10,7 +10,7 @@ O painel **Paleta** contém os blocos a partir dos quais as estratégias são cr
 
 A linha de pesquisa por cima da paleta encontra um bloco pelo nome, pela descrição e pelo nome da categoria. A tecla **Enter** coloca no painel **Designer** o bloco selecionado ou, se nada estiver selecionado, o primeiro encontrado.
 
-![Designer Paleta 00](../../../../images/designer_palette_search_00.png)
+![Designer Paleta 00](../../../../images/designer-palette-search-00.png)
 
 ## Painel Designer
 
@@ -34,13 +34,13 @@ A escala do esquema muda-se com o controlo deslizante **Escala** por baixo do pa
 
 O botão com um visto na barra do esquema (a sua dica é **Validar o diagrama gerando e compilando o seu código**) verifica o esquema sem iniciar a estratégia. Se o esquema tiver um erro, o seu texto é apresentado a vermelho por cima do painel **Designer**; aí também são apresentados os erros do depurador.
 
-![Designer verificação do esquema 00](../../../../images/designer_check_scheme_00.png)
+![Designer verificação do esquema 00](../../../../images/designer-check-scheme-00.png)
 
 ## Painel Parâmetros de elemento
 
 O painel **Parâmetros de elemento** apresenta os parâmetros do bloco selecionado no painel **Designer**. O bloco selecionado é destacado com uma moldura.
 
-![Designer Painel de propriedades 00 (1)](../../../../images/designer_properties_panel_00.png)
+![Designer Painel de propriedades 00 (1)](../../../../images/designer-properties-panel-00.png)
 
 O painel **Parâmetros de elemento** pode ser apresentado em dois modos: *Definições básicas* e *Definições avançadas*.
 
@@ -50,7 +50,7 @@ No modo *definições básicas*, são apresentadas apenas as propriedades mais n
 
 No modo *definições avançadas*, serão apresentadas todas as propriedades do bloco disponíveis para alteração e definição.
 
-![Designer Painel de propriedades 00 (2)](../../../../images/designer_properties_panel_01.png)
+![Designer Painel de propriedades 00 (2)](../../../../images/designer-properties-panel-01.png)
 
 Todos os blocos contêm um conjunto de propriedades predefinidas, que ficam visíveis no modo *definições avançadas*:
 

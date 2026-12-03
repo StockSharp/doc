@@ -1,8 +1,8 @@
 # Orderbücher
 
-Wählen Sie im erscheinenden Fenster die Instrumente und das erforderliche Zeitintervall aus und klicken Sie auf die Schaltfläche ![Hydra Suchschaltfläche](../../../../images/hydra_find.png):
+Wählen Sie im erscheinenden Fenster die Instrumente und das erforderliche Zeitintervall aus und klicken Sie auf die Schaltfläche ![Hydra Suchschaltfläche](../../../../images/hydra-find.png):
 
-![Hydra Markttiefe exportieren](../../../../images/hydra_export_depth.png)
+![Hydra Markttiefe exportieren](../../../../images/hydra-export-depth.png)
 
 Der Schieberegler wählt aus, welches der geladenen Orderbücher angezeigt wird. Wenn er das letzte geladene Orderbuch erreicht, werden die nächsten nachgeladen.
 

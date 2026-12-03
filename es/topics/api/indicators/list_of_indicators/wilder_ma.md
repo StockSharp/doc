@@ -4,7 +4,7 @@
 
 Para utilizar el indicador, debe utilizar la clase [WilderMovingAverage](xref:StockSharp.Algo.Indicators.WilderMovingAverage). 
 
-![Gráfico del indicador media móvil de Wilder](../../../../images/indicatorwildermovingaverage.png)
+![Gráfico del indicador media móvil de Wilder](../../../../images/indicator-wilder-moving-average.png)
 
 ## Contenido recomendado
 

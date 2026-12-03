@@ -10,7 +10,7 @@
 
 [Connector](xref:StockSharp.Algo.Connector) の利用方法を見てみましょう。この例のソースコードは Samples\/01\_Basic\/01\_ConnectAndDownloadInstruments プロジェクトにあります。
 
-![MultiConnection メイン](../../images/multiconnection_main.png)
+![MultiConnection メイン](../../images/multi-connection-main.png)
 
 [Connector](xref:StockSharp.Algo.Connector) クラスのインスタンスを作成します。
 
@@ -44,7 +44,7 @@ private void Setting_Click(object sender, RoutedEventArgs e)
 
 ```
 
-![API GUI 接続ウィンドウ](../../images/api_gui_connectorwindow.png)
+![API GUI 接続ウィンドウ](../../images/api-gui-connector-window.png)
 
 同様に、拡張メソッド [TraderHelper.AddAdapter\<TAdapter\>](xref:StockSharp.Algo.TraderHelper.AddAdapter``1(StockSharp.Algo.Connector,System.Action{``0}))**(**[StockSharp.Algo.Connector](xref:StockSharp.Algo.Connector) connector, [System.Action\<TAdapter\>](xref:System.Action`1) init **)** を使用することで、グラフィカルウィンドウを使わずにコードから直接接続を追加できます。
 

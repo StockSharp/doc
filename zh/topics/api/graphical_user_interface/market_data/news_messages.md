@@ -1,8 +1,8 @@
 # 消息形式的新闻
 
-![屏幕截图: 新闻消息表格](../../../../images/gui_newsmessagegrid.png)
+![屏幕截图: 新闻消息表格](../../../../images/gui-news-message-grid.png)
 
-![屏幕截图: 显示所选新闻正文的新闻面板](../../../../images/gui_newsmessagepanel.png)
+![屏幕截图: 显示所选新闻正文的新闻面板](../../../../images/gui-news-message-panel.png)
 
 [NewsMessageGrid](xref:StockSharp.Xaml.NewsMessageGrid) - 处理 [NewsMessage](xref:StockSharp.Messages.NewsMessage) 消息而非业务实体的新闻表格。显示时间、来源、标识符、标题以及完整正文的链接。
 

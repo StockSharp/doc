@@ -1,6 +1,6 @@
 # Comparison
 
-![Designer Comparison 00](../../../../../../images/designer_comparison_00.png)
+![Designer Comparison 00](../../../../../../images/designer-comparison-00.png)
 
 An element is used to compare two input objects.
 
