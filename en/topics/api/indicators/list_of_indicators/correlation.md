@@ -10,6 +10,8 @@ Correlation Coefficient
 3. The absolute value indicates the strength of the relationship.
 4. Always based on pairs of numbers.
 
+Each input sample is a `PairIndicatorValue<decimal>` containing one value from each series.
+
 ![IndicatorCorrelation](../../../../images/indicator-correlation.png)
 
 ## See Also

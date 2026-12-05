@@ -10,6 +10,8 @@ Coeficiente de correlación
 3. El valor absoluto indica la fuerza de la relación.
 4. Siempre basado en pares de números.
 
+Cada muestra de entrada se pasa como un `PairIndicatorValue<decimal>` con un valor de cada serie.
+
 ![Gráfico del indicador Correlation](../../../../images/indicator-correlation.png)
 
 ## Véase también

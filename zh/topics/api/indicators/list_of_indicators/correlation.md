@@ -10,6 +10,8 @@
 3. 绝对值表示关系的强度。
 4. 始终基于数字对。
 
+每个输入样本使用 `PairIndicatorValue<decimal>`，包含两个序列各自的一个值。
+
 ![相关性 指标图表](../../../../images/indicator-correlation.png)
 
 ## 另请参阅

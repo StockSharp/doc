@@ -10,6 +10,8 @@
 3. 絶対値は、関係の強さを示します。
 4. 常に数値のペアに基づきます。
 
+各入力サンプルは、それぞれの系列から1つずつ値を取った `PairIndicatorValue<decimal>` として渡します。
+
 ![Correlation のチャート](../../../../images/indicator-correlation.png)
 
 ## 関連項目
