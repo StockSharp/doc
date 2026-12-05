@@ -6,7 +6,7 @@ Consulte [Definições de ligações](../designer/connections_settings.md).
 
 ## Adicionar um conector do NuGet
 
-Procure o pacote da sua corretora ou bolsa no [NuGet.org](https://www.nuget.org/). Para pacotes da fonte privada da StockSharp, adicione `https://nuget.stocksharp.com/x/v3/index.json` como fonte do NuGet e configure a autenticação. [Configurar o NuGet](../api/setup.md)
+No [NuGet.org](https://www.nuget.org/), procure o pacote do conector para a sua corretora ou bolsa. Para pacotes da fonte privada da StockSharp, adicione `https://nuget.stocksharp.com/x/v3/index.json` como fonte do NuGet e configure a autenticação. [Configurar o NuGet](../api/setup.md)
 
 No gerenciador de pacotes NuGet do Visual Studio ou do Rider, selecione o projeto `Shell.Avalonia` e a fonte do pacote, e instale o conector. Os comandos abaixo adicionam o conector da Interactive Brokers e iniciam o Shell. Execute-os na raiz do código-fonte do Shell. [Pacote da Interactive Brokers](https://www.nuget.org/packages/StockSharp.InteractiveBrokers)
 
