@@ -6,11 +6,11 @@
 - Connector-Plugins wie [MetaTrader](api/connectors/forex/metatrader.md) installieren
 - Kostenpflichtige Komponenten wie [Shell](shell.md) und [MATLAB](matlab.md) erwerben und installieren
 - Quellcode für Programme wie [Designer](designer.md) erwerben und entpacken.
-- Programme zusammen mit erworbenen Connectoren installieren
+- [Konnektoren bei der Installation auswählen](installer/install_and_remove_apps.md) oder die Auswahl später ändern
 - Den Aktualisierungsprozess der Programme überwachen
 - Die Bibliothek [API](api.md) herunterladen und ihre Updates automatisch verfolgen
 
-![erstes Installer-Fenster](../images/installer-first-launch.png)
+![Programmkatalog nach der Anmeldung](../images/installer-first-launch.png)
 
 ## Empfohlene Inhalte
 

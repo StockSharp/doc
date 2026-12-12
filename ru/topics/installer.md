@@ -1,16 +1,16 @@
 # Installer
 
-**Installer** \- центр управления всеми программами и приложениями от **StockSharp**, позволяющее: 
+**Installer** помогает управлять программами и компонентами **StockSharp**.
 
-- скачать и установить [Designer](designer.md), [Terminal](terminal.md), [Hydra](hydra.md)
-- установить плагин-коннекторы [QUIK](api/connectors/russia/quik.md) [MetaTrader](api/connectors/forex/metatrader.md)
-- купить и установить платные компоненты как [Shell](shell.md), [MATLAB](matlab.md)
-- купить и распаковать исходные коды таких программ как [Designer](designer.md).
-- устанавливать программы вместе с приобретенными коннекторами
-- отслеживать процесс обновления программ
-- скачать библиотеку [API](api.md) и автоматически отслеживает ее обновления
+- Скачивайте и устанавливайте [Designer](designer.md), [Terminal](terminal.md), [Hydra](hydra.md).
+- Устанавливайте коннекторы [QUIK](api/connectors/russia/quik.md) и [MetaTrader](api/connectors/forex/metatrader.md).
+- Покупайте и устанавливайте компоненты, такие как [Shell](shell.md), [MATLAB](matlab.md).
+- Покупайте и распаковывайте исходный код программ, например [Designer](designer.md).
+- [Выбирайте коннекторы при установке программы](installer/install_and_remove_apps.md) или меняйте их набор позже.
+- Проверяйте наличие обновлений программ.
+- Скачивайте библиотеку [API](api.md) и отслеживайте её обновления.
 
-![установщик: первое окно](../images/installer-first-launch.png)
+![Каталог программ после входа](../images/installer-first-launch.png)
 
 ## См. также
 

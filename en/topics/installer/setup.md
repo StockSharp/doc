@@ -17,14 +17,14 @@
     Clicking the **Run anyway** button starts the installation of [Installer](../installer.md).
 
 6. [Installer](../installer.md) will then unpack. Wait for the process to complete.
-7. During the first launch you need to enter your **StockSharp** login and password.
 
-    ![log In installer](../../images/installer-sign-in.png)
+7. Sign in to your **StockSharp** account with your email and password, an access token or the website. If you choose the website, approve the request in your browser and return to Installer.
 
-    You can sign in either by entering your credentials directly or via social network authorization. If you registered on the StockSharp website through a social network, you will not have a password.
+   ![StockSharp account sign-in options](../../images/installer-sign-in.png)
 
-8. After logging in, the program window will open:
-![first win installer](../../images/installer-first-launch.png)
+8. After signing in, open **Applications**. Find an application and [choose the connectors to install](install_and_remove_apps.md).
+
+   ![Application catalog after signing in](../../images/installer-first-launch.png)
 
 **Watch the [video tutorial](videos/setup.md)**
 

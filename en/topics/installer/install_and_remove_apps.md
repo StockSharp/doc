@@ -1,73 +1,58 @@
 # Install and remove apps
 
-Everything [Installer](../installer.md) does with programs is done on the **Applications** tab: installing, updating, repairing and removing. An action is marked for a product in the list, and all the marked actions are performed at once.
+On the **Applications** tab in [Installer](../installer.md), you can install an application and its connectors together. This example uses [Hydra](../hydra.md) to show how to choose connectors during installation and change them later.
 
 ## Catalog
 
-The list is split into two parts: **Installed** — what is already on this computer, and **Available** — what can be installed. If a part has nothing in it, **Empty** is shown instead.
+**Installed** shows the applications on this computer and their versions. Search for Hydra under **Available**. Hover over a connector in the catalog to see the **How to install?** link.
 
-![Installer catalog](../../images/installer-select-app.png)
+![Application catalog with the installation guide for Binance](../../images/installer-select-app.png)
 
-The following help you find what you need:
+Open the menu next to the funnel under **Available**. Category changes take effect immediately. **All** selects every category and **Clear** deselects them all. The category filter leaves installed applications visible.
 
-- the **Search** field above the list — the list narrows as you type, and the cross next to it brings the whole list back;
-- the funnel at the **Available** heading — a filter by product type; the **All** button clears it;
-- the button with a circular arrow at the top left — **Force check updates**: it asks the store whether anything new has been released, without waiting for the next scheduled check.
-
-An installed product shows its version in its row, and if a new version has been released, the **Updates available** label.
+![Category options for available products](../../images/installer-category-filter.png)
 
 ## License agreement
 
-At the bottom of the window is a check box with the consent and a link to the text of the agreement. Until it is accepted, the **Continue** button stays unavailable, whatever is marked. The consent is accepted once and on the server side — after that, the check box is no longer shown, and it cannot be cleared back.
+If a license agreement appears at the bottom of the window after you sign in, read it and tick the box to accept it. You only need to do this once.
 
 ## What to do with a product
 
-Each row has a set of buttons on the right, of which one is selected. Which of them are present depends on the product:
+Hover over Hydra and select the down arrow for **Install**. You can mark actions for several applications. Select the same button again to undo a choice. Click **Continue**.
 
-| Button | When available | What it does |
-|---|---|---|
-| **Install** | the product is not installed | installs it |
-| **Update** | installed, and a new version has been released | updates it |
-| **Repair** | installed | installs it again on top, without touching the settings |
-| **Delete** | installed | removes it |
-| **Skip** | always | does nothing with this product |
-
-A product that is not installed has a single choice — to install it:
-
-![Installer: installation marked](../../images/installer-download.png)
-
-An installed one has repair:
-
-![Installer: repair marked](../../images/installer-repair-app.png)
-
-and removal:
-
-![Installer: removal marked](../../images/installer-remove-app.png)
-
-The **Continue** button at the bottom right becomes active as soon as at least one action is marked. You can mark several products at once — for example, update one and remove another. When everything is marked, click **Continue** at the bottom right.
+![Hydra marked for installation](../../images/installer-download.png)
 
 ## Wizard
 
-Next, the window shows a three-step wizard instead of the list.
+**1. Check the settings.** Under **Install options**, choose an empty folder for a new installation, check the version and decide whether to create a shortcut.
 
-1. **Applications** — what exactly will be done. Check the list and click **Continue**.
-2. **Install options** ![Installer: install options](../../images/installer-installation-directory.png)
+**2. Choose connectors.** When plugins are available for the application, **Plugins** lists them with all boxes checked. Clear any you do not need or use the checkbox beside a group name to change the whole group. Changing FIX in one group changes it in every group where it appears.
 
-   Each action has its own settings here:
+![Hydra setup with Binance, OKX, Plaza and FIX selected](../../images/installer-installation-directory.png)
 
-   - **Application install folder** — selected with a button. **IMPORTANT\!** The folder must be empty.
-   - **Version** and **Recipient** — which version is installed and for whom.
-   - **Shortcut** — create a shortcut on the desktop.
-   - **Remove the application data folder** — only when removing: delete the program's settings and downloaded data together with it. Without this check box, they remain.
-   - **Plugins** — for programs that support them: which connectors to install together with the product.
-   - **Install main application parameters** — for a product with plugins, you can clear this check box and work only with the plugins, without touching the program itself.
+**3. Review the list.** Click **Next**. This example lists four connectors with their versions — Binance, OKX, Plaza and FIX. FIX appears only once. To change the selection, click **Back**. To start installation, click **Execute**.
 
-   Click **Next**.
-3. **Following actions will be executed** — the last check. Click **Execute**.
+![Hydra folder, application version and four connectors ready to install](../../images/installer-installation-summary.png)
 
-While the work is in progress, **In progress. Please wait...** is shown, and when it is finished, **Done**. The **Close** button returns to the list; **Back** at any step leads to the previous one.
+**4. Check the result.** Clicking **Back** or **Close** during installation prompts you to confirm cancellation. A green check mark and the list of installed components indicate success. Click **Close** to return to the catalog. If an error occurs, open [Logs](logs.md).
 
-If something has failed, the error text is shown right in the wizard, and the details are on the [Logs](logs.md) page.
+![Successful installation of Hydra and the selected connectors](../../images/installer-installation-complete.png)
+
+### Add or remove a connector later
+
+Under **Installed**, select **Repair** for the application and click **Continue**.
+
+![Repair action on an installed application](../../images/installer-repair-app.png)
+
+To change only the plugins, clear the checkbox for repairing the main application. Select any new connectors and keep the ones you still need checked. **Clearing an installed connector removes it.** This example adds Bithumb to the original four. Click **Next**, review the list and click **Execute**.
+
+![Adding Bithumb without reinstalling Hydra](../../images/installer-change-connectors.png)
+
+### Remove an application
+
+Select **Delete** and click **Continue**. If the wizard offers to delete the application data folder, leave that box unchecked to keep your settings and downloaded data. Review the list and click **Execute**.
+
+![Delete action on an installed application](../../images/installer-remove-app.png)
 
 **Watch [video tutorial](videos/install_and_remove_apps.md)**
 

@@ -17,14 +17,14 @@
     单击 **仍要运行** 按钮即可开始安装 [安装程序](../installer.md)。
 
 6. 随后 [安装程序](../installer.md) 将解压文件，请等待该过程完成。
-7. 首次启动时，需要输入您的 **StockSharp** 用户名和密码。
 
-    ![安装程序登录](../../images/installer-sign-in.png)
+7. 使用邮箱和密码、访问令牌或网站登录 **StockSharp** 账户。如果选择通过网站登录，请在浏览器中确认请求，然后返回安装程序。
 
-    您既可以直接输入账户凭据登录，也可以通过社交网络授权登录。如果您此前通过社交网络在 StockSharp 网站注册，则不会设置密码。
+   ![StockSharp 账户登录方式](../../images/installer-sign-in.png)
 
-8. 登录后，程序窗口将打开：
-![安装程序初始窗口](../../images/installer-first-launch.png)
+8. 登录后，打开 **产品** 选项卡，找到所需应用程序并[选择要安装的连接器](install_and_remove_apps.md)。
+
+   ![登录后显示的应用程序目录](../../images/installer-first-launch.png)
 
 **观看[视频教程](videos/setup.md)**
 

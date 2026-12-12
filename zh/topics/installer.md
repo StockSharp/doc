@@ -6,11 +6,11 @@
 - 安装 [MetaTrader](api/connectors/forex/metatrader.md) 插件连接器。
 - 购买并安装 [Shell](shell.md)、[MATLAB](matlab.md) 等付费组件。
 - 购买并解压 [Designer](designer.md) 等程序的源代码。
-- 将程序与已购买的连接器一并安装。
+- [安装应用程序时选择连接器](installer/install_and_remove_apps.md)，也可以在安装后调整
 - 监控程序更新过程。
 - 下载 [API](api.md) 程序库并自动跟踪其更新。
 
-![安装程序初始窗口](../images/installer-first-launch.png)
+![登录后显示的应用程序目录](../images/installer-first-launch.png)
 
 ## 推荐内容
 

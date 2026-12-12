@@ -1,12 +1,10 @@
 # Help
 
-The **Help** page is opened with the tab of the same name at the top of the [Installer](../installer.md) window.
+Open **Help** in [Installer](../installer.md). The **Documentation** tile opens the guides and **Support** opens the support page. Both open in your browser.
 
-![Installer: help](../../images/installer-help.png)
+![Documentation, support and StockSharp community links](../../images/installer-help.png)
 
-The page collects the links people most often go to from [Installer](../installer.md): **Documentation**, **YouTube**, **Telegram** (the support chat), **Twitter**, **Dzen** and **GitHub**. A link opens in the default browser of the system. At the bottom of the page is the email address at which you can write to the company.
-
-You can report a problem with the button in the window title — it is available on any page. If [Installer](../installer.md) behaved differently than expected, attach the records from the [Logs](logs.md) page to the message — they show what exactly was happening.
+To report a problem, click the bug icon in the title bar. Choose the period when the issue occurred to include the relevant [log entries](logs.md).
 
 ## See also
 

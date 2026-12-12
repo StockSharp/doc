@@ -17,14 +17,14 @@
     Al hacer clic en el botón **Ejecutar de todos modos**, se inicia la instalación de [Installer](../installer.md).
 
 6. Después [Installer](../installer.md) se desempaquetará. Espere a que finalice el proceso.
-7. Durante el primer inicio debe introducir su login y contraseña de **StockSharp**.
 
-    ![inicio de sesión del instalador](../../images/installer-sign-in.png)
+7. Inicie sesión en **StockSharp** con su correo y contraseña, un token de acceso o a través del sitio web. Si elige el sitio web, apruebe la solicitud en el navegador y vuelva a Installer.
 
-    Puede iniciar sesión introduciendo sus credenciales directamente o mediante autorización de una red social. Si se registró en el sitio de StockSharp mediante una red social, no tendrá contraseña.
+   ![Opciones para iniciar sesión en StockSharp](../../images/installer-sign-in.png)
 
-8. Después de iniciar sesión, se abrirá la ventana del programa:
-![primera ventana del instalador](../../images/installer-first-launch.png)
+8. Abra **Aplicaciones**, busque la aplicación y [elija los conectores que desea instalar](install_and_remove_apps.md).
+
+   ![Catálogo de aplicaciones tras iniciar sesión](../../images/installer-first-launch.png)
 
 **Ver el [tutorial en video](videos/setup.md)**
 

@@ -1,73 +1,58 @@
 # Instalar e remover aplicações
 
-Tudo o que o [Installer](../installer.md) faz com os programas é feito no separador **Aplicativos**: a instalação, a atualização, a reparação e a remoção. A ação é assinalada no produto da lista, e todas as assinaladas são executadas de uma só vez.
+Na guia **Aplicativos** do [Installer](../installer.md), você pode instalar um aplicativo junto com seus conectores. O exemplo do [Hydra](../hydra.md) mostra como escolher os conectores durante a instalação e alterar a seleção depois.
 
 ## Catálogo
 
-A lista está dividida em duas partes: **Instalado**, o que já está neste computador, e **Disponível**, o que é possível instalar. Se uma parte não tiver nada, no seu lugar aparece **Vazio**.
+Em **Instalado**, você encontra os aplicativos instalados neste computador e suas versões. Procure o Hydra em **Disponível**. Passe o ponteiro sobre um conector no catálogo para ver o link **Como instalar?**
 
-![instalador: catálogo](../../images/installer-select-app.png)
+![Catálogo de aplicativos com o guia de instalação da Binance](../../images/installer-select-app.png)
 
-Para encontrar o que precisa, servem:
+Abra o menu ao lado do funil em **Disponível**. As alterações nas categorias entram em vigor imediatamente. **Todos** seleciona todas as categorias e **Limpar** desmarca todas elas. Os aplicativos instalados continuam visíveis.
 
-- o campo **Pesquisa** por cima da lista: a lista reduz-se à medida que escreve, e a cruz ao lado repõe-na por inteiro;
-- o funil junto ao título **Disponível**: filtro por tipo de produto; o botão **Todos** remove-o;
-- o botão com a seta circular no canto superior esquerdo, **Verificação forçada de atualizações**: pergunta à loja se saiu algo novo, sem esperar pela próxima verificação.
-
-Na linha de um produto instalado é apresentada a sua versão e, se tiver saído uma nova, o texto **Atualizações disponíveis**.
+![Seleção das categorias de produtos disponíveis](../../images/installer-category-filter.png)
 
 ## Contrato de licença
 
-Na parte inferior da janela há uma caixa de aceitação com uma ligação para o texto do contrato. Enquanto não for aceite, o botão **Continuar** continua indisponível, seja o que for que esteja assinalado. A aceitação é dada uma única vez e é registada no servidor: depois disso, a caixa deixa de ser apresentada e não é possível retirá-la.
+Se o contrato de licença aparecer na parte inferior da janela após o acesso, leia o contrato e marque a caixa para aceitá-lo. Basta fazer isso uma vez.
 
 ## O que fazer com o produto
 
-À direita de cada linha há um conjunto de botões, dos quais se escolhe um. Os que existem dependem do produto:
+Passe o ponteiro sobre o Hydra e clique na seta para baixo de **Instalar**. Você pode marcar ações para vários aplicativos. Clique de novo no mesmo botão para desfazer uma seleção. Clique em **Continuar**.
 
-| Botão | Quando está disponível | O que faz |
-|---|---|---|
-| **Instalar** | o produto não está instalado | instala-o |
-| **Atualizar** | está instalado e saiu uma nova versão | atualiza-o |
-| **Reparar** | está instalado | volta a instalá-lo por cima, sem mexer nas definições |
-| **Remover** | está instalado | remove-o |
-| **Pular** | sempre | não fazer nada com este produto |
-
-Um produto não instalado tem uma única opção, instalá-lo:
-
-![instalador: instalação assinalada](../../images/installer-download.png)
-
-Um instalado, a reparação:
-
-![instalador: reparação assinalada](../../images/installer-repair-app.png)
-
-e a remoção:
-
-![instalador: remoção assinalada](../../images/installer-remove-app.png)
-
-O botão **Continuar** no canto inferior direito fica ativo assim que for assinalada pelo menos uma ação. É possível assinalar vários produtos de uma só vez, por exemplo, atualizar um e remover outro. Quando tudo estiver assinalado, prima **Continuar** no canto inferior direito.
+![Hydra selecionado para instalação](../../images/installer-download.png)
 
 ## Assistente
 
-Em seguida, em vez da lista, a janela mostra um assistente de três passos.
+**1. Confira as opções.** Em **Configurações de instalação**, escolha uma pasta vazia para uma nova instalação, confira a versão e decida se deseja criar um atalho.
 
-1. **Aplicativos**: o que vai ser feito exatamente. Verifique a lista e prima **Continuar**.
-2. **Configurações de instalação** ![instalador: parâmetros](../../images/installer-installation-directory.png)
+**2. Escolha os conectores.** Se houver plugins disponíveis para o aplicativo, todos aparecem marcados em **Plugins**. Desmarque os que não precisa ou use a caixa ao lado do nome do grupo para alterar o grupo inteiro. Alterar a seleção de FIX em um grupo altera a seleção em todos os outros.
 
-   Cada ação tem aqui as suas próprias definições:
+![Binance, OKX, Plaza e FIX selecionados para o Hydra](../../images/installer-installation-directory.png)
 
-   - **Pasta de instalação do aplicativo**: escolhe-se com um botão. **IMPORTANTE\!** A pasta tem de estar vazia.
-   - **Versão** e **Destinatário**: que versão é instalada e para quem.
-   - **Atalho**: criar um atalho no ambiente de trabalho.
-   - **Remova a pasta de dados do aplicativo**: só ao remover; apagar juntamente com o programa as suas definições e os dados transferidos. Sem esta caixa, são mantidos.
-   - **Plugins**: para os programas que os suportam, que conectores instalar juntamente com o produto.
-   - **Instalar parâmetros principais do aplicativo**: num produto com plugins, é possível desmarcar esta caixa e trabalhar apenas com os plugins, sem mexer no próprio programa.
+**3. Confira a lista.** Clique em **Próximo**. Neste exemplo, a lista mostra os quatro conectores Binance, OKX, Plaza e FIX e suas versões. FIX aparece uma única vez. Clique em **Voltar** para alterar a seleção ou em **Executar** para iniciar a instalação.
 
-   Prima **Próximo**.
-3. **As seguintes ações serão executadas**: a última verificação. Prima **Executar**.
+![Pasta, versão do Hydra e quatro conectores antes da instalação](../../images/installer-installation-summary.png)
 
-Enquanto decorre o trabalho, é apresentado **Em andamento. Por favor, aguarde...**; no fim, **Executado**. O botão **Fechar** volta à lista; **Voltar**, em qualquer passo, leva ao anterior.
+**4. Confira o resultado.** Se clicar em **Voltar** ou **Fechar** durante a instalação, o assistente pedirá que confirme o cancelamento. Uma marca verde e a lista dos componentes instalados indicam que a instalação foi concluída com êxito. Clique em **Fechar** para voltar ao catálogo. Em caso de erro, consulte os [registros](logs.md).
 
-Se algo correr mal, o texto do erro é apresentado diretamente no assistente, e os detalhes, na página [Registros](logs.md).
+![Instalação bem-sucedida do Hydra e dos conectores selecionados](../../images/installer-installation-complete.png)
+
+### Adicionar ou remover um conector depois da instalação
+
+Em **Instalado**, selecione **Reparar** na linha do aplicativo e clique em **Continuar**.
+
+![Botão de reparo na linha do aplicativo instalado](../../images/installer-repair-app.png)
+
+Para alterar apenas os plugins, desmarque a primeira caixa, que controla o reparo do aplicativo principal. Marque os novos conectores e mantenha selecionados os que deseja conservar. **Se desmarcar um conector instalado, ele será removido.** O exemplo adiciona Bithumb aos quatro anteriores. Clique em **Próximo**, confira a lista e clique em **Executar**.
+
+![Inclusão de Bithumb sem reinstalar o Hydra](../../images/installer-change-connectors.png)
+
+### Desinstalar um aplicativo
+
+Clique em **Excluir** e em **Continuar**. Se o assistente oferecer a opção de excluir a pasta de dados, deixe a caixa desmarcada para manter as configurações e os dados baixados. Confira a lista e clique em **Executar**.
+
+![Botão para remover o aplicativo instalado](../../images/installer-remove-app.png)
 
 **Veja o [tutorial em vídeo](videos/install_and_remove_apps.md)**
 

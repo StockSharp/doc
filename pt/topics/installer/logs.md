@@ -2,7 +2,9 @@
 
 A página **Registros** abre-se com o separador com o mesmo nome na parte superior da janela do [Installer](../installer.md).
 
-![instalador: registos](../../images/installer-logs.png)
+![Níveis, contadores e mensagens do registro de instalação](../../images/installer-logs.png)
+
+Os botões acima da tabela exibem ou ocultam cada nível do registro. O número ao lado do ícone indica a quantidade de entradas daquele nível. As colunas se ajustam às mensagens visíveis.
 
 Aqui o [Installer](../installer.md) escreve o que fez: a que servidor se dirigiu, que pacotes transferiu, onde instalou e onde parou. É o primeiro sítio para onde olhar se a instalação ou a atualização terminou com um erro.
 

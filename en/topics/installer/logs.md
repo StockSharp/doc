@@ -2,7 +2,9 @@
 
 The **Logs** page is opened with the tab of the same name at the top of the [Installer](../installer.md) window.
 
-![Installer: logs](../../images/installer-logs.png)
+![Log levels, counts and messages in Installer](../../images/installer-logs.png)
+
+Use the buttons above the table to show or hide each log level. The number beside each icon counts entries at that level. Column widths adjust to the visible messages.
 
 Here [Installer](../installer.md) writes what it was doing: which server it contacted, which packages it downloaded, where it installed them and where it stopped. This is the first place to look if an installation or an update has ended with an error.
 

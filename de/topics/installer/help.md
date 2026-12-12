@@ -1,12 +1,10 @@
 # Hilfe
 
-Die Seite **Hilfe** wird mit der gleichnamigen Registerkarte oben im Fenster des [Installer](../installer.md) geöffnet.
+Öffnen Sie in [Installer](../installer.md) die Registerkarte **Hilfe**. Die Kachel **Dokumentation** öffnet die Anleitungen, **Support** die Supportseite. Beide Seiten öffnen sich im Browser.
 
-![Installer: Seite Hilfe](../../images/installer-help.png)
+![Kacheln für Dokumentation, Support und die StockSharp-Community](../../images/installer-help.png)
 
-Die Seite sammelt die Links, die aus dem [Installer](../installer.md) am häufigsten aufgerufen werden: **Dokumentation**, **YouTube**, **Telegram** (der Support-Chat), **Twitter**, **Dzen** und **GitHub**. Ein Link wird im Standardbrowser des Systems geöffnet. Unten auf der Seite steht die E-Mail-Adresse, an die Sie dem Unternehmen schreiben können.
-
-Ein Problem können Sie mit der Schaltfläche in der Titelleiste des Fensters melden — sie ist auf jeder Seite vorhanden. Wenn sich der [Installer](../installer.md) anders als erwartet verhalten hat, fügen Sie der Meldung die Einträge von der Seite [Protokolle](logs.md) bei — an ihnen ist zu sehen, was genau passiert ist.
+Um einen Fehler zu melden, klicken Sie in der Titelleiste auf das Käfersymbol. Wählen Sie den Zeitraum des Fehlers, um die passenden [Protokolleinträge](logs.md) beizufügen.
 
 ## Siehe auch
 

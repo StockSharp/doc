@@ -1,12 +1,10 @@
 # Ajuda
 
-A página **Ajuda** abre-se com o separador com o mesmo nome na parte superior da janela do [Installer](../installer.md).
+Abra a guia **Ajuda** no [Installer](../installer.md). O bloco **Documentação** abre os guias e o bloco **Suporte** leva à página de suporte. Os links abrem no navegador.
 
-![instalador: ajuda](../../images/installer-help.png)
+![Atalhos para documentação, suporte e comunidade StockSharp](../../images/installer-help.png)
 
-A página reúne as ligações mais procuradas a partir do [Installer](../installer.md): **Documentação**, **YouTube**, **Telegram** (chat de suporte), **Twitter**, **Dzen** e **GitHub**. A ligação abre-se no navegador predefinido do sistema. Na parte inferior da página está o endereço de e-mail para o qual se pode escrever à empresa.
-
-É possível comunicar um problema com o botão do título da janela, que existe em qualquer página. Se o [Installer](../installer.md) não se comportou como esperado, anexe à mensagem as entradas da página [Registros](logs.md): nelas vê-se o que aconteceu exatamente.
+Para relatar um erro, clique no ícone de inseto na barra de título. Selecione o período em que o problema ocorreu para anexar os [registros](logs.md) correspondentes.
 
 ## Ver também
 

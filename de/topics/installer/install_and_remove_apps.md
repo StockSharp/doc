@@ -1,73 +1,58 @@
 # Apps installieren und entfernen
 
-Alles, was der [Installer](../installer.md) mit Programmen macht, geschieht auf der Registerkarte **Anwendungen**: Installieren, Aktualisieren, Wiederherstellen und Entfernen. Eine Aktion wird bei einem Produkt in der Liste markiert, und alle markierten Aktionen werden auf einmal ausgeführt.
+Auf der Registerkarte **Anwendungen** in [Installer](../installer.md) können Sie ein Programm zusammen mit seinen Konnektoren installieren. Am Beispiel von [Hydra](../hydra.md) sehen Sie, wie Sie die Konnektoren auswählen und die Auswahl später ändern.
 
 ## Katalog
 
-Die Liste ist in zwei Teile geteilt: **Installiert** — was bereits auf diesem Computer vorhanden ist, und **Verfügbar** — was installiert werden kann. Wenn ein Teil nichts enthält, steht dort stattdessen **Leer**.
+Unter **Installiert** stehen die Programme auf diesem Computer mit ihren Versionsnummern. Suchen Sie unter **Verfügbar** nach Hydra. Wenn Sie den Mauszeiger über einen Konnektor bewegen, erscheint der Link **Wie installiert man?**.
 
-![Katalog des Installers](../../images/installer-select-app.png)
+![Programmkatalog mit Installationsanleitung für Binance](../../images/installer-select-app.png)
 
-Beim Finden des Gewünschten helfen:
+Öffnen Sie neben **Verfügbar** das Menü am Trichtersymbol. Änderungen an den Kategorien wirken sich sofort aus. Mit **Alle** wählen Sie alle Kategorien aus, mit **Leeren** heben Sie die Auswahl auf. Bereits installierte Programme bleiben sichtbar.
 
-- das Feld **Suche** über der Liste — die Liste wird während der Eingabe eingegrenzt, und das Kreuz daneben stellt sie vollständig wieder her;
-- der Trichter an der Überschrift **Verfügbar** — ein Filter nach Produkttyp; die Schaltfläche **Alle** hebt ihn auf;
-- die Schaltfläche mit dem kreisförmigen Pfeil oben links — **Erzwungene Überprüfung von Updates**: Sie fragt den Store, ob etwas Neues erschienen ist, ohne auf die nächste planmäßige Prüfung zu warten.
-
-Bei einem installierten Produkt zeigt die Zeile seine Version und, wenn eine neue erschienen ist, den Hinweis **Updates verfügbar**.
+![Auswahl der Kategorien für verfügbare Produkte](../../images/installer-category-filter.png)
 
 ## Lizenzvereinbarung
 
-Unten im Fenster befindet sich ein Kontrollkästchen mit der Zustimmung und einem Link zum Text der Vereinbarung. Solange sie nicht angenommen ist, bleibt die Schaltfläche **Fortsetzen** nicht verfügbar, egal was markiert ist. Die Zustimmung wird einmal und auf der Seite des Servers angenommen — danach wird das Kontrollkästchen nicht mehr angezeigt und kann nicht wieder entfernt werden.
+Falls nach der Anmeldung unten im Fenster die Lizenzvereinbarung erscheint, lesen Sie diese und bestätigen Sie Ihre Zustimmung mit dem Kontrollkästchen. Dies ist nur einmal erforderlich.
 
 ## Was mit einem Produkt geschehen soll
 
-Jede Zeile hat rechts eine Gruppe von Schaltflächen, von denen eine ausgewählt wird. Welche davon vorhanden sind, hängt vom Produkt ab:
+Bewegen Sie den Mauszeiger über Hydra und klicken Sie auf den Pfeil nach unten für **Installieren**. Sie können Aktionen für mehrere Programme vormerken. Ein erneuter Klick hebt die Auswahl auf. Klicken Sie auf **Fortsetzen**.
 
-| Schaltfläche | Wann verfügbar | Was sie tut |
-|---|---|---|
-| **Installieren** | das Produkt ist nicht installiert | installiert es |
-| **Aktualisieren** | installiert, und eine neue Version ist erschienen | aktualisiert es |
-| **Neu installieren** | installiert | installiert es erneut darüber, ohne die Einstellungen anzutasten |
-| **Löschen** | installiert | entfernt es |
-| **Überspringen** | immer | mit diesem Produkt nichts tun |
-
-Bei einem nicht installierten Produkt gibt es nur eine Wahl — es zu installieren:
-
-![Installer: Installation markiert](../../images/installer-download.png)
-
-Bei einem installierten — die Wiederherstellung:
-
-![Installer: Wiederherstellung markiert](../../images/installer-repair-app.png)
-
-und das Entfernen:
-
-![Installer: Entfernen markiert](../../images/installer-remove-app.png)
-
-Die Schaltfläche **Fortsetzen** unten rechts wird aktiv, sobald mindestens eine Aktion markiert ist. Sie können mehrere Produkte auf einmal markieren — zum Beispiel eines aktualisieren und ein anderes entfernen. Wenn alles markiert ist, klicken Sie unten rechts auf **Fortsetzen**.
+![Hydra ist zur Installation vorgemerkt](../../images/installer-download.png)
 
 ## Assistent
 
-Danach zeigt das Fenster statt der Liste einen Assistenten mit drei Schritten.
+**1. Einstellungen prüfen.** Wählen Sie unter **Installationseinstellungen** für eine neue Installation einen leeren Ordner. Prüfen Sie die Version und entscheiden Sie, ob eine Verknüpfung erstellt werden soll.
 
-1. **Anwendungen** — was genau getan wird. Prüfen Sie die Liste und klicken Sie auf **Fortsetzen**.
-2. **Installationseinstellungen** ![Installer: Installationseinstellungen](../../images/installer-installation-directory.png)
+**2. Konnektoren auswählen.** Sind für das Programm Erweiterungen verfügbar, sind unter **Plugins** zunächst alle ausgewählt. Entfernen Sie die Häkchen bei den nicht benötigten Konnektoren. Das Kästchen neben dem Gruppennamen schaltet die ganze Gruppe um. Eine Änderung bei FIX gilt für alle Gruppen, in denen FIX vorkommt.
 
-   Jede Aktion hat hier ihre eigenen Einstellungen:
+![Auswahl von Binance, OKX, Plaza und FIX für Hydra](../../images/installer-installation-directory.png)
 
-   - **Anwendungsinstallationsverzeichnis** — wird mit einer Schaltfläche ausgewählt. **WICHTIG\!** Der Ordner muss leer sein.
-   - **Version** und **Ziel** — welche Version installiert wird und für wen.
-   - **Verknüpfung** — eine Verknüpfung auf dem Desktop anlegen.
-   - **Anwendungsdatenordner einschließlich aller heruntergeladenen Daten und Einstellungen entfernen** — nur beim Entfernen: zusammen mit dem Programm auch seine Einstellungen und heruntergeladenen Daten löschen. Ohne dieses Kontrollkästchen bleiben sie erhalten.
-   - **Plugins** — für Programme, die sie unterstützen: welche Konnektoren zusammen mit dem Produkt installiert werden.
-   - **Installieren Hauptanwendungsparameter** — bei einem Produkt mit Plugins können Sie dieses Kontrollkästchen deaktivieren und nur mit den Plugins arbeiten, ohne das Programm selbst anzutasten.
+**3. Liste prüfen.** Klicken Sie auf **Nächster**. Im Beispiel sehen Sie die vier Konnektoren Binance, OKX, Plaza und FIX mit ihren Versionen. FIX ist nur einmal aufgeführt. Mit **Zurück** ändern Sie die Auswahl, mit **Ausführen** starten Sie die Installation.
 
-   Klicken Sie auf **Nächster**.
-3. **Die folgenden Aktionen werden durchgeführt** — die letzte Prüfung. Klicken Sie auf **Ausführen**.
+![Installationsordner, Hydra-Version und vier ausgewählte Konnektoren](../../images/installer-installation-summary.png)
 
-Während der Arbeit wird **Vorgang läuft. Bitte warten Sie...** angezeigt, nach dem Abschluss **Ausgeführt**. Die Schaltfläche **Schließen** kehrt zur Liste zurück; **Zurück** führt bei jedem Schritt zum vorherigen.
+**4. Ergebnis prüfen.** Wenn Sie während der Installation auf **Zurück** oder **Schließen** klicken, müssen Sie den Abbruch bestätigen. Bei Erfolg sehen Sie ein grünes Häkchen und die installierten Komponenten. Mit **Schließen** kehren Sie zum Katalog zurück. Bei Fehlern öffnen Sie die [Protokolle](logs.md).
 
-Wenn etwas nicht geklappt hat, wird der Fehlertext direkt im Assistenten angezeigt und die Details auf der Seite [Protokolle](logs.md).
+![Erfolgreiche Installation von Hydra und den ausgewählten Konnektoren](../../images/installer-installation-complete.png)
+
+### Konnektoren nachträglich hinzufügen oder entfernen
+
+Wählen Sie unter **Installiert** beim gewünschten Programm **Neu installieren** und klicken Sie auf **Fortsetzen**.
+
+![Schaltfläche zur Neuinstallation in der Programmzeile](../../images/installer-repair-app.png)
+
+Um nur die Erweiterungen zu ändern, entfernen Sie das oberste Häkchen für das Hauptprogramm. Wählen Sie neue Konnektoren aus und lassen Sie die weiterhin benötigten markiert. **Wenn Sie das Häkchen bei einem installierten Konnektor entfernen, wird er deinstalliert.** Im Beispiel kommt Bithumb zu den vier Konnektoren hinzu. Klicken Sie auf **Nächster**, prüfen Sie die Liste und wählen Sie **Ausführen**.
+
+![Bithumb hinzufügen, ohne Hydra neu zu installieren](../../images/installer-change-connectors.png)
+
+### Programm entfernen
+
+Wählen Sie **Löschen** und dann **Fortsetzen**. Wenn der Assistent anbietet, den Datenordner zu löschen, lassen Sie das Kästchen frei, um Einstellungen und heruntergeladene Daten zu behalten. Prüfen Sie die Liste und klicken Sie auf **Ausführen**.
+
+![Schaltfläche zum Entfernen des installierten Programms](../../images/installer-remove-app.png)
 
 **[Videoanleitung ansehen](videos/install_and_remove_apps.md)**
 

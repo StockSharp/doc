@@ -1,20 +1,16 @@
 # Actualizar aplicaciones
 
-[Installer](../installer.md) realiza el seguimiento de todas las actualizaciones de software y se actualiza automáticamente. Por lo tanto, no es necesario desinstalarlo después de la instalación.
+[Installer](../installer.md) comprueba periódicamente si hay actualizaciones de aplicaciones y conectores instalados. Para comprobarlo ahora, pulse las flechas circulares en la esquina superior izquierda de **Aplicaciones**.
 
-Para comprobar manualmente si hay actualizaciones disponibles, debe hacer clic en el botón con la flecha circular de la esquina superior izquierda de la ventana.
+![Búsqueda manual de actualizaciones](../../images/installer-force-update.png)
 
-![forzar actualización del instalador](../../images/installer-force-update.png)
+En **Instalado**, pase el puntero por una aplicación con una actualización disponible. Pulse **Actualizar** y luego **Continuar**. El asistente utiliza la carpeta actual de la aplicación. No necesita elegir una carpeta vacía.
 
-Si hay actualizaciones disponibles para el programa, [Installer](../installer.md) se lo notificará.
+![Designer seleccionado para actualizar](../../images/installer-update-app.png)
 
-Después debe hacer clic en el botón.
+Si hay actualizaciones de conectores, deje marcadas las que desee instalar. Si desmarca un conector, conservará la versión instalada. Para añadir un conector nuevo, utilice [Reparar](install_and_remove_apps.md). Compruebe el plan y pulse **Ejecutar**.
 
-![actualizar instalador](../../images/installer-update-app.png)
-
-[Installer](../installer.md) no se cierra haciendo clic en **"X"** en la ventana del programa, sino mediante la barra de herramientas.
-
-Para ello, abra el menú con clic derecho y haga clic en **Cerrar**.
+En Windows, **×** oculta [Installer](../installer.md) en el área de notificación. Para salir, haga clic con el botón derecho en su icono y elija **Salida**.
 
 **Ver [tutorial en video](videos/update_apps.md)**.
 
