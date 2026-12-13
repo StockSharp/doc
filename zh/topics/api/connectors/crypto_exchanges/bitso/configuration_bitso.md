@@ -1,5 +1,7 @@
 # Bitso 配置
 
+[开立账户](https://stocksharp.com/s/uoY01Ev2/) · [测试账户](https://stocksharp.com/s/QgkJKKeR/)
+
 请在连接器设置中填写服务提供的连接参数。
 
 ## 连接参数

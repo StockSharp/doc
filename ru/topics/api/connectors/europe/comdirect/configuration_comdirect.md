@@ -1,5 +1,7 @@
 # Настройки коннектора: comdirect
 
+[Открыть счёт](https://stocksharp.com/s/Q0DryHq5/)
+
 Перед подключением к comdirect задайте перечисленные ниже свойства адаптера. Список проверен по реализации [ComdirectMessageAdapter](xref:StockSharp.Comdirect.ComdirectMessageAdapter).
 
 ## Основные настройки

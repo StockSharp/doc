@@ -1,5 +1,7 @@
 # 连接器配置: DukasCopy JForex
 
+[开立账户](https://stocksharp.com/s/6ioTwkqT/) · [模拟账户](https://stocksharp.com/s/4FbVNw0g/)
+
 准备服务提供商的本地网关或客户端，并指定连接参数。
 
 - `Login` - 账户或客户端标识符。

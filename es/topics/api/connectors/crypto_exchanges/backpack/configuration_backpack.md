@@ -1,5 +1,7 @@
 # Configuración del conector Backpack
 
+[Abrir una cuenta](https://stocksharp.com/s/a1sSYc60/)
+
 Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
 
 ## Parámetros de conexión

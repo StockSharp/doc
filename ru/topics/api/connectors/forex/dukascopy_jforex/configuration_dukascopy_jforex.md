@@ -1,5 +1,7 @@
 # Настройки коннектора: DukasCopy JForex
 
+[Открыть счёт](https://stocksharp.com/s/6ioTwkqT/) · [Демосчёт](https://stocksharp.com/s/4FbVNw0g/)
+
 Установите Java, соберите JAR моста из каталога `Bridge` и укажите параметры подключения. Мост слушает только loopback-интерфейс, а к серверам Dukascopy подключается официальный JForex SDK.
 
 - `Login` - идентификатор счёта или клиента.

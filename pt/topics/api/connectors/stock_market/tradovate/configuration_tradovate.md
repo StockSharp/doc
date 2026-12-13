@@ -1,5 +1,7 @@
 # Configuração do conector Tradovate
 
+[Acesso à demonstração](https://stocksharp.com/s/d2SoUcPP/)
+
 Registe uma aplicação de API na Tradovate e indique as respetivas credenciais nas definições do conector.
 
 - **Nome de utilizador** - o nome de utilizador da Tradovate.

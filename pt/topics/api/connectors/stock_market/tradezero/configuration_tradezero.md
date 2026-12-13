@@ -1,5 +1,7 @@
 # Configuração do conector TradeZero
 
+[Abrir uma conta](https://stocksharp.com/s/soPb5XEo/)
+
 Crie credenciais de API no portal da TradeZero e indique-as nas definições do conector.
 
 - **Chave** - o valor `TZ-API-KEY-ID`.

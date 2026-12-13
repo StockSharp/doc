@@ -1,5 +1,7 @@
 # コネクタ設定: StockData.org
 
+[アカウントを作成](https://stocksharp.com/s/idsFwJEs/)
+
 StockData.org に接続する前に、次のアダプタープロパティを設定します。この一覧は [StockDataOrgMessageAdapter](xref:StockSharp.StockDataOrg.StockDataOrgMessageAdapter) の実装で確認されています。
 
 ## 基本設定

@@ -1,5 +1,7 @@
 # Fireblocks コネクタ設定
 
+[API サンドボックス](https://stocksharp.com/s/abtSHQ4e/)
+
 サービスから発行された接続パラメーターをコネクター設定に指定します。
 
 ## 接続パラメーター

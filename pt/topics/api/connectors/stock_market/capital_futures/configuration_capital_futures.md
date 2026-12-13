@@ -1,5 +1,7 @@
 # Configuração do conector: Capital Futures
 
+[Abrir uma conta](https://stocksharp.com/s/Pi3qhWcp/)
+
 Instale o pacote de desenvolvimento oficial e indique o respetivo caminho, as credenciais e os restantes parâmetros de conexão.
 
 - `SdkPath` - caminho para um ficheiro ou diretório local.

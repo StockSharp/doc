@@ -1,5 +1,7 @@
 # Connector configuration: Nubra
 
+[Test access](https://stocksharp.com/s/XaolpfMe/)
+
 Configure the following properties before connecting to Nubra. The list is verified against [NubraMessageAdapter](xref:StockSharp.Nubra.NubraMessageAdapter).
 
 ## Basic settings

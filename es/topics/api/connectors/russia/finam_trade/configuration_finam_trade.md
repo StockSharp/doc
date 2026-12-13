@@ -1,5 +1,7 @@
 # Configuración del conector: API de negociación de Finam
 
+[Abrir una cuenta](https://stocksharp.com/s/rllj5u7s/)
+
 Configure las siguientes propiedades antes de conectarse a Finam. La lista se ha verificado con [FinamTradeMessageAdapter](xref:StockSharp.FinamTrade.FinamTradeMessageAdapter).
 
 ## Configuración básica

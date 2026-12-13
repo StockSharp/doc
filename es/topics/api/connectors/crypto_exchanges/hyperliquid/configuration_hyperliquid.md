@@ -1,5 +1,7 @@
 # Configuración Hyperliquid
 
+[Red de pruebas](https://stocksharp.com/s/KlhLScPI/)
+
 Para trabajar con el conector, especifique las credenciales de negociación a nivel de wallet.
 
 Configuración principal:

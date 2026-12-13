@@ -1,5 +1,7 @@
 # Configurações do conector Crypto.com
 
+[Abrir uma conta](https://stocksharp.com/s/kIE4pvHX/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

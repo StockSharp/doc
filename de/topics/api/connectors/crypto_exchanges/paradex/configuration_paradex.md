@@ -1,5 +1,7 @@
 # Paradex-Konfiguration
 
+[Testnetz](https://stocksharp.com/s/PZyXdk3J/)
+
 Um mit dem Connector zu arbeiten, geben Sie Ihre API-Zugangsdaten und die Starknet-Authentifizierungseinstellungen an.
 
 Wichtige Einstellungen:

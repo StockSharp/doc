@@ -1,5 +1,7 @@
 # Configuración del conector Bitso
 
+[Abrir una cuenta](https://stocksharp.com/s/uoY01Ev2/) · [Cuenta de prueba](https://stocksharp.com/s/QgkJKKeR/)
+
 Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
 
 ## Parámetros de conexión

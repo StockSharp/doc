@@ -1,5 +1,7 @@
 # Configuración del conector: Buda
 
+[Abrir una cuenta](https://stocksharp.com/s/SY8QDbRT/)
+
 Configure las siguientes propiedades antes de conectarse a Buda. La lista se ha verificado con [BudaMessageAdapter](xref:StockSharp.Buda.BudaMessageAdapter).
 
 ## Configuración básica

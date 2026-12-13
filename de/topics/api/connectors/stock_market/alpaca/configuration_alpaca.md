@@ -1,5 +1,7 @@
 # Konfiguration Alpaca
 
+[Konto eröffnen](https://stocksharp.com/s/KR0nsu5q/) · [Demohandel einrichten](https://stocksharp.com/s/3yWA3YGm/)
+
 Um mit dem Connector zu arbeiten, müssen im persönlichen Konto des Brokers **Schlüssel (API Key)** und **Geheimnis** erzeugt und in den Verbindungseinstellungen angegeben werden.
 
 > [!TIP]

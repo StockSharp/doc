@@ -1,5 +1,7 @@
 # Настройки коннектора: EXANTE
 
+[Как настроить демоторговлю](https://stocksharp.com/s/8FKxHYdx/)
+
 Перед подключением к EXANTE задайте перечисленные ниже свойства адаптера. Список проверен по реализации [ExanteMessageAdapter](xref:StockSharp.Exante.ExanteMessageAdapter).
 
 ## Основные настройки

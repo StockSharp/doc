@@ -1,5 +1,7 @@
 # Connector configuration: Daishin CYBOS Plus
 
+[Open an account](https://stocksharp.com/s/nXatriTe/)
+
 Prepare the provider's local gateway or client and specify the connection parameters.
 
 - `Account` - account or client identifier.

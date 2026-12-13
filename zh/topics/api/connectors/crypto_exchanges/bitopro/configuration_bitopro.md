@@ -1,5 +1,7 @@
 # 连接器配置：BitoPro
 
+[开立账户](https://stocksharp.com/s/qIfZa0tx/)
+
 连接 BitoPro 前，请配置以下适配器属性。该列表已根据 [BitoProMessageAdapter](xref:StockSharp.BitoPro.BitoProMessageAdapter) 的实现进行核对。
 
 ## 基本设置

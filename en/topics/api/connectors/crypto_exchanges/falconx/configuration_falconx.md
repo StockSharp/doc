@@ -1,5 +1,7 @@
 # FalconX Connector Settings
 
+[Request an account](https://stocksharp.com/s/HGTGJyGd/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

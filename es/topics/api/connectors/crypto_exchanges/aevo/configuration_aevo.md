@@ -1,5 +1,7 @@
 # Configuración del conector Aevo
 
+[Conectar una billetera](https://stocksharp.com/s/2487dVa5/) · [Red de pruebas](https://stocksharp.com/s/3PKooDro/)
+
 Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
 
 ## Parámetros de conexión

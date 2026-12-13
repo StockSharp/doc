@@ -1,5 +1,7 @@
 # Configuración del conector: eToro
 
+[Abrir una cuenta](https://stocksharp.com/s/28kRndyF/) · [Cuenta demo](https://stocksharp.com/s/qdwQ5IMn/)
+
 Obtenga las credenciales del proveedor e indique los parámetros de conexión.
 
 - `PublicApiKey` - credencial de autenticación.

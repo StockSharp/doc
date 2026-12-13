@@ -1,5 +1,7 @@
 # Configuración Digifinex
 
+[Abrir una cuenta](https://stocksharp.com/s/dYrjmKet/)
+
 Para trabajar con un conector, es necesario generar la **clave (API Key)** y el **secreto** en la cuenta personal de la bolsa y especificarlos en la configuración de conexión.
 
 > [!TIP]

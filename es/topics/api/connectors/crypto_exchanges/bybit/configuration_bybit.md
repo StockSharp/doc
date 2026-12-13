@@ -1,5 +1,7 @@
 # Configuración del conector ByBit
 
+[Abrir una cuenta](https://stocksharp.com/s/7obLhzla/) · [Cómo configurar las operaciones de prueba](https://stocksharp.com/s/1HeEnSIk/)
+
 Para trabajar con el conector, es necesario generar una **clave API** y un **secreto** en la cuenta personal de la bolsa y especificarlos al configurar la conexión.
 
 > [!TIP]

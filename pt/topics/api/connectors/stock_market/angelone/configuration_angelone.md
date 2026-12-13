@@ -1,5 +1,7 @@
 # Configuração do conector Angel One
 
+[Abrir uma conta](https://stocksharp.com/s/UUHj4wd4/)
+
 Obtenha as credenciais, os endereços dos servidores e os identificadores da conta necessários para a Angel One SmartAPI e indique as seguintes definições do conector.
 
 - **Nome de utilizador** - propriedade `Login`.

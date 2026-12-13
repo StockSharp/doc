@@ -1,5 +1,7 @@
 # Tradovate コネクタの設定
 
+[デモを利用](https://stocksharp.com/s/d2SoUcPP/)
+
 Tradovate で API アプリケーションを登録し、その認証情報をコネクタの設定に指定します。
 
 - **ユーザー名** - Tradovate のユーザー名。

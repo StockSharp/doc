@@ -1,5 +1,7 @@
 # Foxbit 配置
 
+[开立账户](https://stocksharp.com/s/uqdnJefl/)
+
 请在连接器设置中填写服务提供的连接参数。
 
 ## 连接参数

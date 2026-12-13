@@ -1,5 +1,7 @@
 # Connector-Konfiguration: DNSE
 
+[Konto eröffnen](https://stocksharp.com/s/wPaZWD9j/)
+
 Konfigurieren Sie vor der Verbindung mit DNSE die folgenden Adaptereigenschaften. Die Liste wurde anhand von [DnseMessageAdapter](xref:StockSharp.Dnse.DnseMessageAdapter) geprüft.
 
 ## Grundeinstellungen

@@ -1,5 +1,7 @@
 ﻿# Configuration LMAX
 
+[Open an account](https://stocksharp.com/s/RH2m7NAk/) · [Demo account](https://stocksharp.com/s/eWUIlQXt/)
+
 The interaction mechanism is shown in this figure: 
 
 ![LMaxTrader](../../../../../images/lmax-trader.png)

@@ -1,5 +1,7 @@
 # Phillip POEMS の設定
 
+[口座を開設](https://stocksharp.com/s/xF2J8z1Z/)
+
 サービスから発行された接続パラメーターをコネクター設定に指定します。
 
 ## 接続パラメーター

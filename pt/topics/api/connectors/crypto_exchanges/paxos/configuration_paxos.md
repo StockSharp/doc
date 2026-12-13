@@ -1,5 +1,7 @@
 # Configurações do conector Paxos
 
+[Ambiente de testes da API](https://stocksharp.com/s/Yb53hsHg/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

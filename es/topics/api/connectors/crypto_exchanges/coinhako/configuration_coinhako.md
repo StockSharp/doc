@@ -1,5 +1,7 @@
 # Configuración del conector Coinhako
 
+[Cómo abrir una cuenta](https://stocksharp.com/s/XZzQUKIg/)
+
 Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
 
 ## Parámetros de conexión

@@ -1,5 +1,7 @@
 # Configurações do conector Deepcoin
 
+[Abrir uma conta](https://stocksharp.com/s/2BN0TgQO/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

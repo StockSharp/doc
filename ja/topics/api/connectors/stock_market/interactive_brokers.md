@@ -6,6 +6,8 @@
 
 ## TWS Interactive Brokers の設定
 
+[口座を開設](https://stocksharp.com/s/fv5vDiv8/) · [試用を申し込む](https://stocksharp.com/s/qqB74WvL/)
+
 1. 他のプログラム ([S#](../../../api.md) 上の取引アルゴリズムなど) からの接続を許可する必要があります。これを行うには、設定メニュー "File -\> Global configuration..." を開きます。新しいウィンドウで "Configuration -\> API -\> Settings" を選択します。
 
    ![Interactive Brokers 設定](../../../../images/interactive-brokers-settings.png)

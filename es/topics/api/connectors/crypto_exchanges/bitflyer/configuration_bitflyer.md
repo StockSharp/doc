@@ -1,5 +1,7 @@
 # Configuración del conector bitFlyer
 
+[Abrir una cuenta](https://stocksharp.com/s/Y08Qgk6r/)
+
 Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
 
 ## Parámetros de conexión

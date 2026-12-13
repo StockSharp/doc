@@ -1,5 +1,7 @@
 # Configuración del conector NinjaTrader
 
+[Cuenta demo](https://stocksharp.com/s/mUzs2c3S/)
+
 Obtenga las credenciales, direcciones de servidores e identificadores de cuenta necesarios para API REST y WebSocket de NinjaTrader y especifique los siguientes ajustes del conector.
 
 - **Nombre de usuario** - propiedad `Login`.

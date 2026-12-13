@@ -1,5 +1,7 @@
 # 连接器配置：DNSE
 
+[开立账户](https://stocksharp.com/s/wPaZWD9j/)
+
 连接 DNSE 前，请配置以下适配器属性。该列表已根据 [DnseMessageAdapter](xref:StockSharp.Dnse.DnseMessageAdapter) 的实现进行核对。
 
 ## 基本设置

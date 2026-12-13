@@ -1,5 +1,7 @@
 # Connector configuration: CoinSpot
 
+[Open an account](https://stocksharp.com/s/8F4dVakr/)
+
 Configure the following properties before connecting to CoinSpot. The list is verified against [CoinSpotMessageAdapter](xref:StockSharp.CoinSpot.CoinSpotMessageAdapter).
 
 ## Basic settings

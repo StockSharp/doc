@@ -1,5 +1,7 @@
 # BTC Markets Connector Settings
 
+[Open an account](https://stocksharp.com/s/1Eilfs3F/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

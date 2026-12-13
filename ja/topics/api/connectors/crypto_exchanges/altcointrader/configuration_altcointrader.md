@@ -1,5 +1,7 @@
 # コネクタ設定: AltCoinTrader
 
+[口座を開設](https://stocksharp.com/s/Q7A8BSyH/)
+
 AltCoinTrader に接続する前に、次のアダプタープロパティを設定します。この一覧は [AltCoinTraderMessageAdapter](xref:StockSharp.AltCoinTrader.AltCoinTraderMessageAdapter) の実装で確認されています。
 
 ## 基本設定

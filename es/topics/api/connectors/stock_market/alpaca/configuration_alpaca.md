@@ -1,5 +1,7 @@
 # Configuración Alpaca
 
+[Abrir una cuenta](https://stocksharp.com/s/KR0nsu5q/) · [Cómo configurar las operaciones de prueba](https://stocksharp.com/s/3yWA3YGm/)
+
 Para trabajar con un conector, es necesario generar **clave (API Key)** y **secreto** en la cuenta personal del bróker y especificarlos en la configuración de conexión.
 
 > [!TIP]

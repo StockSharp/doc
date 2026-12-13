@@ -1,5 +1,7 @@
 # Connector configuration: Fubon Neo
 
+[Open an account](https://stocksharp.com/s/KliIYGvF/)
+
 Install the official client SDK and specify its path, credentials, and other connection parameters.
 
 - `SdkPath` - path to a local file or directory.

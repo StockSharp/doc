@@ -1,5 +1,7 @@
 # Connector configuration: Coincall
 
+[Open an account](https://stocksharp.com/s/5EP7oLay/)
+
 Configure the following properties before connecting to Coincall. The list is verified against [CoincallMessageAdapter](xref:StockSharp.Coincall.CoincallMessageAdapter).
 
 ## Basic settings

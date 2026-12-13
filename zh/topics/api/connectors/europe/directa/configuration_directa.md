@@ -1,5 +1,7 @@
 # 连接器配置：Directa
 
+[开立账户](https://stocksharp.com/s/eJkrV0Of/)
+
 连接 Directa 前，请配置以下适配器属性。该列表已根据 [DirectaMessageAdapter](xref:StockSharp.Directa.DirectaMessageAdapter) 的实现进行核对。
 
 ## 基本设置

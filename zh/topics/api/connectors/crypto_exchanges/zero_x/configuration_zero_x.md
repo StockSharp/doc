@@ -1,5 +1,7 @@
 # 连接器配置：0x
 
+[注册账号](https://stocksharp.com/s/ruNcTqxu/)
+
 连接 0x 前，请配置以下适配器属性。该列表已根据 [ZeroXMessageAdapter](xref:StockSharp.ZeroX.ZeroXMessageAdapter) 的实现进行核对。
 
 ## 基本设置

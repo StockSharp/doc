@@ -1,5 +1,7 @@
 # ApeX Omni-Connector-Einstellungen
 
+[Wallet verbinden](https://stocksharp.com/s/WKR66xTg/) · [Testnetz](https://stocksharp.com/s/FvoJrqLX/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

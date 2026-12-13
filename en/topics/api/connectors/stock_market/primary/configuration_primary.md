@@ -1,5 +1,7 @@
 # Connector configuration: Primary
 
+[reMarkets test account](https://stocksharp.com/s/NznWbIKq/)
+
 Configure the following properties before connecting to Primary. The list is verified against [PrimaryMessageAdapter](xref:StockSharp.Primary.PrimaryMessageAdapter).
 
 ## Basic settings

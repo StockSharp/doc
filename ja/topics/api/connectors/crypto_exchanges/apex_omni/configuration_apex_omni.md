@@ -1,5 +1,7 @@
 # ApeX Omni コネクタ設定
 
+[ウォレットを接続](https://stocksharp.com/s/WKR66xTg/) · [テストネット](https://stocksharp.com/s/FvoJrqLX/)
+
 サービスから発行された接続パラメーターをコネクター設定に指定します。
 
 ## 接続パラメーター

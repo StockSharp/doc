@@ -1,5 +1,7 @@
 # コネクターの設定: Alice Blue
 
+[口座を開設](https://stocksharp.com/s/IYAZelwe/)
+
 プロバイダーから認証情報を取得し、接続パラメーターを指定します。
 
 - `UserId` - 口座またはクライアントの識別子です。

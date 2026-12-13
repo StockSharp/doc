@@ -1,5 +1,7 @@
 # Настройки коннектора Transaq
 
+[Открыть счёт](https://stocksharp.com/s/rllj5u7s/) · [Тестовый доступ](https://stocksharp.com/s/hwEJpJTc/)
+
 Механизм взаимодействия показан на рисунке: 
 
 ![Снимок экрана: Настройки коннектора Transaq](../../../../../images/transaq-trader.png)

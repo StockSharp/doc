@@ -1,5 +1,7 @@
 # Bitso コネクタ設定
 
+[口座を開設](https://stocksharp.com/s/uoY01Ev2/) · [テスト口座](https://stocksharp.com/s/QgkJKKeR/)
+
 サービスから発行された接続パラメーターをコネクター設定に指定します。
 
 ## 接続パラメーター

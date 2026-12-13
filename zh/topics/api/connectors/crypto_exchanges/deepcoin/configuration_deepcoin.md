@@ -1,5 +1,7 @@
 # Deepcoin 配置
 
+[开立账户](https://stocksharp.com/s/2BN0TgQO/)
+
 请在连接器设置中填写服务提供的连接参数。
 
 ## 连接参数

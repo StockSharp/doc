@@ -1,5 +1,7 @@
 # Konfiguration Marketstack
 
+[Konto erstellen](https://stocksharp.com/s/MS6MrpRW/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

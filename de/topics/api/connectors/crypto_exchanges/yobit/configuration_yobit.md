@@ -1,5 +1,7 @@
 # Yobit-Konfiguration
 
+[Konto eröffnen](https://stocksharp.com/s/FhmT1OGw/)
+
 Um mit dem Connector zu arbeiten, müssen Sie im persönlichen Konto der Börse **Schlüssel (API Key)** und **Geheimnis** erzeugen und diese in den Verbindungseinstellungen angeben.
 
 > [!TIP]

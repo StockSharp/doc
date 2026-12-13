@@ -1,5 +1,7 @@
 # コネクタ設定: 0x
 
+[アカウントを作成](https://stocksharp.com/s/ruNcTqxu/)
+
 0x に接続する前に、次のアダプタープロパティを設定します。この一覧は [ZeroXMessageAdapter](xref:StockSharp.ZeroX.ZeroXMessageAdapter) の実装で確認されています。
 
 ## 基本設定

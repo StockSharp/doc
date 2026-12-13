@@ -1,5 +1,7 @@
 # コネクタ設定: Delta Exchange India
 
+[口座を開設](https://stocksharp.com/s/xXeFLlV0/) · [テストネット](https://stocksharp.com/s/vAXjoO1x/)
+
 Delta Exchange India に接続する前に、次のアダプタープロパティを設定します。この一覧は [DeltaExchangeIndiaMessageAdapter](xref:StockSharp.DeltaExchangeIndia.DeltaExchangeIndiaMessageAdapter) の実装で確認されています。
 
 ## 基本設定

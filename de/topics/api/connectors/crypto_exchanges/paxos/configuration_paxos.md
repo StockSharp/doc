@@ -1,5 +1,7 @@
 # Paxos-Connector-Einstellungen
 
+[API-Testumgebung](https://stocksharp.com/s/Yb53hsHg/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

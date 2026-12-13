@@ -1,5 +1,7 @@
 # Настройки коннектора: Marketaux
 
+[Зарегистрироваться](https://stocksharp.com/s/exwcgq9Z/)
+
 Перед подключением к Marketaux задайте перечисленные ниже свойства адаптера. Список проверен по реализации [MarketauxMessageAdapter](xref:StockSharp.Marketaux.MarketauxMessageAdapter).
 
 ## Основные настройки

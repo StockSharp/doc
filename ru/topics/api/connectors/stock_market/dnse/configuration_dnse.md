@@ -1,5 +1,7 @@
 # Настройки коннектора: DNSE
 
+[Открыть счёт](https://stocksharp.com/s/wPaZWD9j/)
+
 Перед подключением к DNSE задайте перечисленные ниже свойства адаптера. Список проверен по реализации [DnseMessageAdapter](xref:StockSharp.Dnse.DnseMessageAdapter).
 
 ## Основные настройки

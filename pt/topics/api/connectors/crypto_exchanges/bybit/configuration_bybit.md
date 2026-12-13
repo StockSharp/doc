@@ -1,5 +1,7 @@
 # Definições do conector ByBit
 
+[Abrir uma conta](https://stocksharp.com/s/7obLhzla/) · [Como configurar operações simuladas](https://stocksharp.com/s/1HeEnSIk/)
+
 Para trabalhar com o conector, é necessário gerar uma **chave API** e um **segredo** na conta pessoal da bolsa e especificá-los ao configurar a ligação.
 
 > [!TIP]

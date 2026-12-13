@@ -1,5 +1,7 @@
 # Foxbit-Connector-Einstellungen
 
+[Konto eröffnen](https://stocksharp.com/s/uqdnJefl/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

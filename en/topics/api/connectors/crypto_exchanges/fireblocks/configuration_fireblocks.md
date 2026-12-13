@@ -1,5 +1,7 @@
 # Fireblocks Connector Settings
 
+[API sandbox](https://stocksharp.com/s/abtSHQ4e/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

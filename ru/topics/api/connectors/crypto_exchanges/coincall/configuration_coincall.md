@@ -1,5 +1,7 @@
 # Настройки коннектора: Coincall
 
+[Открыть счёт](https://stocksharp.com/s/5EP7oLay/)
+
 Перед подключением к Coincall задайте перечисленные ниже свойства адаптера. Список проверен по реализации [CoincallMessageAdapter](xref:StockSharp.Coincall.CoincallMessageAdapter).
 
 ## Основные настройки

@@ -1,5 +1,7 @@
 # Connector-Konfiguration: Primary
 
+[reMarkets-Testkonto](https://stocksharp.com/s/NznWbIKq/)
+
 Konfigurieren Sie vor der Verbindung mit Primary die folgenden Adaptereigenschaften. Die Liste wurde anhand von [PrimaryMessageAdapter](xref:StockSharp.Primary.PrimaryMessageAdapter) geprüft.
 
 ## Grundeinstellungen

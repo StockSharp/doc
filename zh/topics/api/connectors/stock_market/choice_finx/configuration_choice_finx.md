@@ -1,5 +1,7 @@
 # 连接器配置：Choice FinX
 
+[开立账户](https://stocksharp.com/s/W8SWrgs4/)
+
 连接 Choice FinX 前，请配置以下适配器属性。该列表已根据 [ChoiceFinXMessageAdapter](xref:StockSharp.ChoiceFinX.ChoiceFinXMessageAdapter) 的实现进行核对。
 
 ## 基本设置

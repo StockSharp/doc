@@ -1,5 +1,7 @@
 # Configuration Marketstack
 
+[Create an account](https://stocksharp.com/s/MS6MrpRW/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

@@ -1,5 +1,7 @@
 # Connector-Konfiguration: StockData.org
 
+[Konto erstellen](https://stocksharp.com/s/idsFwJEs/)
+
 Konfigurieren Sie vor der Verbindung mit StockData.org die folgenden Adaptereigenschaften. Die Liste wurde anhand von [StockDataOrgMessageAdapter](xref:StockSharp.StockDataOrg.StockDataOrgMessageAdapter) geprüft.
 
 ## Grundeinstellungen

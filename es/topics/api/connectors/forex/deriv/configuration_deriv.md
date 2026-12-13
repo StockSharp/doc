@@ -1,5 +1,7 @@
 # Configuración del conector: Deriv
 
+[Abrir una cuenta](https://stocksharp.com/s/eJoATgG9/) · [Cómo configurar las operaciones de prueba](https://stocksharp.com/s/SGwMiFUw/)
+
 Cree un token de Deriv e indique los parámetros de conexión.
 
 - `Token` - token de acceso personal o de OAuth. Obligatorio para las operaciones protegidas.

@@ -1,5 +1,7 @@
 # コネクタ設定: BCS
 
+[口座を開設](https://stocksharp.com/s/urfYrr0e/)
+
 BCS に接続する前に、次のアダプタープロパティを設定します。この一覧は [BcsMessageAdapter](xref:StockSharp.Bcs.BcsMessageAdapter) の実装で確認されています。
 
 ## 基本設定

@@ -1,5 +1,7 @@
 # Configurações do conector Fireblocks
 
+[Ambiente de testes da API](https://stocksharp.com/s/abtSHQ4e/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

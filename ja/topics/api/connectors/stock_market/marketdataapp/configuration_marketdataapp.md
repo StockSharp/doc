@@ -1,5 +1,7 @@
 # コネクタ設定: MarketData.app
 
+[無料アカウントについて](https://stocksharp.com/s/FFVONczt/)
+
 MarketData.app に接続する前に、次のアダプタープロパティを設定します。この一覧は [MarketDataAppMessageAdapter](xref:StockSharp.MarketDataApp.MarketDataAppMessageAdapter) の実装で確認されています。
 
 ## 基本設定

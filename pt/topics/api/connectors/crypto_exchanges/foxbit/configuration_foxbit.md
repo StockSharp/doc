@@ -1,5 +1,7 @@
 # Configurações do conector Foxbit
 
+[Abrir uma conta](https://stocksharp.com/s/uqdnJefl/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

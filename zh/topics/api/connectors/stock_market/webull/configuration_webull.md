@@ -1,5 +1,7 @@
 # Webull 连接器配置
 
+[模拟账户](https://stocksharp.com/s/ePFlyE9l/)
+
 在 [Webull OpenAPI](https://developer.webull.com/apis/docs/) 中创建应用程序并获取认证信息。
 
 - **访问密钥** — Webull OpenAPI 应用程序密钥。

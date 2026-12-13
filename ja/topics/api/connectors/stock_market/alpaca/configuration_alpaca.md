@@ -1,5 +1,7 @@
 # Alpaca の設定
 
+[口座を開設](https://stocksharp.com/s/KR0nsu5q/) · [デモ取引の設定方法](https://stocksharp.com/s/3yWA3YGm/)
+
 コネクタを使用するには、ブローカーの個人アカウントで **キー（API Key）** と **シークレット** を生成し、接続設定でそれらを指定する必要があります。
 
 > [!TIP]

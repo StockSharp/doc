@@ -1,5 +1,7 @@
 # GRVT 配置
 
+[测试网](https://stocksharp.com/s/oqqHcvBG/)
+
 请在连接器设置中填写服务提供的连接参数。
 
 ## 连接参数

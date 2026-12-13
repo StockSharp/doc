@@ -1,5 +1,7 @@
 # Настройки коннектора: CoinTR
 
+[Открыть счёт](https://stocksharp.com/s/3Enf9TZt/)
+
 Перед подключением к CoinTR задайте перечисленные ниже свойства адаптера. Список проверен по реализации [CoinTRMessageAdapter](xref:StockSharp.CoinTR.CoinTRMessageAdapter).
 
 ## Основные настройки

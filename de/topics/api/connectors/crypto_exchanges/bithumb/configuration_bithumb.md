@@ -1,5 +1,7 @@
 # Konfiguration Bithumb
 
+[Konto eröffnen](https://stocksharp.com/s/msBXH7ii/)
+
 Um mit einem Connector zu arbeiten, müssen im persönlichen Konto der Börse **Schlüssel (API Key)** und **Geheimnis** generiert und in den Verbindungseinstellungen angegeben werden.
 
 > [!TIP]

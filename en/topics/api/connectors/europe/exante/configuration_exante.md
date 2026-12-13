@@ -1,5 +1,7 @@
 # Connector configuration: EXANTE
 
+[How to set up demo trading](https://stocksharp.com/s/8FKxHYdx/)
+
 Configure the following properties before connecting to EXANTE. The list is verified against [ExanteMessageAdapter](xref:StockSharp.Exante.ExanteMessageAdapter).
 
 ## Basic settings

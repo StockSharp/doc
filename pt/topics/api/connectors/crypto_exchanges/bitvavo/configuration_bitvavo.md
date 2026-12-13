@@ -1,5 +1,7 @@
 # Configurações do conector Bitvavo
 
+[Como abrir uma conta](https://stocksharp.com/s/vPUSgSBc/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

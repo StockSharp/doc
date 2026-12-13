@@ -1,5 +1,7 @@
 # Connector-Konfiguration: BitoPro
 
+[Konto eröffnen](https://stocksharp.com/s/qIfZa0tx/)
+
 Konfigurieren Sie vor der Verbindung mit BitoPro die folgenden Adaptereigenschaften. Die Liste wurde anhand von [BitoProMessageAdapter](xref:StockSharp.BitoPro.BitoProMessageAdapter) geprüft.
 
 ## Grundeinstellungen

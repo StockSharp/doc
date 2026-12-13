@@ -1,5 +1,7 @@
 # Bitpanda Fusion コネクタ設定
 
+[口座を開設](https://stocksharp.com/s/zp3ZuiyH/)
+
 サービスから発行された接続パラメーターをコネクター設定に指定します。
 
 ## 接続パラメーター

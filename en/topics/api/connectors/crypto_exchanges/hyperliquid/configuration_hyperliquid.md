@@ -1,5 +1,7 @@
 # Configuration Hyperliquid
 
+[Testnet](https://stocksharp.com/s/KlhLScPI/)
+
 To work with the connector, specify wallet-level trading credentials.
 
 Main settings:

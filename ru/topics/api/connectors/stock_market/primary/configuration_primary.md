@@ -1,5 +1,7 @@
 # Настройки коннектора: Primary
 
+[Тестовый счёт reMarkets](https://stocksharp.com/s/NznWbIKq/)
+
 Перед подключением к Primary задайте перечисленные ниже свойства адаптера. Список проверен по реализации [PrimaryMessageAdapter](xref:StockSharp.Primary.PrimaryMessageAdapter).
 
 ## Основные настройки

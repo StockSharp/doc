@@ -1,5 +1,7 @@
 # Configuração do conector: Bigul
 
+[Abrir uma conta](https://stocksharp.com/s/OVPHkSWb/)
+
 Configure as propriedades a seguir antes de se conectar ao Bigul. A lista foi verificada com [BigulMessageAdapter](xref:StockSharp.Bigul.BigulMessageAdapter).
 
 ## Configurações básicas

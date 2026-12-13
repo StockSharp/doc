@@ -1,5 +1,7 @@
 # NinjaTrader connector configuration
 
+[Demo account](https://stocksharp.com/s/mUzs2c3S/)
+
 Obtain the credentials, endpoints, and account identifiers required by NinjaTrader REST and WebSocket APIs, then specify the following connector settings.
 
 - **Login** - property `Login`.

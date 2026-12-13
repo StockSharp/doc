@@ -1,5 +1,7 @@
 # Connector-Konfiguration: EXANTE
 
+[Demohandel einrichten](https://stocksharp.com/s/8FKxHYdx/)
+
 Konfigurieren Sie vor der Verbindung mit EXANTE die folgenden Adaptereigenschaften. Die Liste wurde anhand von [ExanteMessageAdapter](xref:StockSharp.Exante.ExanteMessageAdapter) geprüft.
 
 ## Grundeinstellungen

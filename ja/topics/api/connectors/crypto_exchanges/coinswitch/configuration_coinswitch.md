@@ -1,5 +1,7 @@
 # コネクタ設定: CoinSwitch PRO
 
+[口座を開設](https://stocksharp.com/s/ubyqsRTS/)
+
 CoinSwitch PRO に接続する前に、次のアダプタープロパティを設定します。この一覧は [CoinSwitchMessageAdapter](xref:StockSharp.CoinSwitch.CoinSwitchMessageAdapter) の実装で確認されています。
 
 ## 基本設定

@@ -1,5 +1,7 @@
 # Bitvavo Connector Settings
 
+[How to open an account](https://stocksharp.com/s/vPUSgSBc/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

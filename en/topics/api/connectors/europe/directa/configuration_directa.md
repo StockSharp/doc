@@ -1,5 +1,7 @@
 # Connector configuration: Directa
 
+[Open an account](https://stocksharp.com/s/eJkrV0Of/)
+
 Configure the following properties before connecting to Directa. The list is verified against [DirectaMessageAdapter](xref:StockSharp.Directa.DirectaMessageAdapter).
 
 ## Basic settings

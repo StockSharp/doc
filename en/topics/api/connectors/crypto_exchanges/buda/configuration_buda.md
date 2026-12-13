@@ -1,5 +1,7 @@
 # Connector configuration: Buda
 
+[Open an account](https://stocksharp.com/s/SY8QDbRT/)
+
 Configure the following properties before connecting to Buda. The list is verified against [BudaMessageAdapter](xref:StockSharp.Buda.BudaMessageAdapter).
 
 ## Basic settings

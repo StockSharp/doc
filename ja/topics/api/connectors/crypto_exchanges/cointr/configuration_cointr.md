@@ -1,5 +1,7 @@
 # コネクタ設定: CoinTR
 
+[口座を開設](https://stocksharp.com/s/3Enf9TZt/)
+
 CoinTR に接続する前に、次のアダプタープロパティを設定します。この一覧は [CoinTRMessageAdapter](xref:StockSharp.CoinTR.CoinTRMessageAdapter) の実装で確認されています。
 
 ## 基本設定

@@ -1,5 +1,7 @@
 # IG Markets コネクタの設定
 
+[デモ口座](https://stocksharp.com/s/A9xXGw8l/)
+
 IG REST・ストリーミング API に必要な認証情報、サーバーアドレス、口座識別子を取得し、次のコネクタ設定を指定します。
 
 - **API キー** - プロパティ `ApiKey`。

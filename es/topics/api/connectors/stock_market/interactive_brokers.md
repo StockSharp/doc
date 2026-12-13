@@ -6,6 +6,8 @@ Antes de escribir robots de negociación para esta plataforma, lea los enlaces e
 
 ## Configuración de TWS Interactive Brokers
 
+[Abrir una cuenta](https://stocksharp.com/s/fv5vDiv8/) · [Solicitar acceso de prueba](https://stocksharp.com/s/qqB74WvL/)
+
 1. Debe permitir conexiones desde otros programas (por ejemplo, el algoritmo de negociación en [S#](../../../api.md)). Para ello, abra el menú de configuración "File -\> Global configuration...". Seleccione "Configuration -\> API -\> Settings" en la nueva ventana:
 
    ![Configuración de Interactive Brokers](../../../../images/interactive-brokers-settings.png)

@@ -1,5 +1,7 @@
 # 连接器配置：comdirect
 
+[开立账户](https://stocksharp.com/s/Q0DryHq5/)
+
 连接 comdirect 前，请配置以下适配器属性。该列表已根据 [ComdirectMessageAdapter](xref:StockSharp.Comdirect.ComdirectMessageAdapter) 的实现进行核对。
 
 ## 基本设置

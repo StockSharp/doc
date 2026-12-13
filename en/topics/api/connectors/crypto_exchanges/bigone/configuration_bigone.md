@@ -1,5 +1,7 @@
 # Connector configuration: BigONE
 
+[Open an account](https://stocksharp.com/s/HbilsyLb/)
+
 Configure the following properties before connecting to BigONE. The list is verified against [BigOneMessageAdapter](xref:StockSharp.BigOne.BigOneMessageAdapter).
 
 ## Basic settings

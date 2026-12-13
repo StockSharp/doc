@@ -1,5 +1,7 @@
 # コネクタ設定: comdirect
 
+[口座を開設](https://stocksharp.com/s/Q0DryHq5/)
+
 comdirect に接続する前に、次のアダプタープロパティを設定します。この一覧は [ComdirectMessageAdapter](xref:StockSharp.Comdirect.ComdirectMessageAdapter) の実装で確認されています。
 
 ## 基本設定

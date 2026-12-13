@@ -1,5 +1,7 @@
 # Настройки коннектора Webull
 
+[Демосчёт](https://stocksharp.com/s/ePFlyE9l/)
+
 Для работы с коннектором создайте приложение в [Webull OpenAPI](https://developer.webull.com/apis/docs/) и получите его учетные данные.
 
 - **Ключ** (`Key`) — ключ приложения Webull OpenAPI.

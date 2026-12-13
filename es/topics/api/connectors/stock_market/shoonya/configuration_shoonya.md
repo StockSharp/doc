@@ -1,5 +1,7 @@
 # Configuración del conector: Shoonya
 
+[Abrir una cuenta](https://stocksharp.com/s/cqR039S0/)
+
 Obtenga las credenciales del proveedor e indique los parámetros de conexión.
 
 - `UserId` - identificador de cuenta o cliente.

@@ -1,5 +1,7 @@
 # Configuração do conector: EXANTE
 
+[Como configurar operações simuladas](https://stocksharp.com/s/8FKxHYdx/)
+
 Configure as propriedades a seguir antes de se conectar ao EXANTE. A lista foi verificada com [ExanteMessageAdapter](xref:StockSharp.Exante.ExanteMessageAdapter).
 
 ## Configurações básicas

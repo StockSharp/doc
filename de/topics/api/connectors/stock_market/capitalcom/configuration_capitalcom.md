@@ -1,5 +1,7 @@
 # Connector-Konfiguration: Capital.com
 
+[Konto eröffnen](https://stocksharp.com/s/6zdwiDtw/) · [Demozugang](https://stocksharp.com/s/PY9XgUh3/)
+
 Beziehen Sie die Zugangsdaten vom Anbieter und geben Sie die Verbindungsparameter an.
 
 - `ApiKey` - Zugangsdaten für die Authentifizierung.

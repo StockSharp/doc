@@ -1,5 +1,7 @@
 # Connector configuration: DukasCopy JForex
 
+[Open an account](https://stocksharp.com/s/6ioTwkqT/) · [Demo account](https://stocksharp.com/s/4FbVNw0g/)
+
 Build the included Maven bridge with the official JForex SDK, or start a compatible bridge as a separate local process, and specify the connection parameters.
 
 - `Login` - account or client identifier.

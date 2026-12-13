@@ -1,5 +1,7 @@
 # Configuración del conector Bitget
 
+[Cómo configurar las operaciones de prueba](https://stocksharp.com/s/Ot8OFwDI/)
+
 Para trabajar con el conector, es necesario generar una **clave API** y un **secreto** en la cuenta personal de la bolsa y especificarlos al configurar la conexión.
 
 > [!TIP]

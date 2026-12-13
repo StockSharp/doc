@@ -1,5 +1,7 @@
 # Configuração do conector: BtcTurk
 
+[Abrir uma conta](https://stocksharp.com/s/H8dHf99t/)
+
 Configure as propriedades a seguir antes de se conectar ao BtcTurk. A lista foi verificada com [BtcTurkMessageAdapter](xref:StockSharp.BtcTurk.BtcTurkMessageAdapter).
 
 ## Configurações básicas

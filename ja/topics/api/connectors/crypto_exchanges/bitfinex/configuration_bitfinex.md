@@ -1,5 +1,7 @@
 # Bitfinex の設定
 
+[口座を開設](https://stocksharp.com/s/Z7rcobHP/) · [デモ取引の設定方法](https://stocksharp.com/s/U12YjBAB/)
+
 コネクタを使用するには、取引所の個人アカウントで **キー（API Key）** と **シークレット** を生成し、それらを接続設定で指定する必要があります。
 
 > [!TIP]

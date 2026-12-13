@@ -1,5 +1,7 @@
 # Konfiguration HitBTC
 
+[Anleitung zur Kontoeröffnung](https://stocksharp.com/s/FyrEbwTa/) · [Demohandel einrichten](https://stocksharp.com/s/3DUpb4lj/)
+
 Für die Arbeit mit dem Connector müssen im persönlichen Konto der Börse der **Schlüssel (API Key)** und das **Geheimnis** generiert und anschließend in den Verbindungseinstellungen angegeben werden.
 
 > [!TIP]

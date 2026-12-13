@@ -1,5 +1,7 @@
 # Configuración TradeLocker
 
+[Cómo crear un perfil](https://stocksharp.com/s/bR9asH1w/)
+
 Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
 
 ## Parámetros de conexión

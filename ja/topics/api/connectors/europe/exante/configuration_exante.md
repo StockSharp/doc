@@ -1,5 +1,7 @@
 # コネクタ設定: EXANTE
 
+[デモ取引の設定方法](https://stocksharp.com/s/8FKxHYdx/)
+
 EXANTE に接続する前に、次のアダプタープロパティを設定します。この一覧は [ExanteMessageAdapter](xref:StockSharp.Exante.ExanteMessageAdapter) の実装で確認されています。
 
 ## 基本設定

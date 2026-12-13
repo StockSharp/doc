@@ -1,5 +1,7 @@
 # 连接器配置: Databento
 
+[注册账号](https://stocksharp.com/s/mvw6S4mz/)
+
 从服务提供商获取身份验证凭据，并指定连接参数。
 
 - `Key` - 身份验证凭据。

@@ -1,5 +1,7 @@
 # Paradex 配置
 
+[测试网](https://stocksharp.com/s/PZyXdk3J/)
+
 要使用连接器，请指定您的 API 凭据和 Starknet 身份验证设置。
 
 主要设置：

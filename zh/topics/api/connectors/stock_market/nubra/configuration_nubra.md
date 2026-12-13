@@ -1,5 +1,7 @@
 # 连接器配置：Nubra
 
+[测试环境接入](https://stocksharp.com/s/XaolpfMe/)
+
 连接 Nubra 前，请配置以下适配器属性。该列表已根据 [NubraMessageAdapter](xref:StockSharp.Nubra.NubraMessageAdapter) 的实现进行核对。
 
 ## 基本设置

@@ -6,6 +6,8 @@
 
 ## Настройка TWS Interactive Brokers
 
+[Открыть счёт](https://stocksharp.com/s/fv5vDiv8/) · [Получить пробный доступ](https://stocksharp.com/s/qqB74WvL/)
+
 1. Необходимо разрешить подключения от других программ (такие как торговый робот на [S\#](../../../api.md)). Для этого нужно открыть настройки через меню "File \-\> Global configuration...". В новом окне выбрать "Configuration \-\> API \-\> Settings":
 
    ![Настройки Interactive Brokers](../../../../images/interactive-brokers-settings.png)

@@ -1,5 +1,7 @@
 # コネクタ設定: Marketaux
 
+[アカウントを作成](https://stocksharp.com/s/exwcgq9Z/)
+
 Marketaux に接続する前に、次のアダプタープロパティを設定します。この一覧は [MarketauxMessageAdapter](xref:StockSharp.Marketaux.MarketauxMessageAdapter) の実装で確認されています。
 
 ## 基本設定

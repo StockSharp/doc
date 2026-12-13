@@ -1,5 +1,7 @@
 # Connector-Konfiguration: Fubon Neo
 
+[Konto eröffnen](https://stocksharp.com/s/KliIYGvF/)
+
 Installieren Sie das offizielle Entwicklerpaket und geben Sie dessen Pfad, die Zugangsdaten und die weiteren Verbindungsparameter an.
 
 - `SdkPath` - Pfad zu einer lokalen Datei oder einem Verzeichnis.

@@ -1,5 +1,7 @@
 # コネクタ設定: DNSE
 
+[口座を開設](https://stocksharp.com/s/wPaZWD9j/)
+
 DNSE に接続する前に、次のアダプタープロパティを設定します。この一覧は [DnseMessageAdapter](xref:StockSharp.Dnse.DnseMessageAdapter) の実装で確認されています。
 
 ## 基本設定

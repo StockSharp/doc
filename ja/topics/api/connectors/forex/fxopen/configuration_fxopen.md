@@ -1,5 +1,7 @@
 # コネクタ設定: FXOpen TickTrader
 
+[口座を開設](https://stocksharp.com/s/GS9mvutM/) · [デモ取引の設定方法](https://stocksharp.com/s/kRfE0IJg/)
+
 FXOpen Web API トークンを作成し、接続パラメーターを指定します。
 
 - `WebApiId` - Web API トークン ID。

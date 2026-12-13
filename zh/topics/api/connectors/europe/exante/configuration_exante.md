@@ -1,5 +1,7 @@
 # 连接器配置：EXANTE
 
+[如何设置模拟交易](https://stocksharp.com/s/8FKxHYdx/)
+
 连接 EXANTE 前，请配置以下适配器属性。该列表已根据 [ExanteMessageAdapter](xref:StockSharp.Exante.ExanteMessageAdapter) 的实现进行核对。
 
 ## 基本设置

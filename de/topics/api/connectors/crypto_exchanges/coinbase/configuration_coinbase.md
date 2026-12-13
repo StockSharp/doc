@@ -1,5 +1,7 @@
 # Konfiguration Coinbase
 
+[Konto eröffnen](https://stocksharp.com/s/mojNqoSv/)
+
 Um mit einem Connector zu arbeiten, müssen im persönlichen Konto der Börse der **Schlüssel (API Key)** und das **Geheimnis** generiert und in den Verbindungseinstellungen angegeben werden.
 
 > [!TIP]

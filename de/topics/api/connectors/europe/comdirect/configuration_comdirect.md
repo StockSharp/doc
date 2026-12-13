@@ -1,5 +1,7 @@
 # Connector-Konfiguration: comdirect
 
+[Konto eröffnen](https://stocksharp.com/s/Q0DryHq5/)
+
 Konfigurieren Sie vor der Verbindung mit comdirect die folgenden Adaptereigenschaften. Die Liste wurde anhand von [ComdirectMessageAdapter](xref:StockSharp.Comdirect.ComdirectMessageAdapter) geprüft.
 
 ## Grundeinstellungen

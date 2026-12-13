@@ -1,5 +1,7 @@
 # BloFin コネクタ設定
 
+[口座を開設](https://stocksharp.com/s/0auzFZ1w/) · [デモ取引の設定方法](https://stocksharp.com/s/uJRBeGna/)
+
 サービスから発行された接続パラメーターをコネクター設定に指定します。
 
 ## 接続パラメーター

@@ -1,5 +1,7 @@
 # 設定 HitBTC
 
+[口座の開設方法](https://stocksharp.com/s/FyrEbwTa/) · [デモ取引の設定方法](https://stocksharp.com/s/3DUpb4lj/)
+
 コネクターを使用するには、取引所の個人アカウントで **キー（API Key）** と **シークレット** を生成し、それらを接続設定で指定する必要があります。
 
 > [!TIP]

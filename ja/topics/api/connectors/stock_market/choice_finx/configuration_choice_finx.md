@@ -1,5 +1,7 @@
 # コネクタ設定: Choice FinX
 
+[口座を開設](https://stocksharp.com/s/W8SWrgs4/)
+
 Choice FinX に接続する前に、次のアダプタープロパティを設定します。この一覧は [ChoiceFinXMessageAdapter](xref:StockSharp.ChoiceFinX.ChoiceFinXMessageAdapter) の実装で確認されています。
 
 ## 基本設定

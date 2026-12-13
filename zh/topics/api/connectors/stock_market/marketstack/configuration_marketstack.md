@@ -1,5 +1,7 @@
 # Marketstack 配置
 
+[注册账号](https://stocksharp.com/s/MS6MrpRW/)
+
 请在连接器设置中填写服务提供的连接参数。
 
 ## 连接参数

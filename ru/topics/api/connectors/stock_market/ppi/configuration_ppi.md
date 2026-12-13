@@ -1,5 +1,7 @@
 # Настройки коннектора: PPI
 
+[Открыть счёт](https://stocksharp.com/s/qMSaUDhE/)
+
 Перед подключением к PPI задайте перечисленные ниже свойства адаптера. Список проверен по реализации [PpiMessageAdapter](xref:StockSharp.Ppi.PpiMessageAdapter).
 
 ## Основные настройки

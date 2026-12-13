@@ -1,5 +1,7 @@
 # Configuración del conector: FXOpen TickTrader
 
+[Abrir una cuenta](https://stocksharp.com/s/GS9mvutM/) · [Cómo configurar las operaciones de prueba](https://stocksharp.com/s/kRfE0IJg/)
+
 Cree un token Web API de FXOpen e indique los parámetros de conexión.
 
 - `WebApiId` - identificador del token Web API.

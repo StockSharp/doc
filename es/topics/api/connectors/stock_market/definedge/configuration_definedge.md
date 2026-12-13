@@ -1,5 +1,7 @@
 # Configuración del conector: Definedge
 
+[Abrir una cuenta](https://stocksharp.com/s/D2l7jUdq/)
+
 Configure las siguientes propiedades antes de conectarse a Definedge. La lista se ha verificado con [DefinedgeMessageAdapter](xref:StockSharp.Definedge.DefinedgeMessageAdapter).
 
 ## Configuración básica

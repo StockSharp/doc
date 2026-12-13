@@ -1,5 +1,7 @@
 # Configuración del conector: Firstock
 
+[Abrir una cuenta](https://stocksharp.com/s/HPgXM3rI/)
+
 Configure las siguientes propiedades antes de conectarse a Firstock. La lista se ha verificado con [FirstockMessageAdapter](xref:StockSharp.Firstock.FirstockMessageAdapter).
 
 ## Configuración básica

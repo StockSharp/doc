@@ -1,5 +1,7 @@
 # Configuración del conector Bit2Me
 
+[Cómo abrir una cuenta](https://stocksharp.com/s/MNk9Qqfq/)
+
 Los datos públicos de mercado están disponibles sin credenciales. Indique una clave API y un secreto para usar operaciones de cuenta y negociación.
 
 ## Parámetros de conexión

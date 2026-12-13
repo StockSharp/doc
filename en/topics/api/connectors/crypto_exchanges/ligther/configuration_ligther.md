@@ -1,5 +1,7 @@
 # Configuration Ligther
 
+[Testnet](https://stocksharp.com/s/SX0OHaEZ/)
+
 To work with the connector, generate **API Key** and **Secret** in the exchange account and specify them in connection settings.
 
 Main settings:

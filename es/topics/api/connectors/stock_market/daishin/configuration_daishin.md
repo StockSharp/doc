@@ -1,5 +1,7 @@
 # Configuración del conector: Daishin CYBOS Plus
 
+[Abrir una cuenta](https://stocksharp.com/s/nXatriTe/)
+
 Prepare la pasarela local o el cliente del proveedor e indique los parámetros de conexión.
 
 - `Account` - identificador de cuenta o cliente.

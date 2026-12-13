@@ -1,5 +1,7 @@
 # Connector-Konfiguration: IQFeed
 
+[Marktdaten abonnieren](https://stocksharp.com/s/iPWQEe0M/)
+
 Bereiten Sie das lokale Gateway oder den Client des Anbieters vor und geben Sie die Verbindungsparameter an.
 
 - `Login` - Konto- oder Clientkennung.

@@ -1,5 +1,7 @@
 # ApeX Omni 配置
 
+[连接钱包](https://stocksharp.com/s/WKR66xTg/) · [测试网](https://stocksharp.com/s/FvoJrqLX/)
+
 请在连接器设置中填写服务提供的连接参数。
 
 ## 连接参数

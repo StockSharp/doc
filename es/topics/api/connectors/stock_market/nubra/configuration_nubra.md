@@ -1,5 +1,7 @@
 # Configuración del conector: Nubra
 
+[Acceso de prueba](https://stocksharp.com/s/XaolpfMe/)
+
 Configure las siguientes propiedades antes de conectarse a Nubra. La lista se ha verificado con [NubraMessageAdapter](xref:StockSharp.Nubra.NubraMessageAdapter).
 
 ## Configuración básica

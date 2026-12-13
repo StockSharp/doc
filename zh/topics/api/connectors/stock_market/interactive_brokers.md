@@ -6,6 +6,8 @@
 
 ## TWS Interactive Brokers 配置
 
+[开立账户](https://stocksharp.com/s/fv5vDiv8/) · [申请试用](https://stocksharp.com/s/qqB74WvL/)
+
 1. 必须允许其他程序连接（例如 [S#](../../../api.md) 上的交易算法）。为此，请打开设置菜单 "File -> Global configuration..."。在新窗口中选择 "Configuration -> API -> Settings"：
 
    ![Interactive Brokers 设置](../../../../images/interactive-brokers-settings.png)

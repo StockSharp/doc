@@ -1,5 +1,7 @@
 # Настройки коннектора: Coinmetro
 
+[Открыть счёт](https://stocksharp.com/s/k2kbwsuT/) · [Демодоступ](https://stocksharp.com/s/H1rFkewp/)
+
 Перед подключением к Coinmetro задайте перечисленные ниже свойства адаптера. Список проверен по реализации [CoinmetroMessageAdapter](xref:StockSharp.Coinmetro.CoinmetroMessageAdapter).
 
 ## Основные настройки

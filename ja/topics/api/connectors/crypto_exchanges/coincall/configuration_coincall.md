@@ -1,5 +1,7 @@
 # コネクタ設定: Coincall
 
+[口座を開設](https://stocksharp.com/s/5EP7oLay/)
+
 Coincall に接続する前に、次のアダプタープロパティを設定します。この一覧は [CoincallMessageAdapter](xref:StockSharp.Coincall.CoincallMessageAdapter) の実装で確認されています。
 
 ## 基本設定

@@ -1,5 +1,7 @@
 # FalconX-Connector-Einstellungen
 
+[Konto beantragen](https://stocksharp.com/s/HGTGJyGd/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

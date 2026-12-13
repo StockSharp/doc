@@ -1,5 +1,7 @@
 # Konfiguration Deribit
 
+[Konto eröffnen](https://stocksharp.com/s/ARsbYPoo/) · [Testkonto](https://stocksharp.com/s/SxT6iT3d/)
+
 Um mit einem Connector zu arbeiten, müssen Sie im persönlichen Konto der Börse den **Schlüssel (API Key)** und das **Geheimnis** generieren und diese in den Verbindungseinstellungen angeben.
 
 > [!TIP]

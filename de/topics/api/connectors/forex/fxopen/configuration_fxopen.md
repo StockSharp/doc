@@ -1,5 +1,7 @@
 # Connector-Konfiguration: FXOpen TickTrader
 
+[Konto eröffnen](https://stocksharp.com/s/GS9mvutM/) · [Demohandel einrichten](https://stocksharp.com/s/kRfE0IJg/)
+
 Erstellen Sie ein FXOpen-Web-API-Token und geben Sie die Verbindungsparameter an.
 
 - `WebApiId` - Kennung des Web-API-Tokens.

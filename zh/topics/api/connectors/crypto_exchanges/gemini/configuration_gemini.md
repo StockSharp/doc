@@ -1,5 +1,7 @@
 # Gemini 配置
 
+[开立账户](https://stocksharp.com/s/jHe7SwrF/) · [测试账户](https://stocksharp.com/s/1BdFXtSe/)
+
 请在连接器设置中填写服务提供的连接参数。
 
 ## 连接参数

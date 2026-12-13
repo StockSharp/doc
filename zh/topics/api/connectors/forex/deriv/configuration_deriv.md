@@ -1,5 +1,7 @@
 # 连接器配置：Deriv
 
+[开立账户](https://stocksharp.com/s/eJoATgG9/) · [如何设置模拟交易](https://stocksharp.com/s/SGwMiFUw/)
+
 创建 Deriv 令牌并填写连接参数。
 
 - `Token` - 个人访问令牌或 OAuth 令牌。私有操作必需。

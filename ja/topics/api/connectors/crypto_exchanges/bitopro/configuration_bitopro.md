@@ -1,5 +1,7 @@
 # コネクタ設定: BitoPro
 
+[口座を開設](https://stocksharp.com/s/qIfZa0tx/)
+
 BitoPro に接続する前に、次のアダプタープロパティを設定します。この一覧は [BitoProMessageAdapter](xref:StockSharp.BitoPro.BitoProMessageAdapter) の実装で確認されています。
 
 ## 基本設定

@@ -1,5 +1,7 @@
 # Configuración del conector: Delta Exchange India
 
+[Abrir una cuenta](https://stocksharp.com/s/xXeFLlV0/) · [Red de pruebas](https://stocksharp.com/s/vAXjoO1x/)
+
 Configure las siguientes propiedades antes de conectarse a Delta Exchange India. La lista se ha verificado con [DeltaExchangeIndiaMessageAdapter](xref:StockSharp.DeltaExchangeIndia.DeltaExchangeIndiaMessageAdapter).
 
 ## Configuración básica

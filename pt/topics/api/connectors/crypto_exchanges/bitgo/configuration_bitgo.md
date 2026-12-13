@@ -1,5 +1,7 @@
 # Configurações do conector BitGo
 
+[Abrir uma conta](https://stocksharp.com/s/Ya06St8t/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

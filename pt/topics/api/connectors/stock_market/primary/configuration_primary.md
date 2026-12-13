@@ -1,5 +1,7 @@
 # Configuração do conector: Primary
 
+[Conta de teste reMarkets](https://stocksharp.com/s/NznWbIKq/)
+
 Configure as propriedades a seguir antes de se conectar ao Primary. A lista foi verificada com [PrimaryMessageAdapter](xref:StockSharp.Primary.PrimaryMessageAdapter).
 
 ## Configurações básicas

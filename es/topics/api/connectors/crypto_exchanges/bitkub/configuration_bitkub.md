@@ -1,5 +1,7 @@
 # Configuración del conector Bitkub
 
+[Abrir una cuenta](https://stocksharp.com/s/IhSkAQe5/)
+
 Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
 
 ## Parámetros de conexión

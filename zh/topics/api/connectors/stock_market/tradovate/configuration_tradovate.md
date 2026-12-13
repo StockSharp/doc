@@ -1,5 +1,7 @@
 # Tradovate 连接器配置
 
+[模拟交易入口](https://stocksharp.com/s/d2SoUcPP/)
+
 在 Tradovate 注册 API 应用程序，并在连接器设置中指定其凭据。
 
 - **用户名** - Tradovate 用户名。

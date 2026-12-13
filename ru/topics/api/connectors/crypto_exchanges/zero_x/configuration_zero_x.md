@@ -1,5 +1,7 @@
 # Настройки коннектора: 0x
 
+[Зарегистрироваться](https://stocksharp.com/s/ruNcTqxu/)
+
 Перед подключением к 0x задайте перечисленные ниже свойства адаптера. Список проверен по реализации [ZeroXMessageAdapter](xref:StockSharp.ZeroX.ZeroXMessageAdapter).
 
 ## Основные настройки

@@ -1,5 +1,7 @@
 # コネクターの設定: 5paisa Xstream
 
+[口座を開設](https://stocksharp.com/s/UMhlKxQA/)
+
 プロバイダーから認証情報を取得し、接続パラメーターを指定します。
 
 - `AppKey` - 認証用の資格情報です。

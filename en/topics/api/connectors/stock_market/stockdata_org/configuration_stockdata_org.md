@@ -1,5 +1,7 @@
 # Connector configuration: StockData.org
 
+[Create an account](https://stocksharp.com/s/idsFwJEs/)
+
 Configure the following properties before connecting to StockData.org. The list is verified against [StockDataOrgMessageAdapter](xref:StockSharp.StockDataOrg.StockDataOrgMessageAdapter).
 
 ## Basic settings

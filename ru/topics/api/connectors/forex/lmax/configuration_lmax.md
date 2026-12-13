@@ -1,5 +1,7 @@
 # Настройки коннектора LMAX
 
+[Открыть счёт](https://stocksharp.com/s/RH2m7NAk/) · [Демосчёт](https://stocksharp.com/s/eWUIlQXt/)
+
 Механизм взаимодействия показан на рисунке: 
 
 ![Снимок экрана: Настройки коннектора LMAX](../../../../../images/lmax-trader.png)

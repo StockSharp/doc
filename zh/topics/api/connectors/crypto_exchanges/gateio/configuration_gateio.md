@@ -1,5 +1,7 @@
 # Gate.io 配置
 
+[开立账户](https://stocksharp.com/s/Au8f6pFl/) · [测试网](https://stocksharp.com/s/i995KoPu/)
+
 要使用该连接器，您需要在交易所的个人账户中生成 **访问密钥** 和 **密钥**，并在设置连接时指定它们。
 
 > [!TIP]

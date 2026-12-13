@@ -1,5 +1,7 @@
 # Configurações do conector BTC Markets
 
+[Abrir uma conta](https://stocksharp.com/s/1Eilfs3F/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

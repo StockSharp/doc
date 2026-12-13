@@ -1,5 +1,7 @@
 # Настройки коннектора: Finam Trade API
 
+[Открыть счёт](https://stocksharp.com/s/rllj5u7s/)
+
 Перед подключением к Финаму задайте перечисленные ниже свойства. Список проверен по реализации [FinamTradeMessageAdapter](xref:StockSharp.FinamTrade.FinamTradeMessageAdapter).
 
 ## Основные настройки

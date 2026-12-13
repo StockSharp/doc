@@ -1,5 +1,7 @@
 # Bit2Me 连接器设置
 
+[如何开户](https://stocksharp.com/s/MNk9Qqfq/)
+
 公开市场数据无需凭据。账户和交易操作需要配置 API 密钥和 Secret。
 
 ## 连接参数

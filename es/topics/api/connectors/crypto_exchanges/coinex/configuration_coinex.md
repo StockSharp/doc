@@ -1,5 +1,7 @@
 # Configuración CoinEx
 
+[Abrir una cuenta](https://stocksharp.com/s/JZhZoAgn/)
+
 Para trabajar con un conector, es necesario generar la **clave (API Key)** y el **secreto** en la cuenta personal de la bolsa y especificarlos en la configuración de conexión.
 
 > [!TIP]

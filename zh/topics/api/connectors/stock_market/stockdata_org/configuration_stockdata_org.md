@@ -1,5 +1,7 @@
 # 连接器配置：StockData.org
 
+[注册账号](https://stocksharp.com/s/idsFwJEs/)
+
 连接 StockData.org 前，请配置以下适配器属性。该列表已根据 [StockDataOrgMessageAdapter](xref:StockSharp.StockDataOrg.StockDataOrgMessageAdapter) 的实现进行核对。
 
 ## 基本设置

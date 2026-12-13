@@ -1,5 +1,7 @@
 # Connector-Konfiguration: Marketaux
 
+[Konto erstellen](https://stocksharp.com/s/exwcgq9Z/)
+
 Konfigurieren Sie vor der Verbindung mit Marketaux die folgenden Adaptereigenschaften. Die Liste wurde anhand von [MarketauxMessageAdapter](xref:StockSharp.Marketaux.MarketauxMessageAdapter) geprüft.
 
 ## Grundeinstellungen

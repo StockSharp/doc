@@ -1,5 +1,7 @@
 # Configuración Binance
 
+[Abrir una cuenta](https://stocksharp.com/s/FeBJVzt3/) · [Red de pruebas de contado](https://stocksharp.com/s/ZJ0LH7LU/) · [Demo de futuros](https://stocksharp.com/s/wNFfvUws/)
+
 Para trabajar con un conector, es necesario generar la **clave (API Key)** y el **secreto** en la cuenta personal de la bolsa y especificarlos en la configuración de conexión.
 
 > [!TIP]

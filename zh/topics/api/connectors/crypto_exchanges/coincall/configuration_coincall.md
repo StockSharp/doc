@@ -1,5 +1,7 @@
 # 连接器配置：Coincall
 
+[开立账户](https://stocksharp.com/s/5EP7oLay/)
+
 连接 Coincall 前，请配置以下适配器属性。该列表已根据 [CoincallMessageAdapter](xref:StockSharp.Coincall.CoincallMessageAdapter) 的实现进行核对。
 
 ## 基本设置

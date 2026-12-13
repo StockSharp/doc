@@ -1,5 +1,7 @@
 # Connector-Einstellungen Gate.io
 
+[Konto eröffnen](https://stocksharp.com/s/Au8f6pFl/) · [Testnetz](https://stocksharp.com/s/i995KoPu/)
+
 Für die Arbeit mit dem Connector müssen im persönlichen Konto der Börse ein **API-Schlüssel** und ein **Geheimnis** generiert und anschließend bei der Einrichtung der Verbindung angegeben werden.
 
 > [!TIP]

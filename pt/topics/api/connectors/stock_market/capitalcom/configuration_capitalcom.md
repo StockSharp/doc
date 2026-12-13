@@ -1,5 +1,7 @@
 # Configuração do conector: Capital.com
 
+[Abrir uma conta](https://stocksharp.com/s/6zdwiDtw/) · [Acesso à demonstração](https://stocksharp.com/s/PY9XgUh3/)
+
 Obtenha as credenciais junto do fornecedor e indique os parâmetros de conexão.
 
 - `ApiKey` - credencial de autenticação.

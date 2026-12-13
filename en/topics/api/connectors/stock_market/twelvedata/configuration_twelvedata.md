@@ -1,5 +1,7 @@
 # Configuration Twelve Data
 
+[Create an account](https://stocksharp.com/s/g3lG31JL/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

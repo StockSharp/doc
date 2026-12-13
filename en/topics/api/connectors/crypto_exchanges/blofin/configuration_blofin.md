@@ -1,5 +1,7 @@
 # BloFin Connector Settings
 
+[Open an account](https://stocksharp.com/s/0auzFZ1w/) · [How to set up demo trading](https://stocksharp.com/s/uJRBeGna/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

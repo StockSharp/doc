@@ -1,5 +1,7 @@
 # Connector-Konfiguration: AltCoinTrader
 
+[Konto eröffnen](https://stocksharp.com/s/Q7A8BSyH/)
+
 Konfigurieren Sie vor der Verbindung mit AltCoinTrader die folgenden Adaptereigenschaften. Die Liste wurde anhand von [AltCoinTraderMessageAdapter](xref:StockSharp.AltCoinTrader.AltCoinTraderMessageAdapter) geprüft.
 
 ## Grundeinstellungen

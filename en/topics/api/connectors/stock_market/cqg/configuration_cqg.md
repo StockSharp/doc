@@ -1,5 +1,7 @@
 # Configuration CQG
 
+[Demo access](https://stocksharp.com/s/MiuIIgrd/)
+
 Obtain the credentials, endpoints, and account identifiers required by CQG Web API 2.296, then specify the following connector settings.
 
 - **User name** - property `UserName`.

@@ -1,5 +1,7 @@
 # 连接器配置：TraderMade
 
+[注册账号](https://stocksharp.com/s/8s1izZgz/)
+
 连接 TraderMade 前，请配置以下适配器属性。该列表已根据 [TraderMadeMessageAdapter](xref:StockSharp.TraderMade.TraderMadeMessageAdapter) 的实现进行核对。
 
 ## 基本设置

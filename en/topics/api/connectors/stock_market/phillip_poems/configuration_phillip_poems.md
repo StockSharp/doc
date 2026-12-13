@@ -1,5 +1,7 @@
 # Configuration Phillip POEMS
 
+[Open an account](https://stocksharp.com/s/xF2J8z1Z/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

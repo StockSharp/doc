@@ -1,5 +1,7 @@
 # Saxo OpenAPI 连接器配置
 
+[模拟账户](https://stocksharp.com/s/5iq8w9lj/)
+
 获取 Saxo OpenAPI 所需的凭据、服务器地址和账户标识符，然后指定以下连接器设置。
 
 - **访问令牌** - 属性 `AccessToken`。

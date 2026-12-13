@@ -1,5 +1,7 @@
 # E\*TRADE 配置
 
+[开立账户](https://stocksharp.com/s/AseUBLSp/) · [API 沙盒](https://stocksharp.com/s/1cKrnmeU/)
+
 要使用连接器，您必须指定**登录名**和**密码**。**登录名**和**密码**由经纪商提供。为了获取API访问权限，建议联系经纪商。
 
 交互机制如图所示：

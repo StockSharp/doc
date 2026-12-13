@@ -1,5 +1,7 @@
 # Extended-Connector-Einstellungen
 
+[Testnetz](https://stocksharp.com/s/oMbEHuKa/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

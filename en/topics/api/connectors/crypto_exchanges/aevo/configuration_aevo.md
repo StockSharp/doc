@@ -1,5 +1,7 @@
 # Aevo Connector Settings
 
+[Connect a wallet](https://stocksharp.com/s/2487dVa5/) · [Testnet](https://stocksharp.com/s/3PKooDro/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

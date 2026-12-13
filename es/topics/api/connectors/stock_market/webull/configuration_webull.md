@@ -1,5 +1,7 @@
 # Configuración del conector Webull
 
+[Cuenta demo](https://stocksharp.com/s/ePFlyE9l/)
+
 Cree una aplicación en [Webull OpenAPI](https://developer.webull.com/apis/docs/) y obtenga sus credenciales.
 
 - **Clave** — la clave de la aplicación Webull OpenAPI.

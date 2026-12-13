@@ -1,5 +1,7 @@
 # Configuración del conector ApeX Omni
 
+[Conectar una billetera](https://stocksharp.com/s/WKR66xTg/) · [Red de pruebas](https://stocksharp.com/s/FvoJrqLX/)
+
 Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
 
 ## Parámetros de conexión

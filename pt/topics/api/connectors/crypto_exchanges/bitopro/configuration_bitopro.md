@@ -1,5 +1,7 @@
 # Configuração do conector: BitoPro
 
+[Abrir uma conta](https://stocksharp.com/s/qIfZa0tx/)
+
 Configure as propriedades a seguir antes de se conectar ao BitoPro. A lista foi verificada com [BitoProMessageAdapter](xref:StockSharp.BitoPro.BitoProMessageAdapter).
 
 ## Configurações básicas

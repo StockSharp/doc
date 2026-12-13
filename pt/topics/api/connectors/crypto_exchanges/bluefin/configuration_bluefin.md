@@ -1,5 +1,7 @@
 # Configurações do conector Bluefin
 
+[Conectar uma carteira](https://stocksharp.com/s/9NTYkvgU/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

@@ -1,5 +1,7 @@
 # Configuración del conector: IQFeed
 
+[Suscribirse a datos de mercado](https://stocksharp.com/s/iPWQEe0M/)
+
 Prepare la pasarela local o el cliente del proveedor e indique los parámetros de conexión.
 
 - `Login` - identificador de cuenta o cliente.

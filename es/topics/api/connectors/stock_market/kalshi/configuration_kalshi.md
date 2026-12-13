@@ -1,5 +1,7 @@
 # Configuración del conector Kalshi
 
+[Cuenta demo](https://stocksharp.com/s/K1cxMj8j/)
+
 Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
 
 ## Parámetros de conexión

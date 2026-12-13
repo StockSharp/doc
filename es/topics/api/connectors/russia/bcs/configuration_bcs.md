@@ -1,5 +1,7 @@
 # Configuración del conector: BCS
 
+[Abrir una cuenta](https://stocksharp.com/s/urfYrr0e/)
+
 Configure las siguientes propiedades antes de conectarse a BCS. La lista se ha verificado con [BcsMessageAdapter](xref:StockSharp.Bcs.BcsMessageAdapter).
 
 ## Configuración básica

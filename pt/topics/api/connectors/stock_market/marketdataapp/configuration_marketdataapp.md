@@ -1,5 +1,7 @@
 # Configuração do conector: MarketData.app
 
+[Contas gratuitas](https://stocksharp.com/s/FFVONczt/)
+
 Configure as propriedades a seguir antes de se conectar à MarketData.app. A lista foi verificada com [MarketDataAppMessageAdapter](xref:StockSharp.MarketDataApp.MarketDataAppMessageAdapter).
 
 ## Configurações básicas

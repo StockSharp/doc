@@ -1,5 +1,7 @@
 # Configuración Zaif
 
+[Cómo abrir una cuenta](https://stocksharp.com/s/e00GQuzr/)
+
 Para trabajar con un conector, es necesario generar **clave (API Key)** y **secreto** en la cuenta personal de la bolsa y especificarlos en la configuración de conexión.
 
 > [!TIP]

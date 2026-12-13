@@ -1,5 +1,7 @@
 # Configuración Ligther
 
+[Red de pruebas](https://stocksharp.com/s/SX0OHaEZ/)
+
 Para trabajar con el conector, genere **clave API** y **secreto** en la cuenta de la bolsa y especifíquelos en la configuración de conexión.
 
 Configuración principal:

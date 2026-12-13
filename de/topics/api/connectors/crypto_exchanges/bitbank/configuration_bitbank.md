@@ -1,5 +1,7 @@
 # Konfiguration Bitbank
 
+[Konto eröffnen](https://stocksharp.com/s/aUk57JzZ/)
+
 Um mit einem Connector zu arbeiten, müssen im persönlichen Konto der Börse **Schlüssel (API Key)** und **Geheimnis** generiert und in den Verbindungseinstellungen angegeben werden.
 
 > [!TIP]

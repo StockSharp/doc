@@ -1,5 +1,7 @@
 # Configurações do conector Bitpanda Fusion
 
+[Abrir uma conta](https://stocksharp.com/s/zp3ZuiyH/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

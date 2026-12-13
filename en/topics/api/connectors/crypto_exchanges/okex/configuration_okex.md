@@ -1,5 +1,7 @@
 ﻿# Configuration OKEx
 
+[Open an account](https://stocksharp.com/s/sKs8LUXR/) · [How to set up demo trading](https://stocksharp.com/s/yMxxVYtY/)
+
 To work with a connector, it is required to generate the **Key (API Key)** and **Secret** in the personal account of the exchange and specify them in the connection settings.
 
 > [!TIP]

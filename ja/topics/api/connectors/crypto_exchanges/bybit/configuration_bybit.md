@@ -1,5 +1,7 @@
 # ByBit コネクタ設定
 
+[口座を開設](https://stocksharp.com/s/7obLhzla/) · [デモ取引の設定方法](https://stocksharp.com/s/1HeEnSIk/)
+
 コネクタを使用するには、取引所の個人アカウントで **APIキー** と **シークレット** を生成し、接続を設定するときに指定する必要があります。
 
 > [!TIP]

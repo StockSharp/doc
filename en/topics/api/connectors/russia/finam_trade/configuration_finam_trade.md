@@ -1,5 +1,7 @@
 # Connector configuration: Finam Trade API
 
+[Open an account](https://stocksharp.com/s/rllj5u7s/)
+
 Configure the following properties before connecting to Finam. The list is verified against [FinamTradeMessageAdapter](xref:StockSharp.FinamTrade.FinamTradeMessageAdapter).
 
 ## Basic settings

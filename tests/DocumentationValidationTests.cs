@@ -35,6 +35,8 @@ public sealed class DocumentationValidationTests : BaseTestClass
 	private static readonly string _repoRoot = FindRepoRoot();
 	private static readonly Regex _markdownImage = new(@"!\[(?<alt>(?:\\.|[^\]\\])*)\]\((?<url>[^\r\n)]*)\)", RegexOptions.CultureInvariant);
 
+	private static readonly Regex _stockSharpSiteLink = new(@"https?:(?://|\\/\\/)(?:www\.)?stocksharp\.(?<domain>ru|com)(?<suffix>[^\s\)\]\}>""'<]*)?", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+
 	private static readonly string[] _stockSharpSiteLanguages =
 	[
 		"en",
@@ -2656,7 +2658,6 @@ public sealed class DocumentationValidationTests : BaseTestClass
 	public void StockSharpSiteLinksUseLocalizedRoutes()
 	{
 		var errors = new List<string>();
-		var siteLinkPattern = new Regex(@"https?:(?://|\\/\\/)(?:www\.)?stocksharp\.(?<domain>ru|com)(?<suffix>[^\s\)\]\}>""'<]*)?", RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
 		var checkedExtensions = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
 		{
 			".json",
@@ -2674,7 +2675,7 @@ public sealed class DocumentationValidationTests : BaseTestClass
 				.Order(StringComparer.OrdinalIgnoreCase))
 			{
 				var text = ReadAllText(file);
-				var matches = siteLinkPattern.Matches(text);
+				var matches = _stockSharpSiteLink.Matches(text);
 				if (matches.Count == 0)
 					continue;
 
@@ -2683,28 +2684,32 @@ public sealed class DocumentationValidationTests : BaseTestClass
 				foreach (Match match in matches)
 				{
 					var location = $"{RelativeToRepo(file)}:{GetLineNumber(lineStarts, match.Index)}";
-					var domain = match.Groups["domain"].Value;
-
-					if (domain.Equals("ru", StringComparison.OrdinalIgnoreCase))
-					{
-						errors.Add($"{location}: StockSharp site link '{match.Value}' uses obsolete stocksharp.ru; use https://stocksharp.com/{lang} for the {lang} docs.");
-						continue;
-					}
-
-					var suffix = NormalizeStockSharpSiteSuffix(match.Groups["suffix"].Value);
-					if (HasStockSharpSiteLanguagePrefix(suffix, lang))
-						continue;
-
-					var actualLang = GetStockSharpSiteLanguagePrefix(suffix);
-					if (actualLang.Length > 0)
-						errors.Add($"{location}: StockSharp site link '{match.Value}' uses '/{actualLang}' but this is the {lang} docs.");
-					else
-						errors.Add($"{location}: StockSharp site link '{match.Value}' must start with https://stocksharp.com/{lang} for the {lang} docs.");
+					ValidateStockSharpSiteLink(match, lang, location, errors);
 				}
 			}
 		}
 
 		AssertNoErrors(errors);
+	}
+
+	[TestMethod]
+	[DataRow("https://stocksharp.com/ru/pricing/", true)]
+	[DataRow("https://stocksharp.com/en/pricing/", false)]
+	[DataRow("https://stocksharp.com/pricing/", false)]
+	[DataRow("https://stocksharp.com/s/Ab12Cd34/", true)]
+	[DataRow("https://stocksharp.com/ru/s/Ab12Cd34/", false)]
+	[DataRow("https://stocksharp.com/s/Ab12Cd34/123/", false)]
+	[DataRow("https://stocksharp.com/s/Ab12Cd3/", false)]
+	[DataRow("https://stocksharp.com/s/Ab12Cd34", false)]
+	[DataRow("https://stocksharp.ru/s/Ab12Cd34/", false)]
+	[DataRow("http://stocksharp.com/s/Ab12Cd34/", false)]
+	public void PublicShortLinksAndLocalizedPagesUseDistinctRoutes(string url, bool valid)
+	{
+		var errors = new List<string>();
+		var match = _stockSharpSiteLink.Match(url);
+		IsTrue(match.Success);
+		ValidateStockSharpSiteLink(match, "ru", "ru/example.md", errors);
+		AreEqual(valid, errors.Count == 0);
 	}
 
 	[TestMethod]
@@ -12287,6 +12292,37 @@ public sealed class DocumentationValidationTests : BaseTestClass
 			@"^(?<scheme>https?://)docs\.github\.com/(?<lang>en|ru|de|es|pt|ja|zh)(?=$|[/?#])",
 			match => $"{match.Groups["scheme"].Value}docs.github.com/{{lang}}",
 			RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+
+	private static void ValidateStockSharpSiteLink(Match match, string lang, string location, List<string> errors)
+	{
+		var domain = match.Groups["domain"].Value;
+
+		if (domain.Equals("ru", StringComparison.OrdinalIgnoreCase))
+		{
+			errors.Add($"{location}: StockSharp site link '{match.Value}' uses obsolete stocksharp.ru; use https://stocksharp.com/{lang} for the {lang} docs.");
+			return;
+		}
+
+		var suffix = NormalizeStockSharpSiteSuffix(match.Groups["suffix"].Value);
+		var actualLang = GetStockSharpSiteLanguagePrefix(suffix);
+		var route = actualLang.Length == 0 ? suffix : suffix[(actualLang.Length + 1)..];
+
+		// The portal redirects localized short links to /s/{code}/. Public docs must never include a recipient ID.
+		if (route.StartsWith("/s/", StringComparison.OrdinalIgnoreCase))
+		{
+			if (!Regex.IsMatch(match.Value, @"\Ahttps://stocksharp\.com/s/[A-Za-z0-9]{8}/\z", RegexOptions.CultureInvariant))
+				errors.Add($"{location}: short link '{match.Value}' must use https://stocksharp.com/s/{{code}}/ with an eight-character code.");
+			return;
+		}
+
+		if (actualLang.Equals(lang, StringComparison.OrdinalIgnoreCase))
+			return;
+
+		if (actualLang.Length > 0)
+			errors.Add($"{location}: StockSharp site link '{match.Value}' uses '/{actualLang}' but this is the {lang} docs.");
+		else
+			errors.Add($"{location}: StockSharp site link '{match.Value}' must start with https://stocksharp.com/{lang} for the {lang} docs.");
+	}
 
 	private static string NormalizeStockSharpSiteSuffix(string suffix)
 	{

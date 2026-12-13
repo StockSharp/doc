@@ -1,5 +1,7 @@
 # Configurações do conector Coins.ph
 
+[Abrir uma conta](https://stocksharp.com/s/n1Nasnlk/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

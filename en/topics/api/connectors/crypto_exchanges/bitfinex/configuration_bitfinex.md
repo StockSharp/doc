@@ -1,5 +1,7 @@
 ﻿# Configuration Bitfinex
 
+[Open an account](https://stocksharp.com/s/Z7rcobHP/) · [How to set up demo trading](https://stocksharp.com/s/U12YjBAB/)
+
 To work with a connector, it is required to generate the **Key (API Key)** and **Secret** in the personal account of the exchange and specify them in the connection settings.
 
 > [!TIP]

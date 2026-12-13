@@ -1,5 +1,7 @@
 # コネクタ設定: Nubra
 
+[テスト環境への接続](https://stocksharp.com/s/XaolpfMe/)
+
 Nubra に接続する前に、次のアダプタープロパティを設定します。この一覧は [NubraMessageAdapter](xref:StockSharp.Nubra.NubraMessageAdapter) の実装で確認されています。
 
 ## 基本設定

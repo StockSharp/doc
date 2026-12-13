@@ -1,5 +1,7 @@
 # Connector configuration: comdirect
 
+[Open an account](https://stocksharp.com/s/Q0DryHq5/)
+
 Configure the following properties before connecting to comdirect. The list is verified against [ComdirectMessageAdapter](xref:StockSharp.Comdirect.ComdirectMessageAdapter).
 
 ## Basic settings

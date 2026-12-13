@@ -1,5 +1,7 @@
 # Marketstack の設定
 
+[アカウントを作成](https://stocksharp.com/s/MS6MrpRW/)
+
 サービスから発行された接続パラメーターをコネクター設定に指定します。
 
 ## 接続パラメーター

@@ -1,5 +1,7 @@
 # Настройки коннектора: BCS
 
+[Открыть счёт](https://stocksharp.com/s/urfYrr0e/)
+
 Перед подключением к BCS задайте перечисленные ниже свойства адаптера. Список проверен по реализации [BcsMessageAdapter](xref:StockSharp.Bcs.BcsMessageAdapter).
 
 ## Основные настройки

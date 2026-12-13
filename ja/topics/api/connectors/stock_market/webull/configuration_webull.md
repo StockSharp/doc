@@ -1,5 +1,7 @@
 # Webull コネクタの設定
 
+[デモ口座](https://stocksharp.com/s/ePFlyE9l/)
+
 [Webull OpenAPI](https://developer.webull.com/apis/docs/) でアプリケーションを作成し、認証情報を取得します。
 
 - **キー** — Webull OpenAPI のアプリケーションキー。

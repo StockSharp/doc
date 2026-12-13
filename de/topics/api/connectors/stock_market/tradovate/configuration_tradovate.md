@@ -1,5 +1,7 @@
 # Konfiguration des Tradovate-Konnektors
 
+[Demozugang](https://stocksharp.com/s/d2SoUcPP/)
+
 Registrieren Sie eine API-Anwendung bei Tradovate und geben Sie deren Zugangsdaten in den Konnektoreinstellungen an.
 
 - **Benutzername** - der Tradovate-Benutzername.

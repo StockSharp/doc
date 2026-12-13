@@ -1,5 +1,7 @@
 # Connector configuration: Definedge
 
+[Open an account](https://stocksharp.com/s/D2l7jUdq/)
+
 Configure the following properties before connecting to Definedge. The list is verified against [DefinedgeMessageAdapter](xref:StockSharp.Definedge.DefinedgeMessageAdapter).
 
 ## Basic settings

@@ -1,5 +1,7 @@
 # Konfiguration Latoken
 
+[Konto eröffnen](https://stocksharp.com/s/BS15vMFz/)
+
 Für die Arbeit mit dem Connector müssen im persönlichen Konto der Börse der **Schlüssel (API Key)** und das **Geheimnis** generiert und anschließend in den Verbindungseinstellungen angegeben werden.
 
 > [!TIP]

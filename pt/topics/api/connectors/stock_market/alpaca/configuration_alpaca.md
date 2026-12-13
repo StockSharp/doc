@@ -1,5 +1,7 @@
 # Configuração Alpaca
 
+[Abrir uma conta](https://stocksharp.com/s/KR0nsu5q/) · [Como configurar operações simuladas](https://stocksharp.com/s/3yWA3YGm/)
+
 Para trabalhar com um conector, é necessário gerar a **chave (API Key)** e o **segredo** na área pessoal da corretora e especificá-los nas definições de ligação.
 
 > [!TIP]

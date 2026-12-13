@@ -1,5 +1,7 @@
 # Configurações do conector CoinJar
 
+[Abrir uma conta](https://stocksharp.com/s/F54bazYP/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

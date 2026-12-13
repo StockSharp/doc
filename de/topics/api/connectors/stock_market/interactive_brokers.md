@@ -6,6 +6,8 @@ Bevor Sie Handelsroboter für diese Handelsplattform schreiben, lesen Sie die Li
 
 ## TWS-Konfiguration Interactive Brokers
 
+[Konto eröffnen](https://stocksharp.com/s/fv5vDiv8/) · [Testzugang anfordern](https://stocksharp.com/s/qqB74WvL/)
+
 1. Sie müssen Verbindungen von anderen Programmen erlauben (z. B. vom Handelsalgorithmus auf [S#](../../../api.md)). Öffnen Sie dazu das Einstellungsmenü "File -> Global configuration...". Wählen Sie im neuen Fenster "Configuration -> API -> Settings" aus:
 
    ![Interactive Brokers Einstellungen](../../../../images/interactive-brokers-settings.png)

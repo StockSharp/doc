@@ -1,5 +1,7 @@
 # 连接器配置：MarketData.app
 
+[免费账户选项](https://stocksharp.com/s/FFVONczt/)
+
 连接 MarketData.app 前，请配置以下适配器属性。该列表已根据 [MarketDataAppMessageAdapter](xref:StockSharp.MarketDataApp.MarketDataAppMessageAdapter) 的实现进行核对。
 
 ## 基本设置

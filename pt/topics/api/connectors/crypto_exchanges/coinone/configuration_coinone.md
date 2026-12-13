@@ -1,5 +1,7 @@
 # Configurações do conector Coinone
 
+[Abrir uma conta](https://stocksharp.com/s/I1XvQecd/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

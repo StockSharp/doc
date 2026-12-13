@@ -1,5 +1,7 @@
 # OKEx-Konfiguration
 
+[Konto eröffnen](https://stocksharp.com/s/sKs8LUXR/) · [Demohandel einrichten](https://stocksharp.com/s/yMxxVYtY/)
+
 Um mit dem Connector zu arbeiten, müssen Sie im persönlichen Konto der Börse **Schlüssel (API Key)** und **Geheimnis** erzeugen und diese in den Verbindungseinstellungen angeben.
 
 > [!TIP]

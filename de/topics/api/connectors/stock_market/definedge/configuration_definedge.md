@@ -1,5 +1,7 @@
 # Connector-Konfiguration: Definedge
 
+[Konto eröffnen](https://stocksharp.com/s/D2l7jUdq/)
+
 Konfigurieren Sie vor der Verbindung mit Definedge die folgenden Adaptereigenschaften. Die Liste wurde anhand von [DefinedgeMessageAdapter](xref:StockSharp.Definedge.DefinedgeMessageAdapter) geprüft.
 
 ## Grundeinstellungen

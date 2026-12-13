@@ -1,5 +1,7 @@
 # Configuração do conector: PPI
 
+[Abrir uma conta](https://stocksharp.com/s/qMSaUDhE/)
+
 Configure as propriedades a seguir antes de se conectar ao PPI. A lista foi verificada com [PpiMessageAdapter](xref:StockSharp.Ppi.PpiMessageAdapter).
 
 ## Configurações básicas

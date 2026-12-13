@@ -1,5 +1,7 @@
 # Zaif-Konfiguration
 
+[Anleitung zur Kontoeröffnung](https://stocksharp.com/s/e00GQuzr/)
+
 Um mit dem Connector zu arbeiten, müssen Sie im persönlichen Konto der Börse **Schlüssel (API Key)** und **Geheimnis** erzeugen und diese in den Verbindungseinstellungen angeben.
 
 > [!TIP]

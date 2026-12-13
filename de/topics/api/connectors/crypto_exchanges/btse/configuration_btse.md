@@ -1,5 +1,7 @@
 # BTSE-Connector-Einstellungen
 
+[Konto eröffnen](https://stocksharp.com/s/yPuRkDgK/) · [Testnetz](https://stocksharp.com/s/o0vEuE7w/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

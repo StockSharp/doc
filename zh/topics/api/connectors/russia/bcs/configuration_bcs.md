@@ -1,5 +1,7 @@
 # 连接器配置：BCS
 
+[开立账户](https://stocksharp.com/s/urfYrr0e/)
+
 连接 BCS 前，请配置以下适配器属性。该列表已根据 [BcsMessageAdapter](xref:StockSharp.Bcs.BcsMessageAdapter) 的实现进行核对。
 
 ## 基本设置

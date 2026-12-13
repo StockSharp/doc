@@ -1,5 +1,7 @@
 # 连接器配置：StocksTrader
 
+[模拟交易入口](https://stocksharp.com/s/42dtd6bx/)
+
 在 StocksTrader 网页终端中生成令牌并填写连接参数。
 
 - `Token` - 网页终端签发的 Bearer 令牌。

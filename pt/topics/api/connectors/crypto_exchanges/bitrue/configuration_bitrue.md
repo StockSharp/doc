@@ -1,5 +1,7 @@
 # Configurações do conector Bitrue
 
+[Abrir uma conta](https://stocksharp.com/s/GpiqfZ9b/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

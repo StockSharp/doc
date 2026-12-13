@@ -1,5 +1,7 @@
 # Configuración Aster
 
+[Conectar una billetera](https://stocksharp.com/s/4fFuvxf4/)
+
 Para trabajar con el conector, genere una **clave API** y un **secreto** en la cuenta de la bolsa y especifíquelos en la configuración de conexión.
 
 Configuraciones principales:

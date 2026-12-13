@@ -1,5 +1,7 @@
 # Bitvavo-Connector-Einstellungen
 
+[Anleitung zur Kontoeröffnung](https://stocksharp.com/s/vPUSgSBc/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

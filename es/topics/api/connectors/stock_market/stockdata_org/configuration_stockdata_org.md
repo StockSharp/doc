@@ -1,5 +1,7 @@
 # Configuración del conector: StockData.org
 
+[Crear una cuenta](https://stocksharp.com/s/idsFwJEs/)
+
 Configure las siguientes propiedades antes de conectarse a StockData.org. La lista se ha verificado con [StockDataOrgMessageAdapter](xref:StockSharp.StockDataOrg.StockDataOrgMessageAdapter).
 
 ## Configuración básica

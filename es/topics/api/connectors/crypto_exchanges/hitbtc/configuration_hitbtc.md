@@ -1,5 +1,7 @@
 # Configuración HitBTC
 
+[Cómo abrir una cuenta](https://stocksharp.com/s/FyrEbwTa/) · [Cómo configurar las operaciones de prueba](https://stocksharp.com/s/3DUpb4lj/)
+
 Para trabajar con un conector, es necesario generar la **clave (API Key)** y el **secreto** en la cuenta personal de la bolsa y especificarlos en la configuración de conexión.
 
 > [!TIP]

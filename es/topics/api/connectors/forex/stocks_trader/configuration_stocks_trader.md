@@ -1,5 +1,7 @@
 # Configuración del conector: StocksTrader
 
+[Acceso a la demo](https://stocksharp.com/s/42dtd6bx/)
+
 Genere un token en el terminal web de StocksTrader e indique los parámetros de conexión.
 
 - `Token` - token de portador emitido por el terminal web.

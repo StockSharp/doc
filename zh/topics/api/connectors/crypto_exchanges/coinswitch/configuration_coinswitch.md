@@ -1,5 +1,7 @@
 # 连接器配置：CoinSwitch PRO
 
+[开立账户](https://stocksharp.com/s/ubyqsRTS/)
+
 连接 CoinSwitch PRO 前，请配置以下适配器属性。该列表已根据 [CoinSwitchMessageAdapter](xref:StockSharp.CoinSwitch.CoinSwitchMessageAdapter) 的实现进行核对。
 
 ## 基本设置

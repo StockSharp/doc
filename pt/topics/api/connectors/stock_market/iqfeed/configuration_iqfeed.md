@@ -1,5 +1,7 @@
 # Configuração do conector: IQFeed
 
+[Assinar dados de mercado](https://stocksharp.com/s/iPWQEe0M/)
+
 Prepare o gateway local ou o cliente do fornecedor e indique os parâmetros de conexão.
 
 - `Login` - identificador da conta ou do cliente.

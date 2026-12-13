@@ -1,5 +1,7 @@
 # Bitunix Connector Settings
 
+[Open an account](https://stocksharp.com/s/stjsal2p/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

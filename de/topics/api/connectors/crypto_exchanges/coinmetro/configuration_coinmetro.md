@@ -1,5 +1,7 @@
 # Connector-Konfiguration: Coinmetro
 
+[Konto eröffnen](https://stocksharp.com/s/k2kbwsuT/) · [Demozugang](https://stocksharp.com/s/H1rFkewp/)
+
 Konfigurieren Sie vor der Verbindung mit Coinmetro die folgenden Adaptereigenschaften. Die Liste wurde anhand von [CoinmetroMessageAdapter](xref:StockSharp.Coinmetro.CoinmetroMessageAdapter) geprüft.
 
 ## Grundeinstellungen

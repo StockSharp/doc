@@ -1,5 +1,7 @@
 # Configurações do conector Aevo
 
+[Conectar uma carteira](https://stocksharp.com/s/2487dVa5/) · [Rede de testes](https://stocksharp.com/s/3PKooDro/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

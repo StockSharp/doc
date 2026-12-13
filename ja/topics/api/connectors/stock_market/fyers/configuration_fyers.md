@@ -1,5 +1,7 @@
 # FYERS コネクタの設定
 
+[口座を開設](https://stocksharp.com/s/Aueyaq6J/)
+
 FYERS API v3 に必要な認証情報、サーバーアドレス、口座識別子を取得し、次のコネクタ設定を指定します。
 
 - **クライアント ID** - プロパティ `ClientId`。

@@ -1,5 +1,7 @@
 # Deribit の設定
 
+[口座を開設](https://stocksharp.com/s/ARsbYPoo/) · [テスト口座](https://stocksharp.com/s/SxT6iT3d/)
+
 コネクタを使用するには、取引所の個人アカウントで **キー（API Key）** と **シークレット** を生成し、それらを接続設定で指定する必要があります。
 
 > [!TIP]

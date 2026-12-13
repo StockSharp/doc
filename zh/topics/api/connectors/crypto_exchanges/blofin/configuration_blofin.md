@@ -1,5 +1,7 @@
 # BloFin 配置
 
+[开立账户](https://stocksharp.com/s/0auzFZ1w/) · [如何设置模拟交易](https://stocksharp.com/s/uJRBeGna/)
+
 请在连接器设置中填写服务提供的连接参数。
 
 ## 连接参数

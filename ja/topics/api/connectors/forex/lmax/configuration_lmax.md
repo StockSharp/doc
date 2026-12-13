@@ -1,5 +1,7 @@
 # LMAX の設定
 
+[口座を開設](https://stocksharp.com/s/RH2m7NAk/) · [デモ口座](https://stocksharp.com/s/eWUIlQXt/)
+
 相互作用のメカニズムを次の図に示します。 
 
 ![LMAX の設定 のスクリーンショット](../../../../../images/lmax-trader.png)

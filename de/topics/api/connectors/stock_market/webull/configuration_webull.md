@@ -1,5 +1,7 @@
 # Konfiguration des Webull-Konnektors
 
+[Demokonto](https://stocksharp.com/s/ePFlyE9l/)
+
 Erstellen Sie eine Anwendung in der [Webull OpenAPI](https://developer.webull.com/apis/docs/) und beziehen Sie deren Zugangsdaten.
 
 - **Schlüssel** — der Anwendungsschlüssel der Webull OpenAPI.

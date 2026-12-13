@@ -1,5 +1,7 @@
 # Bitvavo 配置
 
+[如何开户](https://stocksharp.com/s/vPUSgSBc/)
+
 请在连接器设置中填写服务提供的连接参数。
 
 ## 连接参数

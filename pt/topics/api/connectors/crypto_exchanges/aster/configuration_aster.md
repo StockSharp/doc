@@ -1,5 +1,7 @@
 # Configuração Aster
 
+[Conectar uma carteira](https://stocksharp.com/s/4fFuvxf4/)
+
 Para trabalhar com o conector, gere a **chave API** e o **segredo** na conta da bolsa e especifique-os nas definições de ligação.
 
 Definições principais:

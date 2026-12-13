@@ -1,5 +1,7 @@
 # Konfiguration des TradeZero-Konnektors
 
+[Konto eröffnen](https://stocksharp.com/s/soPb5XEo/)
+
 Erstellen Sie API-Zugangsdaten im TradeZero-Portal und geben Sie sie in den Konnektoreinstellungen an.
 
 - **Schlüssel** - der Wert `TZ-API-KEY-ID`.

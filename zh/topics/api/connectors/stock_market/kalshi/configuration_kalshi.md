@@ -1,5 +1,7 @@
 # Kalshi 配置
 
+[模拟账户](https://stocksharp.com/s/K1cxMj8j/)
+
 请在连接器设置中填写服务提供的连接参数。
 
 ## 连接参数

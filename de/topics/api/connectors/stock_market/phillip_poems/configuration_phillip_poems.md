@@ -1,5 +1,7 @@
 # Konfiguration Phillip POEMS
 
+[Konto eröffnen](https://stocksharp.com/s/xF2J8z1Z/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

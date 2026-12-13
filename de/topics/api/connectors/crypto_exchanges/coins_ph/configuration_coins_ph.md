@@ -1,5 +1,7 @@
 # Coins.ph-Connector-Einstellungen
 
+[Konto eröffnen](https://stocksharp.com/s/n1Nasnlk/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

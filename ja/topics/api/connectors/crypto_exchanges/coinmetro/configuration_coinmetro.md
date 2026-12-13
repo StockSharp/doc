@@ -1,5 +1,7 @@
 # コネクタ設定: Coinmetro
 
+[口座を開設](https://stocksharp.com/s/k2kbwsuT/) · [デモを利用](https://stocksharp.com/s/H1rFkewp/)
+
 Coinmetro に接続する前に、次のアダプタープロパティを設定します。この一覧は [CoinmetroMessageAdapter](xref:StockSharp.Coinmetro.CoinmetroMessageAdapter) の実装で確認されています。
 
 ## 基本設定

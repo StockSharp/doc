@@ -1,5 +1,7 @@
 # Connector configuration: IQFeed
 
+[Sign up for market data](https://stocksharp.com/s/iPWQEe0M/)
+
 Prepare the provider's local gateway or client and specify the connection parameters.
 
 - `Login` - account or client identifier.

@@ -1,5 +1,7 @@
 # 连接器配置：PPI
 
+[开立账户](https://stocksharp.com/s/qMSaUDhE/)
+
 连接 PPI 前，请配置以下适配器属性。该列表已根据 [PpiMessageAdapter](xref:StockSharp.Ppi.PpiMessageAdapter) 的实现进行核对。
 
 ## 基本设置

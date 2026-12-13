@@ -1,5 +1,7 @@
 # Konfiguration E\*TRADE
 
+[Konto eröffnen](https://stocksharp.com/s/AseUBLSp/) · [API-Testumgebung](https://stocksharp.com/s/1cKrnmeU/)
+
 Um mit dem Connector zu arbeiten, müssen Sie **Benutzername** und **Passwort** angeben. **Benutzername** und **Passwort** werden vom Broker bereitgestellt. Für den API-Zugriff wird empfohlen, den Broker zu kontaktieren.
 
 Der Interaktionsmechanismus ist in dieser Abbildung dargestellt:

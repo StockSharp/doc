@@ -1,5 +1,7 @@
 # 连接器配置: Alice Blue
 
+[开立账户](https://stocksharp.com/s/IYAZelwe/)
+
 从服务提供商获取身份验证凭据，并指定连接参数。
 
 - `UserId` - 账户或客户端标识符。

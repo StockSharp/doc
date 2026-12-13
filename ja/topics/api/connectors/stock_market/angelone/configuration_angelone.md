@@ -1,5 +1,7 @@
 # Angel One コネクタの設定
 
+[口座を開設](https://stocksharp.com/s/UUHj4wd4/)
+
 Angel One SmartAPI に必要な認証情報、サーバーアドレス、口座識別子を取得し、次のコネクタ設定を指定します。
 
 - **ユーザー名** - プロパティ `Login`。

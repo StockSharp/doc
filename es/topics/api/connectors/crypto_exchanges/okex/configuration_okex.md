@@ -1,5 +1,7 @@
 # Configuración OKEx
 
+[Abrir una cuenta](https://stocksharp.com/s/sKs8LUXR/) · [Cómo configurar las operaciones de prueba](https://stocksharp.com/s/yMxxVYtY/)
+
 Para trabajar con un conector, es necesario generar **clave (API Key)** y **secreto** en la cuenta personal de la bolsa y especificarlos en la configuración de conexión.
 
 > [!TIP]

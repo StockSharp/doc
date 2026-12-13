@@ -1,5 +1,7 @@
 # Konfiguration des Tiger Brokers-Konnektors
 
+[Anleitung zur Kontoeröffnung](https://stocksharp.com/s/UUzQ4ySw/)
+
 Beschaffen Sie die für Tiger Brokers OpenAPI erforderlichen Zugangsdaten, Serveradressen und Kontokennungen und geben Sie anschließend die folgenden Konnektoreinstellungen an.
 
 - **Tiger-Kennung** - Eigenschaft `TigerId`.

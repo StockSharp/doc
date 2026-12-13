@@ -1,5 +1,7 @@
 # Configuração do conector: DukasCopy JForex
 
+[Abrir uma conta](https://stocksharp.com/s/6ioTwkqT/) · [Conta de demonstração](https://stocksharp.com/s/4FbVNw0g/)
+
 Prepare o gateway local ou o cliente do fornecedor e indique os parâmetros de conexão.
 
 - `Login` - identificador da conta ou do cliente.

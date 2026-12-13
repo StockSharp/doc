@@ -1,5 +1,7 @@
 # Configuration Aster
 
+[Connect a wallet](https://stocksharp.com/s/4fFuvxf4/)
+
 To work with the connector, generate **API Key** and **Secret** in the exchange account and specify them in connection settings.
 
 Main settings:

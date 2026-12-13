@@ -1,5 +1,7 @@
 # CoinDCX-Connector-Einstellungen
 
+[Konto eröffnen](https://stocksharp.com/s/twyZVy8e/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

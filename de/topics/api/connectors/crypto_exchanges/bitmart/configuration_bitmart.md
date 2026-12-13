@@ -1,5 +1,7 @@
 # Konfiguration Bitmart
 
+[Konto eröffnen](https://stocksharp.com/s/HoRa1xsi/)
+
 Um mit einem Connector zu arbeiten, ist es erforderlich, den **Schlüssel (API Key)** und das **Geheimnis** im persönlichen Konto der Börse zu generieren und sie in den Verbindungseinstellungen anzugeben.
 
 > [!TIP]

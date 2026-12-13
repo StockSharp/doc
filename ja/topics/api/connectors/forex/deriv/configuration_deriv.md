@@ -1,5 +1,7 @@
 # コネクタ設定: Deriv
 
+[口座を開設](https://stocksharp.com/s/eJoATgG9/) · [デモ取引の設定方法](https://stocksharp.com/s/SGwMiFUw/)
+
 Deriv トークンを作成し、接続パラメーターを指定します。
 
 - `Token` - パーソナルアクセストークンまたは OAuth トークン。非公開操作に必要です。

@@ -1,5 +1,7 @@
 # Configuração Coincheck
 
+[Abrir uma conta](https://stocksharp.com/s/SUstcJ2F/)
+
 Para trabalhar com um conector, é necessário gerar a **chave (API Key)** e o **segredo** na conta pessoal da bolsa e especificá-los nas definições de ligação.
 
 > [!TIP]

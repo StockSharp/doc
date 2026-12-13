@@ -1,5 +1,7 @@
 # Aevo-Connector-Einstellungen
 
+[Wallet verbinden](https://stocksharp.com/s/2487dVa5/) · [Testnetz](https://stocksharp.com/s/3PKooDro/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

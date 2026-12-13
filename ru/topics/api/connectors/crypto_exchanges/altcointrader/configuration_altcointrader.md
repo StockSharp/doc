@@ -1,5 +1,7 @@
 # Настройки коннектора: AltCoinTrader
 
+[Открыть счёт](https://stocksharp.com/s/Q7A8BSyH/)
+
 Перед подключением к AltCoinTrader задайте перечисленные ниже свойства адаптера. Список проверен по реализации [AltCoinTraderMessageAdapter](xref:StockSharp.AltCoinTrader.AltCoinTraderMessageAdapter).
 
 ## Основные настройки

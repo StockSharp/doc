@@ -1,5 +1,7 @@
 # Configuración del conector: BigONE
 
+[Abrir una cuenta](https://stocksharp.com/s/HbilsyLb/)
+
 Configure las siguientes propiedades antes de conectarse a BigONE. La lista se ha verificado con [BigOneMessageAdapter](xref:StockSharp.BigOne.BigOneMessageAdapter).
 
 ## Configuración básica

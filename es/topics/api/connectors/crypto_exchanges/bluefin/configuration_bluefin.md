@@ -1,5 +1,7 @@
 # Configuración del conector Bluefin
 
+[Conectar una billetera](https://stocksharp.com/s/9NTYkvgU/)
+
 Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
 
 ## Parámetros de conexión

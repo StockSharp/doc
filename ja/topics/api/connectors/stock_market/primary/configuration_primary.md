@@ -1,5 +1,7 @@
 # コネクタ設定: Primary
 
+[reMarkets のテスト口座](https://stocksharp.com/s/NznWbIKq/)
+
 Primary に接続する前に、次のアダプタープロパティを設定します。この一覧は [PrimaryMessageAdapter](xref:StockSharp.Primary.PrimaryMessageAdapter) の実装で確認されています。
 
 ## 基本設定

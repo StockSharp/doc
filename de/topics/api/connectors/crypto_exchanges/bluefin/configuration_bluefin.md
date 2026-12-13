@@ -1,5 +1,7 @@
 # Bluefin-Connector-Einstellungen
 
+[Wallet verbinden](https://stocksharp.com/s/9NTYkvgU/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

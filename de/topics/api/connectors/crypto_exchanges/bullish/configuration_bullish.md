@@ -1,5 +1,7 @@
 # Bullish-Connector-Einstellungen
 
+[Konto eröffnen](https://stocksharp.com/s/zjAJfoOF/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

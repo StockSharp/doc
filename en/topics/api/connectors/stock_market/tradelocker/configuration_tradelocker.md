@@ -1,5 +1,7 @@
 # Configuration TradeLocker
 
+[How to create a profile](https://stocksharp.com/s/bR9asH1w/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

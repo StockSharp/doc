@@ -1,5 +1,7 @@
 # Настройки коннектора: Bigul
 
+[Открыть счёт](https://stocksharp.com/s/OVPHkSWb/)
+
 Перед подключением к Bigul задайте перечисленные ниже свойства адаптера. Список проверен по реализации [BigulMessageAdapter](xref:StockSharp.Bigul.BigulMessageAdapter).
 
 ## Основные настройки

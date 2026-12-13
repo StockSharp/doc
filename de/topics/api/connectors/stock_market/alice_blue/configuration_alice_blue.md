@@ -1,5 +1,7 @@
 # Connector-Konfiguration: Alice Blue
 
+[Konto eröffnen](https://stocksharp.com/s/IYAZelwe/)
+
 Beziehen Sie die Zugangsdaten vom Anbieter und geben Sie die Verbindungsparameter an.
 
 - `UserId` - Konto- oder Clientkennung.

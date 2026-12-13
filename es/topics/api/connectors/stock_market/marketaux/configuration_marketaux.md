@@ -1,5 +1,7 @@
 # Configuración del conector: Marketaux
 
+[Crear una cuenta](https://stocksharp.com/s/exwcgq9Z/)
+
 Configure las siguientes propiedades antes de conectarse a Marketaux. La lista se ha verificado con [MarketauxMessageAdapter](xref:StockSharp.Marketaux.MarketauxMessageAdapter).
 
 ## Configuración básica

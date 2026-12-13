@@ -1,5 +1,7 @@
 # 连接器配置: 5paisa Xstream
 
+[开立账户](https://stocksharp.com/s/UMhlKxQA/)
+
 从服务提供商获取身份验证凭据，并指定连接参数。
 
 - `AppKey` - 身份验证凭据。

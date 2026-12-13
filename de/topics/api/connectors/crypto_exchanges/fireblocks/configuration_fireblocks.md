@@ -1,5 +1,7 @@
 # Fireblocks-Connector-Einstellungen
 
+[API-Testumgebung](https://stocksharp.com/s/abtSHQ4e/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

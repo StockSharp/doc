@@ -1,5 +1,7 @@
 # Konfiguration Binance
 
+[Konto eröffnen](https://stocksharp.com/s/FeBJVzt3/) · [Spot-Testnetz](https://stocksharp.com/s/ZJ0LH7LU/) · [Futures-Demo](https://stocksharp.com/s/wNFfvUws/)
+
 Um mit einem Connector zu arbeiten, ist es erforderlich, den **Schlüssel (API Key)** und **Geheimnis** im persönlichen Konto der Börse zu generieren und diese in den Verbindungseinstellungen anzugeben.
 
 > [!TIP]

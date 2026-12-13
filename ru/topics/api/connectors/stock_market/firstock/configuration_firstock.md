@@ -1,5 +1,7 @@
 # Настройки коннектора: Firstock
 
+[Открыть счёт](https://stocksharp.com/s/HPgXM3rI/)
+
 Перед подключением к Firstock задайте перечисленные ниже свойства адаптера. Список проверен по реализации [FirstockMessageAdapter](xref:StockSharp.Firstock.FirstockMessageAdapter).
 
 ## Основные настройки

@@ -1,5 +1,7 @@
 # Paxos 配置
 
+[API 沙盒](https://stocksharp.com/s/Yb53hsHg/)
+
 请在连接器设置中填写服务提供的连接参数。
 
 ## 连接参数

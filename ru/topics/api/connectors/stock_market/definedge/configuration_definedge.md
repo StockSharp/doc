@@ -1,5 +1,7 @@
 # Настройки коннектора: Definedge
 
+[Открыть счёт](https://stocksharp.com/s/D2l7jUdq/)
+
 Перед подключением к Definedge задайте перечисленные ниже свойства адаптера. Список проверен по реализации [DefinedgeMessageAdapter](xref:StockSharp.Definedge.DefinedgeMessageAdapter).
 
 ## Основные настройки

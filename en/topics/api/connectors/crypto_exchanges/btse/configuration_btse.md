@@ -1,5 +1,7 @@
 # BTSE Connector Settings
 
+[Open an account](https://stocksharp.com/s/yPuRkDgK/) · [Testnet](https://stocksharp.com/s/o0vEuE7w/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

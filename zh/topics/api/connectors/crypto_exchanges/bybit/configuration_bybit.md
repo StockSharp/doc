@@ -1,5 +1,7 @@
 # ByBit 配置
 
+[开立账户](https://stocksharp.com/s/7obLhzla/) · [如何设置模拟交易](https://stocksharp.com/s/1HeEnSIk/)
+
 要使用该连接器，您需要在交易所的个人账户中生成 **访问密钥** 和 **密钥**，并在设置连接时指定它们。
 
 > [!TIP]

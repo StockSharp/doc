@@ -1,5 +1,7 @@
 # Connector configuration: Deriv
 
+[Open an account](https://stocksharp.com/s/eJoATgG9/) · [How to set up demo trading](https://stocksharp.com/s/SGwMiFUw/)
+
 Create a Deriv token and specify the connection parameters.
 
 - `Token` - personal access or OAuth token. Required for private operations.

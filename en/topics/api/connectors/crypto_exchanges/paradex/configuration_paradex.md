@@ -1,5 +1,7 @@
 # Configuration Paradex
 
+[Testnet](https://stocksharp.com/s/PZyXdk3J/)
+
 To work with the connector, specify your API credentials and Starknet authentication settings.
 
 Main settings:

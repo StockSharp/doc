@@ -1,5 +1,7 @@
 # Настройки коннектора: Buda
 
+[Открыть счёт](https://stocksharp.com/s/SY8QDbRT/)
+
 Перед подключением к Buda задайте перечисленные ниже свойства адаптера. Список проверен по реализации [BudaMessageAdapter](xref:StockSharp.Buda.BudaMessageAdapter).
 
 ## Основные настройки

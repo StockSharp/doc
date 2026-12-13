@@ -1,5 +1,7 @@
 # Connector-Konfiguration: Flattrade
 
+[Konto eröffnen](https://stocksharp.com/s/ggF50d2s/)
+
 Beziehen Sie die Zugangsdaten vom Anbieter und geben Sie die Verbindungsparameter an.
 
 - `UserId` - Konto- oder Clientkennung.

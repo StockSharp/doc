@@ -1,5 +1,7 @@
 # Configuración del conector: TraderMade
 
+[Crear una cuenta](https://stocksharp.com/s/8s1izZgz/)
+
 Configure las siguientes propiedades antes de conectarse a TraderMade. La lista se ha verificado con [TraderMadeMessageAdapter](xref:StockSharp.TraderMade.TraderMadeMessageAdapter).
 
 ## Configuración básica

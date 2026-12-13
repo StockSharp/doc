@@ -1,5 +1,7 @@
 # Gate.io コネクター設定
 
+[口座を開設](https://stocksharp.com/s/Au8f6pFl/) · [テストネット](https://stocksharp.com/s/i995KoPu/)
+
 コネクターを使用するには、取引所の個人アカウントで **APIキー** と **シークレット** を生成し、接続設定時に指定する必要があります。
 
 > [!TIP]

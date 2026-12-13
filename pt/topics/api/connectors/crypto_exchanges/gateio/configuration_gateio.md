@@ -1,5 +1,7 @@
 # Definições do conector Gate.io
 
+[Abrir uma conta](https://stocksharp.com/s/Au8f6pFl/) · [Rede de testes](https://stocksharp.com/s/i995KoPu/)
+
 Para trabalhar com o conector, é necessário gerar uma **chave API** e um **segredo** na conta pessoal da bolsa e especificá-los ao configurar a ligação.
 
 > [!TIP]

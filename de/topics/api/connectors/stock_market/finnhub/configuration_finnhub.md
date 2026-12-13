@@ -1,5 +1,7 @@
 # Konfiguration Finnhub
 
+[Konto erstellen](https://stocksharp.com/s/iq3GEJoH/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

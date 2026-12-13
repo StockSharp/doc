@@ -1,5 +1,7 @@
 # Configuração do conector: Databento
 
+[Criar uma conta](https://stocksharp.com/s/mvw6S4mz/)
+
 Obtenha as credenciais junto do fornecedor e indique os parâmetros de conexão.
 
 - `Key` - credencial de autenticação.

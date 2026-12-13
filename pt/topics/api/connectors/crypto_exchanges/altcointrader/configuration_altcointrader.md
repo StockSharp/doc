@@ -1,5 +1,7 @@
 # Configuração do conector: AltCoinTrader
 
+[Abrir uma conta](https://stocksharp.com/s/Q7A8BSyH/)
+
 Configure as propriedades a seguir antes de se conectar ao AltCoinTrader. A lista foi verificada com [AltCoinTraderMessageAdapter](xref:StockSharp.AltCoinTrader.AltCoinTraderMessageAdapter).
 
 ## Configurações básicas

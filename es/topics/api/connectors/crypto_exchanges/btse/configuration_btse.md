@@ -1,5 +1,7 @@
 # Configuración del conector BTSE
 
+[Abrir una cuenta](https://stocksharp.com/s/yPuRkDgK/) · [Red de pruebas](https://stocksharp.com/s/o0vEuE7w/)
+
 Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
 
 ## Parámetros de conexión

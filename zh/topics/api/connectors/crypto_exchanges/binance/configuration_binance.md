@@ -1,5 +1,7 @@
 # Binance 配置
 
+[开立账户](https://stocksharp.com/s/FeBJVzt3/) · [现货测试网](https://stocksharp.com/s/ZJ0LH7LU/) · [合约模拟交易](https://stocksharp.com/s/wNFfvUws/)
+
 要使用该连接器，需要在交易所个人账户中生成 **访问密钥** 和 **密钥**，并在连接设置中指定它们。
 
 > [!TIP]

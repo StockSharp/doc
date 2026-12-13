@@ -1,5 +1,7 @@
 # Configuración Twelve Data
 
+[Crear una cuenta](https://stocksharp.com/s/g3lG31JL/)
+
 Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
 
 ## Parámetros de conexión

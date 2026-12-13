@@ -1,5 +1,7 @@
 # コネクタ設定: CoinSpot
 
+[口座を開設](https://stocksharp.com/s/8F4dVakr/)
+
 CoinSpot に接続する前に、次のアダプタープロパティを設定します。この一覧は [CoinSpotMessageAdapter](xref:StockSharp.CoinSpot.CoinSpotMessageAdapter) の実装で確認されています。
 
 ## 基本設定

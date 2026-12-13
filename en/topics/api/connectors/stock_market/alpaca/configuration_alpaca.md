@@ -1,5 +1,7 @@
 ﻿# Configuration Alpaca
 
+[Open an account](https://stocksharp.com/s/KR0nsu5q/) · [How to set up demo trading](https://stocksharp.com/s/3yWA3YGm/)
+
 To work with a connector, it is required to generate the **Key (API Key)** and **Secret** in the personal account of the broker and specify them at the connection settings.
 
 > [!TIP]

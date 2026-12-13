@@ -1,5 +1,7 @@
 # Aevo コネクタ設定
 
+[ウォレットを接続](https://stocksharp.com/s/2487dVa5/) · [テストネット](https://stocksharp.com/s/3PKooDro/)
+
 サービスから発行された接続パラメーターをコネクター設定に指定します。
 
 ## 接続パラメーター

@@ -1,5 +1,7 @@
 # Configuração do conector: 5paisa Xstream
 
+[Abrir uma conta](https://stocksharp.com/s/UMhlKxQA/)
+
 Obtenha as credenciais junto do fornecedor e indique os parâmetros de conexão.
 
 - `AppKey` - credencial de autenticação.

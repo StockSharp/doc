@@ -1,5 +1,7 @@
 # Connector-Konfiguration: Nubra
 
+[Testzugang](https://stocksharp.com/s/XaolpfMe/)
+
 Konfigurieren Sie vor der Verbindung mit Nubra die folgenden Adaptereigenschaften. Die Liste wurde anhand von [NubraMessageAdapter](xref:StockSharp.Nubra.NubraMessageAdapter) geprüft.
 
 ## Grundeinstellungen

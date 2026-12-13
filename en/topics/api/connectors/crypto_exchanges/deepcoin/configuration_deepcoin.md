@@ -1,5 +1,7 @@
 # Deepcoin Connector Settings
 
+[Open an account](https://stocksharp.com/s/2BN0TgQO/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

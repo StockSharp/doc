@@ -1,5 +1,7 @@
 # Connector-Konfiguration: PPI
 
+[Konto eröffnen](https://stocksharp.com/s/qMSaUDhE/)
+
 Konfigurieren Sie vor der Verbindung mit PPI die folgenden Adaptereigenschaften. Die Liste wurde anhand von [PpiMessageAdapter](xref:StockSharp.Ppi.PpiMessageAdapter) geprüft.
 
 ## Grundeinstellungen

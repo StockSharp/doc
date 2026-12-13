@@ -1,5 +1,7 @@
 # Configuration BingX
 
+[How to set up demo trading](https://stocksharp.com/s/2T1bdPL4/)
+
 To work with the connector, generate an **API Key** and **Secret** in your exchange account and specify them in the connection settings.
 
 > [!TIP]

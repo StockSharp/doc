@@ -1,5 +1,7 @@
 # Настройки коннектора: MarketData.app
 
+[Бесплатные аккаунты](https://stocksharp.com/s/FFVONczt/)
+
 Перед подключением к MarketData.app задайте перечисленные ниже свойства адаптера. Список проверен по реализации [MarketDataAppMessageAdapter](xref:StockSharp.MarketDataApp.MarketDataAppMessageAdapter).
 
 ## Основные настройки

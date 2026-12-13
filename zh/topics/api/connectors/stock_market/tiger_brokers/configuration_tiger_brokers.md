@@ -1,5 +1,7 @@
 # Tiger Brokers 连接器配置
 
+[如何开户](https://stocksharp.com/s/UUzQ4ySw/)
+
 获取 Tiger Brokers OpenAPI 所需的凭据、服务器地址和账户标识符，然后指定以下连接器设置。
 
 - **Tiger 标识符** - 属性 `TigerId`。

@@ -1,5 +1,7 @@
 # BloFin-Connector-Einstellungen
 
+[Konto eröffnen](https://stocksharp.com/s/0auzFZ1w/) · [Demohandel einrichten](https://stocksharp.com/s/uJRBeGna/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

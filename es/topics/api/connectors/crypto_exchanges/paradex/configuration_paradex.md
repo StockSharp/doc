@@ -1,5 +1,7 @@
 # Configuración Paradex
 
+[Red de pruebas](https://stocksharp.com/s/PZyXdk3J/)
+
 Para trabajar con el conector, especifique sus credenciales API y la configuración de autenticación de Starknet.
 
 Configuración principal:

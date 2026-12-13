@@ -1,5 +1,7 @@
 # Bitget-Connector-Einstellungen
 
+[Demohandel einrichten](https://stocksharp.com/s/Ot8OFwDI/)
+
 Um mit dem Connector zu arbeiten, müssen Sie im persönlichen Konto der Börse einen **API-Schlüssel** und ein **Geheimnis** generieren und diese bei der Einrichtung der Verbindung angeben.
 
 > [!TIP]

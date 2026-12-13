@@ -1,5 +1,7 @@
 # 连接器配置: IQFeed
 
+[订阅行情数据](https://stocksharp.com/s/iPWQEe0M/)
+
 准备服务提供商的本地网关或客户端，并指定连接参数。
 
 - `Login` - 账户或客户端标识符。

@@ -1,5 +1,7 @@
 # Configurações do conector Extended
 
+[Rede de testes](https://stocksharp.com/s/oMbEHuKa/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

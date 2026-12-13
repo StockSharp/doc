@@ -1,5 +1,7 @@
 # Gemini コネクタ設定
 
+[口座を開設](https://stocksharp.com/s/jHe7SwrF/) · [テスト口座](https://stocksharp.com/s/1BdFXtSe/)
+
 サービスから発行された接続パラメーターをコネクター設定に指定します。
 
 ## 接続パラメーター

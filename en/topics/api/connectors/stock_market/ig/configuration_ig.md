@@ -1,5 +1,7 @@
 # IG Markets connector configuration
 
+[Demo account](https://stocksharp.com/s/A9xXGw8l/)
+
 Obtain the credentials, endpoints, and account identifiers required by IG REST and Streaming APIs, then specify the following connector settings.
 
 - **API key** - property `ApiKey`.

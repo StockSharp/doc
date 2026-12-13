@@ -1,5 +1,7 @@
 # TradeZero コネクタの設定
 
+[口座を開設](https://stocksharp.com/s/soPb5XEo/)
+
 TradeZero ポータルで API 認証情報を作成し、コネクタの設定に指定します。
 
 - **キー** - `TZ-API-KEY-ID` の値。

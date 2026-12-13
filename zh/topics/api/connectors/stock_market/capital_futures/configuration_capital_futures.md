@@ -1,5 +1,7 @@
 # 连接器配置: Capital Futures
 
+[开立账户](https://stocksharp.com/s/Pi3qhWcp/)
+
 安装官方开发工具包，并指定其路径、身份验证凭据和其他连接参数。
 
 - `SdkPath` - 本地文件或目录的路径。

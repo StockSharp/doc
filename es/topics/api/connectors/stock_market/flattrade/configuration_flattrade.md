@@ -1,5 +1,7 @@
 # Configuración del conector: Flattrade
 
+[Abrir una cuenta](https://stocksharp.com/s/ggF50d2s/)
+
 Obtenga las credenciales del proveedor e indique los parámetros de conexión.
 
 - `UserId` - identificador de cuenta o cliente.

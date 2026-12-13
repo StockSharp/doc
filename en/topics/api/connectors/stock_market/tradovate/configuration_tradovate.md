@@ -1,5 +1,7 @@
 # Tradovate connector configuration
 
+[Demo access](https://stocksharp.com/s/d2SoUcPP/)
+
 Register an API application with Tradovate and specify its credentials in the connector settings.
 
 - **Login** - the Tradovate user name.

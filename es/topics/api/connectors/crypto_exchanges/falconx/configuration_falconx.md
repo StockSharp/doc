@@ -1,5 +1,7 @@
 # Configuración del conector FalconX
 
+[Solicitar una cuenta](https://stocksharp.com/s/HGTGJyGd/)
+
 Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
 
 ## Parámetros de conexión

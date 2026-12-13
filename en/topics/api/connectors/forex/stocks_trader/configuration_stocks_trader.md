@@ -1,5 +1,7 @@
 # Connector configuration: StocksTrader
 
+[Demo access](https://stocksharp.com/s/42dtd6bx/)
+
 Generate a token in the StocksTrader web terminal and specify the connection parameters.
 
 - `Token` - bearer token issued by the web terminal.

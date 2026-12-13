@@ -1,5 +1,7 @@
 # Connector-Konfiguration: Choice FinX
 
+[Konto eröffnen](https://stocksharp.com/s/W8SWrgs4/)
+
 Konfigurieren Sie vor der Verbindung mit Choice FinX die folgenden Adaptereigenschaften. Die Liste wurde anhand von [ChoiceFinXMessageAdapter](xref:StockSharp.ChoiceFinX.ChoiceFinXMessageAdapter) geprüft.
 
 ## Grundeinstellungen

@@ -1,5 +1,7 @@
 # Hyperliquid 配置
 
+[测试网](https://stocksharp.com/s/KlhLScPI/)
+
 要使用该连接器，请指定钱包级交易凭证。
 
 主要设置：

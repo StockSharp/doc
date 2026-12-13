@@ -1,5 +1,7 @@
 # Angel One 连接器配置
 
+[开立账户](https://stocksharp.com/s/UUHj4wd4/)
+
 获取 Angel One SmartAPI 所需的凭据、服务器地址和账户标识符，然后指定以下连接器设置。
 
 - **用户名** - 属性 `Login`。

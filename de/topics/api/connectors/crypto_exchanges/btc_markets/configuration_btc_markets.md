@@ -1,5 +1,7 @@
 # BTC Markets-Connector-Einstellungen
 
+[Konto eröffnen](https://stocksharp.com/s/1Eilfs3F/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

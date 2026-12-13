@@ -1,5 +1,7 @@
 # Connector configuration: Capital Futures
 
+[Open an account](https://stocksharp.com/s/Pi3qhWcp/)
+
 Install the official client SDK and specify its path, credentials, and other connection parameters.
 
 - `SdkPath` - path to a local file or directory.

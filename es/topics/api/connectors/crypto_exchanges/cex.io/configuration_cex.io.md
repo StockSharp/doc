@@ -1,5 +1,7 @@
 # Configuración CEX.IO
 
+[Abrir una cuenta](https://stocksharp.com/s/auSchXMw/)
+
 Para trabajar con un conector, es necesario generar la **clave (API Key)** y el **secreto** en la cuenta personal de la bolsa y especificarlos en la configuración de la conexión.
 
 > [!TIP]

@@ -1,5 +1,7 @@
 # Configuración del conector Saxo OpenAPI
 
+[Cuenta demo](https://stocksharp.com/s/5iq8w9lj/)
+
 Obtenga las credenciales, direcciones de servidores e identificadores de cuenta necesarios para Saxo OpenAPI y especifique los siguientes ajustes del conector.
 
 - **Token de acceso** - propiedad `AccessToken`.

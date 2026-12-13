@@ -1,5 +1,7 @@
 # Configurações do conector ApeX Omni
 
+[Conectar uma carteira](https://stocksharp.com/s/WKR66xTg/) · [Rede de testes](https://stocksharp.com/s/FvoJrqLX/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

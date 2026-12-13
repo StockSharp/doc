@@ -1,5 +1,7 @@
 # ApeX Omni Connector Settings
 
+[Connect a wallet](https://stocksharp.com/s/WKR66xTg/) · [Testnet](https://stocksharp.com/s/FvoJrqLX/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

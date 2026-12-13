@@ -1,5 +1,7 @@
 # Konfiguration CQG
 
+[Demozugang](https://stocksharp.com/s/MiuIIgrd/)
+
 Beschaffen Sie die für CQG Web API 2.296 erforderlichen Zugangsdaten, Serveradressen und Kontokennungen und geben Sie anschließend die folgenden Konnektoreinstellungen an.
 
 - **Benutzername** - Eigenschaft `UserName`.

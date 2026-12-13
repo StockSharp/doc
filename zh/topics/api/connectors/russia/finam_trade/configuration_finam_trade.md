@@ -1,5 +1,7 @@
 # 连接器配置：Finam Trade API
 
+[开立账户](https://stocksharp.com/s/rllj5u7s/)
+
 连接 Finam 前，请配置以下属性。该列表已根据 [FinamTradeMessageAdapter](xref:StockSharp.FinamTrade.FinamTradeMessageAdapter) 的实现进行核对。
 
 ## 基本设置

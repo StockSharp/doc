@@ -1,5 +1,7 @@
 # Konfiguration Ligther
 
+[Testnetz](https://stocksharp.com/s/SX0OHaEZ/)
+
 Für die Arbeit mit dem Connector generieren Sie **API-Schlüssel** und **Geheimnis** im Börsenkonto und geben sie in den Verbindungseinstellungen an.
 
 Haupteinstellungen:

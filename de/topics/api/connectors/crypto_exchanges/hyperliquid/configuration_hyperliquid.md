@@ -1,5 +1,7 @@
 # Konfiguration Hyperliquid
 
+[Testnetz](https://stocksharp.com/s/KlhLScPI/)
+
 Für die Arbeit mit dem Connector geben Sie Handelsanmeldedaten auf Wallet-Ebene an.
 
 Haupteinstellungen:

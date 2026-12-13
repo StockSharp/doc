@@ -1,5 +1,7 @@
 # bitFlyer-Connector-Einstellungen
 
+[Konto eröffnen](https://stocksharp.com/s/Y08Qgk6r/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

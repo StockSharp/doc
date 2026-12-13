@@ -1,5 +1,7 @@
 ﻿# Configuration HitBTC
 
+[How to open an account](https://stocksharp.com/s/FyrEbwTa/) · [How to set up demo trading](https://stocksharp.com/s/3DUpb4lj/)
+
 To work with a connector, it is required to generate the **Key (API Key)** and **Secret** in the personal account of the exchange and specify them at the connection settings.
 
 > [!TIP]

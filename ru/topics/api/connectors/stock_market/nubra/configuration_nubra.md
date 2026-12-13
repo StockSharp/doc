@@ -1,5 +1,7 @@
 # Настройки коннектора: Nubra
 
+[Тестовый доступ](https://stocksharp.com/s/XaolpfMe/)
+
 Перед подключением к Nubra задайте перечисленные ниже свойства адаптера. Список проверен по реализации [NubraMessageAdapter](xref:StockSharp.Nubra.NubraMessageAdapter).
 
 ## Основные настройки

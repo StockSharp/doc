@@ -1,5 +1,7 @@
 # Настройки коннектора: StockData.org
 
+[Зарегистрироваться](https://stocksharp.com/s/idsFwJEs/)
+
 Перед подключением к StockData.org задайте перечисленные ниже свойства адаптера. Список проверен по реализации [StockDataOrgMessageAdapter](xref:StockSharp.StockDataOrg.StockDataOrgMessageAdapter).
 
 ## Основные настройки

@@ -1,5 +1,7 @@
 # HitBTC 配置
 
+[如何开户](https://stocksharp.com/s/FyrEbwTa/) · [如何设置模拟交易](https://stocksharp.com/s/3DUpb4lj/)
+
 要使用该连接器，需要在交易所个人账户中生成 **访问密钥** 和 **密钥**，并在连接设置中指定它们。
 
 > [!TIP]

@@ -1,5 +1,7 @@
 # Настройки коннектора: TraderMade
 
+[Зарегистрироваться](https://stocksharp.com/s/8s1izZgz/)
+
 Перед подключением к TraderMade задайте перечисленные ниже свойства адаптера. Список проверен по реализации [TraderMadeMessageAdapter](xref:StockSharp.TraderMade.TraderMadeMessageAdapter).
 
 ## Основные настройки

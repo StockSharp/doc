@@ -1,5 +1,7 @@
 # Ligther 配置
 
+[测试网](https://stocksharp.com/s/SX0OHaEZ/)
+
 要使用连接器，请在交易所账户中生成 **API 密钥** 和 **密钥**，并在连接设置中指定它们。
 
 主要设置：

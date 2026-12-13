@@ -1,5 +1,7 @@
 # Angel One connector configuration
 
+[Open an account](https://stocksharp.com/s/UUHj4wd4/)
+
 Obtain the credentials, endpoints, and account identifiers required by Angel One SmartAPI, then specify the following connector settings.
 
 - **Login** - property `Login`.

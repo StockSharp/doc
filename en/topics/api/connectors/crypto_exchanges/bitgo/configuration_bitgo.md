@@ -1,5 +1,7 @@
 # BitGo Connector Settings
 
+[Open an account](https://stocksharp.com/s/Ya06St8t/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

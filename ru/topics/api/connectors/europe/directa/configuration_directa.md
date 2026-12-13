@@ -1,5 +1,7 @@
 # Настройки коннектора: Directa
 
+[Открыть счёт](https://stocksharp.com/s/eJkrV0Of/)
+
 Перед подключением к Directa задайте перечисленные ниже свойства адаптера. Список проверен по реализации [DirectaMessageAdapter](xref:StockSharp.Directa.DirectaMessageAdapter).
 
 ## Основные настройки

@@ -1,5 +1,7 @@
 # Paradex の設定
 
+[テストネット](https://stocksharp.com/s/PZyXdk3J/)
+
 コネクタを使用するには、API 認証情報と Starknet 認証設定を指定します。
 
 主な設定:

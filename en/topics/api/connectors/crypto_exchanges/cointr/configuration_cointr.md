@@ -1,5 +1,7 @@
 # Connector configuration: CoinTR
 
+[Open an account](https://stocksharp.com/s/3Enf9TZt/)
+
 Configure the following properties before connecting to CoinTR. The list is verified against [CoinTRMessageAdapter](xref:StockSharp.CoinTR.CoinTRMessageAdapter).
 
 ## Basic settings

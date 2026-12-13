@@ -1,5 +1,7 @@
 # コネクタ設定: TraderMade
 
+[アカウントを作成](https://stocksharp.com/s/8s1izZgz/)
+
 TraderMade に接続する前に、次のアダプタープロパティを設定します。この一覧は [TraderMadeMessageAdapter](xref:StockSharp.TraderMade.TraderMadeMessageAdapter) の実装で確認されています。
 
 ## 基本設定

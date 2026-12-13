@@ -1,5 +1,7 @@
 # Configuración del conector CoinW
 
+[Abrir una cuenta](https://stocksharp.com/s/VT8E4Pqa/)
+
 Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
 
 ## Parámetros de conexión

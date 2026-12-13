@@ -1,5 +1,7 @@
 # Einstellungen des Bit2Me-Konnektors
 
+[Anleitung zur Kontoeröffnung](https://stocksharp.com/s/MNk9Qqfq/)
+
 Öffentliche Marktdaten sind ohne Zugangsdaten verfügbar. Für Konto- und Handelsoperationen werden API-Schlüssel und Secret benötigt.
 
 ## Verbindungsparameter

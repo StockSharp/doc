@@ -1,5 +1,7 @@
 # 连接器配置：Definedge
 
+[开立账户](https://stocksharp.com/s/D2l7jUdq/)
+
 连接 Definedge 前，请配置以下适配器属性。该列表已根据 [DefinedgeMessageAdapter](xref:StockSharp.Definedge.DefinedgeMessageAdapter) 的实现进行核对。
 
 ## 基本设置

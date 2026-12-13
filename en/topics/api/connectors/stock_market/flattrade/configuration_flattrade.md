@@ -1,5 +1,7 @@
 # Connector configuration: Flattrade
 
+[Open an account](https://stocksharp.com/s/ggF50d2s/)
+
 Obtain the credentials from the provider and specify the connection parameters.
 
 - `UserId` - account or client identifier.

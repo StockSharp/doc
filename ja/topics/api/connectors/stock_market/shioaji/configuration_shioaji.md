@@ -1,5 +1,7 @@
 # コネクターの設定: SinoPac Shioaji
 
+[テスト環境への接続](https://stocksharp.com/s/XxgrJju3/)
+
 プロバイダーのローカルゲートウェイまたはクライアントを準備し、接続パラメーターを指定します。
 
 - `Address` - サービスのアドレスです。 既定値: `http://localhost:8080/`.

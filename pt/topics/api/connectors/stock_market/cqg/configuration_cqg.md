@@ -1,5 +1,7 @@
 # Configuração CQG
 
+[Acesso à demonstração](https://stocksharp.com/s/MiuIIgrd/)
+
 Obtenha as credenciais, os endereços dos servidores e os identificadores da conta necessários para a CQG Web API 2.296 e indique as seguintes definições do conector.
 
 - **Nome de utilizador** - propriedade `UserName`.

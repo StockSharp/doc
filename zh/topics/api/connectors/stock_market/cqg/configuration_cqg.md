@@ -1,5 +1,7 @@
 # CQG 配置
 
+[模拟交易入口](https://stocksharp.com/s/MiuIIgrd/)
+
 获取 CQG Web API 2.296 所需的凭据、服务器地址和账户标识符，然后指定以下连接器设置。
 
 - **用户名** - 属性 `UserName`。

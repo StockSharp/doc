@@ -1,5 +1,7 @@
 # Настройки коннектора: BitoPro
 
+[Открыть счёт](https://stocksharp.com/s/qIfZa0tx/)
+
 Перед подключением к BitoPro задайте перечисленные ниже свойства адаптера. Список проверен по реализации [BitoProMessageAdapter](xref:StockSharp.BitoPro.BitoProMessageAdapter).
 
 ## Основные настройки

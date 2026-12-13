@@ -1,5 +1,7 @@
 # コネクタ設定: StocksTrader
 
+[デモを利用](https://stocksharp.com/s/42dtd6bx/)
+
 StocksTrader の Web ターミナルでトークンを生成し、接続パラメーターを指定します。
 
 - `Token` - Web ターミナルで発行されるベアラートークン。

@@ -1,5 +1,7 @@
 # Connector-Konfiguration: Firstock
 
+[Konto eröffnen](https://stocksharp.com/s/HPgXM3rI/)
+
 Konfigurieren Sie vor der Verbindung mit Firstock die folgenden Adaptereigenschaften. Die Liste wurde anhand von [FirstockMessageAdapter](xref:StockSharp.Firstock.FirstockMessageAdapter) geprüft.
 
 ## Grundeinstellungen

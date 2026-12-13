@@ -1,5 +1,7 @@
 # TradeZero 连接器配置
 
+[开立账户](https://stocksharp.com/s/soPb5XEo/)
+
 在 TradeZero 门户中创建 API 凭据，并在连接器设置中指定这些凭据。
 
 - **访问密钥** - `TZ-API-KEY-ID` 的值。

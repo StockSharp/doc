@@ -1,5 +1,7 @@
 # 连接器配置：FXOpen TickTrader
 
+[开立账户](https://stocksharp.com/s/GS9mvutM/) · [如何设置模拟交易](https://stocksharp.com/s/kRfE0IJg/)
+
 创建 FXOpen Web API 令牌并填写连接参数。
 
 - `WebApiId` - Web API 令牌标识符。

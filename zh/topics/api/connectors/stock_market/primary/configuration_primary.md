@@ -1,5 +1,7 @@
 # 连接器配置：Primary
 
+[reMarkets 测试账户](https://stocksharp.com/s/NznWbIKq/)
+
 连接 Primary 前，请配置以下适配器属性。该列表已根据 [PrimaryMessageAdapter](xref:StockSharp.Primary.PrimaryMessageAdapter) 的实现进行核对。
 
 ## 基本设置

@@ -1,5 +1,7 @@
 # Configuração Hyperliquid
 
+[Rede de testes](https://stocksharp.com/s/KlhLScPI/)
+
 Para trabalhar com o conector, especifique as credenciais de negociação ao nível da carteira.
 
 Definições principais:

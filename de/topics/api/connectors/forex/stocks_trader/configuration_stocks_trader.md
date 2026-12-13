@@ -1,5 +1,7 @@
 # Connector-Konfiguration: StocksTrader
 
+[Demozugang](https://stocksharp.com/s/42dtd6bx/)
+
 Erzeugen Sie ein Token im StocksTrader-Webterminal und geben Sie die Verbindungsparameter an.
 
 - `Token` - vom Webterminal ausgestelltes Bearer-Token.

@@ -1,5 +1,7 @@
 # Configurações do conector BloFin
 
+[Abrir uma conta](https://stocksharp.com/s/0auzFZ1w/) · [Como configurar operações simuladas](https://stocksharp.com/s/uJRBeGna/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

@@ -1,5 +1,7 @@
 # コネクタ設定: Finam Trade API
 
+[口座を開設](https://stocksharp.com/s/rllj5u7s/)
+
 Finam に接続する前に、次のプロパティを設定します。この一覧は [FinamTradeMessageAdapter](xref:StockSharp.FinamTrade.FinamTradeMessageAdapter) の実装で確認されています。
 
 ## 基本設定

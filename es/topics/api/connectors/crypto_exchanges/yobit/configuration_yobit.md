@@ -1,5 +1,7 @@
 # Configuración Yobit
 
+[Abrir una cuenta](https://stocksharp.com/s/FhmT1OGw/)
+
 Para trabajar con un conector, es necesario generar **clave (API Key)** y **secreto** en la cuenta personal de la bolsa y especificarlos en la configuración de conexión.
 
 > [!TIP]

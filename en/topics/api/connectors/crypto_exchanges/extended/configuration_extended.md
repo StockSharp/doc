@@ -1,5 +1,7 @@
 # Extended Connector Settings
 
+[Testnet](https://stocksharp.com/s/oMbEHuKa/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

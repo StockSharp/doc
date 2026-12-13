@@ -1,5 +1,7 @@
 # Connector configuration: CoinSwitch PRO
 
+[Open an account](https://stocksharp.com/s/ubyqsRTS/)
+
 Configure the following properties before connecting to CoinSwitch PRO. The list is verified against [CoinSwitchMessageAdapter](xref:StockSharp.CoinSwitch.CoinSwitchMessageAdapter).
 
 ## Basic settings

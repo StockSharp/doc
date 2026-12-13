@@ -1,5 +1,7 @@
 # Alpaca 配置
 
+[开立账户](https://stocksharp.com/s/KR0nsu5q/) · [如何设置模拟交易](https://stocksharp.com/s/3yWA3YGm/)
+
 要使用连接器，需要在经纪商的个人账户中生成 **访问密钥 (API 密钥)** 和 **密钥**，并在连接设置中指定它们。
 
 > [!TIP]

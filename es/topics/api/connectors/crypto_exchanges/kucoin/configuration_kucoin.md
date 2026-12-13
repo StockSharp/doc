@@ -1,5 +1,7 @@
 # Configuración Kucoin
 
+[Abrir una cuenta](https://stocksharp.com/s/WEd7UGt9/)
+
 Para trabajar con un conector, es necesario generar **clave (API Key)** y **secreto** en la cuenta personal de la bolsa y especificarlos en la configuración de conexión.
 
 > [!TIP]

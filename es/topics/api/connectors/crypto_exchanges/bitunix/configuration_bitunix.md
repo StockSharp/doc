@@ -1,5 +1,7 @@
 # Configuración del conector Bitunix
 
+[Abrir una cuenta](https://stocksharp.com/s/stjsal2p/)
+
 Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
 
 ## Parámetros de conexión

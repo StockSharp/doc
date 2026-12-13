@@ -1,5 +1,7 @@
 # Connector-Konfiguration: Coinstore
 
+[Konto eröffnen](https://stocksharp.com/s/WAoR4Uwf/)
+
 Konfigurieren Sie vor der Verbindung mit Coinstore die folgenden Adaptereigenschaften. Die Liste wurde anhand von [CoinstoreMessageAdapter](xref:StockSharp.Coinstore.CoinstoreMessageAdapter) geprüft.
 
 ## Grundeinstellungen

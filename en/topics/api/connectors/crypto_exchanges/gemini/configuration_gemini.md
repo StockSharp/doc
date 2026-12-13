@@ -1,5 +1,7 @@
 # Gemini Connector Settings
 
+[Open an account](https://stocksharp.com/s/jHe7SwrF/) · [Test account](https://stocksharp.com/s/1BdFXtSe/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

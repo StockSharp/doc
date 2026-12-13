@@ -1,5 +1,7 @@
 # Configuración E\*TRADE
 
+[Abrir una cuenta](https://stocksharp.com/s/AseUBLSp/) · [Entorno de pruebas de la API](https://stocksharp.com/s/1cKrnmeU/)
+
 Para trabajar con un conector, debe especificar **usuario** y **contraseña**. **usuario** y **contraseña** los proporciona el bróker. Para obtener acceso API, se recomienda contactar con el bróker.
 
 El mecanismo de interacción se muestra en esta figura: 

@@ -6,6 +6,8 @@ Before writing trading robots for this trading platform, read the links in [Conn
 
 ## TWS Interactive Brokers Configuration
 
+[Open an account](https://stocksharp.com/s/fv5vDiv8/) · [Request trial access](https://stocksharp.com/s/qqB74WvL/)
+
 1. You must allow connections from other programs (such as the trading algorithm on [S#](../../../api.md)). To do this, open the settings menu "File -\> Global configuration...". Select "Configuration -\> API -\> Settings" in the new window:
 
    ![ib settings](../../../../images/interactive-brokers-settings.png)

@@ -1,5 +1,7 @@
 # CQG の設定
 
+[デモを利用](https://stocksharp.com/s/MiuIIgrd/)
+
 CQG Web API 2.296 に必要な認証情報、サーバーアドレス、口座識別子を取得し、次のコネクタ設定を指定します。
 
 - **ユーザー名** - プロパティ `UserName`。

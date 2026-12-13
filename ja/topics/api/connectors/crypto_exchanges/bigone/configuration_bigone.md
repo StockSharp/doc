@@ -1,5 +1,7 @@
 # コネクタ設定: BigONE
 
+[口座を開設](https://stocksharp.com/s/HbilsyLb/)
+
 BigONE に接続する前に、次のアダプタープロパティを設定します。この一覧は [BigOneMessageAdapter](xref:StockSharp.BigOne.BigOneMessageAdapter) の実装で確認されています。
 
 ## 基本設定

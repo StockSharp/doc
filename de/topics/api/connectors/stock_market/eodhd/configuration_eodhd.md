@@ -1,5 +1,7 @@
 # Konfiguration EOD Historical Data
 
+[Konto erstellen](https://stocksharp.com/s/eEPv26vR/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

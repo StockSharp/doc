@@ -1,5 +1,7 @@
 # Konfiguration Aster
 
+[Wallet verbinden](https://stocksharp.com/s/4fFuvxf4/)
+
 Um mit dem Connector zu arbeiten, generieren Sie **API-Schlüssel** und **Geheimnis** im Börsenkonto und geben Sie diese in den Verbindungseinstellungen an.
 
 Haupteinstellungen:

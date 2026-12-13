@@ -1,5 +1,7 @@
 # BTSE コネクタ設定
 
+[口座を開設](https://stocksharp.com/s/yPuRkDgK/) · [テストネット](https://stocksharp.com/s/o0vEuE7w/)
+
 サービスから発行された接続パラメーターをコネクター設定に指定します。
 
 ## 接続パラメーター

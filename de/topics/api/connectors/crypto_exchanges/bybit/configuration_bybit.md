@@ -1,5 +1,7 @@
 # ByBit-Connector-Einstellungen
 
+[Konto eröffnen](https://stocksharp.com/s/7obLhzla/) · [Demohandel einrichten](https://stocksharp.com/s/1HeEnSIk/)
+
 Um mit dem Connector zu arbeiten, müssen Sie im persönlichen Konto der Börse einen **API-Schlüssel** und ein **Geheimnis** generieren und diese bei der Einrichtung der Verbindung angeben.
 
 > [!TIP]

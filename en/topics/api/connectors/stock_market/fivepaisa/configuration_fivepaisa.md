@@ -1,5 +1,7 @@
 # Connector configuration: 5paisa Xstream
 
+[Open an account](https://stocksharp.com/s/UMhlKxQA/)
+
 Obtain the credentials from the provider and specify the connection parameters.
 
 - `AppKey` - authentication credential.

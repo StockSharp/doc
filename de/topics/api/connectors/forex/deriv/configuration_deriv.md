@@ -1,5 +1,7 @@
 # Connector-Konfiguration: Deriv
 
+[Konto eröffnen](https://stocksharp.com/s/eJoATgG9/) · [Demohandel einrichten](https://stocksharp.com/s/SGwMiFUw/)
+
 Erstellen Sie ein Deriv-Token und geben Sie die Verbindungsparameter an.
 
 - `Token` - persönliches Zugriffs- oder OAuth-Token. Für private Operationen erforderlich.

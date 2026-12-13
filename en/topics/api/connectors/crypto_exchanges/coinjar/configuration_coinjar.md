@@ -1,5 +1,7 @@
 # CoinJar Connector Settings
 
+[Open an account](https://stocksharp.com/s/F54bazYP/)
+
 Specify the connection parameters issued by the service in the connector settings.
 
 ## Connection parameters

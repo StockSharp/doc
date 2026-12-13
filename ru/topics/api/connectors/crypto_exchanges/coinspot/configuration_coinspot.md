@@ -1,5 +1,7 @@
 # Настройки коннектора: CoinSpot
 
+[Открыть счёт](https://stocksharp.com/s/8F4dVakr/)
+
 Перед подключением к CoinSpot задайте перечисленные ниже свойства адаптера. Список проверен по реализации [CoinSpotMessageAdapter](xref:StockSharp.CoinSpot.CoinSpotMessageAdapter).
 
 ## Основные настройки

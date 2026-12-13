@@ -1,5 +1,7 @@
 # Connector-Konfiguration: 0x
 
+[Konto erstellen](https://stocksharp.com/s/ruNcTqxu/)
+
 Konfigurieren Sie vor der Verbindung mit 0x die folgenden Adaptereigenschaften. Die Liste wurde anhand von [ZeroXMessageAdapter](xref:StockSharp.ZeroX.ZeroXMessageAdapter) geprüft.
 
 ## Grundeinstellungen

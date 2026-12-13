@@ -1,5 +1,7 @@
 # Bitunix-Connector-Einstellungen
 
+[Konto eröffnen](https://stocksharp.com/s/stjsal2p/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

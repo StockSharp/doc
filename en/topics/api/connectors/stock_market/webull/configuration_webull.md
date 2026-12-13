@@ -1,5 +1,7 @@
 # Webull connector configuration
 
+[Demo account](https://stocksharp.com/s/ePFlyE9l/)
+
 Create an application in [Webull OpenAPI](https://developer.webull.com/apis/docs/) and obtain its credentials.
 
 - **Key** — the Webull OpenAPI application key.

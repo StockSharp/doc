@@ -1,5 +1,7 @@
 # Konfiguration TradeLocker
 
+[Profil einrichten](https://stocksharp.com/s/bR9asH1w/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

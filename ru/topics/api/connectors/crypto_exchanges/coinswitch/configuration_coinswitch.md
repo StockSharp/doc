@@ -1,5 +1,7 @@
 # Настройки коннектора: CoinSwitch PRO
 
+[Открыть счёт](https://stocksharp.com/s/ubyqsRTS/)
+
 Перед подключением к CoinSwitch PRO задайте перечисленные ниже свойства адаптера. Список проверен по реализации [CoinSwitchMessageAdapter](xref:StockSharp.CoinSwitch.CoinSwitchMessageAdapter).
 
 ## Основные настройки

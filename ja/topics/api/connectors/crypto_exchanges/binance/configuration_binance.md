@@ -1,5 +1,7 @@
 # Binance の設定
 
+[口座を開設](https://stocksharp.com/s/FeBJVzt3/) · [現物取引のテストネット](https://stocksharp.com/s/ZJ0LH7LU/) · [先物のデモ取引](https://stocksharp.com/s/wNFfvUws/)
+
 コネクターを使用するには、取引所の個人アカウントで **キー（API Key）** と **シークレット** を生成し、それらを接続設定で指定する必要があります。
 
 > [!TIP]

@@ -1,5 +1,7 @@
 # Connector-Konfiguration: Databento
 
+[Konto erstellen](https://stocksharp.com/s/mvw6S4mz/)
+
 Beziehen Sie die Zugangsdaten vom Anbieter und geben Sie die Verbindungsparameter an.
 
 - `Key` - Zugangsdaten für die Authentifizierung.

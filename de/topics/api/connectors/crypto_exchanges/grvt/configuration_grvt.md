@@ -1,5 +1,7 @@
 # GRVT-Connector-Einstellungen
 
+[Testnetz](https://stocksharp.com/s/oqqHcvBG/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

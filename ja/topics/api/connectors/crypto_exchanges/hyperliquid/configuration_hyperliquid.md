@@ -1,5 +1,7 @@
 # Hyperliquid の設定
 
+[テストネット](https://stocksharp.com/s/KlhLScPI/)
+
 コネクタを使用するには、ウォレットレベルの取引認証情報を指定します。
 
 主な設定:

@@ -1,5 +1,7 @@
 ﻿# Configuration Bitmart
 
+[Open an account](https://stocksharp.com/s/HoRa1xsi/)
+
 To work with a connector, it is required to generate the **Key (API Key)** and **Secret** in the personal account of the exchange and specify them in the connection settings.
 
 > [!TIP]

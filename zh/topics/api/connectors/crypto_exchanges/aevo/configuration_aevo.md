@@ -1,5 +1,7 @@
 # Aevo 配置
 
+[连接钱包](https://stocksharp.com/s/2487dVa5/) · [测试网](https://stocksharp.com/s/3PKooDro/)
+
 请在连接器设置中填写服务提供的连接参数。
 
 ## 连接参数

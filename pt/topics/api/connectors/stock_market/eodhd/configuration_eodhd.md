@@ -1,5 +1,7 @@
 # Configuração EOD Historical Data
 
+[Criar uma conta](https://stocksharp.com/s/eEPv26vR/)
+
 Informe nas configurações do conector os parâmetros de conexão fornecidos pelo serviço.
 
 ## Parâmetros de conexão

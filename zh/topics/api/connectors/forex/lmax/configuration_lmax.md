@@ -1,5 +1,7 @@
 # LMAX 配置
 
+[开立账户](https://stocksharp.com/s/RH2m7NAk/) · [模拟账户](https://stocksharp.com/s/eWUIlQXt/)
+
 交互机制如图所示：
 
 ![LMAX 配置 截图](../../../../../images/lmax-trader.png)

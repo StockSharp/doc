@@ -1,5 +1,7 @@
 # Kalshi-Connector-Einstellungen
 
+[Demokonto](https://stocksharp.com/s/K1cxMj8j/)
+
 Geben Sie in den Konnektoreinstellungen die vom Dienst bereitgestellten Verbindungsparameter an.
 
 ## Verbindungsparameter

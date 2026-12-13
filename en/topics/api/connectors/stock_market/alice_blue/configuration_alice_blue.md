@@ -1,5 +1,7 @@
 # Connector configuration: Alice Blue
 
+[Open an account](https://stocksharp.com/s/IYAZelwe/)
+
 Obtain the credentials from the provider and specify the connection parameters.
 
 - `UserId` - account or client identifier.

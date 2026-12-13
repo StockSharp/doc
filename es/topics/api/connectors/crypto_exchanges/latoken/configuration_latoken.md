@@ -1,5 +1,7 @@
 # Configuración Latoken
 
+[Abrir una cuenta](https://stocksharp.com/s/BS15vMFz/)
+
 Para trabajar con un conector, es necesario generar **clave (API Key)** y **secreto** en la cuenta personal de la bolsa y especificarlos en la configuración de conexión.
 
 > [!TIP]
