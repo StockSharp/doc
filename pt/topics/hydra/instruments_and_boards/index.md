@@ -37,3 +37,11 @@ Como exemplo, considere o índice de rácio de instrumentos AAPL@NYSE\/GOOG@NYSE
 Os dados gerados podem ser exportados para os formatos Excel, XML ou TXT. A exportação é feita através da lista pendente.
 
 ![Hydra exportação](../../../images/hydra-export.png)
+
+## Verifique a fórmula para uma única vela
+
+Para criar uma relação entre dois preços de spot, digite `BTCUSDT@BNB / ETHUSDT@BNB`. Após o sinal de divisão, comece a digitar o segundo código e selecione a bolsa desejada nas sugestões. Clique **Verificar**. No caso de um erro, verifique primeiro se ambos os itens existem na lista de referência.
+
+![Fórmula de índice validada com dois ativos](../../../images/hydra-ratio-index.png)
+
+Abra ambas as séries com o mesmo intervalo e fuso horário. Alinhe as linhas pelo horário de abertura. Divida o preço de fechamento do BTCUSDT pelo preço de fechamento do ETHUSDT para o mesmo intervalo. Se uma vela estiver faltando, as linhas adjacentes na ordem podem corresponder a momentos diferentes.

@@ -1,43 +1,62 @@
 # Propiedades básicas y avanzadas
 
-![Captura de pantalla: panel de propiedades en modo básico](../../../../images/gui-basic-advanced-properties-basic.png)
+En Avalonia, `BasicAdvPropertiesPanel` le permite comenzar con un formulario compacto y abrir todas las propiedades del mismo objeto cuando sea necesario. Cambiar de vista conserva los editores realizados sobre ese objeto.
 
-![Captura de pantalla: panel de propiedades en modo avanzado](../../../../images/gui-basic-advanced-properties-advanced.png)
+La captura de pantalla muestra AAPL en modo básico. El formulario incluye el símbolo, el mercado, el tamaño de tick y el paso de volumen. Algunos campos están vacíos. Usted elige independientemente qué campos aparecen en modo básico, sin importar si son requeridos.
 
-[BasicAdvPropertiesPanel](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel) - un panel de propiedades con dos modos. El modo básico muestra una lista corta de campos obligatorios y el avanzado todas las propiedades del objeto agrupadas por categorías.
+![Modo básico de AAPL con paso de precio de 0,01 y de volumen de 1](../../../../images/gui-basic-advanced-properties-basic.png)
 
-**Propiedades principales**
+Habilite **Configuraciones avanzadas**. Ahora puede encontrar el nombre de la empresa y la moneda, así como expandir el grupo **Identificador externo**. Para volver a la vista compacta, desactive el interruptor.
 
-- [BasicAdvPropertiesPanel.SelectedObject](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel.SelectedObject) - objeto editado.
-- [BasicAdvPropertiesPanel.IsAdvancedMode](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel.IsAdvancedMode) - indicador del modo avanzado.
-- [BasicAdvPropertiesPanel.PlainMaxDepth](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel.PlainMaxDepth) - profundidad de expansión de las propiedades anidadas en el modo básico.
-- [BasicAdvPropertiesPanel.PostImmediately](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel.PostImmediately) - aplicar el valor al escribirlo, sin esperar a salir del campo.
+![Modo avanzado con búsqueda e identificadores de Bloomberg, ISIN y otros sistemas](../../../../images/gui-basic-advanced-properties-advanced.png)
 
-Los dos modos resuelven el problema habitual de la configuración del conector: hay tres o cuatro campos obligatorios y varias decenas de propiedades en total. El modo básico muestra solo aquello sin lo cual la conexión no funciona; el resto sigue disponible en el modo avanzado.
+## Elegir los campos del modo básico
 
-A continuación se muestran fragmentos de código con su uso:
+Marque con frecuencia las propiedades con el atributo `[BasicSetting]` de `Ecng.ComponentModel`. El panel también reconoce el atributo `[BasicProperty]` de `StockSharp.Xaml.PropertyGrid`. El atributo `[Required]` es responsable del estado obligatorio del campo y no incluye dicho campo en la forma compacta por sí solo.
+
+En este ejemplo, el período de la media móvil es la configuración que más cambian los usuarios. Pueden pasar a modo avanzado cuando necesitan ajustar la precisión.
 
 ```xaml
-<Window x:Class="Sample.SettingsWindow"
-	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-	xmlns:pg="clr-namespace:StockSharp.Xaml.PropertyGrid;assembly=StockSharp.Xaml"
-	Height="500" Width="400">
-	<pg:BasicAdvPropertiesPanel x:Name="PropertiesPanel" />
-</Window>
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:pg="using:StockSharp.Xaml.PropertyGrid"
+             x:Class="Guide.SettingsView">
+    <pg:BasicAdvPropertiesPanel x:Name="Settings" ShowSearchBox="True" />
+</UserControl>
 ```
 
 ```cs
-// Mostramos las propiedades del adaptador
-PropertiesPanel.SelectedObject = _adapter;
+using System.ComponentModel.DataAnnotations;
+using Avalonia.Controls;
+using Ecng.ComponentModel;
 
-// Cambiamos al modo avanzado
-PropertiesPanel.IsAdvancedMode = true;
+namespace Guide;
 
-// Marcamos que la configuración cambió
-PropertiesPanel.CellValueChanged += (sender, e) => _isModified = true;
+public sealed class AverageSettings
+{
+    [BasicSetting]
+    [Display(Name = "Período")]
+    public int Period { get; set; } = 20;
+
+    [Display(Name = "Decimales")]
+    public int Decimals { get; set; } = 2;
+}
+
+public partial class SettingsView : UserControl
+{
+    public SettingsView()
+    {
+        InitializeComponent();
+        Settings.SelectedObject = new AverageSettings();
+    }
+}
 ```
 
-## Ver también
+## Cambiar de modo
 
-[Editores de valores](../editors.md)
+- Después de establecer `SelectedObject`, verifique `IsBasicModeAvailable`. Si el objeto no tiene propiedades básicas visibles, el panel abre un formulario extendido.
+- Establezca `IsAdvancedMode = true` para mostrar todas las propiedades, o `IsBasicMode = true` para volver al formato compacto cuando esté disponible.
+- `PlainMaxDepth` establece la profundidad de expansión para las propiedades base anidadas. Cuando el valor es `0`, el panel no las expande en filas separadas.
+- `PostImmediately` controla la transmisión del valor introducido al objeto. Los eventos `PropertyValueChanged` y `CellValueChanged` notifican sobre el mismo cambio de propiedad. Suscribirse a uno de ellos para marcar las configuraciones como modificadas. Usar un comando separado de la aplicación para guardar en archivo.
+
+Si se necesitan editores personalizados, fuentes de instrumentos o portafolios, o se requiere validación de valores, consulte la [tabla de propiedades](../object_properties_editing_table.md) y los [editores de valores](../editors.md).

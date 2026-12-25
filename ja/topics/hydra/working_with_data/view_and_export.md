@@ -2,7 +2,7 @@
 
 受信した [Hydra](../../hydra.md) データは、専用パネルで表示できます。 
 
-これを行うには、**マーケットデータ** メニューで次のいずれかの項目を選択します: [ティック](view_and_export/ticks.md)、[板情報](view_and_export/order_books.md)、[ローソク足の生成](candles_generation.md)、[注文ログ](view_and_export/order_log.md)、[Level 1](view_and_export/level_1_.md)、[ニュース](view_and_export/news.md)、[トランザクション](view_and_export/transactions.md)、[オプションデスク](view_and_export/option_desk.md)、[インジケーター](view_and_export/indicators.md)、[ポジション](view_and_export/positions.md)。
+これを行うには、**マーケットデータ** メニューで次のいずれかの項目を選択します: [ティック](view_and_export/ticks.md)、[板情報](view_and_export/order_books.md)、[ローソク足の生成](view_and_export/candles.md)、[注文ログ](view_and_export/order_log.md)、[Level 1](view_and_export/level_1_.md)、[ニュース](view_and_export/news.md)、[トランザクション](view_and_export/transactions.md)、[オプションデスク](view_and_export/option_desk.md)、[インジケーター](view_and_export/indicators.md)、[ポジション](view_and_export/positions.md)。
 
 タスクのデータのパネルは、そのタスクの銘柄テーブルから開くこともできます。図に示すように、データ型をダブルクリックするか、コンテキストメニューの **データを開く** 項目を選択します。
 
@@ -23,3 +23,8 @@
 
 ![Hydra エクスポートコンテキスト](../../../images/hydra-export-context.png)
 
+## テーブルが空の場合
+
+取引所、期間境界、ディスク、ストレージ形式についての完全なコードを確認してください。データがバイナリ形式で保存されている場合、同じディレクトリにCSVを選択すると異なる結果が得られます。読み取り形式を変更してもファイルは変換されません。
+
+[事前作成されたローソク足](view_and_export/candles.md)を読み込む際は、元の間隔を指定し、**Build from → ビルドしない**を設定してください。変更後ごとに**探す**をクリックしてください。時差を考慮して、最初と最後の記録のタイムスタンプを比較してください。

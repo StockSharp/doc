@@ -10,6 +10,10 @@ Use `pos + 1` com a **Validação** `pos == 0`. Esse ramo fornece o volume inici
 
 Ligue as duas saídas a **Combinação** com o tipo **Valor numérico**. Apenas o ramo que satisfaz a validação emite um valor.
 
+## Posição preenchida e ordens ativas
+
+Correlacione a **Posição Atual** com as execuções para o mesmo instrumento e portfólio. Se a inscrição for atrasada ou se uma ordem for parcialmente executada, calcule separadamente a quantidade restante da ordem não executada. Uma posição nula antes da primeira transação não garante que uma nova ordem de entrada possa ser reemitida.
+
 ## Conteúdo recomendado
 
 [Obter nível de preço do livro de ordens](get_order_book_price_level.md)

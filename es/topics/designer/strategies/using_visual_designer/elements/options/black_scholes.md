@@ -6,21 +6,23 @@ Este bloque se usa para crear un modelo de valoración de opciones.
 
 ### Conectores de entrada
 
-Conectores de entrada
-
-- **Opción** – strike para el que debe crearse el modelo.
+- **Opción** – un contrato para el cual se crea un modelo.
 
 ### Conectores de salida
-
-Conectores de salida
 
 - **Modelo** – modelo de valoración (por ejemplo, Black-Scholes).
 
 ### Parámetros
 
-Parámetros
+- **Modelo de Black** — habilitar para el modelo Black, deshabilitar para el modelo Black-Scholes.
 
-- **Modelo Black** – bandera que indica si se debe crear un modelo Black-Scholes.
+## Cómo seleccionar un modelo y verificar el premium
+
+Envíe un contrato de opción al input **Opción**. Para el modelo de Black-Scholes, desactive la casilla **Modelo de Black**. Para el modelo de Black, active la casilla. Pase la salida **Modelo** al bloque [Griegas](greeks.md).
+
+En este ejemplo, seleccione una opción de compra con un strike de 110 000, elija **Prima** y establezca la desviación estándar en 0,28. Cambie solo el precio del activo subyacente y compara los resultados en el mismo instante de tiempo. Mantenga fija la fecha de valuación y la volatilidad mientras se verifica el modelo.
+
+![Cálculo de la prima en el bloque de griegas](../../../../../../images/designer-option-premium.png)
 
 ## Véase también
 

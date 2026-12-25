@@ -14,6 +14,10 @@ Beim Hinzufügen einer Strategie zu **Live** erstellt Designer eine Kopie des ur
 - **Nein** startet die gespeicherte Handelskopie.
 - **Abbrechen** lässt die Strategie angehalten.
 
+## Verbinden und eine Instanz einer Strategie starten
+
+Prüfen Sie den Verbindungsstatus separat vom Strategiestatus im [Strategieübersicht](strategies_dashboard.md). Nach der Auswahl des Portfolios und des Instruments führen Sie nur die benötigte Zeile aus. Stellen Sie sicher, dass der Chart für dieses spezifische Dokument aktualisiert wird. Um zu beenden, wählen Sie die gleiche Zeile aus und warten auf Abschluss. Das Programm kann nach Beendigung der Strategieinstanz weiterhin verbunden bleiben.
+
 ## Siehe auch
 
 [Verbindungseinstellungen](../connections_settings.md)

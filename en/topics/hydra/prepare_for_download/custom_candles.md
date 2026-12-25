@@ -27,3 +27,7 @@ Consider an example when we need to get a [RangeCandleMessage](xref:StockSharp.M
 4. We set the period.
 5. Click on start and the data starts downloading.![hydra type candle 00 08](../../../images/hydra-type-candle-00-08.png)
 6. Let's go to the candles section and [see the downloaded data](../working_with_data/view_and_export.md).![hydra type candle 00 09](../../../images/hydra-type-candle-00-09.png)
+
+## Set a seven-minute interval
+
+Choose time-frame candles. Set days, hours and seconds to zero, then enter 7 in the minutes field. If you see a single field and the tick candle type is selected, the value counts trades. Check the type before saving. Choose the input data and verify coverage for the dates you need. A source that supplies 1-minute and 5-minute candles may have no 7-minute series.

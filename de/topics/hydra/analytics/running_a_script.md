@@ -1,5 +1,7 @@
 # Skript ausführen
 
+Wählen Sie in Hydra (Avalonia) lokalen Speicher, Instrumente, Datentyp und Zeitraum. Klicken Sie in das Skript, setzen Sie mit **F9** einen Haltepunkt und starten Sie mit **F5**. Während einer Pause stehen dieselben [Debug- und Überwachungsbefehle](../../designer/strategies/using_code/editor.md) wie im Designer zur Verfügung.
+
 Um ein neues Analyseskript zu erstellen, öffnen Sie im linken Panel die Registerkarte **Analytik**, wählen Sie die Sprache des Skripts und eine Vorlage für einen schnellen Einstieg und klicken Sie auf **Hinzufügen**. Das Skript wird in einer eigenen Registerkarte geöffnet:
 
 ![Skript ausführen 00](../../../images/hydra-analytics-main-00.png)

@@ -1,5 +1,7 @@
 # Komponenten
 
+Das Programmfenster und das Strategiedokument verfügen über eigene Panels. Zum Beispiel zeigt das **Protokolle**-Panel auf dem **Allgemein**-Tab die Anwendungsnachrichten an, während das **Ausführungen**-Panel auf dem **Rücktest**-Tab mit dem ausgewählten Strategieverlauf verbunden ist. Bevor ein Panel verschoben wird, prüfen Sie den Header seiner Gruppe. Weitere Informationen dazu, wie es an eine gewünschte Kante befestigt werden kann, finden Sie unter [Arbeitsbereich](workspace.md).
+
 Beim Testen oder Handeln besteht die Notwendigkeit, den Prozess vollständig zu kontrollieren. Für eine umfassende Kontrolle und Analyse enthält [Designer](../../designer.md) grafische Komponenten, die hinzugefügt werden können, indem sie im **Menüband** in der Gruppe **Komponenten** ausgewählt werden:
 
 ![Designer Komponenten](../../../images/designer-components.png)

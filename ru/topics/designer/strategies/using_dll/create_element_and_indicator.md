@@ -4,13 +4,21 @@
 
 ![Создание кубика и индикатора 00 (1)](../../../../images/designer-import-element-00.png)
 
-В случае создания индикатора, для компилирования кода необходимо подключить NuGet пакет [StockSharp.Algo](https://www.nuget.org/packages/stocksharp.algo), где находится базовый класс для всех индикаторов [Strategy](xref:StockSharp.Algo.Indicators.BaseIndicator).
+Для примера индикатора подключите сборку `StockSharp.Algo.Indicators.dll`. Базовый класс индикаторов — [BaseIndicator](xref:StockSharp.Algo.Indicators.BaseIndicator).
 
 ![Создание кубика и индикатора 00 (2)](../../../../images/designer-import-indicator-00.png)
 
 В случае создания кубика, для компилирования кода необходимо подключить NuGet пакет [StockSharp.Diagram.Core](https://www.nuget.org/packages/stockSharp.diagram.core), где находится базовый класс для всех кубиков [DiagramExternalElement](xref:StockSharp.Diagram.DiagramExternalElement).
 
 При добавлении подключенных кубиков или индикаторов на схему необходимо выполнить шаги, описанные в разделах [кубика](../using_code/csharp/creating_your_own_cube.md) или [индикатора](../using_code/csharp/create_own_indicator.md).
+
+## Одна сборка с двумя типами
+
+Библиотека `ChartTools.dll` в примере содержит собственный элемент `CandleSplit` и индикатор `CloseSpan`. При добавлении **Собственного элемента** выберите первый тип, при добавлении **Индикатора** укажите ту же DLL и второй тип. Состав списка зависит от назначения карточки.
+
+В палитре ищите элемент по имени сохранённой конфигурации, например `ChartTools`. У кубика **Индикатор** в свойстве **Тип** найдите `CloseSpan`. Подайте одну и ту же свечу обоим. В учебной записи тело третьей свечи равно 0,02. При пороге 0,2 срабатывает ветвь малых значений, при пороге 0,02 — ветвь больших. Размах трёх закрытий в обоих опытах равен 0,10.
+
+![Порог собственного элемента из библиотеки в параметрах схемы](../../../../images/designer-library-block.png)
 
 ## См. также
 

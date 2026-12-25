@@ -85,4 +85,14 @@ También puede añadir [otras fuentes](data_sources/select_source.md).
 
 Los datos descargados se pueden [ver](working_with_data/view_and_export.md), con ellos se pueden [construir velas](working_with_data/candles_generation.md) y se pueden [exportar](working_with_data/export_data.md) a distintos formatos.
 
+## ¿Por qué el contador es mayor que el número de velas?
+
+Primero, verifique qué tareas están listadas a la izquierda. El interruptor en la fuente permite el arranque. El proceso de carga comienza al hacer clic en el botón **Inicio**. En la barra de herramientas, verifique el intervalo de tiempo, las dos fechas y la casilla **Apagado**. Para deshabilitar los datos en tiempo real para un día cerrado, desmarque la recepción de datos en tiempo real.
+
+![Dos pares al contado con velas de cinco minutos en la tarea de origen](../../images/hydra-source-two-pairs.png)
+
+En un instrumento, durante un día sin interrupciones, hay 288 velas de cinco minutos. En el ejemplo con dos pares, un día de BTCUSDT ya estaba en disco. En la primera ejecución, llegaron 288 velas de ETHUSDT, seguidas por la última vela de BTCUSDT. El contador mostró 289 mensajes. En una reiniciación posterior, solo llegaron las dos velas más recientes. El contenido de ambos archivos permaneció sin cambios.
+
+Para verificar los resultados, pare el origen y abra [velas guardadas](working_with_data/view_and_export/candles.md). Compara el número de tiempos de apertura únicos por cada instrumento.
+
 **Ver [tutorial en video](videos/first_start.md)**.

@@ -1,5 +1,7 @@
 # Running a Script
 
+In Hydra (Avalonia), select local storage, instruments, the data type and a date range. Click in the script, press **F9** to set a breakpoint and **F5** to start. While paused, use the same [debugging and watch commands](../../designer/strategies/using_code/editor.md) as in Designer.
+
 To create a new analytics script, open the **Analytics** tab on the left panel, select the script language and a template for a quick start, and click **Add**. The script opens in a separate tab:
 
 ![hydra_analytics_main_00](../../../images/hydra-analytics-main-00.png)

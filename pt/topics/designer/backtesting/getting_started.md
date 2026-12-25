@@ -35,6 +35,20 @@ No gráfico **Posições (gráfico)** vê-se que a posição da estratégia alte
 
 O gráfico **P\/L** mostra como variaram os lucros e as perdas da estratégia durante o teste, bem como a comissão.
 
+## Como comparar duas execuções
+
+Defina o período, a série, o instrumento e o volume inicial. Registre o horário e o preço da primeira execução, o número de transações e a posição no final do teste histórico. Altere apenas o período da média móvel curta. Aguarde a conclusão do segundo teste histórico e compare as mesmas métricas.
+
+No gráfico, localize primeiro a vela onde as linhas mudaram sua posição relativa. Em seguida, na tabela de negociações, localize a primeira execução após o sinal. Com base em um único ponto de interseção, é impossível determinar既 o preço real de entrada ou o resultado da segunda rodada.
+
+## Compare dois períodos de média móvel
+
+Execute o **Sma** no nível de minutos `SBER@MICEX` para 2 de dezembro de 2021, com períodos 10 e 80. Para a fonte de cinco minutos, marque as caixas **Apenas formados** e **Intervalo de tempo menor**. Registre o momento do cruzamento, o preço de execução e a posição restante.
+
+Mude apenas 10 para 5. No tutorial, ambos os testes históricos terminam com uma posição de +1. Com um volume de 1 e comissão nula, os resultados são 1,63 e 1,24, respectivamente. Para verificar, retorne o período para 10 e execute novamente o teste. Quando [exportar](../export_import/export.md), salve também as condições da simulação, se desejar reproduzir os resultados em outro aplicativo.
+
+![Cruzamento de duas médias móveis no período selecionado](../../../images/designer-sma-comparison.png)
+
 ## Conteúdo recomendado
 
 [Execução real](../live_execution/getting_started.md)

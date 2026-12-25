@@ -266,6 +266,8 @@
     - name: 使用代码
       href: designer/strategies/using_code.md
       items:
+      - name: 代码编辑器和调试器
+        href: designer/strategies/using_code/editor.md
       - name: C#
         href: designer/strategies/using_code/csharp.md
         items:

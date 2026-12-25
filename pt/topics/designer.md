@@ -7,6 +7,10 @@ O **Designer** é uma aplicação para criar estratégias de negociação, test�
 
 ![Captura de ecrã de Designer](../images/stocksharp-overview.png)
 
+## Primeira execução sem conexão
+
+Para se familiarizar com o Designer, abra [um diagrama pronto](designer/videos/beginning.md) e execute-o no [histórico local](designer/market_data_storage.md). Se desejar modificar as regras de entrada, faça primeiro [uma cópia](designer/user_interface/schemas.md). Dessa forma, a estratégia original permanecerá disponível para comparação.
+
 ## Conteúdo recomendado
 
 [Instalar o Designer](designer/installing_designer.md)

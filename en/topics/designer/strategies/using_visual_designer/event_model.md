@@ -8,6 +8,12 @@ In the example, the [Order book](elements/market_depths/order_book.md) cube send
 
 ![Designer Event model 00](../../../../images/designer-event-model-00.png)
 
+## Two events within one candle
+
+Connect **Candles** to SMA 3 and SMA 7. Once both averages are ready, one candle update can trigger the [Combination](elements/common/combination.md) block twice. Set a breakpoint on its output. At each pause, record the timestamp of the source candle and the resulting value. Two calls with the same timestamp do not mean that two candles arrived.
+
+![Two moving average branches joined at one output](../../../../images/designer-branch-events.png)
+
 ## Recommended content
 
 [First strategy](first_strategy.md)

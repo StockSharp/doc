@@ -8,6 +8,14 @@
 
 下方是一个功能完整的图表，与 [Terminal](../../terminal/user_interface/components/chart.md) 中的图表相同：包含工具栏、K线样式、指标和绘图工具。可以向图表添加[指标](view_and_export/indicators.md)，**停止绘制** 按钮用于停止长时间段的耗时绘制。
 
+## 将图表与表格进行比较
+
+选择与查看 [K线](view_and_export/candles.md) 时相同的代码、日期和周期。将鼠标悬停在K线上，将其开盘时间、四个价格和成交量与表格中的一行进行匹配。如果表格的排序已更改，请通过时间查找对应的行。
+
+![共用时间轴的 BTCUSDT K线图和成交量](../../../images/hydra-intraday-chart-volume.png)
+
+为了给价格留出更多空间，将区域之间的分隔线拖动到中心短线以远的位置。图例中的复选框隐藏了某个系列，但不会改变该区域的高度。
+
 ## 另请参阅
 
 [生成K线](candles_generation.md)

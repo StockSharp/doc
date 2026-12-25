@@ -37,6 +37,20 @@ Together with the standard mathematical operators, you can use the following fun
 - **tan(a)** - returns the tangent of the specified angle.
 - **truncate(a)** - calculates the integer part of the specified number.
 
+## Candle range and threshold exceedance
+
+Read `HighPrice` and `LowPrice` from the same candle. Connect the high to input `a` and the low to `b`. Check three different results.
+
+| What to learn | Expression |
+|---|---|
+| Range size | `a - b` |
+| Is the threshold exceeded? | `a - b > 2` |
+| Excess amount under the same selection | `a - b - 2` |
+
+If you change the threshold to 1.50, write `1.5` in the expressions. Update both the condition and the calculation of the excess. A strict comparison returns false for a candle exactly at the threshold.
+
+![High and low of one candle sent to a formula](../../../../../../images/designer-range-formula.png)
+
 ## Recommended content
 
 [Indicator](indicator.md)

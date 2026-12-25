@@ -37,6 +37,20 @@ Junto con los operadores matemáticos estándar, puede usar las siguientes funci
 - **tan(a)** - devuelve la tangente del ángulo especificado.
 - **truncate(a)** - calcula la parte entera del número especificado.
 
+## Rango de vela y superación de umbral
+
+Lea `HighPrice` y `LowPrice` de la misma vela. Conecte el alto al entrada `a` y el bajo al `b`. Verifique tres resultados diferentes.
+
+| ¿Qué aprender | Expresión |
+|---|---|
+| Tamaño del rango | `a - b` |
+| ¿Se supera el umbral? | `a - b > 2` |
+| Cantidad excesiva bajo la misma selección | `a - b - 2` |
+
+Si cambia el umbral a 1,50, escriba `1.5` en las expresiones. Actualice tanto la condición como el cálculo del exceso. Una comparación estricta devuelve falso para una vela exactamente en el umbral.
+
+![Máximo y mínimo de la misma vela en la fórmula](../../../../../../images/designer-range-formula.png)
+
 ## Contenido recomendado
 
 [Indicador](indicator.md)

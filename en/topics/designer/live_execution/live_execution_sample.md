@@ -23,6 +23,10 @@ The **Sample candles** diagram plots five-minute BTCUSDT candles from Binance Fu
 
    ![Sample candles after stopping](../../../images/designer-example-of-live-trading-04.png)
 
+## Verify the data stream after a restart
+
+The demo uses `BTCUSDT@BNBFT`. Wait for the current five-minute candle to update. For a second check, leave the chart open and restart the strategy from the [strategy dashboard](strategies_dashboard.md). The candle’s timestamp and values show when the stream resumes. The diagram should neither submit orders nor change the position. When you finish, stop the strategy and then disconnect.
+
 ## See also
 
 [Live trading interface](user_interface.md)

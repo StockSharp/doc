@@ -44,3 +44,10 @@ Im Do-Handler wird die Methode [DrawOrderBook](xref:StockSharp.Algo.Strategies.S
 
   ![Designer Quellcode-Orderbuch 01](../../../../../images/designer-source-code-order-book-01.png)
 
+## Prüfen Sie die Abonnement und das Diagramm
+
+Abonnieren Sie das Orderbuch des ausgewählten Instruments. Im Handler übergeben Sie die gleiche Abonnement, die Panelquelle und den erhaltenen Schnittstellenstand an `DrawOrderBook`. In der grafischen Komponente wählen Sie den entsprechenden Quellennamen aus. Legen Sie einen Breakpoint im Handler fest und vergleichen Sie die ersten Levels mit der Tabelle nach Wiederbelebung.
+
+Im Tutorial-Historie vom 1. April 2025 wurden 828 Screenshots erstellt. Prüfen Sie den kurzen und langen Start, dann wiederholen Sie den Test. Eine Abonnement sollte nach einem Neustart nicht in mehrere Handler umgewandelt werden.
+
+![Verarbeitung von Orderbuchänderungen im Strategiecode](../../../../../images/designer-depth-handler.png)

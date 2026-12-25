@@ -1,4 +1,4 @@
-# Debugging einer DLL mit Visual Studio
+# Ein DLL in Visual Studio und Visual Studio Code debuggen
 
 Visual Studio bietet einen Mechanismus, um sich mit dem Visual-Studio-Debugger an laufende Prozesse anzuhängen. Der Visual-Studio-Debugger wird in der Dokumentation [An laufende Prozesse anhängen](https://learn.microsoft.com/en-us/visualstudio/debugger/attach-to-running-processes-with-the-visual-studio-debugger?view=vs-2022) ausführlicher beschrieben. Der Debugging-Prozess wird am Beispiel einer Strategie gezeigt, die im Abschnitt [DLL verwenden](../using_dll.md) hinzugefügt wurde.
 
@@ -35,7 +35,18 @@ Wenn der Prozess unter einem anderen Benutzerkonto ausgeführt wird, müssen Sie
 > [!WARNING]
 > Wenn der Code im Debugger angehalten ist, werden alle Prozesse im Programm **Designer** ausgesetzt. Wenn das Programm mit realem Handel verbunden ist, kommt es bei einem längeren Halt im Debugger zu Verbindungsabbrüchen.
 
+## Anhängen von Visual Studio Code
+
+Kompilieren Sie die Bibliothek mit Debugsymbolen. Öffnen Sie den Quellcode dieses Builds und legen Sie die zugehörige `.pdb`-Datei neben die DLL. Laden Sie im Designer die [Strategie aus der Bibliothek](../using_dll.md). Wählen Sie im Editor die Konfiguration zum Anfügen eines Debuggers für verwalteten Code und geben Sie die Prozess-ID der laufenden Designer-Instanz an.
+
+1. Setzen Sie einen Breakpoint auf der ausführbaren Zeile innerhalb des Orderbuch-Handlers und fügen Sie sich zum Prozess hinzu. Überprüfen Sie, ob der Debugger die Symbole geladen hat.
+2. Führen Sie einen lokalen Rücktest aus. Beim Pausieren prüfen Sie `book.Bids[0]` und `book.Asks[0]`. Im ersten Beispielbild sind die Preise 305,23 und 305,25.
+3. Über die Linie springen mit **F10**, drücken Sie **F5** und vergleichen Sie das nächste Screenshot. Entfernen Sie den Breakpoint und setzen Sie die Ausführung fort, bevor Sie die Verbindung trennen.
+
+Für diese `netcoredbg`-Konfiguration unter Windows verwenden Sie ausschließlich lateinische Buchstaben und Ziffern in den Pfadnamen, die zum Debugger-Executable führen. Wenn ein Breakpoint inaktiv bleibt, überprüfen Sie zuerst den Prozess, die DLL-Pfad und die entsprechende Symboldatei.
+
+![Bestes Kauf- und Verkaufsgebot am Haltepunkt](../../../../images/designer-debugger-depth.png)
+
 ## Siehe auch
 
 [Strategien exportieren](../../export_import/export.md)
-

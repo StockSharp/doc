@@ -18,6 +18,12 @@ Ao clicar no botão **Alterar ordem**, aparece uma janela. Para alterar a ordem,
 
 ![Terminal painel de ordens 02](../../../../images/terminal-order-panel-02.png)
 
+## Onde a ordem foi?
+
+Depois de cancelar a ordem, mude o filtro de ordens ativas para todas as ordens e localize a linha pelo número. Confira o estado, a quantidade original e o saldo. Abra [Negócios](trades.md) e localize as execuções da mesma ordem. Tanto uma ordem totalmente executada como uma cancelada desaparecem da lista de ordens ativas, mas o efeito sobre a posição é diferente.
+
+Para cancelamento em massa, pré-fixe o instrumento e o portfólio. Após receber a resposta, verifique cada uma das linhas originais, incluindo ordens que já foram parcialmente executadas.
+
 ## Conteúdo recomendado
 
 [Negócios](../../../designer/user_interface/components/trades.md)

@@ -1,5 +1,9 @@
 # Resources for Learning
 
+## How to choose an example
+
+For the first run without code, [a diagram with two moving averages](videos/beginning.md) will suffice. To see how data is transmitted, [set a breakpoint](backtesting/debugging.md) on the indicator's output. To develop in your own language, start with calculating [in C#](strategies/using_code/csharp/create_own_indicator.md), [in F#](strategies/using_code/fsharp/create_own_indicator.md), or [in Python](strategies/using_code/python/create_own_indicator.md). Compare results on the same historical period.
+
 This documentation is intended to acquaint you with the key resources provided by StockSharp for learning and working with the "Designer" program. These materials will help users quickly start working and effectively use the program.
 
 ## Educational Videos

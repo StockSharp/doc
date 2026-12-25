@@ -35,6 +35,20 @@ Im **Positionsdiagramm** ist zu sehen, dass die Position der Strategie zwischen 
 
 Das Diagramm **P&L** zeigt, wie sich Gewinn und Verlust der Strategie während des Tests verändert haben, und außerdem die Provision.
 
+## Wie zwei Laufzeiten miteinander vergleichen
+
+Passen Sie den Zeitraum, die Serie, das Instrument und das Anfangsvolumen an. Notieren Sie die Zeit und den Preis des ersten Ausführungsereignisses, die Anzahl der Transaktionen sowie die Position am Ende des Rücktests. Ändern Sie nur den Zeitraum des kurzen gleitenden Durchschnitts. Warten Sie auf die Abschluss des zweiten Rücktests und vergleichen Sie die gleichen Metriken.
+
+Auf dem Diagramm finden Sie zuerst die Kerze, in der sich die Linien in ihrer relativen Position verändert haben. Danach suchen Sie in der Tabelle mit den Handelsvorgängen den ersten Ausführungsbetrag nach dem Signal. Aufgrund eines einzigen Schnittpunkts lässt sich weder der tatsächliche Eintrittspreis noch das Ergebnis des zweiten Laufs bestimmen.
+
+## Zwei Perioden von gleitenden Mittelwerten vergleichen
+
+Führen Sie den **Sma** auf minutengenaue Daten `SBER@MICEX` für den 2. Dezember 2021 mit den Perioden 10 und 80 aus. Für die fünfminütige Quelle aktivieren Sie die Kästchen **Nur gebildet** und **Kleinerer Zeitrahmen**. Notieren Sie die Zeit des Crossovers, den Ausführungspreis und die verbleibende Position.
+
+Ändern Sie nur 10 auf 5. Im Tutorial enden beide Rücktests mit einer Position von +1. Mit einem Volumen von 1 und null Gebühren betragen die Ergebnisse 1,63 und 1,24 jeweils. Um dies zu überprüfen, geben Sie den Zeitraum auf 10 zurück und führen Sie den Test erneut aus. Bei [Exportieren](../export_import/export.md) speichern Sie auch die Simulationsbedingungen, wenn Sie die Ergebnisse in einer anderen Anwendung wiederherstellen möchten.
+
+![Kreuzung zweier gleitender Durchschnitte im gewählten Zeitraum](../../../images/designer-sma-comparison.png)
+
 ## Empfohlene Inhalte
 
 [Live-Ausführung](../live_execution/getting_started.md)

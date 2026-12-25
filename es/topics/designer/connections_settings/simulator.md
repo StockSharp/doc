@@ -35,6 +35,10 @@
 - **Desplazamiento de precio** - desplazamiento de precio desde la última operación, que determina los límites de precios máximo y mínimo para la siguiente sesión.
 - **Añadir volumen extra** - añadir volumen extra al libro de órdenes al registrar órdenes de gran volumen.
 
+## Revise la sesión de negociación
+
+Busque **Estado de la sesión de negociación** en las configuraciones avanzadas. Utilice un registro que incluya un cambio en el estado de la sesión. Compare el manejo de órdenes durante una pausa en la negociación con el estado de verificación habilitado y deshabilitado. Repita cuando la negociación esté permitido. Mantenga la misma cantidad, precio, latencia y [regla de coincidencia](../user_interface/components/backtesting_settings.md). Verifique que el registro contenga un mensaje de estado de negociación.
+
 ## Contenido recomendado
 
 [Gráfico](../user_interface/components/chart.md)

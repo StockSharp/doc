@@ -7,6 +7,10 @@
 
 ![Captura de Designer](../images/stocksharp-overview.png)
 
+## Primera ejecución sin conexión
+
+Para familiarizarse con el Designer, abra [un diagrama listo para usar](designer/videos/beginning.md) yénguelo en [historial local](designer/market_data_storage.md). Si desea modificar las reglas de entrada, haga primero [una copia](designer/user_interface/schemas.md). De esta manera, la estrategia original permanecerá disponible para comparación.
+
 ## Contenido recomendado
 
 [Instalación de Designer](designer/installing_designer.md)

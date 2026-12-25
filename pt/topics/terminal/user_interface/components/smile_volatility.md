@@ -8,6 +8,14 @@ No gráfico há sete curvas: a volatilidade implícita das calls e das puts segu
 
 ![Terminal sorriso de volatilidade 00](../../../../images/terminal-smile-of-volatility-00.png)
 
+## Comparação de duas linhas
+
+Abra a cadeia de opções e o sorriso de volatilidade lado a lado. Use o mesmo ativo subjacente, vencimento e intervalo de preços de exercício. Na legenda, mantenha duas curvas de volatilidade do mesmo tipo de opção, uma pela melhor oferta de compra e outra pela melhor oferta de venda. Escolha um preço de exercício e compare os valores com a cadeia no mesmo instante.
+
+![Volatilidade de compra e venda de opções de compra para cinco preços de exercício](../../../../images/terminal-volatility-bid-ask.png)
+
+Após o reinício, verifique separadamente os filtros restaurados e as cotações entrantes novas. Os limites de escala salvos e as linhas marcadas não corrigem o preço da opção.
+
 ## Conteúdo recomendado
 
 [Painel de opções](option_desk.md)

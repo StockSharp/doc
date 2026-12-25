@@ -22,6 +22,12 @@ The horizontal and vertical rows show how many axes each direction uses. Click t
 
 The [Chart](../../../../user_interface/components/chart.md) panel displays all the data received in the **Chart panel** cubes. For different series of candles, you need to take different **Chart panel** cubes. At that, the charts will be placed one above the other, but only the corresponding graphic elements (candle series, indicator, trades, etc.) will be displayed on each one. The example shows that the top chart displays candles, two indicators and trades, which correspond to four input parameters of the top cube. Only candles are shown on the bottom chart. For more information about the [Chart](../../../../user_interface/components/chart.md) panel, see [Chart](../../../../user_interface/components/chart.md) section.
 
+## How to connect the first series
+
+In the **Chart panel**, add a candlestick series. Connect the output **Candles** to the newly appeared input and open the **Chart** component. After starting the application, hover over a specific candle. In the legend, verify the open, high, low, close, and volume values against [the data of this interval](../../schema_samples/display_candles_on_chart.md).
+
+![Time, prices and volume in the candle legend](../../../../../../images/designer-candle-legend.png)
+
 ## Recommended content
 
 [Crossing](crossing.md)

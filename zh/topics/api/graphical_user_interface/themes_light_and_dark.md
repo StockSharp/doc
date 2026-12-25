@@ -27,3 +27,21 @@ ThemeExtensions.ApplyDefaultTheme();
 主题的切换立即生效：不需要重启应用程序，所有已打开的面板和图表都会以新的颜色重绘。
 
 交易组件特有的颜色 \- 上涨和下跌、买入和卖出、订单簿档位、表格网格 \- 存放在单独的一组资源中，并随主题一起变化。因此，凡是从这组资源取色而不是自己写死颜色的自定义控件，在两种主题下看起来都同样得体。
+
+## 在 Avalonia 中自定义调色板
+
+在 `Application.Styles` 中引入 `StockSharpTheme.axaml`。在 `App.Initialize` 中调用 `AvaloniaXamlLoader.Load(this)` 后，为各个主题设置颜色。示例使用 `Avalonia.Media`、`Avalonia.Styling` 和 `StockSharp.Xaml`。
+
+```cs
+var palette = new StockSharpPalette(
+    Window: Color.Parse("#121D1C"),
+    Panel:  Color.Parse("#1F3934"),
+    Header: Color.Parse("#32544F"),
+    Text:   Color.Parse("#F0FAF8"),
+    Border: Color.Parse("#4A6B64"),
+    Accent: Color.Parse("#5FE4B8"));
+
+palette.Apply(this, ThemeVariant.Dark);
+```
+
+`Panel` 设置图表、图表工具栏和表格行的背景色。`Header` 设置表头背景色，`Border` 设置边框和网格线的颜色。浅色模式可将另一套调色板应用于 `ThemeVariant.Light`。单独指定了主题的图表会保留该主题。

@@ -87,12 +87,11 @@ A continuación se muestra un ejemplo de uso de este componente. El código comp
    {
    	var data = new ChartDrawData();
 	data.Group(_strategy.CurrentTime)
-		.Add(_pnl, _strategy.PnL)
-		.Add(_unrealizedPnL, _strategy.PnLManager.UnrealizedPnL ?? 0)
+		.Add(_pnl, _strategy.NetPnL)
+		.Add(_unrealizedPnL, _strategy.PnLManager.UnrealizedPnL)
 		.Add(_commissionCurve, _strategy.Commission ?? 0);
 	
 	EquityCurveChart.Draw(data);
    };
    	  				
    ```
-

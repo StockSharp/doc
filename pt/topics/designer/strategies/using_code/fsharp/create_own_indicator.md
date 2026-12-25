@@ -1,5 +1,13 @@
 # Criar um indicador
 
+## Mudança de preço em F#
+
+Crie um **F#** chamado `WindowChange`. Mantenha as últimas N preços de fechamento e subtraia o primeiro preço da janela do último. Conecte o indicador a velas completas e teste-o quando os preços caindo. O resultado pode ser negativo, enquanto a [amplitude de preço](../csharp/create_own_indicator.md) é sempre zero ou positiva.
+
+No registro de controle `SBER@MICEX` no período 3, os primeiros valores são 0,10, 0,11 e −0,04. No período 5 às 10:20 UTC, o valor é 0,06. Reinicie o cálculo e verifique que a história anterior do indicador foi apagada.
+
+![Diferença entre o último e o primeiro valor da janela em F#](../../../../../images/designer-window-change.png)
+
 A criação do seu próprio indicador na [API](../../../../api.md) é descrita na secção [Indicador personalizado](../../../../api/indicators/custom_indicator.md). Esses indicadores são totalmente compatíveis com o **Designer**.
 
 Para criar um indicador, no painel **Esquema** é necessário selecionar a pasta **Indicadores**, clicar com o botão direito e, no menu de contexto, selecionar **Adicionar**:

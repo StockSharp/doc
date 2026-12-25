@@ -27,3 +27,21 @@ ThemeExtensions.ApplyDefaultTheme();
 Changing the theme takes effect immediately: the application does not need to be restarted, all the open panels and charts are redrawn in the new colors.
 
 The colors specific to the trading components \- rise and fall, buy and sell, order book levels, the grid lines of the tables \- live in a separate set of resources and change together with the theme. That is why your own control that takes its colors from that set instead of setting them itself will look equally at home in both themes.
+
+## Custom palettes in Avalonia
+
+Include `StockSharpTheme.axaml` in `Application.Styles`. Set the colors for each theme in `App.Initialize` after `AvaloniaXamlLoader.Load(this)`. This example uses `Avalonia.Media`, `Avalonia.Styling` and `StockSharp.Xaml`.
+
+```cs
+var palette = new StockSharpPalette(
+    Window: Color.Parse("#121D1C"),
+    Panel:  Color.Parse("#1F3934"),
+    Header: Color.Parse("#32544F"),
+    Text:   Color.Parse("#F0FAF8"),
+    Border: Color.Parse("#4A6B64"),
+    Accent: Color.Parse("#5FE4B8"));
+
+palette.Apply(this, ThemeVariant.Dark);
+```
+
+`Panel` sets the background of charts, chart toolbars and table rows. `Header` sets the header background and `Border` sets outlines and grid lines. Apply a second palette to `ThemeVariant.Light` for light mode. Charts with an explicitly chosen theme keep that theme.

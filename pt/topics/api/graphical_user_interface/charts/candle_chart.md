@@ -1,266 +1,168 @@
 # Gráfico de velas
 
-[Chart](xref:StockSharp.Xaml.Charting.Chart) é um componente gráfico que permite construir gráficos de bolsa: velas, indicadores e apresentar marcadores de ordens e negócios nos gráficos.
+Em Avalonia, adicione um `ChartPanel`, crie uma área de preço e associe uma série de velas a ela. Os dados para renderização podem ser lidos de um repositório ou obtidos via um conector. Nos dois casos, uma vela corresponde a um marcador de tempo no gráfico.
 
-Abaixo está um exemplo de construção de um gráfico utilizando o componente [Chart](xref:StockSharp.Xaml.Charting.Chart). O exemplo baseia-se em Samples\/02\_Candles\/01\_Realtime, com algumas modificações.
+![Velas de cinco minutos da AAPL com legenda e barra de ferramentas à esquerda](../../../../images/gui-chart-sample.png)
 
-![Captura de ecrã de Gráfico de velas](../../../../images/gui-chart-sample.png)
+Na imagem, `m5` indica um intervalo de cinco minutos. Na legenda, `O`, `H`, `L` e `C` mostram a abertura, o máximo, o mínimo e o fechamento. `Vol` é o volume para esse intervalo. O painel e a assinatura devem usar o mesmo intervalo.
 
-## Exemplo de construção de um gráfico utilizando Chart
+## Painel do gráfico no Avalonia
 
-1. Em XAML, criamos uma janela e adicionamos-lhe o componente gráfico [Chart](xref:StockSharp.Xaml.Charting.Chart). Atribuímos o nome **Chart** ao componente. Note que, ao criar a janela, é necessário adicionar o namespace *http:\/\/schemas.stocksharp.com\/xaml*.
+No projeto com componentes do StockSharp e [tema Avalonia](../themes_light_and_dark.md), crie `CandleView.axaml`. O parâmetro `x:Name` fornece acesso ao painel no código da vista.
 
-   ```xaml
-   <Window x:Class="SampleCandles.ChartWindow"
-           xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-           xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-           xmlns:charting="http://schemas.stocksharp.com/xaml"
-           Title="ChartWindow" Height="300" Width="300">
-      <charting:Chart x:Name="Chart" x:FieldModifier="public" />
-   </Window>
-   ```
+```xaml
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:charts="using:StockSharp.Xaml.Charting.Controls"
+             x:Class="Guide.CandleView">
+    <charts:ChartPanel x:Name="PricePanel" />
+</UserControl>
+```
 
-2. No código da janela principal, declaramos variáveis para áreas do gráfico, elementos do gráfico, indicadores e subscrições.
+## Velas e média móvel
 
-   ```cs
-   private readonly Dictionary<Subscription, ChartWindow> _chartWindows = new Dictionary<Subscription, ChartWindow>();
-   private readonly Connector _connector = new Connector();
-   private readonly LogManager _logManager;
-   private ChartArea _candlesArea;
-   private ChartArea _indicatorsArea;
-   private ChartIndicatorElement _smaChartElement;
-   private ChartIndicatorElement _macdChartElement;
-   private ChartCandleElement _candlesElem;
-   private SimpleMovingAverage _sma;
-   private MovingAverageConvergenceDivergence _macd;
-   ```
-
-3. No manipulador do evento **Click** do botão **Ligar**, juntamente com a subscrição dos eventos do conector e a chamada ao método [IConnector.Connect](xref:StockSharp.BusinessEntities.IConnector.Connect), subscrevemos o evento [Connector.CandleReceived](xref:StockSharp.Algo.Connector.CandleReceived). Neste manipulador de evento, o gráfico será desenhado quando uma nova vela for recebida.
-
-   ```cs
-   private void ConnectClick(object sender, RoutedEventArgs e)
-   {
-       _connector.CandleReceived += OnCandleReceived;
-       
-       // Subscrever outros eventos necessários
-       _connector.Connected += () => this.GuiAsync(() => { /* Processar ligação */ });
-       _connector.Disconnected += () => this.GuiAsync(() => { /* Processar desligação */ });
-       
-       // Ligar ao sistema de negociação
-       _connector.Connect();
-   }
-   ```
-
-4. No manipulador do botão **Mostrar gráfico**, criamos objetos de indicadores, áreas e elementos do gráfico. Adicionamos elementos às áreas e áreas ao gráfico. Abrimos a janela do gráfico e iniciamos uma subscrição de velas.
-
-   ```cs
-   private void ShowChartClick(object sender, RoutedEventArgs e)
-   {
-       var security = SelectedSecurity;
-       
-       // Criar uma subscrição de velas
-       var subscription = new Subscription(
-           DataType.TimeFrame(TimeSpan.FromMinutes(5)),
-           security)
-       {
-           MarketData = 
-           {
-               // Pedir dados históricos de 30 dias
-               From = DateTime.Today.Subtract(TimeSpan.FromDays(30)),
-               To = DateTime.Now,
-               // Obter apenas velas concluídas
-               IsFinishedOnly = true
-           }
-       };
-       
-       // Criar uma janela de gráfico
-       _chartWindows.SafeAdd(subscription, key =>
-       {
-           var wnd = new ChartWindow
-           {
-               Title = $"{security.Code} {TimeSpan.FromMinutes(5)}"
-           };
-           wnd.MakeHideable();
-           
-           // Inicializar indicadores
-           _sma = new SimpleMovingAverage() { Length = 11 };
-           _macd = new MovingAverageConvergenceDivergence();
-           
-           // Inicializar elementos do gráfico
-           _smaChartElement = new ChartIndicatorElement();
-           _macdChartElement = new ChartIndicatorElement();
-           _candlesElem = new ChartCandleElement();
-           
-           // Definir o estilo de apresentação MACD como histograma
-           _macdChartElement.DrawStyle = DrawStyles.Histogram;
-           
-           // Inicializar áreas do gráfico
-           _candlesArea = new ChartArea();
-           _indicatorsArea = new ChartArea();
-           
-           // Adicionar áreas ao gráfico
-           wnd.Chart.Areas.Add(_candlesArea);
-           wnd.Chart.Areas.Add(_indicatorsArea);
-           
-           // Adicionar elementos às áreas
-           _candlesArea.Elements.Add(_candlesElem);
-           _candlesArea.Elements.Add(_smaChartElement);
-           _indicatorsArea.Elements.Add(_macdChartElement);
-           
-           // Associar elementos do gráfico à subscrição para desenho automático
-           wnd.Chart.AddElement(_candlesArea, _candlesElem, subscription);
-           wnd.Chart.AddElement(_candlesArea, _smaChartElement, subscription);
-           wnd.Chart.AddElement(_indicatorsArea, _macdChartElement, subscription);
-           
-           return wnd;
-       }).Show();
-       
-       // Iniciar subscrição de velas
-       _connector.Subscribe(subscription);
-   }
-   ```
-
-5. No manipulador do evento [Connector.CandleReceived](xref:StockSharp.Algo.Connector.CandleReceived), desenhamos a vela e os valores dos indicadores para cada vela concluída.
-
-   ```cs
-   private void OnCandleReceived(Subscription subscription, ICandleMessage candle)
-   {
-       var wnd = _chartWindows.TryGetValue(subscription);
-       if (wnd == null)
-           return;
-       
-       // Processar apenas velas concluídas
-       if (candle.State != CandleStates.Finished)
-           return;
-       
-       // Calcular valores dos indicadores
-       var smaValue = _sma.Process(candle);
-       var macdValue = _macd.Process(candle);
-       
-       // Criar dados para desenho
-       var data = new ChartDrawData();
-       data
-           .Group(candle.OpenTime)
-               .Add(_candlesElem, candle)
-               .Add(_smaChartElement, smaValue)
-               .Add(_macdChartElement, macdValue);
-       
-       // Desenhar dados no gráfico na thread da interface de utilizador
-       this.GuiAsync(() => wnd.Chart.Draw(data));
-   }
-   ```
-
-## Exemplo com desenho automático do gráfico
-
-A partir das versões mais recentes do StockSharp, é possível configurar o desenho automático do gráfico sem a necessidade de chamar explicitamente o método Draw. Para isso, ao configurar Chart, é utilizado o método AddElement, que liga o elemento do gráfico a uma subscrição:
+Crie a série uma vez em `CandleView.axaml.cs`. Este exemplo superpõe uma média móvel simples de 20 períodos nas velas. Desmarque a caixa de seleção na legenda para ocultar a linha da SMA.
 
 ```cs
-private void SetupAutoDrawingChart()
+using System;
+using System.Collections.Generic;
+using Avalonia.Controls;
+using StockSharp.Algo.Indicators;
+using StockSharp.Charting;
+using StockSharp.Messages;
+
+namespace Guide;
+
+public partial class CandleView : UserControl
 {
-	var security = SelectedSecurity;
-	
-	// Criar elementos do gráfico
-	var candleElement = new ChartCandleElement();
-	var smaElement = new ChartIndicatorElement { Title = "SMA" };
-	
-	// Criar áreas do gráfico
-	var area = new ChartArea();
-	
-	// Adicionar área ao gráfico
-	Chart.Areas.Add(area);
-	
-	// Criar uma subscrição de velas
-	var subscription = new Subscription(
-		DataType.TimeFrame(TimeSpan.FromMinutes(5)),
-		security)
-	{
-		MarketData = 
-		{
-			From = DateTime.Today.Subtract(TimeSpan.FromDays(30)),
-			To = DateTime.Now
-		}
-	};
-	
-	// Associar elementos à área do gráfico e à subscrição
-	Chart.AddElement(area, candleElement, subscription);
-	Chart.AddElement(area, smaElement, subscription);
-	
-	// Criar um indicador
-	var sma = new SimpleMovingAverage { Length = 14 };
-	
-	// Subscrever o evento de receção de velas para processamento do indicador
-	_connector.CandleReceived += (sub, candle) => 
-	{
-		if (sub == subscription && candle.State == CandleStates.Finished)
-		{
-			// Processar a vela com o indicador e obter o valor
-			var smaValue = sma.Process(candle);
-			
-			// Desenhar o valor do indicador
-			var data = new ChartDrawData();
-			data
-				.Group(candle.OpenTime)
-					.Add(smaElement, smaValue);
-			
-			this.GuiAsync(() => Chart.Draw(data));
-		}
-	};
-	
-	// Iniciar subscrição
-	_connector.Subscribe(subscription);
+    public static readonly TimeSpan Interval = TimeSpan.FromMinutes(5);
+
+    private readonly IChart _chart;
+    private readonly IChartCandleElement _candles;
+    private readonly IChartIndicatorElement _average;
+    private readonly SimpleMovingAverage _sma = new() { Length = 20 };
+
+    public CandleView()
+    {
+        InitializeComponent();
+        PricePanel.SelectedTimeFrame = Interval;
+        _chart = PricePanel;
+        _chart.ShowLegend = true;
+
+        var area = _chart.CreateArea();
+        _chart.AddArea(area);
+
+        _candles = _chart.CreateCandleElement();
+        _average = _chart.CreateIndicatorElement();
+        _average.FullTitle = "SMA 20";
+        _chart.AddElement(area, _candles);
+        _chart.AddElement(area, _average);
+    }
+
+    public void Append(IEnumerable<ICandleMessage> candles)
+    {
+        var data = _chart.CreateData();
+        foreach (var candle in candles)
+        {
+            if (candle.State != CandleStates.Finished)
+                continue;
+
+            var point = data.Group(candle.OpenTime);
+            point.Add(_candles, candle);
+
+            var value = _sma.Process(candle);
+            if (_sma.IsFormed)
+                point.Add(_average, value);
+        }
+
+        _chart.Draw(data);
+    }
+
+    public void ClearSeries()
+    {
+        _chart.Reset([_candles, _average]);
+        _sma.Reset();
+    }
 }
 ```
 
-## Apresentação de ordens e negócios no gráfico
+Envie as velas completas de um instrumento em ordem crescente de `OpenTime` para `Append`, sem duplicatas. Para a história, envie a sequência completa. Uma chamada a `Draw` atualizará ambas as séries em uma única batch. O primeiro ponto do SMA aparece após vinte velas. Para realizar um novo cálculo, chame `ClearSeries` para garantir que os valores anteriores não afetem a média.
 
-Pode apresentar marcadores de ordens e negócios diretamente no gráfico:
+## Assinar dados de velas
 
-```cs
-// Criar elementos para apresentar ordens e negócios
-var orderElement = new ChartOrderElement();
-var tradeElement = new ChartTradeElement();
-
-// Adicionar elementos à área do gráfico
-_candlesArea.Elements.Add(orderElement);
-_candlesArea.Elements.Add(tradeElement);
-
-// Subscrever eventos de receção de ordens e negócios
-_connector.OrderReceived += (sub, order) => 
-{
-	if (order.Security != _security)
-		return;
-	
-	// Desenhar a ordem no gráfico
-	var data = new ChartDrawData();
-	data.Group(order.Time).Add(orderElement, order);
-	
-	this.GuiAsync(() => Chart.Draw(data));
-};
-
-_connector.OwnTradeReceived += (sub, trade) => 
-{
-	if (trade.Order.Security != _security)
-		return;
-	
-	// Desenhar o negócio no gráfico
-	var data = new ChartDrawData();
-	data.Group(trade.Time).Add(tradeElement, trade);
-	
-	this.GuiAsync(() => Chart.Draw(data));
-};
-```
-
-## Limpar o gráfico
-
-Para limpar o gráfico, pode utilizar o método Reset:
+O exemplo a seguir utiliza um conector já conectado. Ao criar uma assinatura, especifique o instrumento e o início do período em UTC. Sem `To`, a assinatura pode passar de histórico para novas velas se a fonte suportar ambos os modos.
 
 ```cs
-// Limpar todo o gráfico
-Chart.Reset();
+using System;
+using Avalonia.Threading;
+using StockSharp.Algo;
+using StockSharp.BusinessEntities;
+using StockSharp.Messages;
 
-// Limpar uma área específica
-_candlesArea.Reset();
+namespace Guide;
 
-// Limpar um elemento específico
-_candlesElem.Reset();
+public sealed class CandleFeed : IDisposable
+{
+    private readonly Connector _connector;
+    private readonly CandleView _view;
+    private readonly Subscription _subscription;
+    private bool _disposed;
+
+    public CandleFeed(Connector connector, CandleView view,
+        Security security, DateTime fromUtc)
+    {
+        _connector = connector;
+        _view = view;
+        _subscription = new Subscription(CandleView.Interval.TimeFrame(), security)
+        {
+            From = fromUtc
+        };
+        _subscription.MarketData.IsFinishedOnly = true;
+
+        _connector.CandleReceived += OnCandle;
+        try
+        {
+            _connector.Subscribe(_subscription);
+        }
+        catch
+        {
+            _connector.CandleReceived -= OnCandle;
+            throw;
+        }
+    }
+
+    private void OnCandle(Subscription subscription, ICandleMessage candle)
+    {
+        if (subscription != _subscription)
+            return;
+
+        Dispatcher.UIThread.Post(() =>
+        {
+            if (!_disposed)
+                _view.Append([candle]);
+        });
+    }
+
+    public void Dispose()
+    {
+        if (_disposed)
+            return;
+
+        _disposed = true;
+        _connector.CandleReceived -= OnCandle;
+        _connector.UnSubscribe(_subscription);
+    }
+}
 ```
+
+Crie um `CandleFeed` na thread da interface e mantenha-o pelo tempo de vida da janela. Ao alternar de instrumento, descarte o anterior `CandleFeed`, limpe a série e inscreva-se novamente. Chame `Dispose` quando a janela for fechada. Verificar a inscrição em `OnCandle` mantém as velas separadas quando várias janelas compartilham um conector.
+
+Durante uma longa história, é mais conveniente carregar as velas em um único lote, e depois passar apenas os novos dados pelo dispatcher. Não reprocessar a última vela histórica ao mudar para o fluxo.
+
+## Ordens e negócios próprios
+
+Para exibir marcadores, adicione os elementos retornados por `CreateOrderElement()` e `CreateTradeElement()` à área de preço. Nos manipuladores `OrderReceived` e `OwnTradeReceived`, filtre os eventos por instrumento e por portfólio. Adicione as ordens ao lote com `data.Group(order.Time).Add(orders, order)` e as execuções com `data.Group(trade.Trade.ServerTime).Add(trades, trade)`, onde `trade` é um [MyTrade](xref:StockSharp.BusinessEntities.MyTrade). Passe o lote para `Draw` na thread da interface. Desinscreva ambos os manipuladores quando a janela for fechada.
+
+No WPF, um exemplo de obtenção de velas e trabalho com [Gráfico](xref:StockSharp.Xaml.Charting.Chart) encontra-se em `Samples/02_Candles/01_Realtime`.
+
+[Áreas do gráfico e volume](../charts.md) · [Barra de ferramentas](candle_chart_panel.md) · [Volume por preço](box_chart.md)

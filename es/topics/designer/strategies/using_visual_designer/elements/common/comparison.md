@@ -21,6 +21,10 @@ El elemento se usa para comparar dos objetos de entrada.
 
 Al cambiar el operador, el nombre del cubo cambia automáticamente al nombre del operador.
 
+## Estado y transición
+
+Para comprobar si la primera media móvil está por encima de la segunda, seleccione `>`. El resultado puede permanecer verdadero durante varias velas. [Cruce](crossing.md) detecta un cambio en su orden relativo. Establezca puntos de interrupción en ambas salidas y compárese la frecuencia con la que cada uno se activa. Una señal ausente y un valor falso tienen significados diferentes.
+
 ## Contenido recomendado
 
 [Indicador](indicator.md)

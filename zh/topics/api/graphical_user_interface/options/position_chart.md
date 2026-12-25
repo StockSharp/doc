@@ -1,181 +1,71 @@
-# 持仓图表
+# 期权持仓图
 
-[OptionPositionChart](xref:StockSharp.Xaml.Charting.OptionPositionChart) 图形组件是一个显示与标的资产相关的持仓及期权“希腊值”的图表。
+Avalonia 中的 `OptionPositionChart` 展示了所选位置指标在基础资产不同价格下的变化情况。横轴表示基础资产的价格，纵轴表示计算出的数值。两条线可用于比较当前估值与到期日估值。
 
-以下是 SampleOptionQuoting 示例，其中使用了该图表。示例的源代码可以在 *Samples/06_Strategies/09_LiveOptionsQuoting* 文件夹中找到。
+![标的价格从 150 到 210 时的当前估值蓝线与到期估值橙线](../../../../images/option-volatility-smile.png)
 
-![期权波动率微笑](../../../../images/option-volatility-smile.png)
+截图使用的是示例数据。在 `180` 处，蓝色曲线经过 `−4.5`，橙色曲线经过 `−8`。图例显示了图表右侧边缘的值，此时基础价格为 `210`。此示例绘制的是预计算的值。要为组合计算这些值，请使用仓位模型。
 
-## SampleOptionQuoting 示例
+## 重现截图中的图表
 
-1. 在 XAML 代码中，添加 [OptionPositionChart](xref:StockSharp.Xaml.Charting.OptionPositionChart) 元素，并将其命名为 **PosChart**。
+从 `StockSharp.Xaml.Charting.Specialized` 命名空间中添加一个组件。`ShowExpiration` 属性可启用第二行。
 
-   ```xaml
-   <Window x:Class="OptionCalculator.MainWindow"
-           xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-           xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-           xmlns:loc="clr-namespace:StockSharp.Localization;assembly=StockSharp.Localization"
-           xmlns:xaml="http://schemas.stocksharp.com/xaml"
-           Title="{x:Static loc:LocalizedStrings.XamlStr396}" Height="400" Width="1030">
-       <Grid Margin="5,5,5,5">
-       
-   	    .........................................................
-   	    
-   	    <xaml:OptionPositionChart x:Name="PosChart" Grid.Row="7" Grid.Column="0" Grid.ColumnSpan="6" />
-   	</Grid>
-   </Window>
-   				
-   ```
+```xaml
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:charts="using:StockSharp.Xaml.Charting.Specialized"
+             x:Class="Guide.OptionView">
+    <charts:OptionPositionChart x:Name="PositionChart" ShowExpiration="True" />
+</UserControl>
+```
 
-2. 在 C# 代码中，创建一个连接并订阅必要的事件。
+对于每个价格，填写 `OptionPositionValuePoint`。在构造函数中，传递价格、当前价值和到期日的价值。`SetValues` 方法会替换先前的点，并为整个范围选择一个刻度。
 
-   ```cs
-   ...                 
-   public readonly Connector Connector = new Connector();
-   ...                 
-   // 订阅连接成功事件
-   Connector.Connected += () =>
-   {
-   	// 更新界面标签
-   	this.GuiAsync(() => ChangeConnectStatus(true));
-   };
-   // 订阅断开连接事件
-   Connector.Disconnected += () =>
-   {
-   	// 更新界面标签
-   	this.GuiAsync(() => ChangeConnectStatus(false));
-   };
-   // 订阅连接错误事件
-   Connector.ConnectionError += error => this.GuiAsync(() =>
-   {
-   	// 更新界面标签
-   	ChangeConnectStatus(false);
-   	MessageBox.Show(this, error.ToString(), LocalizedStrings.ErrorConnection);
-   });
-   // 填充标的资产列表
-   Connector.SecurityReceived += (sub, security) =>
-   {
-   	if (security.Type == SecurityTypes.Future)
-   		_assets.Add(security);
-   };
-   Connector.Level1Received += (sub, security) =>
-   {
-   	if (_model.UnderlyingAsset == security || _model.UnderlyingAsset.Id == security.UnderlyingSecurityId)
-   		_isDirty = true;
-   };
-   // 订阅 tick 价格并更新资产价格
-   Connector.TickTradeReceived += (sub, trade) =>
-   {
-   	if (_model.UnderlyingAsset == trade.Security || _model.UnderlyingAsset.Id == trade.Security.UnderlyingSecurityId)
-   		_isDirty = true;
-   };
-   Connector.NewPosition += position => this.GuiAsync(() =>
-   {
-   	var asset = SelectedAsset;
-   	if (asset == null)
-   		return;
-   	var assetPos = position.Security == asset;
-   	var newPos = position.Security.UnderlyingSecurityId == asset.Id;
-   	if (!assetPos && !newPos)
-   		return;
-   	RefreshChart();
-   });
-   Connector.PositionChanged += position => this.GuiAsync(() =>
-   {
-   	if ((PosChart.AssetPosition != null && PosChart.AssetPosition == position) || PosChart.Positions.Cache.Contains(position))
-   		RefreshChart();
-   });
-   try
-   {
-   	if (File.Exists(_settingsFile))
-   		Connector.Load(new JsonSerializer<SettingsStorage>().Deserialize(_settingsFile));
-   }
-   ...
-   ```
+```cs
+using System;
+using System.Collections.Generic;
+using Avalonia.Controls;
+using StockSharp.Algo.Derivatives;
+using StockSharp.Xaml.Charting.Specialized;
 
-3. 连接时，设置初始控制设置：
+namespace Guide;
 
-   1. 正在重置 [OptionPositionChart.Model](xref:StockSharp.Xaml.Charting.OptionPositionChart.Model) 控件的模型；
-   2. 使用初始值重新绘制图表 [OptionPositionChart.Refresh](xref:StockSharp.Xaml.Charting.OptionPositionChart.Refresh(System.Nullable{System.Decimal},System.Nullable{System.DateTimeOffset},System.Nullable{System.DateTimeOffset}))**(**[System.Nullable\<System.Decimal\>](xref:System.Nullable`1) assetPrice, [System.Nullable\<System.DateTimeOffset\>](xref:System.Nullable`1) currentTime, [System.Nullable\<System.DateTimeOffset\>](xref:System.Nullable`1) expiryDate **)**;
-   3. 为市场数据和交易品种指定消息提供者。
+public partial class OptionView : UserControl
+{
+    public OptionView()
+    {
+        InitializeComponent();
+        var points = new List<OptionPositionValuePoint>();
 
-   ```cs
-   private void ConnectClick(object sender, RoutedEventArgs e)
-   {
-   	if (!_isConnected)
-   	{
-   		ConnectBtn.IsEnabled = false;
-   ...
-   		PosChart.Model = null;
-   ...
-   		PosChart.MarketDataProvider = Connector;
-   		PosChart.SecurityProvider = Connector;
-   		PosChart.PositionProvider = Connector;
-   		Connector.Connect();
-   	}
-   	else
-   		Connector.Disconnect();
-   }
-   ```
+        for (decimal price = 150; price <= 210; price += 2)
+        {
+            var distance = price - 180m;
+            var current = distance * distance / 26m - 4.5m;
+            var atExpiry = Math.Abs(distance) - 8m;
+            points.Add(new OptionPositionValuePoint(price, current, atExpiry));
+        }
 
-4. 在接收交易品种时，我们将基础资产添加到清单中。
+        PositionChart.SetValues(points);
+    }
 
-   ```cs
-   Connector.SecurityReceived += (sub, security) =>
-   {
-   	if (security.Type == SecurityTypes.Future)
-   		_assets.Add(security);
-   };
-   ```
+    public void ShowDelta(BasketBlackScholes model, decimal assetPrice,
+        DateTime currentTimeUtc, DateTime expirationUtc)
+    {
+        PositionChart.Model = model;
+        PositionChart.ChartParam = BlackScholesGreeks.Delta;
+        PositionChart.Refresh(assetPrice, currentTimeUtc, expirationUtc);
+    }
+}
+```
 
-5. 在标的交易品种或期权的 Level1 发生变化，或者获得新的成交时，我们会设置 _isDirty 标志。这允许在定时器事件中调用 RefreshChart 方法（见下文）（代码省略）来重新绘制图表。这样我们就可以控制重绘的频率。
+## 用定价模型计算
 
-   ```cs
-   Connector.Level1Received += (sub, security) =>
-   {
-   	if (_model.UnderlyingAsset == security || _model.UnderlyingAsset.Id == security.UnderlyingSecurityId)
-   		_isDirty = true;
-   };
-   Connector.TickTradeReceived += (sub, trade) =>
-   {
-   	if (_model.UnderlyingAsset == trade.Security || _model.UnderlyingAsset.Id == trade.Security.UnderlyingSecurityId)
-   		_isDirty = true;
-   };
-   ```
+要绘制delta，请传递一个配置好的[选项组合模型](xref:StockSharp.Algo.Derivatives.BasketBlackScholes)、一个正的标的物价格以及两个UTC时间戳给`ShowDelta`。标的物交易品种必须具有正的逐笔成交大小。`Refresh`会使用该增量来绘制从所提供价格的80%到120%之间的点。如果没有模型，该方法不会重新计算值。
 
-6. 在新位置发生事件处理程序中，我们调用`RefreshChart`来重绘图表。
+- `ChartParam` 指定纵轴显示的值。可选择权利金、Delta、Gamma、Theta、Vega 或 Rho。计算隐含波动率需要权利金，因此此处不能选择 `IV`。
+- `ShowSeparated = true` 为 `Model.InnerModels` 中的每个模型绘制单独的系列。使用 `false` 来显示合并的位置。
+- 价格变动、模型参数或持仓结构发生变化后，请再次调用 `Refresh` 并传入最新数据。要为已构建的图表标注价格，请使用 `UpdateAssetPriceAnnotation`。
 
-   ```cs
-   Connector.NewPosition += position => this.GuiAsync(() =>
-   {
-   	var asset = SelectedAsset;
-   	if (asset == null)
-   		return;
-   	var assetPos = position.Security == asset;
-   	var newPos = position.Security.UnderlyingSecurityId == asset.Id;
-   	if (!assetPos && !newPos)
-   		return;
-   	RefreshChart();
-   });
-   Connector.PositionChanged += position => this.GuiAsync(() =>
-   {
-   	if ((PosChart.AssetPosition != null && PosChart.AssetPosition == position) || PosChart.Positions.Cache.Contains(position))
-   		RefreshChart();
-   });
-   ```
+在 `Samples/06_Strategies/09_LiveOptionsQuoting` 中的 WPF 示例中，显示了[持仓图表](xref:StockSharp.Xaml.Charting.OptionPositionChart) 和一个独立的波动率微笑图表。
 
-7. 此方法会重绘图表：
-
-   ```cs
-   private void RefreshChart()
-   {
-   	var asset = SelectedAsset;
-   	var trade = asset.LastTrade;
-   	if (trade != null)
-   		PosChart.Refresh(trade.Price);
-   }
-   ```
-
-## 推荐内容
-
-[波动性交易](../../options/volatility_trading.md)
+另请参见 [波动率报价](../../options/volatility_trading.md)。

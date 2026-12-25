@@ -1,18 +1,44 @@
 # Gráfico de clústeres
 
-ClusterChart - es un tipo especial de gráfico para mostrar volúmenes en forma de clústeres con histogramas. Para usar este tipo de gráfico, debe establecer el estilo especial [IChartCandleElement.DrawStyle](xref:StockSharp.Charting.IChartCandleElement.DrawStyle) \= [ChartCandleDrawStyles.ClusterProfile](xref:StockSharp.Charting.ChartCandleDrawStyles.ClusterProfile). Este gráfico usa la información de la propiedad [PriceLevels](xref:StockSharp.Messages.CandleMessage.PriceLevels) como datos de origen.
+El modo `ClusterProfile` muestra el perfil de volumen dentro de cada vela. Cuanto más ancho el ancho, mayor es el volumen de operaciones en un nivel de precio dado. Al examinar las posiciones de los ancho más amplios en velas adyacentes, se puede seguir cómo ha cambiado el precio de mayor volumen.
 
-![GUI gráfico de clúster](../../../../images/gui-cluster-chart.png)
+![Perfiles de velas de cinco minutos con un marco azul en el nivel de mayor volumen](../../../../images/gui-cluster-chart.png)
 
-**Propiedades principales**
+La línea azul de contorno marca el nivel de precio de mayor volumen en cada vela. En la columna 14:15 rodea el valor 628. El [Diagrama de cajas](box_chart.md) destaca el mismo nivel con un relleno sólido. Ambas vistas utilizan los mismos datos.
 
-- [ChartCandleElement.ClusterLineColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.ClusterLineColor) - color básico de la línea del clúster. 
-- [ChartCandleElement.ClusterTextColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.ClusterTextColor) - color de los valores de volumen en el gráfico. 
-- [ChartCandleElement.ClusterColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.ClusterColor) - color principal de las barras en los histogramas de clústeres. 
-- [ChartCandleElement.ClusterMaxColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.ClusterMaxColor) - color de la barra de volumen máximo en los histogramas de clústeres. 
+## Cambiar a clústeres en Avalonia
 
-Hay un ejemplo de uso de este tipo de gráfico en *Samples\/Common\/SampleChart*. 
+Elija la vista de cluster en la parte superior de la barra lateral izquierda. En código, establezca `SelectedCandleStyle` después de agregar la serie de velas. La captura de pantalla muestra 12 velas para que los números sean fáciles de leer.
 
-> [!TIP]
-> Para cambiar entre los tipos de gráfico, use el botón de configuración (engranaje), situado en la esquina superior izquierda del gráfico.
+```cs
+using StockSharp.Charting;
+using StockSharp.Xaml.Charting.Controls;
 
+namespace Guide;
+
+public static class ClusterChartExample
+{
+    public static void Configure(ChartPanel panel)
+    {
+        panel.SelectedCandleStyle = ChartCandleDrawStyles.ClusterProfile;
+        panel.Chart.VisibleCandleCount = 12;
+    }
+}
+```
+
+Para cambiar solo una de varias series en el panel, establezca su `DrawStyle = ChartCandleDrawStyles.ClusterProfile`. Personalice el aspecto en el [IChartCandleElement](xref:StockSharp.Charting.IChartCandleElement).
+
+| Propiedad | ¿Qué cambia? |
+|---|---|
+| `ClusterLineColor` | Color de la línea del borde del cluster |
+| `ClusterTextColor` | Color del etiqueta de volumen |
+| `ClusterColor` | Color del parte neutra del perfil |
+| `ClusterMaxColor` | Destacar el nivel con mayor volumen |
+
+## Comprobar los datos de entrada
+
+Cada vela necesita [niveles de precio](xref:StockSharp.Messages.CandleMessage.PriceLevels). Pase el mensaje de la vela con sus niveles al gráfico. Los precios y el volumen total para el intervalo solamente no proporcionan suficiente información para dibujar las bandas.
+
+Para ver la distribución por dirección, revise `BuyVolume` y `SellVolume` en cada nivel. Si la fuente proporciona solo el volumen total, es imposible dividirlo en volúmenes de compra y venta.
+
+[¿Cómo solicitar volumen por niveles?](box_chart.md) · [¿Cómo agregar una serie de velas?](candle_chart.md)

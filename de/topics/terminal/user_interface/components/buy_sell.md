@@ -23,6 +23,16 @@ Das Ticket des Panels **Kaufen/Verkaufen** im gerade geöffneten [Arbeitsbereich
 > [!WARNING]
 > **F9** und **F10** senden echte Marktorders ohne Bestätigung an den Handelsplatz.
 
+## Zwei Tickets und Eingabefokus
+
+Klicken Sie auf **+**, um ein zweites Instrument zu öffnen. Jedes Orderticket hat ein eigenes Instrument, Portfolio und eine eigene Menge. Achten Sie nach einer Preisänderung darauf, wo sich der Cursor befindet. Im Eingabefeld beendet **Esc** die Bearbeitung. Außerhalb des Felds kann dieselbe Taste Orders stornieren. Testen Sie Tastenkürzel nur in einem Demoprofil.
+
+## Eine Position schließen oder umkehren
+
+Im Demobeispiel verbleibt nach dem Kauf von 0,0045 und dem Verkauf von 0,0015 eine Long-Position von 0,003. Im Eingabefeld für die Ordermenge steht weiterhin 0,0015. Im Einwegmodus erzeugt die grüne Schaltfläche zur Positionsumkehr eine Verkaufsorder über 0,006. Nach vollständiger Ausführung beträgt die Position −0,003. Die rote Schaltfläche zum Schließen erzeugt dafür eine Kauforder über 0,003.
+
+Das Team berechnet das Volumen nach Position. Warten Sie auf eine Antwort auf den ersten Befehl und prüfen Sie [Ausführungen](trades.md) und [Position](positions.md), bis zum nächsten Klick.
+
 ## Empfohlene Inhalte
 
 [Orderbuch](order_book.md)

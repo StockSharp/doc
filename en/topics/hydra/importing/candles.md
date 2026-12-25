@@ -34,7 +34,7 @@ To import candles, select **Import \=\> Candles** item from the main application
 
      ```none
      {SecurityId.SecurityCode},{SecurityId.BoardCode},{OpenTime:yyyyMMdd},{OpenTime:default:HH:mm:ss},{OpenPrice},{HighPrice},{LowPrice},{ClosePrice},{TotalVolume}
-     	  				
+
      ```
 
      Then the following setting will correspond to it:![hydra import prop candles](../../../images/hydra-import-prop-candles.png)
@@ -53,3 +53,11 @@ To import candles, select **Import \=\> Candles** item from the main application
    The user can configure a large number of properties for the downloaded data. Based on the imported file template, you need to specify the property and assign it the required number in the sequence.
 3. To preview the data, click the **Preview** button.![hydra import preview candles](../../../images/hydra-import-preview-candles.png)
 4. Click the **Import** button.
+
+## Check two rows
+
+Clarify which time the provider records. For this check, the open time is required. If the file contains the closing time of a five-minute interval, first convert it to the start of that interval. Set the original time zone.
+
+![Preview of two candle rows before import](../../../images/hydra-csv-bars-preview.png)
+
+After importing, open the [candles from disk](../working_with_data/view_and_export/candles.md) without building from another data type. In the tutorial file, rows start at 12:00 and 12:05 UTC. When displayed in Moscow time, expect 15:00 and 15:05. Verify the order of maximum and minimum values, as well as the fractional volume part.

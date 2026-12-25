@@ -18,7 +18,10 @@ Der Block kann verwendet werden, um zu bestimmen, wann der Handel für mehrere I
 
 ![Designer Arbeitszeit 01](../../../../../../images/designer-working-time-01.png)
 
+## Zeitgrenzen der Planung
+
+Um zu überprüfen, stellen Sie **Von** auf 07:05 und **Bis** auf 07:10 UTC. Vergleichen Sie die Ereignisse am Anfang, am Ende und nach dem Zeitraum. Beide Grenzen sind inklusiv. Während der Pause, wenn keine Eingabe eintritt, tritt auch keine neue logische Reaktion auf. Dies können Sie über einen Breakpoint im Quellcode [Zeit](current_time.md) überprüfen.
+
 ## Siehe auch
 
 [Handel erlaubt](trade_allow.md)
-

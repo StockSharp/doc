@@ -1,14 +1,15 @@
 # Reset settings
 
-> [!CAUTION]
-> **Before resetting settings, read this section carefully.**
+If one panel has disappeared, first open it from the ribbon or [restore to the workspace](../user_interface/workspace.md). A full reset will affect other settings as well.
 
-The **Quick access panel** is located at the top of the program window by default and contains the settings button ![Designer The quick access toolbar 02](../../../images/designer-quick-access-toolbar-02.png). When you click ![Designer The quick access toolbar 02](../../../images/designer-quick-access-toolbar-02.png), you can change the startup mode, change the interface language, or reset all settings.
+1. Stop backtests and disconnect from trading. Close Designer and back up the [settings folder](settings_directory.md).
+2. Restart Designer. On the **Common** tab, open the menu next to **Settings** and choose **Reset settings**.
+3. Choose **No** to keep your layout. **Yes** resets the settings and restarts Designer.
 
-![Designer Reset language settings 00](../../../images/designer-reset-language-settings-00.png)
+![Settings reset confirmation with the file name](../../../images/designer-reset-dialog.png)
 
-When you select **Reset settings**, a confirmation window opens.
+In the Avalonia version, reset affects `settings.json`, platform settings, and logging. Window position, open tabs composition, and chart states may change. Reconnection settings might need to be reconfigured. Saved strategies, custom elements, indicators, instrument reference, and history files remain in the profile. An empty workspace after restart does not mean loss of diagrams. Open **Schemas → Backtest** and select the required row.
 
-![Designer Reset language settings 01](../../../images/designer-reset-language-settings-01.png)
+## How to restore your layout
 
-After you click **OK**, all settings are reset to their default values. The program settings directory is cleared completely. **All created strategies, downloaded instruments, and other information stored in the settings directory will be deleted.**
+Close Designer, save the new version of `settings.json` separately, and restore the previous file from a copy of this profile. In doing so, other settings from the file will also be restored. Before restarting, take into account the automatic connection settings. Check the active document, panel widths, path to history, and connection status.

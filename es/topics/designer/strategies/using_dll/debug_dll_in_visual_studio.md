@@ -1,4 +1,4 @@
-# Depuración de una DLL con Visual Studio
+# Depurar una DLL en Visual Studio y Visual Studio Code
 
 Visual Studio proporciona un mecanismo para adjuntarse a procesos en ejecución mediante el depurador de Visual Studio. El depurador de Visual Studio se describe con más detalle en la documentación [Adjuntar a procesos en ejecución](https://learn.microsoft.com/en-us/visualstudio/debugger/attach-to-running-processes-with-the-visual-studio-debugger?view=vs-2022). El proceso de depuración se demostrará con el ejemplo de una estrategia añadida en la sección [Uso de DLL](../using_dll.md).
 
@@ -34,6 +34,18 @@ Si el proceso se ejecuta bajo otra cuenta de usuario, debe marcar la casilla **M
 
 > [!WARNING]
 > Cuando el código se detiene bajo el depurador, todos los procesos dentro del programa **Designer** se suspenden. Si el programa está conectado a negociación real, en caso de una detención prolongada bajo el depurador se producirán desconexiones.
+
+## Adjuntar desde Visual Studio Code
+
+Compile la biblioteca con símbolos de depuración. Abra el código fuente de la misma compilación y coloque el archivo `.pdb` correspondiente junto a la DLL. En Designer, cargue [la estrategia desde la biblioteca](../using_dll.md). En el editor, elija la configuración para adjuntar el depurador de código administrado y especifique el identificador de proceso de Designer en ejecución.
+
+1. Establezca un punto de interrupción en la línea ejecutable dentro del manejador del libro de órdenes y conecte al proceso. Verifique que el depurador haya cargado los símbolos.
+2. Ejecute un ensayo histórico local. Al pausar, verifique `book.Bids[0]` y `book.Asks[0]`. En el ejemplo del primer screenshot, los precios son 305,23 y 305,25.
+3. Pase la línea con **F10**, presione **F5** y compara la siguiente captura. Elimine el punto de interrupción y continúe con la ejecución antes de desconectar.
+
+Para esta configuración de `netcoredbg` en Windows, use solo letras latinas y dígitos en los nombres de los paths que llevan al ejecutable del depurador. Si un punto de interrupción permanece inactivo, revise primero el proceso, la ruta del DLL y el archivo de símbolos correspondiente.
+
+![Mejores precios de compra y venta en el punto de interrupción](../../../../images/designer-debugger-depth.png)
 
 ## Véase también
 

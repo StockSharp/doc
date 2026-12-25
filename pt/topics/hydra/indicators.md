@@ -5,3 +5,5 @@ Hydra utiliza o catálogo de indicadores do StockSharp para análise técnica. O
 Consulte a [Lista de indicadores](../api/indicators/list_of_indicators.md)
 
 **Consulte o [vídeo](videos/indicators.md)**
+
+Para calcular com dados históricos, abra o [visualizador de indicadores](working_with_data/view_and_export/indicators.md). Selecione o instrumento, os dados de origem, o intervalo e o período. Para conferir os primeiros valores à mão, use as velas de um pregão e uma média móvel simples de três fechamentos.

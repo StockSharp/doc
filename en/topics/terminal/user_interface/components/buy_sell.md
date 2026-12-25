@@ -23,6 +23,16 @@ The ticket of the **Buy\/Sell** panel of the [workspace](../workspace.md) that i
 > [!WARNING]
 > **F9** and **F10** send real market orders to the venue without confirmation.
 
+## Two tickets and input focus
+
+Click **+** to open a second instrument. Each order ticket has its own instrument, portfolio and quantity. After editing a price, check where the cursor is. Inside the input field, **Esc** ends editing. Outside it, the same key can cancel orders. Test shortcuts only in a demo profile.
+
+## Close or reverse a position
+
+In the demo, buying 0.0045 and selling 0.0015 leaves a long position of 0.003. The order quantity field still shows 0.0015. In one-way mode, the green reverse button creates a sell order for 0.006. A full fill leaves a position of −0.003. The red close button then creates a buy order for 0.003.
+
+The team calculates the volume by position. Wait for a response to the first command and check [fills](trades.md) and [position](positions.md) until the next click.
+
 ## Recommended content
 
 [Order book](order_book.md)

@@ -9,7 +9,7 @@ Die Komponente „Position ändern“ wird verwendet, um eine Handelsposition an
 - **Handelsinstrument**: Das Instrument, dessen Position geändert wird.
 - **Auslöser**: Signal zum Aktivieren der Positionsänderung.
 - **Portfolio**: Das Portfolio, in dem der Vorgang ausgeführt wird.
-- **Volumen** (optional): Das Volumen für die Vorgänge „Erhöhen“ und „Verringern“. Wird für „Umkehren“ und „Position schließen“ nicht verwendet.
+- **Volumen** ist erforderlich für Operationen ohne Bedingungen, zum Öffnen, Erhöhen und Verringern von Positionen. Für Schließen und Umkehrung wird das Volumen anhand der aktuellen Position bestimmt.
 - **Letzter Preis** und **Letztes Volumen**: Für die Algorithmen „VWAP“ und „Iceberg“ sind Daten über den letzten Preis und das letzte Volumen der Transaktion erforderlich.
 - **Abbrechen**: Signal zum Abbrechen der Positionseinrichtung, zum Beispiel wegen eines Timeouts.
 
@@ -25,12 +25,12 @@ Die Komponente „Position ändern“ wird verwendet, um eine Handelsposition an
 ## Parameter
 
 - **Bedingung**: Bedingungen für die Positionsänderung:
-  - `Keine`: Führt keine Aktionen aus.
-  - `Position öffnen`: Öffnet eine Position in der angegebenen Richtung.
+  - **Keine** — eine Order mit angegebener Menge in der spezifizierten Richtung, einschließlich der Fälle, wo die Position nicht null ist.
+  - **Positionseröffnung** — Eintritt der angegebenen Menge, wenn die Position null ist.
   - `Position schließen`: Schließt die aktuelle Position.
   - `Verringern`: Verringert die Größe der aktuellen Position.
   - `Erhöhen`: Erhöht die Größe der aktuellen Position.
-  - `Umkehren`: Schließt die aktuelle Position und öffnet eine neue in entgegengesetzter Richtung.
+  - `Umkehren`: Platziert eine Order für das Doppelte des absoluten Volumens der aktuellen Position, um nach vollständiger Ausführung eine Position entgegengesetzten Vorzeichens zu erhalten.
 - **Richtung**: Gibt die Richtung für „Position öffnen“ und „Keine“ an und dient bei anderen Bedingungen als optionaler Filter.
 - **Algorithmus**: Optionen sind „Marktorder“, „VWAP“ und „Iceberg“.
 - **Teil**: Der Anteil des Gesamtvolumens, der bei Verwendung von Algorithmen wie „VWAP“ oder „Iceberg“ in kleinere Segmente aufgeteilt wird.
@@ -41,7 +41,14 @@ Wenn die Komponente einen Auslöser empfängt, während sie bereits mit der Änd
 
 Für die Orderverwaltung auf niedriger Ebene kann die Komponente [Orderregistrierung](../orders/register.md) verwendet werden. Für die Positionsverwaltung auf höherer Ebene wird diese Komponente „Position ändern“ empfohlen.
 
+## Prüfen Sie die resultierende Position
+
+Wählen Sie kaufen, Markt-Ausführung und **Positionseröffnung**. Verbinden Sie das Kreuzungssignal mit dem Auslöser und eine Variable mit dem Wert 1 mit dem Volumeneingang. Wenn Sie die Eingänge für das Instrument und das Portfolio nicht verbinden, verwendet der Block die Strategieeinstellungen.
+
+Mit einer Anfangsposition von null wird ein Kauf in **Ausführungen** durchgeführt. Der **Saldo**-Ausgabe wird überprüft. Ein Nullwert zeigt an, dass das gesamte erforderliche Volumen verarbeitet wurde. Nach der Eröffnung liefert ein anschließender Signal mit derselben Bedingung −1. Befehl erzeugt keine zweite Order.
+
+![Kaufsignal am Positionsblock](../../../../../../images/designer-position-fill.png)
+
 ## Siehe auch
 
 - [Orderregistrierung](../orders/register.md)
-

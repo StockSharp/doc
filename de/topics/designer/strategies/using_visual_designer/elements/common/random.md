@@ -19,7 +19,12 @@ Dieser Block wird verwendet, um einen Zufallswert zu generieren.
 
 ![Designer Zufall 01](../../../../../../images/designer-random-01.png)
 
+## Testen Sie beide Zweige mit deterministischen Eingaben
+
+Verbinden Sie die Ausgabe mit dem Vergleich `> 2`. Stellen Sie beide Grenzen auf 2 ein. Überprüfen Sie das falsche Ergebnis. Danach stellen Sie den Bereich von 3 bis 4 ein, um den true-Branch zu überprüfen. Nur danach erweitern Sie den Bereich auf beiden Seiten der Schwelle. Die Ergebnisse einzelner Laufzeiten können abweichen. Für die Prüfung der Rentabilität verwenden Sie reproduzierbare Eingabedaten.
+
+![Unter- und Obergrenze des Zufallszahlengenerators](../../../../../../images/designer-random-bounds.png)
+
 ## Siehe auch
 
 [P&L-Strategie](pnl_strategy.md)
-

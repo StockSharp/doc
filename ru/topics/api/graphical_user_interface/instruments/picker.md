@@ -1,61 +1,70 @@
 # Выбор инструмента
 
-Компонент [SecurityPicker](xref:StockSharp.Xaml.SecurityPicker) предназначен для поиска и выбора инструментов. Поддерживается как одиночный, так и множественный выбор. Компонент позволяет фильтровать список инструментов по их типу. Также этот компонент может использоваться для отображения финансовой информации (полей level1), как показано в разделе [инструментов](table.md).
+Добавьте `SecurityPicker`, если пользователю нужно найти инструмент по коду и выбрать одну или несколько строк. В Avalonia этот компонент объединяет строку поиска, фильтры и [таблицу инструментов](table.md).
 
-![GUI выбор инструмента](../../../../images/gui-security-picker.png)
+![Поиск над списком акций с ценами последней сделки, покупки и продажи](../../../../images/gui-security-picker.png)
 
-[SecurityPicker](xref:StockSharp.Xaml.SecurityPicker) состоит из: 
+На снимке в фильтре типа выбрано **Все**. Введите `AAPL` и проверьте площадку в найденной строке. Один и тот же код может встречаться на нескольких площадках. Для дополнительного отбора включите `ShowBoardFilter` и задайте `BoardFilter`.
 
-1. Текстового поля, для ввода кода (или Id) инструмента. При вводе выполняется фильтрация списка по введенной подстроке.
-2. Специального комбинированного списка [SecurityTypeComboBox](xref:StockSharp.Xaml.SecurityTypeComboBox) для фильтрации инструментов по их типу.
-3. Таблицы [SecurityGrid](xref:StockSharp.Xaml.SecurityGrid) для отображения списка инструментов.
+## Выбор одной строки
 
-**Основные свойства**
-
-- [SecurityPicker.SelectionMode](xref:StockSharp.Xaml.SecurityPicker.SelectionMode) \- режим выбора инструмента: одиночный, множественный.
-- [SecurityPicker.ShowCommonStatColumns](xref:StockSharp.Xaml.SecurityPicker.ShowCommonStatColumns) \- отображать основные колонки.
-- [SecurityPicker.ShowCommonOptionColumns](xref:StockSharp.Xaml.SecurityPicker.ShowCommonOptionColumns) \- отображать основные колонки для опционов.
-- [SecurityPicker.Title](xref:StockSharp.Xaml.SecurityPicker.Title) \- заголовок, который отображается в верхней части компонента.
-- [SecurityPicker.Securities](xref:StockSharp.Xaml.SecurityPicker.Securities) \- список инструментов.
-- [SecurityPicker.SelectedSecurity](xref:StockSharp.Xaml.SecurityPicker.SelectedSecurity) \- выбранный инструмент.
-- [SecurityPicker.SelectedSecurities](xref:StockSharp.Xaml.SecurityPicker.SelectedSecurities) \- список выбранных инструментов.
-- [SecurityPicker.FilteredSecurities](xref:StockSharp.Xaml.SecurityPicker.FilteredSecurities) \- список отфильтрованных инструментов.
-- [SecurityPicker.ExcludeSecurities](xref:StockSharp.Xaml.SecurityPicker.ExcludeSecurities) \- список скрытых в списке инструментов.
-- [SecurityPicker.SelectedType](xref:StockSharp.Xaml.SecurityPicker.SelectedType) \- выбранный тип инструмента.
-- [SecurityPicker.SecurityProvider](xref:StockSharp.Xaml.SecurityPicker.SecurityProvider) \- провайдер информации об инструментах.
-- [SecurityPicker.MarketDataProvider](xref:StockSharp.Xaml.SecurityPicker.MarketDataProvider) \- провайдер рыночных данных.
-
-Ниже показан фрагмент кода с его использованием, взятый из примера *Samples\/01\_Basic\/01\_ConnectAndDownloadInstruments*:
+В режиме `None` отключено множественное выделение. Пользователь по-прежнему может выбрать один инструмент. Параметр `ShowCommonStatColumns` открывает в том числе столбцы последней сделки и лучших котировок.
 
 ```xaml
-<Window x:Class="Sample.SecuritiesWindow"
-	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-	xmlns:loc="clr-namespace:StockSharp.Localization;assembly=StockSharp.Localization"
-	xmlns:xaml="http://schemas.stocksharp.com/xaml"
-	Title="{x:Static loc:LocalizedStrings.Securities}" Height="415" Width="1081">
-	<Grid>
-		<Grid.RowDefinitions>
-			<RowDefinition Height="*" />
-			<RowDefinition Height="Auto" />
-		</Grid.RowDefinitions>
-		<xaml:SecurityPicker x:Name="SecurityPicker" x:FieldModifier="public" SecuritySelected="SecurityPicker_OnSecuritySelected" ShowCommonStatColumns="True" />
-	</Grid>
-</Window>
-	  	
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="using:StockSharp.Xaml"
+             x:Class="Guide.InstrumentPicker">
+    <DockPanel>
+        <TextBlock x:Name="CurrentCode" DockPanel.Dock="Bottom" />
+        <ui:SecurityPicker x:Name="Picker" SelectionMode="None"
+                           ShowTypeFilter="True" ShowCommonStatColumns="True" />
+    </DockPanel>
+</UserControl>
 ```
+
+Передайте готовый список одним вызовом `SetSecurities`. Когда пользователь выбирает строку, обработчик `SecuritySelected` выводит идентификатор под таблицей. При снятии выделения он очищает подпись.
+
 ```cs
-private void ConnectClick(object sender, RoutedEventArgs e)
+using System;
+using System.Collections.Generic;
+using Avalonia.Controls;
+using StockSharp.BusinessEntities;
+
+namespace Guide;
+
+public partial class InstrumentPicker : UserControl, IDisposable
 {
-	......................................
-	_connector.SecurityReceived += (sub, security) => _securitiesWindow.SecurityPicker.Securities.Add(security);
-	// устанавливаем поставщик маркет-данных
-	_securitiesWindow.SecurityPicker.MarketDataProvider = _connector;
-	......................................
-}
-private void SecurityPicker_OnSecuritySelected(Security security)
-{
-	NewStopOrder.IsEnabled = NewOrder.IsEnabled =
-	Level1.IsEnabled = Depth.IsEnabled = security != null;
+    public InstrumentPicker()
+    {
+        InitializeComponent();
+        Picker.SecuritySelected += OnSelected;
+    }
+
+    public Security Selected => Picker.SelectedSecurity;
+
+    public void LoadInstruments(IEnumerable<Security> instruments)
+        => Picker.SetSecurities(instruments);
+
+    private void OnSelected(Security instrument)
+        => CurrentCode.Text = instrument?.Id ?? string.Empty;
+
+    public void Dispose()
+    {
+        Picker.SecuritySelected -= OnSelected;
+        Picker.Dispose();
+    }
 }
 ```
+
+При окончательном закрытии представления вызовите `Dispose`. Для чтения текущего выбора используйте `Picker.SelectedSecurity`. Если присвоить значение этому свойству из кода, обработчик пользовательского выбора может не вызваться.
+
+## Поиск и обновление списка
+
+- `SearchText` задаёт текст поиска, `SecurityTypeFilter` — тип инструмента. `FilteredSecurities` содержит строки, оставшиеся после фильтрации.
+- Для выбора нескольких строк установите `SelectionMode="Row"` и читайте `SelectedSecurities`. Выбор нескольких ячеек доступен в режиме `Cell`.
+- `AddSecurity` и `RemoveSecurity` меняют локальный список по одному инструменту. Чтобы исключить определённые инструменты из результатов, используйте `ExcludeSecurities`.
+- Если справочником управляет приложение, можно назначить `SecurityProvider`. За котировки отвечает отдельный `MarketDataProvider`. Чтобы отобразить данные, которые приложение уже получило, используйте `ProcessLevel1`.
+- `ShowCommonOptionColumns` открывает поля опционов, включая страйк и волатильность. Для доступа к вложенной таблице используйте `UnderlyingGrid`.
+
+Для WPF пример загрузки инструментов в [SecurityPicker](xref:StockSharp.Xaml.SecurityPicker) находится в `Samples/01_Basic/01_ConnectAndDownloadInstruments`.

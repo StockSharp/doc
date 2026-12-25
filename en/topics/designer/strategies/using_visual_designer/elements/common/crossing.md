@@ -1,24 +1,16 @@
 # Crossing
 
-![Designer Crossing 00](../../../../../../images/designer-crossing-00.png)
+Place the first line on **Up**, the second on **Down**. The block tracks the change in order of two comparable values. On output, the **Flag** event appears only upon a transition.
 
-This element is used for tracking the position of two values relative to each other. For example, to determine the moment of crossing between two lines.
+| On the previous comparison | Now | Event |
+|---|---|---|
+| First below second | First greater than or equal to second | True |
+| First greater than or equal to second | First less than second | False |
+| First is below second | First remains below | No event |
+| First is greater than or equal to second | First remains greater than or equal to | No event |
 
-The comparison is made regarding the values on two sockets **Up** and **Down**.
+If the first line approached from below and matched the second one, the transition upward has already occurred. Further growth does not create a new event. When moving from above, to achieve a transition downward, it is necessary to drop strictly below. To check the position on each update, use [Comparison](comparison.md).
 
-## Incoming Sockets
+![Moving average series connected to the crossover inputs](../../../../../../images/designer-crossing-inputs.png)
 
-- **Up** – values that allow comparison (for example, a numerical value, indicator value, etc.).
-- **Down** – values that allow comparison (for example, a numerical value, indicator value, etc.).
-
-## Outgoing Sockets
-
-- **Flag** – true if **Up** is greater than **Down**, otherwise false.
-
-![Designer Crossing 01](../../../../../../images/designer-crossing-01.png)
-
-An example of using the Crossing block to track the crossings of two [SMA indicators](../../../../../api/indicators/list_of_indicators/sma.md). Two Crossing blocks are used, and each outputs true separately depending on when the long SMA is greater than the short one and when it is less.
-
-## See Also
-
-[Value Delay](delay_value.md)
+See also [Creating a Composite Element](../../composite_elements.md) and [Value Delay](delay_value.md).

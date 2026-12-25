@@ -6,26 +6,27 @@ Der Würfel wird verwendet, um eine Liste von Optionen anhand eines angegebenen 
 
 ### Eingehende Anschlüsse
 
-Eingehende Anschlüsse
-
 - **Handelsinstrument** - das Instrument, also der Basiswert.
 
 ### Ausgehende Anschlüsse
-
-Ausgehende Anschlüsse
 
 - **Optionen** - die Liste der Optionen auf den Basiswert.
 
 ### Parameter
 
-Parameter
-
 - **Optionstyp** - der Optionstyp kann Call-Option oder Put-Option sein.
 - **Verfallsdatum** - das Verfallsdatum der Option.
-- **Strike (kleiner)** - die Verschiebung nach links (kleiner) vom zentralen Strike. Wenn der Preis nicht gesetzt ist, werden alle Strikes mit einem niedrigeren zentralen Wert verwendet. Die Verschiebung wird in Strike-Schritten berechnet; wenn der Strike-Schritt zum Beispiel 500 c.u. beträgt, entspricht eine Verschiebung von 3 dem Wert 1,500 c.u.
-- **Strike (größer)** - die Verschiebung nach rechts (größer) vom zentralen Strike. Wenn der Preis nicht gesetzt ist, werden alle Strikes mit einem höheren zentralen Wert verwendet. Die Verschiebung wird in Strike-Schritten berechnet; wenn der Strike-Schritt zum Beispiel 500 c.u. beträgt, entspricht eine Verschiebung von 3 dem Wert 1,500 c.u.
+- **Strike (←)** — Anzahl der Schritte unter dem zentralen Strike. Ein leeres Feld lässt diese Seite unbeschränkt.
+- **Strike (→)** — Anzahl der Schritte über dem zentralen Strike. Bei einem Schritt von 500 entspricht ein Verschiebung um drei Schritte 1 500 Punkten.
+
+## Zwei Optionen mit dem gleichen Strike auswählen
+
+Geben Sie das zugrundeliegende Asset, den Verfallstermin und den Typ **Call** oder **Put-Option** an. Die Verschiebungen links und rechts werden durch die Anzahl der Schritte entlang der verfügbaren Ausübungspreise definiert. Um die Korrektheit zu überprüfen, stellen Sie zunächst beide Grenzen auf null ein, und vergleichen Sie dies mit dem Bereich, der einen Schritt nach links und zwei Schritte nach rechts umfasst.
+
+Auf der Beispielsammlung `RIM5@FORTS` mit Ablaufdatum 19. Juni 2025 und ohne Auswahl nach Typ ergeben sich für den zentralen Strike 110 000 zwei Verträge. Falls nur ein Vertrag eintrifft, prüfen Sie den Typ sowie die Gegenwart beider Einträge in der Referenzliste.
+
+![Optionstyp, Verfall und Basispreisbereich](../../../../../../images/designer-strike-filter.png)
 
 ## Empfohlene Inhalte
 
 [Kreuzung](../common/crossing.md)
-

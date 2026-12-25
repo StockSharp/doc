@@ -1,5 +1,7 @@
 ﻿# User interface
 
+Specify the storage, format, instrument with trading venue, and both boundaries of the period. For local testing, disable cloud computation. Open the **Emulator** and record order execution conditions. After startup, compare [orders](../user_interface/components/orders.md) and [trades](../user_interface/components/trades.md). The time of command submission in the diagram may differ from the registration time due to [delay](../user_interface/components/backtesting_settings.md).
+
 To run the test on the history, you shall select a strategy, the scheme of which will be tested on the history. The strategy is selected on the [Schemas](../user_interface/schemas.md) panel in the strategy folder, by double clicking on the strategy of interest. When you select a strategy for the workspace, a new tab with a strategy appears, when you switch to this tab, the **Backtest** tab will automatically open in the Ribbon.
 
 ![Designer Interface Backtesting 00](../../../images/designer-interface-backtesting-00.png)

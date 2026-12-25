@@ -20,3 +20,11 @@ To enable **Genetic** optimization, you need to:
 
 > [!TIP]
 > Optimization through genetics is not deterministic. Therefore, determining the exact number of iterations and, consequently, the necessary total time is impossible, unlike [brute-force search](brute_force.md).
+
+## Comparison with exhaustive search
+
+For the same nine pairs, assign a rating as net profit after deducting the absolute maximum drawdown. For pair 10 and 30, a result of 0.16 with a drawdown of 0.25 yields a rating of −0.09. When comparing two backtests, evaluate both coordinates of the pair.
+
+The search tests a subset of parameter combinations. Neither of the two practice runs tried the pair 15 and 30, which had the highest net profit in the [exhaustive search](brute_force.md). For a small grid, try every combination. Reserve a separate period for testing on other dates.
+
+![Genetic search settings and fitness expression](../../../images/designer-genetic-score.png)

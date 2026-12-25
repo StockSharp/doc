@@ -1,6 +1,6 @@
-# String format
+# String formatter
 
-![Designer String Format 00](../../../../../../images/designer-string-format-00.png)
+![String formatter fields](../../../../../../images/designer-string-format-00.png)
 
 The cube converts an incoming value of any type into a text string. The
 conversion is performed according to a template with placeholders in curly
@@ -10,19 +10,13 @@ colon to control how numbers, dates or other objects appear in text.
 
 ### Incoming sockets
 
-Incoming sockets
-
 - **Input** – the value to be formatted. The socket accepts data of any type.
 
 ### Outgoing sockets
 
-Outgoing sockets
-
 - **Text** – the result of applying the template to the incoming value.
 
 ### Parameters
-
-Parameters
 
 - **Template** – string formatting template applied to the incoming value. The
   default template is `{0}`, meaning the value is inserted without additional
@@ -38,6 +32,10 @@ Parameters
   `{ Trade = { Price = 100, Volume = 2 } }` produces `100 - 2`.
 - Template `Time: {Time:HH:mm:ss}` with input object with `Time =
   2024-05-01T09:15:00` produces `Time: 09:15:00`.
+
+## Price with two decimals and fractional volume
+
+In the palette, select **String Formatter**. Provide the tick as input and set the template `{Price:F2} × {Volume}`. The price format limits the output to two decimal places. If `{Volume}` is replaced with `{Volume:0}`, a fractional volume value will be rounded to an integer on screen. To combine data from different sources, use [String Concatenation](string_concat.md).
 
 ## Recommended content
 

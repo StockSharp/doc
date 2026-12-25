@@ -1,24 +1,16 @@
 # Cruzamento
 
-![Designer cruzamento 00](../../../../../../images/designer-crossing-00.png)
+Coloque a primeira linha em **Para cima**, a segunda em **Abaixo**. O bloco acompanha a mudança de ordem de dois valores comparáveis. Na saída, o evento **Bandeira** aparece apenas em transições.
 
-Este elemento é usado para acompanhar a posição de dois valores um em relação ao outro. Por exemplo, para determinar o momento de cruzamento entre duas linhas.
+| Na comparação anterior | Agora | Evento |
+|---|---|---|
+| Primeiro abaixo do segundo | Primeiro maior ou igual ao segundo | Verdadeiro |
+| Primeiro maior ou igual a segundo | Primeiro menor que segundo | Falso |
+| Primeiro está abaixo do segundo | Primeiro permanece abaixo | Sem evento |
+| O primeiro é maior ou igual ao segundo | O primeiro permanece maior ou igual ao | Sem evento |
 
-A comparação é feita relativamente aos valores nos dois conectores **Acima** e **Abaixo**.
+Se a primeira linha aproximada de baixo e coincidida com a segunda, a transição para cima já ocorreu. O crescimento adicional não cria um novo evento. Ao se mover de cima, para alcançar a transição para baixo, é necessário cair estritamente abaixo. Para verificar a posição em cada atualização, use [Comparação](comparison.md).
 
-## Conectores de entrada
+![Duas médias móveis ligadas às entradas do cruzamento](../../../../../../images/designer-crossing-inputs.png)
 
-- **Acima** - valores que permitem comparação (por exemplo, um valor numérico, um valor de indicador, etc.).
-- **Abaixo** - valores que permitem comparação (por exemplo, um valor numérico, um valor de indicador, etc.).
-
-## Conectores de saída
-
-- **Sinalizador** - true se **Acima** for maior do que **Abaixo**; caso contrário, false.
-
-![Designer cruzamento 01](../../../../../../images/designer-crossing-01.png)
-
-Um exemplo de utilização do bloco Crossing para acompanhar os cruzamentos de dois [indicadores SMA](../../../../../api/indicators/list_of_indicators/sma.md). São usados dois blocos Crossing, e cada um emite true separadamente dependendo de quando a SMA longa é maior do que a curta e de quando é menor.
-
-## Ver também
-
-[Atraso de valor](delay_value.md)
+Veja também [Criar um Elemento Composto](../../composite_elements.md) e [Atraso de Valor](delay_value.md).

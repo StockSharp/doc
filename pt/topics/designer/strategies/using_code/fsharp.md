@@ -20,6 +20,8 @@ Mas, em vez de um diagrama, será apresentado um editor de código F#:
 
 ![Designer criação de elemento com código-fonte 01](../../../../images/designer-fsharp-create-strategy-01.png)
 
+O [guia do editor e depurador](editor.md) mostra como executar uma estratégia passo a passo com dados históricos e inspecionar as variáveis.
+
 O separador do editor de código é composto pelos painéis **Código-fonte** e **Lista de erros**. O painel **Código-fonte** contém o próprio editor de código F#. Na parte superior, existe uma barra de ferramentas onde é possível ativar ou desativar o destaque de elementos como **Linha atual**, **Número da linha**, etc. Para aumentar o tamanho da letra, pode usar a combinação CTRL+MouseWheel.
 
 O painel **Lista de erros** é uma tabela com uma lista de erros no código; um duplo clique numa linha move automaticamente o cursor no painel **Código-fonte** para a localização do erro. Além disso, os erros e avisos de compilação são sublinhados com uma linha ondulada diretamente no texto do código.

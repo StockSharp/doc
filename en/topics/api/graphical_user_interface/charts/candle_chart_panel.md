@@ -1,59 +1,21 @@
-# Candle chart panel
+# Chart panel
 
-[ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel) is an advanced component for creating stock charts, which has a toolbar and additional functionality. The charting technique with [ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel) does not differ significantly from that of [Chart](candle_chart.md). 
+`StockSharp.Xaml.Charting.Controls.ChartPanel`
 
-The following figures show the appearance of the component, as well as the functions of the toolbar buttons. 
+In Avalonia the toolbar runs down the left side of the chart. In a short window, move the pointer over the toolbar and scroll the wheel. The bottom button fits all loaded data into view.
 
-![Gui ChartPanel](../../../../images/gui-chart-panel.png)
+![Chart panel](../../../../images/gui-chart-panel.png)
 
-1 - Horizontal line;
+## Toolbar and drawing tools
 
-2 - Vertical line;
+Choose the price display and candle interval at the top. **ƒx** opens the menu for adding chart elements. Use the two panes with a plus sign to add a pane below the price chart, for example for an indicator.
 
-3 - Prompt;
+In the middle are shortcuts for a trend line, Fibonacci retracement, pen and highlighter. Click the shapes icon below the highlighter to choose another drawing tool.
 
-4 - Trend line;
+![Four ABCD points with the eraser active on the left](../../../../images/gui-chart-panel-tools.png)
 
-5 - Area;
+Click **…** near the bottom to toggle the legend and crosshair, change scaling, copy the image or save a PNG. Trading commands depend on the host application.
 
-6 - This is a text.
+Right-click the toolbar to hide or restore individual buttons. The chart saves your selection.
 
-**Toolbar functionality**
-
-![Gui ChartPanelTools](../../../../images/gui-chart-panel-tools.png)
-
-1 - Add panel;
-
-2 - Enable autoscrolling;
-
-3 - Enable autoscaling;
-
-4 - Enable legend;
-
-5 - Enable preview area;
-
-6 - Enable crosshair;
-
-7 - Enable prompt for bar;
-
-8 - Show values on axis;
-
-9 - Draw trend line;
-
-10 - Draw pointer;
-
-11 - Draw vertical line;
-
-12 - Draw horizontal line;
-
-13 - Select area;
-
-14 - Text label;
-
-15 - Show FPS stats;
-
-16 - Orders registering;
-
-17 - Save data;
-
-18 - Publishing;
+[Candle Chart](candle_chart.md) · [Annotations](annotations.md) · [Marking price moves in Terminal](../../../terminal/user_interface/components/chart.md)

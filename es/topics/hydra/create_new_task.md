@@ -246,3 +246,11 @@ Un paso importante al crear la utilidad es implementar el método [BaseHydraTask
 		}
 	}
 ```
+
+## Revise un día para intervalos faltantes
+
+La utilidad puede leer datos ya guardados por Hydra. En las configuraciones de Hydra, seleccione la unidad, el formato, el instrumento y las velas de cinco minutos. Para un instrumento que opera sin interrupciones durante todo el día, verifique todos los 288 horarios de apertura en un día UTC. Contar solo las velas omitirá una brecha si otro intervalo aparece dos veces.
+
+Revise la utilidad en dos fechas. En primer lugar, seleccione un día sin datos, luego un día completo. Revise la hora del último mensaje y el nombre de la tarea. La advertencia anterior permanece en el registro tras un lanzamiento exitoso.
+
+![El registro confirma las 288 velas de cinco minutos del día](../../images/hydra-utility-check.png)

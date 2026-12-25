@@ -1,55 +1,57 @@
-# Инструменты
+# Таблица инструментов
 
-Компонент [SecurityGrid](xref:StockSharp.Xaml.SecurityGrid) предназначен для отображения финансовой информации (поля level1) и ее изменения, относящейся к инструментам, в табличном виде. Компонент позволяет выбирать один или несколько инструментов. 
+Компонент `SecurityGrid` в Avalonia показывает инструменты и последние значения рыночных данных Level 1. В одной строке видны код, площадка, цена последней сделки и лучшие предложения на покупку и продажу.
 
-![GUI выбор инструмента](../../../../images/gui-security-picker.png)
+![Таблица инструментов внутри панели выбора с ценами и объёмами лучших котировок](../../../../images/gui-security-picker.png)
 
-**Основные свойства**
+На снимке таблица входит в состав [SecurityPicker](picker.md). Поиск и список типов над таблицей принадлежат панели выбора. Если приложение уже отобрало нужные инструменты, добавьте только `SecurityGrid`.
 
-- [SecurityGrid.Securities](xref:StockSharp.Xaml.SecurityGrid.Securities) \- список инструментов.
-- [SecurityGrid.SelectedSecurity](xref:StockSharp.Xaml.SecurityGrid.SelectedSecurity) \- выбранный инструмент.
-- [SecurityGrid.SelectedSecurities](xref:StockSharp.Xaml.SecurityGrid.SelectedSecurities) \- список выбранных инструментов.
-- [SecurityGrid.MarketDataProvider](xref:StockSharp.Xaml.SecurityGrid.MarketDataProvider) \- провайдер рыночных данных.
-
-Обратите внимание, что для отображения изменений рыночной информации необходимо задать провайдер рыночных данных. 
-
-Ниже показаны внешний вид компонента и фрагмент кода с его использованием. 
-
-На рисунке компонент [SecurityGrid](xref:StockSharp.Xaml.SecurityGrid) показан в составе графического компонента [выбора инструмента](picker.md).
+## Заполнение таблицы
 
 ```xaml
-<Window x:Class="SecurityGridSample.MainWindow"
-		xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-		xmlns:sx="clr-namespace:StockSharp.Xaml;assembly=StockSharp.Xaml"
-		Title="MainWindow" Height="350" Width="525">
-	<Grid>
-		<sx:SecurityGrid x:Name="SecurityGrid"/>
-	</Grid>
-</Window>
-	  				
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="using:StockSharp.Xaml"
+             x:Class="Guide.QuotesView">
+    <ui:SecurityGrid x:Name="Quotes" />
+</UserControl>
 ```
+
+Сначала заполните `Securities`, затем откройте нужные столбцы по их постоянным ключам. Они одинаковы при любом языке интерфейса. Одного списка инструментов достаточно для справочных полей. Цены и объёмы поступают отдельно.
+
 ```cs
-private readonly Connector _connector = new Connector();
-// Назначаем провайдер рыночных данных
-SecurityGrid.MarketDataProvider = _connector;
-..........................
-// Добавляем в сетку инструменты
-_connector.SecurityReceived += (sub, security) =>
+using System.Collections.Generic;
+using Avalonia.Controls;
+using StockSharp.BusinessEntities;
+using StockSharp.Messages;
+
+namespace Guide;
+
+public partial class QuotesView : UserControl
 {
-	SecurityGrid.Securities.Add(security);
-};
-..........................
-// Здесь показано, как можно изменить видимость колонок в сетке
-private void ColumnsFilter()
-{
-	// Задаем список видимых колонок
-	string[] columns = { "Board", "BestAsk.Price", "BestAsk.Volume" };
-	
-	foreach (var column in SecurityGrid.Columns)
-	{
-		column.Visibility = columns.Contains(column.SortMemberPath) ? Visibility.Visible : Visibility.Collapsed;
-	}
+    public QuotesView()
+    {
+        InitializeComponent();
+        foreach (var key in new[] { "LastTradePrice", "BestBidPrice",
+            "BestBidVolume", "BestAskPrice", "BestAskVolume", "Volume" })
+            Quotes.ShowColumn(key);
+    }
+
+    public void LoadInstruments(IEnumerable<Security> instruments)
+    {
+        Quotes.Securities.Clear();
+        Quotes.Securities.AddRange(instruments);
+    }
+
+    public void UpdateQuotes(IDictionary<Security, Level1ChangeMessage> changes)
+        => Quotes.ProcessLevel1(changes);
 }
-				
 ```
+
+Вызовите `LoadInstruments` в потоке интерфейса. В `UpdateQuotes` передавайте изменения, сгруппированные по инструментам из таблицы. Например, `Level1Fields.LastTradePrice` обновит цену последней сделки, а `Level1Fields.BestBidVolume` — объём по лучшей цене покупки.
+
+## Данные от коннектора
+
+Если приложение получает котировки через [Connector](xref:StockSharp.Algo.Connector), можно назначить его свойству `Quotes.MarketDataProvider` вместо ручного вызова `ProcessLevel1`. Таблица читает доступные значения и отслеживает их изменения. Подписку на рыночные данные оформляет приложение.
+
+Если код и площадка заполнены, а цены отсутствуют, проверьте подписку именно для этой площадки, поступление соответствующих полей Level 1 и видимость столбцов. Например, `Quotes.HideColumn("Volume")` скрывает суммарный объём, сохраняя объёмы лучших котировок. Текущая строка доступна через `SelectedSecurity`, все выбранные строки — через `SelectedSecurities`.

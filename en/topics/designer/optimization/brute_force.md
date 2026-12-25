@@ -17,11 +17,19 @@ The example tests two values for each of the two SMA periods. The progress panel
 
 ## Parameter table and panel buttons
 
-In the parameter table, each row shows how many values it gives with the specified **From**, **To** and **Step** (the **Count** column) and what is wrong in the row (the **Error** column) — for example, a step at which the iteration does not reach the upper bound. Below the table is the number of runs the iteration of all parameters together gives, and the first error, if there is one.
+In the parameters table, each row shows how many values it produces given the specified **From**, **To**, and **Step** (column **Count**), and what is wrong with the row (column **Error**) — for example, a zero step. Below the table, it shows how many backtests the full parameter combination will generate and the first error, if any.
 
 The **Start**, **Stop** and **Reset** buttons are located right on the optimizer panel, and below them is the progress bar of the current run. The results table has a **Security** column: the instrument the run was made on.
 
 ![Designer Optimization 04](../../../images/designer-optimization-04.png)
+
+## Checking nine combinations
+
+Enable fast and slow moving average periods. Set values to 5, 10, 15 and 20, 25, 30 respectively. This results in 3 × 3 = 9 pairs. Leave all other parameters, instrument, and history unchanged.
+
+After completion, sort the table by net profit. Repeat one row as a regular backtest. For `SBER@MICEX` on April 1, 2025, with periods 15 and 30, a purchase was made at 305.28. The final price of 305.64 with a position of +1 yields 0.36. The maximum of 0.51 relates to another moment.
+
+![Profit curves for combinations of two periods](../../../images/designer-optimization-results.png)
 
 ## See also
 

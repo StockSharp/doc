@@ -14,6 +14,10 @@ Ao adicionar uma estratégia a **Em tempo real**, o Designer copia o [esquema](.
 - **Não** inicia a cópia de negociação guardada.
 - **Cancelar** mantém a estratégia parada.
 
+## Conecte-se e inicie uma instância de estratégia
+
+Verifique o estado da conexão separadamente do estado da estratégia no [Panorama de Estratégias](strategies_dashboard.md). Após selecionar o portfólio e o instrumento, execute apenas a linha necessária. Certifique-se de que o gráfico para este documento específico seja atualizado. Para parar, selecione a mesma linha e aguarde a conclusão. O programa pode permanecer conectado após parar a instância da estratégia.
+
 ## Ver também
 
 [Definições da ligação](../connections_settings.md)

@@ -1,5 +1,9 @@
 # Lernressourcen
 
+## Wie wählt man ein Beispiel aus?
+
+Für den Einstieg ohne Code genügt ein [Diagramm mit zwei gleitenden Durchschnitten](videos/beginning.md). Um den Datenfluss zu prüfen, [setzen Sie einen Haltepunkt](backtesting/debugging.md) am Ausgang des Indikators. Beginnen Sie für die Entwicklung mit einer Berechnung [in C#](strategies/using_code/csharp/create_own_indicator.md), [in F#](strategies/using_code/fsharp/create_own_indicator.md) oder [mit Python](strategies/using_code/python/create_own_indicator.md). Vergleichen Sie die Ergebnisse für denselben historischen Zeitraum.
+
 Diese Dokumentation soll Ihnen die wichtigsten Ressourcen vorstellen, die StockSharp zum Lernen und Arbeiten mit dem Programm "Designer" bereitstellt. Diese Materialien helfen Benutzern, schnell mit der Arbeit zu beginnen und das Programm effektiv zu nutzen.
 
 ## Lernvideos

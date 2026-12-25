@@ -1,71 +1,64 @@
 # Gráficos
 
-[S#](../../api.md) proporciona componentes cómodos para crear gráficos. Estos componentes se agrupan en el espacio de nombres [StockSharp.Xaml.Charting](xref:StockSharp.Xaml.Charting).
+Use `StockSharp.Xaml.Charting.Controls.ChartPanel` para mostrar velas, indicadores y herramientas de dibujo en una aplicación de escritorio basada en Avalonia. El panel combina un gráfico con una barra lateral vertical a la izquierda. Para trabajar con áreas de gráfico y series mediante código, use la interfaz [IChart](xref:StockSharp.Charting.IChart).
 
-El concepto clave de la biblioteca gráfica es la noción de *gráfico*. Un *gráfico* es un contenedor para otros elementos que se utilizan al construir gráficos. En [S#](../../api.md) hay varios tipos de *gráficos*:
+![Velas de cinco minutos de AAPL y SMA 20 arriba, volumen abajo](../../../images/gui-chart-elements.png)
 
-- [Chart](xref:StockSharp.Xaml.Charting.Chart) - Componente gráfico para mostrar gráficos bursátiles.
-- [ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel) - Componente gráfico avanzado para mostrar gráficos bursátiles.
-- [EquityCurveChart](xref:StockSharp.Xaml.Charting.EquityCurveChart) - Componente gráfico para mostrar curvas de patrimonio.
-- [BoxChart](charts/box_chart.md) - Gráfico que representa volúmenes como una cuadrícula de números.
-- [ClusterChart](charts/cluster_chart.md) - Gráfico que muestra volúmenes como clústeres con histogramas.
-- [OptionPositionChart](xref:StockSharp.Xaml.Charting.OptionPositionChart) - Componente gráfico que muestra posiciones de opciones y "griegas" respecto al activo subyacente. Consulte [OptionPositionChart](options/position_chart.md).
+La imagen muestra tres series en dos áreas de gráfico. Precio y la media móvil comparten una escala. El volumen utiliza unidades diferentes, por lo que tiene un área separada y una escala vertical. Arrastre el divisor entre las áreas para modificar su tamaño. Utilice la casilla de verificación en la leyenda para mostrar u ocultar una serie.
 
-Además, [S#](../../api.md) incluye dos tipos de gráficos para el análisis de volumen: [BoxChart](charts/box_chart.md) y [ClusterChart](charts/cluster_chart.md).
+## Elegir una vista
 
-La siguiente figura muestra los principales elementos del componente gráfico.
+| Tarea | Qué usar |
+|---|---|
+| Mostrar los precios de apertura, máximo, mínimo y cierre del intervalo | [Gráfico de velas](charts/candle_chart.md) |
+| Superponer un indicador, agregar un área o modificar la forma en que aparecen los precios | [Panel de gráfico](charts/candle_chart_panel.md) |
+| Destacar un rango o trazar una línea de tendencia | [Anotaciones](charts/annotations.md) |
+| Lea el volumen en cada nivel de precio dentro de una vela | [Diagrama de cajas](charts/box_chart.md) |
+| Compare cómo se distribuye el volumen a través de los niveles de precio en velas adyacentes | [Clústeres](charts/cluster_chart.md) |
+| Seguir la evolución del resultado de la estrategia | [Curva de capital](charts/equity_curve_chart.md) |
+| Comparez el valor de una posición de opciones en diferentes precios del subyacente | [Diagrama de posición](options/position_chart.md) |
 
-![Captura de Gráficos](../../../images/gui-chart-elements.png)
+## Áreas y series
 
-## Elementos del componente gráfico
+Un [IChartArea](xref:StockSharp.Charting.IChartArea) define una región del gráfico y sus ejes. Un [IChartElement](xref:StockSharp.Charting.IChartElement) determina cómo se muestra una serie. Llame a `CreateArea` para crear el área, `AddArea` para añadirlo al gráfico y `AddElement` para adjuntar cada elemento.
 
-## IChart
+Para mostrar el volumen debajo de un área de precio existente, asigne al mismo `GroupId` a ambas áreas. Utilice un elemento de línea con el estilo `Histogram` para el volumen.
 
-[IChart](xref:StockSharp.Charting.IChart) es la interfaz básica para todos los tipos de gráficos. Incluye métodos para agregar y quitar elementos "secundarios", propiedades para personalizar la apariencia y los métodos de dibujo del componente, así como un método para dibujar los propios gráficos. Un *gráfico* puede contener varias áreas ([IChartArea](xref:StockSharp.Charting.IChartArea)) para la representación (consulte la figura). [Chart](xref:StockSharp.Xaml.Charting.Chart) también incluye un área de vista previa *OverView* (consulte la figura). En esta área, puede seleccionar la zona de visualización del gráfico mediante controles deslizantes. Además, puede desplazar y escalar el gráfico arrastrando [IChartArea](xref:StockSharp.Charting.IChartArea), el eje X y con la rueda del ratón.
+```cs
+using Ecng.Drawing;
+using StockSharp.Charting;
 
-**Propiedades y métodos principales de [IChart](xref:StockSharp.Charting.IChart)**
+namespace Guide;
 
-- [IChart.Areas](xref:StockSharp.Charting.IChart.Areas) - Lista de áreas [IChartArea](xref:StockSharp.Charting.IChartArea).
-- [IThemeableChart.ChartTheme](xref:StockSharp.Charting.IThemeableChart.ChartTheme) - Tema del componente.
-- [IChart.IndicatorTypes](xref:StockSharp.Charting.IChart.IndicatorTypes) - Lista de indicadores que se pueden mostrar en el gráfico.
-- [IChart.CrossHair](xref:StockSharp.Charting.IChart.CrossHair) - Habilitar/deshabilitar la visualización de la cruz.
-- [IChart.CrossHairAxisLabels](xref:StockSharp.Charting.IChart.CrossHairAxisLabels) - Habilitar/deshabilitar la visualización de etiquetas de ejes en la cruz.
-- [IChart.IsAutoRange](xref:StockSharp.Charting.IChart.IsAutoRange) - Habilitar/deshabilitar el escalado automático del eje X.
-- [IChart.IsAutoScroll](xref:StockSharp.Charting.IChart.IsAutoScroll) - Habilitar/deshabilitar el desplazamiento automático en el eje X.
-- [IChart.ShowLegend](xref:StockSharp.Charting.IChart.ShowLegend) - Habilitar/deshabilitar la visualización de la leyenda.
-- [IChart.ShowOverview](xref:StockSharp.Charting.IChart.ShowOverview) - Habilitar/deshabilitar la visualización del área de vista previa *OverView*.
-- [IChart.AddArea](xref:StockSharp.Charting.IChart.AddArea(StockSharp.Charting.IChartArea)) - Agregar un [IChartArea](xref:StockSharp.Charting.IChartArea).
-- [IChart.AddElement](xref:StockSharp.Charting.IChart.AddElement(StockSharp.Charting.IChartArea, StockSharp.Charting.IChartElement)) - Agregar un elemento de serie de datos. Tiene varias sobrecargas.
-- [IChart.Reset](xref:StockSharp.Charting.IChart.Reset(System.Collections.Generic.IEnumerable{StockSharp.Charting.IChartElement})) - "Restablecer" los valores dibujados anteriormente.
-- [IChart.Draw](xref:StockSharp.Charting.IThemeableChart.Draw(StockSharp.Charting.IChartDrawData)) - Dibujar un valor en el gráfico.
-- [IChart.OrderCreationMode](xref:StockSharp.Charting.IChart.OrderCreationMode) - Modo de creación de órdenes; cuando se establece, permite crear órdenes desde el gráfico. De forma predeterminada está desactivado.
+public static class VolumeSeries
+{
+    public static IChartLineElement Add(IChart chart, IChartArea priceArea)
+    {
+        priceArea.GroupId = "instrument";
+        priceArea.Height = 3;
 
-## IChartArea
+        var area = chart.CreateArea();
+        area.GroupId = priceArea.GroupId;
+        area.Height = 1;
+        area.Title = "Volumen";
+        chart.AddArea(area);
 
-[IChartArea](xref:StockSharp.Charting.IChartArea) - Área de representación del gráfico; actúa como contenedor para [IChartElement](xref:StockSharp.Charting.IChartElement) (indicadores, velas, etc.) que se renderizan en el gráfico, y para los ejes del gráfico ([IChartAxis](xref:StockSharp.Charting.IChartAxis)).
+        var volume = chart.CreateLineElement();
+        volume.FullTitle = "Volumen";
+        volume.Style = DrawStyles.Histogram;
+        chart.AddElement(area, volume);
+        return volume;
+    }
+}
+```
 
-**Propiedades principales de [IChartArea](xref:StockSharp.Charting.IChartArea)**
+Cree las áreas y elementos una vez. Para cada nueva vela, llame a `chart.CreateData()` para crear un lote. Agregue la vela y el valor `(double)candle.TotalVolume` para el elemento `volume` al mismo grupo, `data.Group(candle.OpenTime)`. Pase el lote a `chart.Draw(data)`. Para datos históricos, puede incluir varios grupos en un solo lote. Cada barra de volumen se alineará con su vela.
 
-- [IChartArea.Elements](xref:StockSharp.Charting.IChartArea.Elements) - Lista de [IChartElement](xref:StockSharp.Charting.IChartElement).
-- [IChartArea.XAxises](xref:StockSharp.Charting.IChartArea.XAxises) - Lista de ejes horizontales.
-- [IChartArea.YAxises](xref:StockSharp.Charting.IChartArea.YAxises) - Lista de ejes verticales.
+## Ajustar la visualización
 
-## IChartElement
+- `ShowLegend` controla la leyenda. `CrossHair` habilita el cuadrante y `CrossHairAxisLabels` muestra sus coordenadas en los ejes.
+- `IsAutoScroll` desplaza la ventana siguiendo los nuevos datos. `IsAutoRange` controla la selección automática del rango a lo largo del eje temporal. Para ver la historia ya cargada, se puede desactivar el desplazamiento automático.
+- `ShowOverview` muestra la barra de vista general. En la captura está desactivada.
+- `Reset` recibe una colección de elementos cuyos datos necesitan ser eliminados. Al cambiar de instrumento, se eliminan las series asociadas y se reinicia el estado de los indicadores calculados.
 
-Todos los elementos mostrados en el gráfico deben implementar la interfaz [IChartElement](xref:StockSharp.Charting.IChartElement). En [S#](../../api.md), las siguientes clases implementan esta interfaz:
-
-- [ChartCandleElement](xref:StockSharp.Xaml.Charting.ChartCandleElement) - Elemento para mostrar velas.
-- [ChartIndicatorElement](xref:StockSharp.Xaml.Charting.ChartIndicatorElement) - Elemento para mostrar indicadores.
-- [ChartOrderElement](xref:StockSharp.Xaml.Charting.ChartOrderElement) - Elemento para mostrar órdenes.
-- [ChartTradeElement](xref:StockSharp.Xaml.Charting.ChartTradeElement) - Elemento para mostrar operaciones.
-
-Las clases de elementos visuales tienen varias propiedades para ajustar la apariencia del gráfico. Puede ajustar colores, grosor de línea y estilo de los elementos. Por ejemplo, mediante la propiedad [IChartCandleElement.DrawStyle](xref:StockSharp.Charting.IChartCandleElement.DrawStyle), puede cambiar la apariencia de la vela (vela o barra). Mediante la propiedad [ChartIndicatorElement.DrawStyle](xref:StockSharp.Xaml.Charting.ChartIndicatorElement.DrawStyle), puede establecer el estilo de la línea del indicador. Para mostrar el indicador como un histograma, use el valor [DrawStyles.Histogram](xref:Ecng.Drawing.DrawStyles.Histogram). Las propiedades [ChartCandleElement.ShowAxisMarker](xref:StockSharp.Xaml.Charting.ChartCandleElement.ShowAxisMarker) y [ChartIndicatorElement.ShowAxisMarker](xref:StockSharp.Xaml.Charting.ChartIndicatorElement.ShowAxisMarker) permiten activar/desactivar la visualización de marcadores (consulte la figura) en los ejes del gráfico.
-
-## Véase también
-
-- [Gráficos JavaScript](../javascript_ui/charts.md)
-- [Gráfico de velas](charts/candle_chart.md)
-- [Panel de gráficos](charts/candle_chart_panel.md)
-- [Gráfico de curva de patrimonio](charts/equity_curve_chart.md)
-- [Gráficos Box](charts/box_chart.md)
-- [Clústeres](charts/cluster_chart.md)
+Vea `Samples/Avalonia/ChartingSample.Avalonia/TradingChartScenario.cs` para un ejemplo de configuración de ejes, indicadores, órdenes y operaciones. WPF proporciona [Chart](xref:StockSharp.Xaml.Charting.Chart) y [ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel). Para aplicaciones web, consulte [gráficos en JavaScript](../javascript_ui/charts.md).

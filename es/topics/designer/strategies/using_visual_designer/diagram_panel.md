@@ -1,5 +1,7 @@
 # Diseñador de estrategias
 
+En el lienzo, seleccione un bloque. A la derecha, se abrirá **Parámetros de elemento**. Primero, cambie el nombre para diferenciar las instancias del mismo tipo. Luego, seleccione los grupos requeridos y establezca sus valores. El interruptor **Configuraciones avanzadas** abre un conjunto completo de propiedades, incluyendo la publicación de parámetros de conector y elemento compuesto [elemento compuesto](composite_elements.md).
+
 El proceso principal de diseño de una estrategia y sus elementos componentes se realiza en el panel **Esquema**, combinando bloques y líneas de conexión. El panel Esquema consta de los paneles **Paleta**, **Diseñador** y **Parámetros de elemento**.
 
 ![Designer Esquemas, estrategias y elementos de componentes de Designer 00](../../../../images/designer-designer-schemes-strategies-and-component-elements-00.png)

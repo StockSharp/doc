@@ -1,7 +1,16 @@
 # 在 Designer 外部运行策略
 
-在 [Designer](../../designer.md) 中创建的策略既可以在您基于 [API](../../api.md) 开发的程序中运行，也可以在 [Runner](../../runner.md) 或 [Shell](../../shell.md) 应用程序中运行。
+首先，保存[流程图](../export_import/export.md)，并单独记录模拟器设置。该文件描述了策略，但接收应用程序仍需交易品种、历史数据和计算设置。
 
-- [Runner](../../runner.md) 的运行速度比 [Designer](../../designer.md) 更快，占用的内存也更少，因此策略性能更好。这种方式非常适合在服务器上运行策略。详情请参阅[从 Designer 导出](../../runner/export_from_designer.md)。
+## 在 Shell 中登录
 
-- [Shell](../../shell.md) 以源代码形式提供。这种方式适合分发带有专用界面的策略，该界面可针对具体策略进行设计。详情请参阅[运行在 Designer 中创建的策略](../../shell/run_strategies_from_designer.md)。
+1. 在 [Shell](../../shell.md) 中打开 **模拟**，点击 **+**，然后前往 **模板** 选项卡。
+2. 选择 **导入**，指定 `Sma.json`，然后从列表中添加一个实例。如果模板已注册，则使用现有条目。
+3. 检查周期10和80，成交量1，以及m5 K线。指定 `BTCUSDT@BNBFT`，并指定2024年3月1日至3月4日初的UTC时间历史数据。
+4. 开始仿真。在参考运行中，逐笔成交大小为0.01，每次成交佣金为0.01。对于19次成交，佣金总额为0.19。结果从扣除佣金前的377.32下降到扣除佣金后的377.13，持仓为+1。在Designer中使用相同的设置进行对比。
+
+![导入前的 Shell 策略模板](../../../images/designer-shell-import.png)
+
+## 其他选项
+
+通过 [Runner](../../runner.md) 的运行命令需要其安装。更多详情，请参见 [从 Designer 导出](../../runner/export_from_designer.md)。对于使用 [API](../../api.md) 的自定义应用程序，可直接在应用程序中配置策略加载、数据获取和运行管理。

@@ -1,7 +1,5 @@
 # Instruments list
 
-Setting up the security for downloading.
-
 For a number of sources, it is possible to make settings for downloading the necessary securities.
 
 Let's take an example of downloading securities from the **ByBit** source:
@@ -20,5 +18,17 @@ So, for example, the user can select:
 - **Minimum and maximum volumes**
 - **External ID** ![hydra choose securitiy 04](../../../images/hydra-choose-security-04.png)
 - For options, it allows setting the **Underlying Asset** and **Asset Type** (type of the underlying security). ![hydra choose securitiy 05](../../../images/hydra-choose-security-05.png)
+
+## How to select one pair on the desired market
+
+In the instrument picker, the left table shows available instruments and the right table contains your selection for this task. Enter a symbol above the left table to filter the local catalog. The **Only** checkbox with the source name restricts the list further. If there are no matches, clear the checkbox and check the venue.
+
+1. If the instrument is not yet in the reference list, click **Download**. To request a specific code, uncheck **All** and set a search condition at the source.
+2. After the search is complete, compare **Code**, **Board**, and **Type**. In the example of Binance, the code matches between the spot pair `BTCUSDT@BNB` and the futures pair `BTCUSDT@BNBFT`.
+3. Move the required row to the right using the right arrow. Check the right table and click **OK**. Updating the reference book does not itself add the instrument to the task.
+
+![BTCUSDT on the BNB spot market selected on the right](../../../images/hydra-pick-one-market.png)
+
+After returning to the task, specify the data type and period for the added row. When multiple rows are selected, the parameters are applied to all of them immediately.
 
 **Watch [video tutorial](../videos/instruments_downloading.md)**

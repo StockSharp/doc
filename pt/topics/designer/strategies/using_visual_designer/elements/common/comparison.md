@@ -21,6 +21,10 @@ Um elemento é usado para comparar dois objetos de entrada.
 
 Quando altera o operador, o nome do cubo muda automaticamente para o nome do operador.
 
+## Estado e transição
+
+Para verificar se a primeira média móvel está acima da segunda, selecione `>`. O resultado pode permanecer verdadeiro por várias velas. [Cruzamento](crossing.md) detecta uma mudança na ordem relativa entre elas. Defina pontos de interrupção nos dois saídas e compare quantas vezes cada um dispara. Um evento ausente e um valor falso têm significados diferentes.
+
 ## Conteúdo recomendado
 
 [Indicador](indicator.md)

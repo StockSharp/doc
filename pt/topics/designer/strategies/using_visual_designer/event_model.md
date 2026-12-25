@@ -8,6 +8,12 @@ No exemplo, o cubo [Livro de ofertas](elements/market_depths/order_book.md) envi
 
 ![Designer modelo de eventos 00](../../../../images/designer-event-model-00.png)
 
+## Dois eventos em uma vela
+
+Ligue **Velas** à SMA 3 e à SMA 7. Quando as duas médias estiverem prontas, uma única atualização da vela pode acionar o bloco [Combinação](elements/common/combination.md) duas vezes. Coloque um ponto de interrupção na saída. Em cada pausa, registre o horário da vela de origem e o resultado. Duas chamadas com o mesmo horário não significam que chegaram duas velas.
+
+![Dois ramos de médias móveis reunidos em uma saída](../../../../images/designer-branch-events.png)
+
 ## Conteúdo recomendado
 
 [Primeira estratégia](first_strategy.md)

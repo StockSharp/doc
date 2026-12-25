@@ -1,5 +1,9 @@
 # Editor de código
 
+Para programar estrategias en Designer (Avalonia), consulte [Editor de código y depurador](../../../designer/strategies/using_code/editor.md).
+
+[Depurar una estrategia en Shell](../../../shell/create_strategy.md)
+
 ![Captura de pantalla: editor de código con resaltado de sintaxis](../../../../images/gui-code-panel.png)
 
 [CodePanel](xref:StockSharp.Xaml.CodeEditor.CodePanel) - un editor de código fuente con resaltado de sintaxis, numeración de líneas, autocompletado y una barra de herramientas de compilación. Se usa allí donde el código se edita dentro de la aplicación: en estrategias, indicadores y scripts.

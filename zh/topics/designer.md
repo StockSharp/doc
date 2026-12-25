@@ -7,6 +7,10 @@
 
 ![Designer 截图](../images/stocksharp-overview.png)
 
+## 首次启动时无需连接
+
+为了熟悉 Designer，打开[一个现成的流程图](designer/videos/beginning.md)并在[本地历史](designer/market_data_storage.md)上运行它。如果想要修改入场规则，首先[复制一份](designer/user_interface/schemas.md)。这样原始策略仍可保留用于对比。
+
 ## 推荐内容
 
 [安装 Designer](designer/installing_designer.md)

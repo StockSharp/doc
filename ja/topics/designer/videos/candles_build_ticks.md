@@ -1,4 +1,9 @@
 # ティックからローソク足を圧縮
 
-> [!Video https://www.youtube.com/embed/hSvD3JBuUGE]
+市場データから、ティックを保持している銘柄を選択してください。1分間隔を指定し、**構築元 → ティック** を設定します。検索を繰り返します。開価は最初の取引と一致し、閉価は最後の取引と一致し、高値および低値は区間内のすべての価格と一致することを確認します。売買量はすべての取引の売買量の合計に等しくなります。
 
+五分足を作成し、その出来高を同じ区間の一分足五本の出来高の合計と比較します。確定済みの区間だけを使います。右端に最後の足が表示されない場合は[確定条件](../strategies/using_visual_designer/elements/data_sources/candles.md)を確認してください。
+
+![選択した時間帯のティックから生成したローソク足](../../../images/designer-candles-from-ticks.png)
+
+> [!Video https://www.youtube.com/embed/hSvD3JBuUGE]

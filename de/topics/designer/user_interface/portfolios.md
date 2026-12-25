@@ -10,7 +10,10 @@ Das Panel **Portfolios** ist eine Tabelle, die die grundlegenden Daten zum Portf
 
 Ein Rechtsklick auf eine Zeile öffnet ein Menü mit den Einträgen **Bearbeiten**, **Position schließen**, **Position umkehren**, **Abheben** und **Null-Salden ausblenden**; sie sind auf der Seite [Portfolios](../../terminal/user_interface/portfolios.md) des Terminals beschrieben.
 
+## Portfolio für Rücktest
+
+Erstellen Sie ein Portfolio mit dem Namen **Übung**, setzen Sie den aktuellen Wert auf 10 000 und wählen Sie dieses Portfolio in den Eigenschaften der Strategie aus. Überprüfen Sie den Namen im erzeugten Order. Zur Vergleich [Kommissionregeln](commissions.md), beginnen Sie jeden Rücktest mit einem einzigen Kontostand und ohne offene Position.
+
 ## Empfohlene Inhalte
 
 [Strategiegalerie](../strategy_gallery.md)
-

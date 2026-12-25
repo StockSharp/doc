@@ -9,7 +9,7 @@ El componente "Modificar posición" se usa para cambiar una posición de negocia
 - **Instrumento**: instrumento para el que se modificará la posición.
 - **Activador**: señal para activar la modificación de la posición.
 - **Cartera**: cartera dentro de la cual ocurre la operación.
-- **Volumen** (opcional): volumen para operaciones "Aumentar" y "Reducir". No se usa para "Invertir" ni "Cerrar posición".
+- El **volumen** es necesario para las operaciones sin condición y para abrir, aumentar o reducir una posición. Al cerrar o invertir la posición, el volumen se calcula a partir de la posición actual.
 - **Último precio** y **Último volumen**: para los algoritmos "VWAP" e "Iceberg" se requieren datos sobre el último precio y volumen de la transacción.
 - **Cancelar**: señal para cancelar la configuración de posición, por ejemplo, si se agota el tiempo de espera.
 
@@ -25,12 +25,12 @@ El componente "Modificar posición" se usa para cambiar una posición de negocia
 ## Parámetros
 
 - **Condición**: condiciones de modificación de posición:
-  - `Ninguna`: no realiza acciones.
-  - `Abrir posición`: abre una posición en la dirección especificada.
+  - **Ninguno** — una orden de volumen especificado en la dirección especificada, incluyendo cuando la posición no es cero.
+  - **Apertura de posición** — entrada del volumen especificado cuando la posición es cero.
   - `Cerrar posición`: cierra la posición actual.
   - `Reducir`: reduce el tamaño de la posición actual.
   - `Aumentar`: aumenta el tamaño de la posición actual.
-  - `Invertir`: cierra la posición actual y abre una nueva en la dirección opuesta.
+  - `Invertir`: Coloca una orden con el doble del volumen absoluto de la posición actual para obtener una posición de signo opuesto tras su ejecución completa.
 - **Dirección**: especifica la dirección para "Abrir posición" y "Ninguna", y sirve como filtro opcional para otras condiciones.
 - **Algoritmo**: las opciones incluyen "Orden de mercado", "VWAP", "Iceberg".
 - **Parte**: fracción del volumen total que se dividirá en segmentos menores al usar algoritmos como "VWAP" o "Iceberg".
@@ -40,6 +40,14 @@ Si el componente recibe un disparador mientras ya ha empezado a cambiar el volum
 ## Nota
 
 Para la gestión de órdenes de bajo nivel, puede usarse el componente [Registro de orden](../orders/register.md). Para una gestión de posiciones de nivel superior, se recomienda este componente "Modificar posición".
+
+## Verifique la posición resultante
+
+Elija compra, ejecución al mercado y **Apertura de posición**. Conecte la señal de corte con el disparador y una variable con valor 1 al entrada de volumen. Si no conecta las entradas de instrumento y portafolio, el bloque utiliza las configuraciones de la estrategia.
+
+Si la posición inicial es cero, busque la compra en **Operaciones**. Compruebe la salida **Saldo**. Un valor cero indica que se ha procesado todo el volumen solicitado. Una vez abierta la posición, una nueva señal con la misma condición devuelve −1. El comando no genera otra orden.
+
+![Señal de compra conectada al bloque de posición](../../../../../../images/designer-position-fill.png)
 
 ## Véase también
 

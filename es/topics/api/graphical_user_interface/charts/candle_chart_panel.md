@@ -1,60 +1,21 @@
-# Panel de gráfico de velas
+# Panel del gráfico
 
-[ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel) es un componente avanzado para crear gráficos bursátiles, que dispone de una barra de herramientas y funcionalidad adicional. La técnica de construcción de gráficos con [ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel) no difiere significativamente de la de [Chart](candle_chart.md). 
+`StockSharp.Xaml.Charting.Controls.ChartPanel`
 
-Las siguientes figuras muestran la apariencia del componente, así como las funciones de los botones de la barra de herramientas. 
+En Avalonia, la barra de herramientas está a la izquierda del gráfico. Si la ventana es baja, sitúe el puntero sobre la barra y desplácese con la rueda. El último botón muestra todo el periodo cargado.
 
-![Captura de Panel de gráfico de velas 1](../../../../images/gui-chart-panel.png)
+![Panel del gráfico](../../../../images/gui-chart-panel.png)
 
-1 - Línea horizontal;
+## Barra y herramientas de dibujo
 
-2 - Línea vertical;
+Elija arriba la representación del precio y el intervalo de las velas. **ƒx** abre el menú para añadir elementos. El icono de dos áreas con un signo más añade un área debajo del gráfico, por ejemplo para un indicador.
 
-3 - Sugerencia;
+En el centro encontrará la línea de tendencia, el retroceso de Fibonacci, el lápiz y el resaltador. Pulse el icono de figuras bajo el resaltador para elegir otra herramienta de dibujo.
 
-4 - Línea de tendencia;
+![Los cuatro puntos de ABCD con la goma de borrar activa a la izquierda](../../../../images/gui-chart-panel-tools.png)
 
-5 - Área;
+Pulse **…** en la parte inferior para mostrar la leyenda y la cruz, cambiar la escala, copiar la imagen o guardarla en PNG. Las funciones de negociación dependen de la aplicación.
 
-6 - Esto es un texto.
+Haga clic con el botón derecho en la barra para ocultar o recuperar botones. El gráfico guarda la selección.
 
-**Funcionalidad de la barra de herramientas**
-
-![Captura de Panel de gráfico de velas 2](../../../../images/gui-chart-panel-tools.png)
-
-1 - Agregar panel;
-
-2 - Habilitar desplazamiento automático;
-
-3 - Habilitar escalado automático;
-
-4 - Habilitar leyenda;
-
-5 - Habilitar área de vista previa;
-
-6 - Habilitar cruz;
-
-7 - Habilitar sugerencia para la barra;
-
-8 - Mostrar valores en el eje;
-
-9 - Dibujar línea de tendencia;
-
-10 - Dibujar puntero;
-
-11 - Dibujar línea vertical;
-
-12 - Dibujar línea horizontal;
-
-13 - Seleccionar área;
-
-14 - Etiqueta de texto;
-
-15 - Mostrar estadísticas FPS;
-
-16 - Registro de órdenes;
-
-17 - Guardar datos;
-
-18 - Publicación;
-
+[Gráfico de velas](candle_chart.md) · [Anotaciones](annotations.md) · [Marcar movimientos de precio en Terminal](../../../terminal/user_interface/components/chart.md)

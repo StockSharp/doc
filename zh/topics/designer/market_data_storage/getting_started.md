@@ -1,5 +1,13 @@
 # 入门
 
+## 检查两个数据存储
+
+在**市场数据**中，添加本地存储并选择根文件夹。执行检查，保存记录，指定格式，并在日历中选择一个日期。对第二个文件夹重复此操作。切换时，请在设置中监控路径。
+
+将代码与交易所、时间间隔、第一根和最后一根K线，以及所有匹配时间点的价格和成交量进行比较。文件夹更改后出现空日历通常表明选择了不同的格式或嵌套层级。
+
+![保存前的本地存储设置](../../../images/designer-storage-check.png)
+
 要创建历史数据存储，请在 **市场数据** 选项卡中单击 ![Designer 创建历史数据仓库 00](../../../images/designer-creating-repository-of-historical-data-00.png) 按钮。单击 ![Designer 创建历史数据仓库 01](../../../images/designer-creating-repository-of-historical-data-01.png) 按钮可以修改当前存储的参数。单击 ![Designer 创建历史数据仓库 02](../../../images/designer-creating-repository-of-historical-data-02.png) 按钮可以从存储列表中删除当前存储。
 
 ![Designer 创建历史数据仓库 03](../../../images/designer-creating-repository-of-historical-data-03.png)

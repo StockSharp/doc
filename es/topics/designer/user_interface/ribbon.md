@@ -1,5 +1,11 @@
 # Cinta
 
+## ¿Cómo encontrar el comando necesario?
+
+Seleccione **Común → Datos del mercado**. Especifique el código, luego verifique el centro de negociación en la fila encontrada. Este comando abre una lista de referencia. Para realizar cálculos, abra el documento de estrategia desde **Esquemas** y navegue hasta **Prueba histórica**. Si **Inicio** no está disponible, verifique el documento activo actual y el estado del cálculo anterior. Los comandos del grupo **Componentes** se relacionan con la estrategia seleccionada.
+
+![Búsqueda de instrumento por símbolo y mercado](../../../images/designer-market-panel.png)
+
 El elemento principal de la interfaz de usuario de [Designer](../../designer.md) es la **Cinta**, que se encuentra en la parte superior de la ventana de la aplicación. La cinta permite acceder rápidamente a los comandos necesarios. Los comandos se organizan en grupos lógicos reunidos en pestañas. Para ir a la pestaña deseada, basta con hacer clic en su título (nombre). Cada pestaña está asociada con el tipo de acción que se realiza.
 
 1. La pestaña **Común**, que se abre de forma predeterminada después del inicio, contiene elementos que pueden ser necesarios en la etapa inicial de trabajo. Desde la pestaña **Común**, puede abrir [Configuración de conexión](../connections_settings.md), [Panel de esquemas](schemas.md), [Panel de registros](logs.md), [Carteras](portfolios.md), [Editor de mercados](boards.md), [Creación de un repositorio de datos históricos](../market_data_storage/getting_started.md). Además, en la pestaña **Común** puede añadir, abrir, eliminar, importar y exportar estrategias. Si desea compartir su estrategia con la comunidad, puede hacerlo haciendo clic en el botón *Publicar*. El botón adyacente, *Estrategias disponibles*, abre algoritmos publicados por usted y otros usuarios. A la derecha hay botones de servicio para llamar la ayuda y para contactarnos. Puede reportar un problema o escribirnos en el chat de Telegram.

@@ -1,5 +1,11 @@
 # Ribbon
 
+## How to find the required command
+
+Select **Common → Market Data**. Specify the code, then verify the trading venue in the found row. This command opens a reference list. To perform calculations, open the strategy document from **Schemas** and navigate to **Backtest**. If **Start** is unavailable, check the currently active document and the status of the previous calculation. Commands in the **Components** group relate to the selected strategy.
+
+![Looking up an instrument by symbol and venue](../../../images/designer-market-panel.png)
+
 The main user interface element of [Designer](../../designer.md) is the **Ribbon**, which runs along the top of the application window. The ribbon allows for quick access to necessary commands. Commands are organized into logical groups, collected on tabs. To navigate to the desired tab, simply click on its title (name). Each tab is associated with the type of action being performed.
 
 1. The **Common** tab, which opens by default after starting, contains elements that may be needed at the initial stage of work. From the **Common** tab, you can open [Connection Settings](../connections_settings.md), [Scheme Panel](schemas.md), [Logs Panel](logs.md), [Portfolios](portfolios.md), [Board Editor](boards.md), [Creating a Repository of Historical Data](../market_data_storage/getting_started.md). Also, on the **Common** tab, you can add, open, delete, import, and export strategies. If you want to share your strategy with the community, you can do so by clicking the *Publish* button. The adjacent button - *Available Strategies*, opens algorithms published by you and other users. On the right, there are service buttons for calling help, as well as for contacting us. You can report a problem or write to us in Telegram chat.

@@ -16,6 +16,18 @@ If you click the ![Designer Debug 01](../../../../images/designer-debug-01.png)*
 
 ![Designer Stopping point 02](../../../../images/designer-stopping-point-02.png)
 
+## Break at an output socket
+
+Right-click the small output socket on the right of the **Candles** block. Add a breakpoint and check the block name and output name in the list. A red marker shows the breakpoint. During the backtest, the highlighted block shows the current step.
+
+![Candle output before both averages process it](../../../../images/designer-candle-output-breakpoint.png)
+
+For a numeric output, open the point's properties and set the boundaries. Identical minimum and maximum values allow waiting for a single value. These boundaries define the debugger's stopping condition. The parameters of the block are changed separately.
+
+## Stop at a specific socket
+
+Right-click the input or output socket you want to inspect. This lets you distinguish the moment the block receives its input from the moment it sends the result. Run to the breakpoint, then choose **Continue** to wait for the next event. Right-click the same socket again to remove just that breakpoint. The other markers should remain in place.
+
 ## Recommended content
 
 [Step by step execution](step_by_step_execution.md)

@@ -21,7 +21,7 @@ public class EmptyDiagramElement : DiagramExternalElement
 	public EmptyDiagramElement()
 	{
 		// example property to show how to make parameters
-	
+
 		_minValue = AddParam("MinValue", 10)
 			.SetBasic(true) // make parameter visible in basic mode
 			.SetDisplay("Parameters", "Min value", "Min value parameter description", 10);
@@ -121,6 +121,18 @@ To add the resulting cube to the diagram, you need to select the created cube in
 
 > [!WARNING] 
 > Cubes from C# code cannot be used in strategies created in C# code. They can only be used in strategies created [from cubes](../../using_visual_designer.md).
+
+## Test both outputs of a block
+
+Make a copy of the example and name it `Split`. Add a `Limit` parameter for each instance. Feed a candle as input. Compute the absolute difference between the close and open prices. If the result is greater than or equal to the threshold, pass it through the first output. Otherwise, pass it through the second.
+
+1. Compile the block. From **Own elements** move it to the diagram twice. Connect both inputs to a single source of five-minute candles.
+2. Set the upper block’s threshold to 0.20 and the lower block’s threshold to 0.30. Set breakpoints on the first output of the upper block and the second output of the lower block. For both breakpoints, set the minimum and maximum to 0.20.
+3. Run the backtest. The example uses one-minute Sberbank share data for December 2, 2021. The upper block triggers when the candle body is 0.20. Click **Continue**. The debugger pauses on the same candle at the lower output of the second block.
+
+![Two Split blocks fed by one candle series, with a breakpoint at the second output and a threshold of 0.30](../../../../../images/designer-split-two-limits.png)
+
+Set the lower block’s threshold to 0.20 and repeat the check. Equality now triggers the first output. The debugger no longer pauses at the second output for this value.
 
 ## See Also
 

@@ -85,4 +85,14 @@ Sie können auch [weitere Quellen](data_sources/select_source.md) hinzufügen.
 
 Die heruntergeladenen Daten können [angezeigt](working_with_data/view_and_export.md) werden, aus ihnen können [Kerzen aufgebaut](working_with_data/candles_generation.md) werden, und sie können in verschiedene Formate [exportiert](working_with_data/export_data.md) werden.
 
+## Warum ist der Zähler größer als die Anzahl der Kerzen?
+
+Zunächst prüfen Sie, welche Aufgaben auf der linken Seite aufgelistet sind. Der Schalter am Quellpunkt ermöglicht das Starten. Der Loadprozess beginnt durch Klicken der **Start**-Schaltfläche. Im Toolbar überprüfen Sie das Zeitintervall, beide Datumsangaben und die **Aus**-Kontrollkästchen. Um die Echtzeitdaten für einen geschlossenen Tag zu deaktivieren, deaktivieren Sie die Empfangsweise von Echtzeitdaten.
+
+![Zwei Spot-Paare mit Fünfminutenkerzen in der Quellaufgabe](../../images/hydra-source-two-pairs.png)
+
+In einem Instrument über einen Tag ohne Lücken gibt es 288 fünfminütige Kerzen. Im Beispiel für zwei Pärige war bereits ein Tag von BTCUSDT auf der Festplatte vorhanden. Bei der ersten Startphase kamen 288 ETHUSDT-Kerzen an, gefolgt von der letzten BTCUSDT-Kerze. Der Zähler zeigte 289 Nachrichten an. Bei einem anschließenden Neustart kamen nur die beiden neuesten Kerzen an. Der Inhalt beider Dateien blieb unverändert.
+
+Um die Ergebnisse zu überprüfen, beenden Sie die Quelle und öffnen [gespeicherte Kerzen](working_with_data/view_and_export/candles.md). Vergleichen Sie die Anzahl der einzigartigen Offenzeiten jeweils für jedes Instrument.
+
 **Sehen Sie sich das [Video-Tutorial](videos/first_start.md) an**.

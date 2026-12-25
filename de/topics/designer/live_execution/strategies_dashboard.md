@@ -19,7 +19,14 @@ Das Panel **Live-Handel** ist eine Tabelle, die alle zu **Live-Handel** hinzugef
 
 Ein Doppelklick auf eine ausgewählte Zeile öffnet das Panel mit der Strategie.
 
+## Prüfen Sie auf doppelte Starts
+
+Stellen Sie die Verbindung zur Demoumgebung her und wählen Sie die Zeile `Sample candles`. Starten Sie nur diese Instanz. Stoppen Sie sie nach der ersten Aktualisierung des Diagramms, warten Sie auf den Statuswechsel und starten Sie sie erneut. Vergleichen Sie die Zeit der letzten Kerze, die Aufteilung der Diagrammbereiche und die Anzahl der Durchläufe. Der zweite Start sollte ohne erneutes Öffnen der Registerkarte funktionieren.
+
+Die Befehle **Alles starten** und **Alles stoppen** gelten für mehrere Zeilen. Um eine einzelne Instanz zu überprüfen, verwenden Sie die individuellen Aktionen. Nach Abschluss prüfen Sie **Aufträge**, **Ausführungen** und **Positionen**.
+
+![Laufende Demostrategie in der Übersicht](../../../images/designer-demo-strategy.png)
+
 ## Empfohlene Inhalte
 
 [Beispiel für Live-Ausführung](live_execution_sample.md)
-

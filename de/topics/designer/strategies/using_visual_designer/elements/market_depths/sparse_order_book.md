@@ -18,7 +18,14 @@ Der Würfel ergänzt fehlende Preisstufen auf beiden Seiten des Orderbuchs und z
 
 - **Preisbereich** – die Schrittweite zwischen den eingefügten Stufen, angegeben in Preiseinheiten.
 
+## Unterscheiden Sie einen leeren Preisebene von einer Order
+
+Vergleichen Sie den gleichen Schnappschuss in Abständen von 0,01 und 0,02. Die hinzugefügten Zeilen weisen einen Volumenwert von null auf. Um die tatsächlichen besten Preise in einer solchen Tabelle zu ermitteln, suchen Sie den ersten nicht-null Volumenwert auf jeder Seite. Für die Berechnung des Spreads basierend auf ursprünglichen Orders verwenden Sie das Orderbuch vor der Eintragung leerer Levels.
+
+![Schrittweite für fehlende Preisstufen](../../../../../../images/designer-sparse-depth.png)
+
 ## Empfohlene Inhalte
 
 [IV-Orderbuch](../options/iv_book.md)
 
+[Gekürztes Orderbuch](truncated_order_book.md)

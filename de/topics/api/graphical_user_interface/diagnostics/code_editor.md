@@ -1,5 +1,9 @@
 # Code-Editor
 
+Wenn Sie eine Strategie im Designer (Avalonia) schreiben, lesen Sie [Code-Editor und Debugger](../../../designer/strategies/using_code/editor.md).
+
+[Strategien in Shell debuggen](../../../shell/create_strategy.md)
+
 ![Bildschirmfoto: Code-Editor mit Syntaxhervorhebung](../../../../images/gui-code-panel.png)
 
 [CodePanel](xref:StockSharp.Xaml.CodeEditor.CodePanel) - ein Quelltexteditor mit Syntaxhervorhebung, Zeilennummern, Vervollständigung und einer Symbolleiste für die Kompilierung. Er wird überall dort eingesetzt, wo Code direkt in der Anwendung bearbeitet wird \- in Strategien, Indikatoren und Skripten.

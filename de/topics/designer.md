@@ -7,7 +7,10 @@
 
 ![Designer Bildschirmfoto](../images/stocksharp-overview.png)
 
+## Erste Start ohne Verbindung
+
+Um sich mit dem Designer vertraut zu machen, öffnen Sie ein [vorbereitetes Diagramm](designer/videos/beginning.md) und führen Sie es auf der [lokale Historie](designer/market_data_storage.md) aus. Wenn Sie die Eintrittsregeln ändern möchten, erstellen Sie zunächst eine [Kopie](designer/user_interface/schemas.md). Auf diese Weise bleibt die ursprüngliche Strategie für den Vergleich verfügbar.
+
 ## Empfohlene Inhalte
 
 [Designer installieren](designer/installing_designer.md)
-

@@ -1,5 +1,13 @@
 # Criar um indicador
 
+## Calcule um máximo rolante em Python
+
+Em **Indicadores**, adicione uma variante em **Python**. Neste exemplo, `RollingTop` guarda os três últimos preços de fechamento. Use a mesma janela para calcular o máximo e verificar se o indicador está pronto. Em `Reset`, limpe o histórico de preços e redefina o estado da classe base.
+
+Nos primeiros três fechamentos 305,22, 305,24 e 305,32, o resultado é 305,32. O máximo pode diminuir mesmo em uma vela em alta se o antigo pico sair da janela. Mude o comprimento para 4, compile a classe com o mesmo nome e repita o teste. Certifique-se de que o primeiro ponto gerado tenha se deslocado para a quarta vela.
+
+![Métodos em Python para verificar se o indicador está pronto e reiniciá-lo](../../../../../images/designer-rolling-top.png)
+
 A criação de um indicador personalizado na [API](../../../../api.md) é descrita na secção [Indicador personalizado](../../../../api/indicators/custom_indicator.md). Esses indicadores são totalmente compatíveis com o **Designer**.
 
 Para criar um indicador, é necessário selecionar a pasta **Indicadores** no painel **Esquemas**, clicar com o botão direito e selecionar **Adicionar** no menu de contexto:

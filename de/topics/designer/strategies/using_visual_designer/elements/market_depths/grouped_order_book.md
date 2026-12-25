@@ -18,7 +18,14 @@ Der Würfel fasst Preisstufen auf jeder Seite des Orderbuchs zusammen und addier
 
 - **Preisbereich** - der Preisbereich, in dem Orders gruppiert werden.
 
+## Prüfen Sie die Summe der Volumina
+
+Setzen Sie den Bereich auf 0,02 und vergleichen Sie den ersten Schnappschuss mit dem ursprünglichen Orderbuch. Summieren Sie die Volumina der ursprünglichen Levels, die in die erste Gruppe eintreten, und überprüfen Sie den Preis an der Grenze der nächsten Gruppe. Wiederholen Sie dies auf der anderen Seite und ändern Sie den Bereich auf 0,03.
+
+Bei einem unveränderten vollständigen Orderbuch bleibt die Summe auf jeder Seite gleich. Am Ende der Referenzaufzeichnung für `SBER@MICEX` sind das 13 031 auf der Kaufseite und 17 386 auf der Verkaufsseite. Vergleichen Sie die Summen vor einer zusätzlichen Begrenzung der Tiefe.
+
+![Aufträge im Orderbuch nach Preis gruppieren](../../../../../../images/designer-grouped-depth.png)
+
 ## Empfohlene Inhalte
 
 [Ausgedünntes Orderbuch](sparse_order_book.md)
-

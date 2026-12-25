@@ -1,27 +1,15 @@
 # Eigene Strategie veröffentlichen
 
-Sie können Ihre Strategie veröffentlichen, indem Sie im Panel [Schemata-Panel](../user_interface/schemas.md) mit der linken Maustaste auf die Strategie klicken und **Veröffentlichen** auswählen:
+Wählen Sie eine überprüfte Kopie im [Diagramm](../user_interface/schemas.md) aus. In der Beschreibung sollten Zweck, Intervall, Parameter und Abhängigkeiten angegeben werden. Stellen Sie die Rechte zur Verteilung des Codes sicher. Entfernen Sie aus den Release-Schlüsseln, Passwörtern und Kontodaten. Öffnen Sie **Veröffentlichen** im Kontextmenü.
 
-![Eigene Strategie veröffentlichen 00](../../../images/designer-publish-00.png)
+Wählen Sie das [Exportformat](../export_import/export.md). Um ein Diagramm mit benutzerdefinierten Elementen zu exportieren, aktivieren Sie **Eigenständig**. Prüfen Sie die Importierung in einem leeren Profil. Wenn Sie nur die Parameter überprüfen möchten, schließen Sie das Fenster ohne Bestätigung.
 
-Nach dem Klicken auf die Schaltfläche **Veröffentlichen** öffnet sich ein Fenster mit der Auswahl des Exporttyps. Weitere Details finden Sie im Abschnitt [Strategien exportieren](../export_import/export.md).
+![Eigenständiges Diagramm für den Installer ausgewählt](../../../images/designer-publish-format.png)
 
-Nach der Auswahl des Exporttyps wird das Programm [Installer](../../installer.md) mit den Veröffentlichungsparametern aktiviert ([Installer](../../installer.md) muss zuvor gestartet worden sein):
+## Produktkarte
 
-![Eigene Strategie veröffentlichen 01](../../../images/designer-publish-01.png)
+Beim Übergeben an das [Installer](../../installer.md) prüfen Sie den Namen, die Beschreibung, die Kategorie und die Paketidentifikation. Die Identifikation enthält den von dem Autor zugewiesenen Vorgang und den eingegebenen Namenbestandteil. Dies ist ein separates Feld. Es ändert sich nicht gemeinsam mit dem angezeigten Namen.
 
-Auszufüllende Felder:
+Die verfügbaren Optionen hängen von den Berechtigungen des Autors ab. Wenn eine öffentliche Veröffentlichung nicht möglich ist, wird der private Zugriff gewählt. Prüfen Sie die Liste der Empfänger und überprüfen Sie getrennt die Verwaltungsrechte. Bei einer neuen Karte startet die Speicherung den nächsten Veröffentlichungsabschnitt. Bestätigen Sie die Aktion nur nach einer Prüfung der Zusammensetzung und des Zugriffs.
 
-- Name
-- Beschreibung
-- NuGet-Paketkennung. Dieser Parameter wird benötigt, um den Link zum Produkt im Store festzulegen. Zum Beispiel wird in der Adresse https://stocksharp.com/de/store/runner/ das Wort **runner** über diesen Parameter angegeben.
-
-Zugriff auf die Stufen **Kostenlos** oder **Kostenpflichtig** wird erst nach Kontaktaufnahme per E-Mail an [info@stocksharp.com](mailto:info@stocksharp.com) gewährt. Standardmäßig ist die Stufe **Privat** verfügbar; sie erlaubt das Veröffentlichen von Strategien nur in privatem Format (für ausgewählte Benutzer):
-
-Nach dem Klicken auf die Schaltfläche **Speichern** wird die Strategie an den StockSharp-Server gesendet.
-
-Beim Veröffentlichen von Updates müssen nicht alle Parameter erneut eingegeben werden. Statt der Eingabe von Produktparametern erscheint ein Fenster zur Eingabe einer Notiz für das Update:
-
-![Eigene Strategie veröffentlichen 02](../../../images/designer-publish-02.png)
-
-Nach dem Klicken auf die Schaltfläche **OK** erscheint ein Fenster, das ein erfolgreiches Update meldet.
+Beim Aktualisieren prüfen Sie das bestehende Produkt auf die neue Version. In den Hinweisen werden spezifische Änderungen aufgelistet, beispielsweise ein neues Volumenparameter, und es wird angegeben, ob gespeicherte Werte neu überprüft werden müssen.

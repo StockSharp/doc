@@ -37,3 +37,11 @@ Als Beispiel betrachten wir den Instrumentenverhältnis-Index AAPL@NYSE\/GOOG@NY
 Die erzeugten Daten können in die Formate Excel, XML oder TXT exportiert werden. Der Export erfolgt über die Dropdown-Liste.
 
 ![Hydra Datenexport](../../../images/hydra-export.png)
+
+## Prüfen Sie die Formel für eine einzelne Kerze
+
+Um eine Beziehung zwischen zwei Spot-Preisen zu erstellen, geben Sie `BTCUSDT@BNB / ETHUSDT@BNB` ein. Nach dem Divisionszeichen beginnen Sie mit dem Eingeben des zweiten Codes und wählen den erforderlichen Handelsplatz aus den Vorschlägen. Klicken Sie auf **Überprüfen**. Im Falle eines Fehlers überprüfen Sie zunächst, ob beide Einträge in der Referenzliste vorhanden sind.
+
+![Geprüfte Indexformel mit zwei Instrumenten](../../../images/hydra-ratio-index.png)
+
+Öffnen Sie beide Serien mit dem gleichen Intervall und Zeitzone. Alle Zeilen anhand der Öffnungszeit ausrichten. Teilen Sie den Schlusspreis von BTCUSDT durch den Schlusspreis von ETHUSDT für das gleiche Intervall. Wenn ein Kerzenfehler vorliegt, können benachbarte Zeilen in der Reihenfolge zu unterschiedlichen Zeiten gehören.

@@ -20,6 +20,8 @@ Anstelle eines Schemas wird jedoch ein Python-Code-Editor angezeigt:
 
 ![Designer Erstellung eines Quellcode-Elements 01](../../../../images/designer-python-create-strategy-01.png)
 
+Die [Anleitung zu Editor und Debugger](editor.md) zeigt, wie Sie eine Strategie mit historischen Daten schrittweise ausführen und ihre Variablen prüfen.
+
 Der Code-Editor-Tab besteht aus den Panels **Quellcode** und **Fehlerliste**. Das Panel **Quellcode** enthält den eigentlichen Python-Code-Editor. Oben befindet sich eine Symbolleiste, in der Hervorhebungen wie **Aktuelle Zeile**, **Zeilennummer** usw. ein- oder ausgeschaltet werden können. Um die Schriftgröße zu erhöhen, können Sie die Kombination CTRL+MouseWheel verwenden.
 
 Das Panel **Fehlerliste** ist eine Tabelle mit einer Liste der Codefehler. Ein Doppelklick auf eine Zeile bewegt den Cursor im Panel **Quellcode** automatisch an die Fehlerstelle. Fehler und Warnungen der Kompilierung sind außerdem direkt im Codetext mit einer Wellenlinie unterstrichen.

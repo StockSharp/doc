@@ -21,7 +21,10 @@ Ein Element wird verwendet, um zwei Eingabeobjekte zu vergleichen.
 
 Wenn Sie den Operator ändern, ändert sich der Würfelname automatisch in den Namen des Operators.
 
+## Status und Übergang
+
+Um zu überprüfen, ob die erste Moving Average oberhalb der zweiten liegt, wählen Sie `>`. Das Ergebnis kann mehrere Kerzen lang wahr bleiben. [Kreuzung](crossing.md) erkennt einen Wechsel in ihrer relativen Reihenfolge. Legen Sie Breakpoints auf beide Ausgaben und vergleichen Sie, wie oft jede ausgelöst wird. Ein fehlender Ereignis und ein falscher Wert haben unterschiedliche Bedeutungen.
+
 ## Empfohlene Inhalte
 
 [Indikator](indicator.md)
-

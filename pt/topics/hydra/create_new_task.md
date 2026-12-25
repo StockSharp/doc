@@ -246,3 +246,11 @@ Um passo importante na criação do utilitário é a implementação do método 
 		}
 	}
 ```
+
+## Verifique um dia para intervalos faltantes
+
+O utilitário pode ler os dados já salvos. Nas configurações do Hydra, selecione a unidade de armazenamento, o formato dos dados, o instrumento e as velas de cinco minutos. Para um instrumento negociado sem interrupções, confira os 288 horários de abertura do dia em UTC. A contagem por si só não revela uma lacuna se outro intervalo estiver duplicado.
+
+Verifique a utilidade em duas datas. Primeiro, selecione um dia sem dados, em seguida, um dia completo. Observe o horário da última mensagem e o nome da tarefa. A advertência anterior permanece no registro após um lançamento bem-sucedido.
+
+![O registro confirma as 288 velas de cinco minutos do dia](../../images/hydra-utility-check.png)

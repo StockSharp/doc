@@ -1,20 +1,43 @@
 # Box-Chart
 
-BoxChart ist ein spezieller Diagrammtyp zur Anzeige von Volumina als Zahlengitter. Um diesen Diagrammtyp zu verwenden, müssen Sie den speziellen Stil [ChartCandleElement.DrawStyle](xref:StockSharp.Xaml.Charting.ChartCandleElement.DrawStyle) \= [ChartCandleDrawStyles.BoxVolume](xref:StockSharp.Charting.ChartCandleDrawStyles.BoxVolume) setzen. Dieses Diagramm verwendet die Informationen aus der Eigenschaft [PriceLevels](xref:StockSharp.Messages.CandleMessage.PriceLevels) als Quelldaten.
+Im Modus `BoxVolume` erscheint jede Kerze als Spalte aus Zellen. Jede Zelle zeigt das Volumen, das bei einem bestimmten Preis innerhalb des Zeitintervalls gehandelt wurde. Damit können Sie erkennen, welche Preise zum Gesamtvolumen beigetragen haben, das in dem Histogramm unter einem Standardchart dargestellt wird.
 
-![Box-Chart Bildschirmfoto](../../../../images/gui-box-chart.png)
+![Volumen je Preisstufe in Fünf-Minuten-Kerzen mit blau markierten Höchstwerten](../../../../images/gui-box-chart.png)
 
-**Haupteigenschaften**
+Im Kerzenzeitraum 14:15 zeigt die blaue Zelle den höchsten Handelsvolumen auf einem einzelnen Preislevel, 628. Der Profilbereich links der Säulen zeigt die Volumenverteilung je Preis über mehrere Kerzen.
 
-- [ChartCandleElement.Timeframe2Multiplier](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2Multiplier) - Multiplikator, der auf den im Konstruktor angegebenen Hauptzeitrahmen angewendet wird, um einen zweiten Zeitrahmen zu erhalten. Die angezeigten Kerzen werden zu Gruppen zusammengefasst, deren Größe dem zweiten Zeitrahmen entspricht. Die Gruppen werden im Diagramm mit Gitter und Rahmen in den jeweiligen Farben gezeichnet.
-- [ChartCandleElement.Timeframe3Multiplier](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe3Multiplier) - analog zu [ChartCandleElement.Timeframe2Multiplier](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2Multiplier), aber für den dritten Zeitrahmen. Der dritte Zeitrahmen wird im Diagramm mit dem Gitter der entsprechenden Farbe gezeichnet.
-- [ChartCandleElement.FontColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.FontColor) - Farbe der Volumenwerte im Diagramm.
-- [ChartCandleElement.MaxVolumeColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.MaxVolumeColor) - Farbe der Volumenwerte im Diagramm für das maximale Volumen in der angegebenen Kerze.
-- [ChartCandleElement.Timeframe2Color](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2Color) - Gitterfarbe des zweiten Zeitrahmens.
-- [ChartCandleElement.Timeframe2FrameColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2FrameColor) - Rahmenfarbe des zweiten Zeitrahmens.
-- [ChartCandleElement.Timeframe3Color](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe3Color) - Gitterfarbe des dritten Zeitrahmens.
+## Box-Modus in Avalonia aktivieren
 
-Ein Beispiel für die Verwendung dieses Diagrammtyps befindet sich in *Samples/Common/SampleChart*.
+Öffnen Sie das Menü für die Preisanzeige am oberen Bereich der linken Werkzeugleiste und wählen Sie das Diagramm „Box“. Im Code fügen Sie eine Kerze-Serie vor der Festlegung von `ChartPanel.SelectedCandleStyle` hinzu. Die Einstellung gilt für alle Kerzenreihen im Panel. Um nur eine Reihe zu ändern, verwenden Sie `IChartCandleElement.DrawStyle`.
 
-> [!TIP]
-> Um zwischen Diagrammtypen zu wechseln, verwenden Sie die Einstellungsschaltfläche (Zahnrad) in der oberen linken Ecke des Diagramms.
+```cs
+using StockSharp.Charting;
+using StockSharp.Xaml.Charting.Controls;
+
+namespace Guide;
+
+public static class BoxChartExample
+{
+    public static void Configure(ChartPanel panel, IChartCandleElement candles)
+    {
+        panel.SelectedCandleStyle = ChartCandleDrawStyles.BoxVolume;
+        panel.Chart.VisibleCandleCount = 12;
+        candles.ShowHorizontalVolumes = true;
+        candles.LocalHorizontalVolumes = true;
+    }
+}
+```
+
+Die Einstellungen `FontColor` und `MaxVolumeColor` bestimmen die Farbe der Beschriftungen sowie die Hervorhebung des maximalen Volumens. `Timeframe2Multiplier` und `Timeframe3Multiplier` geben die Größenverhältnisse der Gruppen gegenüber dem ursprünglichen Zeitrahmen an. Zum Beispiel entspricht ein Multiplikator von `3` für fünfminütige Kerzen einer 15-minütigen Gruppe. Die Farben der Gruppen werden über `Timeframe2Color`, `Timeframe2FrameColor` und `Timeframe3Color` definiert.
+
+Bei der Aktivierung von `ShowHorizontalVolumes` wird `LocalHorizontalVolumes` aktiviert, um das Seitenprofil ausschließlich aus sichtbaren Kerzen zu berechnen. Deaktivieren Sie die letzte Einstellung, um alle geladenen Kerzen zu berücksichtigen.
+
+## Erforderliche Daten
+
+Das Diagramm zeigt [CandleMessage.PriceLevels](xref:StockSharp.Messages.CandleMessage.PriceLevels). Jeder Level weist einen Preis `Price`, eine Gesamtvolumen `TotalVolume` sowie ein Kauf- und Verkaufsvolumen `BuyVolume` und `SellVolume` auf. Zum Beispiel ergibt sich bei Orders durch Käufer mit einem Volumen von 400 Einheiten und Orders durch Verkäufer mit einem Volumen von 228 Einheiten ein Gesamtvolumen des Levels in Höhe von 628.
+
+Beim Erstellen von Kerzen aus Handelsaktionen legen Sie `subscription.MarketData.IsCalcVolumeProfile = true` **vor** dem Aufruf von `Subscribe` fest. Wenn die Quelle fertige Kerzen bereitstellt, prüfen Sie, dass sie `PriceLevels` befüllt. OHLC-Werte und das Gesamtvolumen allein reichen nicht aus, um das Volumenprofil einer Kerze wiederherzustellen.
+
+Wenn die Bezeichnung „keine Daten“ sichtbar ist, prüfen Sie zunächst die Eingabewerte der Kerzen. Falls Zellen vorhanden sind, aber die Zahlen nicht passen, erhöhen Sie die Skalierung oder verringern Sie `VisibleCandleCount`.
+
+Siehe auch [Kerzeübertragung an das Diagramm](candle_chart.md) und [clusterierte Darstellung](cluster_chart.md).

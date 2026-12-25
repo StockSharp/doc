@@ -1,5 +1,13 @@
 # Creating an Indicator in C#
 
+## Build a closing price range indicator in C#
+
+In **Indicators**, add the **C#** option. In the example `CloseSpan`, inherit from `DecimalLengthIndicator` and return the difference between the maximum and minimum close prices over the last N candles. Set the period to 3 and compile the code. In the diagram, select the created type under the **Indicator** block and feed it candles.
+
+For five-minute `SBER@MICEX` candles on April 1, 2025, the first complete window yields 0.10 and the next yields 0.11. After a restart, the first result should again be 0.10. With a period of 5, the first point appears on the fifth candle and equals 0.13. Compare it with the [change between the ends of the window](../fsharp/create_own_indicator.md).
+
+![Price range calculation in the indicator method](../../../../../images/designer-close-span.png)
+
 Creating your own indicator in [API](../../../../api.md) is described in the section [Custom Indicator](../../../../api/indicators/custom_indicator.md). Such indicators are fully compatible with **Designer**.
 
 To create an indicator, on the **Scheme** panel you need to select the **Indicators** folder, right-click and in the context menu select **Add**:

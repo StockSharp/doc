@@ -29,16 +29,57 @@ Which panel is shown for which strategy is decided by `StrategyDraftViewLocator`
 public Control Build(object data)
 	=> data switch
 	{
-		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKind.Backtest, TemplateKind: StrategyTemplateKind.Sma } => new SmaTestingView(),
-		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKind.Realtime, TemplateKind: StrategyTemplateKind.Sma } => new SmaMonitoringView(),
-		...
-		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKind.Backtest } => new TestingView(),
-		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKind.Realtime } => new MonitoringView(),
+		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKinds.Backtest, TemplateKind: StrategyTemplateKinds.Sma } => new SmaTestingView(),
+		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKinds.Realtime, TemplateKind: StrategyTemplateKinds.Sma } => new SmaMonitoringView(),
+		// Handle the other template types here.
+		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKinds.Backtest } => new TestingView(),
+		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKinds.Realtime } => new MonitoringView(),
 		_ => null,
 	};
 ```
 
 The last two lines are the default panels: a strategy for which nothing has been added gets them.
+
+## Update a counter automatically
+
+For the [breakout strategy](create_strategy.md), add a separate option before the general `Backtest`. Verify two model properties to ensure the panel is used exclusively for this template in emulation.
+
+```cs
+StrategyDraftViewModel
+{
+    WorkspaceKind: StrategyWorkspaceKinds.Backtest,
+    TemplateTypeId: BuiltInStrategyTemplates.BreakoutTypeId,
+} => new BreakoutTestingView(),
+```
+
+In the first row of the grid, attach text blocks to `Name` and `Performance.Trades`. In the second row, place `TestingView`. After stopping, compare the count with the column **Number of trades**. Updates during calculation may arrive at different times. Click the gear next to the regular SMA. There is no additional row above the parameters. Return to the strategy and click its gear. The counter again shows the result of this instance.
+
+![Separate results for Range Breakout and SMA](../../images/shell-breakout-repeat.png)
+
+To verify via [DesktopDriver](../mcp/desktop_driver.md), assign `AutomationProperties.AutomationId="LessonTrades"` to a text block. Find it using `ui_find`. In the response from `ui_snapshot`, read `state.text.value`. Match the number against `TradesCount` in the required row of `ui_grid_rows` after stopping. For a newly created instance before startup, the value is zero.
+
+## Display candles and a moving average
+
+A strategy class may implement `IShellStrategyChartSource`. The `PrepareChart` method receives the chart from Shell. Add a candle to one candle area via `AddCandles()` and an average via `AddIndicator(average)`.
+
+In the candle handler, form the data and send it to the chart in a single call. Use the same time for the candle and indicator point.
+
+```cs
+var value = average.Process(candle);
+var data = chart.CreateData();
+var group = data.Group(candle.OpenTime).Add(candles, candle);
+
+if (average.IsFormed)
+    group.Add(line, value);
+
+chart.Draw(data);
+```
+
+Reset the indicator when the strategy starts. In `ReleaseChart`, release references to the elements and chart. This example uses the moving average only for display. On the March BTCUSDT history with a 15-minute interval, the first SMA(20) value is 61,310.105. Add the first 20 closing prices and divide by 20. The point belongs to the March 1 candle that starts at 04:45 UTC. Its value becomes available when the candle closes.
+
+Restart the **same instance**. The legend should still show one candle series and one line. Both runs produced 2,879 candles, 2,860 moving average values and 564 fills. Every fill matched by time, side, price and quantity.
+
+![Candles and the orange SMA 20 line in the same pane](../../images/shell-custom-chart-00.png)
 
 ## What you do not need to show
 

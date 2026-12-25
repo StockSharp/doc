@@ -1,23 +1,29 @@
-# Directorio de configuración
+# Recuperación de perfil y datos manuales
 
-Los siguientes directorios son importantes para [Designer](../../designer.md):
+## ¿Dónde se almacenan los archivos?
 
-1. El directorio donde está instalado [Designer](../../designer.md). Desde esta carpeta puede iniciar [Designer](../../designer.md) ejecutando **Designer.exe**, o actualizar [Designer](../../designer.md) ejecutando **Designer.Update.exe**. Eliminar este directorio elimina [Designer](../../designer.md), pero no elimina la configuración de [Designer](../../designer.md).
+La versión Avalonia almacena típicamente el perfil en **Documentos → StockSharp → DesignerAvalonia**. La versión WPF utiliza **Documentos → StockSharp → Designer**. Si los directorios de Avalonia no existen, el programa puede migrar los datos del perfil existente de WPF al iniciar. El programa y el perfil se encuentran en directorios diferentes. Para [actualización](../update_to_the_new_version.md), use el Instalador.
 
-2. **Designer** guarda las configuraciones y las estrategias en la carpeta Documentos del usuario. La edición de Avalonia usa `StockSharp/DesignerAvalonia` y la de WPF usa `StockSharp/Designer`. Si la carpeta de Avalonia no existe, Designer la crea y copia las configuraciones y los datos de la carpeta de WPF si está disponible. Eliminar la carpeta de Avalonia borra los datos guardados en ella. En el siguiente inicio, Designer puede volver a importar los datos de WPF.
+| Archivo o carpeta | Propósito |
+|---|---|
+| `Backtest`, `Live`, `Remote`, `Optimization` | Configuraciones para pruebas históricas, negociación en tiempo real, ejecuciones remotas y optimización |
+| `Custom`, `Indicator` | Elementos e indicadores personalizados |
+| `settings.json` | Diseño, configuraciones de la aplicación y conexiones |
+| `platform_config.json`, `logManager.json` | Configuración de la plataforma y registros de eventos |
+| `Logs` | Archivos de registro cuando se escriben en este directorio |
+| `exchange.csv`, `exchangeboard.csv`, `security.csv` | Mercados, centros de negociación y instrumentos |
+| `portfolio.csv`, `position.csv` | Datos de portafolio y posición cuando se utilizan estos archivos |
+| `Storage` | Historial local, si este es el directorio seleccionado de almacenamiento |
 
-Este directorio contiene las siguientes carpetas y archivos:
+## Restaurar una configuración
 
-- Las carpetas `Backtest`, `Live`, `Remote`, `Optimization`, `Custom` e `Indicator` corresponden a las carpetas **Backtest**, **En vivo**, **Remotamente**, a las optimizaciones, **Elementos propios** e **Indicadores** del [Panel Esquemas](../user_interface/schemas.md). Cada estrategia, bloque o indicador se guarda en su propio archivo JSON con un identificador en lugar del nombre. Eliminar un archivo elimina la estrategia o el bloque correspondiente del [Panel Esquemas](../user_interface/schemas.md). No edite estos archivos manualmente; hacerlo puede romper la estrategia o el bloque correspondiente. Un archivo que no se pudo leer se omite al iniciar: las demás estrategias se cargan y la causa se escribe en el registro. Si añade manualmente un archivo de estrategia a una de estas carpetas y reinicia [Designer](../../designer.md), la estrategia aparecerá en la carpeta correspondiente del [Panel Esquemas](../user_interface/schemas.md).
-- **Registros** contiene todos los registros de fallos de [Designer](../../designer.md), lo que simplifica la solución de problemas de [Designer](../../designer.md).
-- **Almacenamiento** contiene datos de mercado descargados por [Designer](../../designer.md) en el [Almacenamiento de datos de mercado](../market_data_storage.md) correspondiente. La carpeta se crea al crear el [Almacenamiento de datos de mercado](../market_data_storage.md), y la ruta predeterminada apunta a esta carpeta. Eliminar esta carpeta elimina todos los datos de mercado descargados del almacenamiento correspondiente. Si el almacenamiento contiene archivos CSV, pueden editarse en un editor de texto estándar o MS Excel. Los archivos BIN no pueden editarse manualmente.
-- **exchange.csv** y **exchangeboard.csv** contienen la lista de **bolsas**, códigos de instrumentos y modos de negociación. Estos archivos pueden editarse en un editor de texto estándar o MS Excel.
-- **security.csv** contiene todos los instrumentos recibidos y creados en todas las fuentes. Eliminar este archivo elimina todos los instrumentos de [Designer](../../designer.md). La adición de nuevos instrumentos se describe en [Descargar instrumentos](../market_data_storage/download_instruments.md) y [Crear instrumento](../market_data_storage/create_instrument.md). Este archivo puede editarse en un editor de texto estándar o MS Excel.
-- **portfolio.csv** y **position.csv** contienen todas las carteras recibidas y creadas y sus posiciones actuales. Eliminar estos archivos elimina los datos correspondientes de [Designer](../../designer.md). Si [Designer](../../designer.md) recibe información de cartera en cada conexión, la información de posiciones todavía puede perderse permanentemente. Estos archivos pueden editarse en un editor de texto estándar o MS Excel.
-- **settings.json** contiene la configuración actual. [Designer](../../designer.md) crea este archivo cuando cambia la configuración o al cerrar el programa. Eliminar este archivo restablece la configuración actual a valores predeterminados. No edite este archivo manualmente; hacerlo puede romper [Designer](../../designer.md).
+Para corregir la etiqueta, basta con editar la [descripción en la tabla](../user_interface/schemas.md). Si la tarjeta en sí está dañada, se requerirá una copia guardada de ella.
 
-Antes de editar manualmente archivos individuales o restablecer la configuración de [Designer](../../designer.md), haga copias de seguridad de los archivos que cambie o de todo el directorio.
+1. Cálculos de parada, desconexión del comercio y cierre del Diseñador. Guarde el perfil actual completo en un lugar seguro. Si la historia se almacena de forma separada, anote su ruta.
+2. Compare el archivo en `Backtest` con su copia de seguridad. Verifique el `Id` externo, la `Description` y el nombre del diagrama. El identificador de la composición anidada y el identificador de configuración tienen fines diferentes.
+3. Compruebe las diferencias. Al reemplazar el archivo completo, los parámetros anteriores, las conexiones y el código fuente se restaurarán. Si son necesarios en su forma actual, guarde ambas versiones por separado.
+4. Restaurar solo el archivo requerido bajo su nombre original. Una vez iniciado, verifique el nombre y propiedades de la estrategia, las líneas adyacentes y la disponibilidad de su historial.
 
-## Véase también
+![Nombre del esquema e identificador de la composición en el archivo de configuración](../../../images/designer-configuration-identity.png)
 
-[Actualizar a la nueva versión](../update_to_the_new_version.md)
+En la versión de prueba, la descripción especificaba un volumen de 25, mientras que el valor real de la variable era 1. Después de restaurar una tarjeta desde un archivo de archivo, ambos valores coincidieron. Las configuraciones del espacio de trabajo no se reemplazaron durante este proceso. Para pasar una estrategia a otra persona, use [exportación](../export_import/export.md). No comparta el perfil con datos de conexión.

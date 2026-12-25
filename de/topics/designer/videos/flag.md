@@ -1,7 +1,5 @@
 # Flagge
 
-Videoanleitung zum Thema **Flagge** im Designer. Die zugehörigen Anweisungen finden Sie in der folgenden schriftlichen Anleitung.
+Setzen Sie zum Testen des [Flags](../strategies/using_visual_designer/elements/common/flag.md) Haltepunkte am Auslöser und am Ausgang. Klicken Sie nach dem ersten Ereignis mehrmals auf **Fortfahren**. Vergleichen Sie die Anzahl der Stopps an beiden Anschlüssen. Ergänzen Sie dann einen Rücksetzeingang und wiederholen Sie den Test mit denselben Daten.
 
 > [!Video https://www.youtube.com/embed/WYPWihSFuw0]
-
-[Schriftliche Anleitung](../strategies/using_visual_designer/elements/common/flag.md)

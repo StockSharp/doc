@@ -6,6 +6,14 @@ Clicking the **Download securities** button ![Designer_Download_instruments_butt
 
 Clicking the **Add connection** button opens the [Connections settings](../connections_settings.md) window.
 
+## Verify that the instrument details were saved
+
+In **Market Data**, select the connection and set the instrument code, for example `BTCUSDT`. Check the diagram and trading venue. For a spot pair in the example, `BTCUSDT@BNB` is used. Save the found instrument and record the price step, step, and minimum volume.
+
+Disconnect the data source, reopen the application with automatic connection disabled and find the full instrument ID in the local list. A second search may return no new entries if the instrument is already in the list.
+
+![Instruments found through the connection](../../../images/designer-lookup-result.png)
+
 ## See also
 
 [Create instrument](create_instrument.md)

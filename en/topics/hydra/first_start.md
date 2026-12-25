@@ -85,4 +85,14 @@ You can also add [other sources](data_sources/select_source.md).
 
 The downloaded data can be [viewed](working_with_data/view_and_export.md), [candles can be built](working_with_data/candles_generation.md) from it, and it can be [exported](working_with_data/export_data.md) to various formats.
 
+## Why is the counter greater than the number of candles?
+
+First, check which tasks are listed on the left. The switch at the source enables startup. The loading process begins by clicking the **Start** button. In the toolbar, verify the time interval, both dates, and the **Off** checkbox. To disable real-time data for a closed day, uncheck the real-time data reception.
+
+![Two spot pairs with five-minute candles in the source task](../../images/hydra-source-two-pairs.png)
+
+In one instrument, over a day without gaps, there are 288 five-minute candles. In the example for two pairs, one day of BTCUSDT was already on disk. On the first launch, 288 ETHUSDT candles arrived, followed by the last BTCUSDT candle. The counter showed 289 messages. On a subsequent restart, only the two most recent candles arrived. The content of both files remained unchanged.
+
+To verify the results, stop the source and open [saved candles](working_with_data/view_and_export/candles.md). Compare the number of unique open times separately for each instrument.
+
 **Watch [video tutorial](videos/first_start.md)**.

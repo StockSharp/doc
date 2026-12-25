@@ -1,10 +1,12 @@
 # Depuración
 
+Para estrategias en C#, F# y Python, consulte [Depurar código fuente](../strategies/using_code/editor.md). Los pasos siguientes se aplican a las estrategias visuales.
+
 Durante el proceso de prueba de una estrategia, a menudo es necesario comprobar qué datos llegan a la entrada de un cubo concreto o se pasan por su salida. Para ello, [Designer](../../designer.md) incluye el **Depurador**.
 
 ![Designer control de depuración 00](../../../images/designer-debug-00.png)
 
-Los botones del depurador están en la barra del propio esquema, encima del lienzo. La mayoría tiene teclas: **F9** — añadir un punto de interrupción, **F10** — al siguiente elemento, **F11** — entrar en el elemento compuesto, **Shift+F11** — salir del elemento compuesto. El punto de interrupción en un conector se pone y se quita con un clic derecho sobre el conector, y la prueba continúa hasta el siguiente punto con el botón **Inicio** (**F5**) de la pestaña **Backtest**.
+Los botones del depurador se encuentran en la barra de herramientas del diagrama, encima del lienzo. La mayoría de ellos tienen las siguientes teclas: **F9** — añadir un punto de interrupción, **F10** — pasar al siguiente elemento, **F11** — entrar en un elemento compuesto, **Shift+F11** — salir de un elemento compuesto. Para establecer y quitar un punto de interrupción en un conector, se hace clic con el botón derecho sobre el conector. Para reanudar después de una pausa, se utiliza el comando **Continuar** (**F5**) en la pestaña **Prueba histórica**.
 
 Botones del depurador:
 
@@ -14,7 +16,15 @@ Botones del depurador:
 - **Paso a salida** – cuando se activa el punto de interrupción, pasa a la salida del elemento actual; se usa para comprobar los valores pasados en la salida del elemento.
 - ![Designer control de depuración 04](../../../images/designer-debug-04.png)**Entrar paso a paso** – cuando se activa el punto de interrupción, entra en el elemento compuesto. Abre automáticamente el esquema del elemento compuesto y se detiene en el elemento al que se transmiten los datos primero.
 - ![Designer control de depuración 05](../../../images/designer-debug-05.png)**Salir paso a paso** – cuando se activa el punto de interrupción y se está dentro del elemento compuesto, sale un nivel hacia arriba, donde se usa el elemento compuesto abierto.
-- ![Designer control de depuración 06](../../../images/designer-debug-06.png)**Continuar** – continúa hasta que se active el siguiente punto de interrupción. Es el botón **Inicio** de la pestaña **Backtest**: mientras la prueba está en curso, se llama **Continuar**.
+- ![Depuración de Designer 06](../../../images/designer-debug-06.png) **Continuar** reanuda la ejecución hasta el siguiente punto de interrupción. Antes de iniciar la prueba se muestra **Inicio**.
+
+## Encontrar la rama incorrecta
+
+Comience en la salida del bloque de vela. Revise la marca de tiempo y el instrumento. Inspeccione ambos entradas del bloque de comparación, anote los valores superior e inferior y calcule el resultado a mano. Si la condición se activa en dirección opuesta, verifique el orden de las conexiones.
+
+Pausar el cálculo, corregir la rama y reiniciar el mismo intervalo. El comando **Continuar** tras una pausa conserva los datos acumulados del ensayo histórico actual.
+
+![Valor de la vela en un punto de interrupción del esquema](../../../images/designer-debug-socket.png)
 
 ## Contenido recomendado
 

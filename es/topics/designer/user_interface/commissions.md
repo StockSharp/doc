@@ -21,3 +21,17 @@ Lista de tipos de comisión
 - **Instrumento (tipo)** – comisión del tipo de instrumento.
 - **Volumen de negocio** – comisión por volumen negociado.
 - **Mercado** – comisión del mercado.
+
+## Por operación o por unidad de volumen
+
+En las configuraciones avanzadas del emulador, abra **Comisión**. Realice tres ensayos históricos con una orden de compra de volumen 3. En primer lugar, elimine las comisiones, luego seleccione **Operación**, y reemplace esta regla con **Operación (volumen)**. Establezca ambas reglas en una tasa absoluta de 2 y un mínimo de 0.
+
+| Regla | Comisión | Resultado neto en 2,94 P/L |
+|---|---:|---:|
+| No | 0 | 2,94 |
+| Por operación | 2 | 0,94 |
+| Por unidad | 6 | -3,06 |
+
+En este ejemplo, la posición permanece abierta. Si el resultado difiere, verifique si ambos reglas están activos simultáneamente, y compara el número de ejecuciones.
+
+![Selección de la regla de comisiones del simulador](../../../images/designer-trade-fee.png)

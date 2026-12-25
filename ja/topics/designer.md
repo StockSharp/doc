@@ -7,6 +7,10 @@
 
 ![Designer のスクリーンショット](../images/stocksharp-overview.png)
 
+## 接続なしで最初に起動する
+
+Designerに慣れようとする場合、[事前に作成されたダイアグラム](designer/videos/beginning.md)を開き、[ローカルヒストリ](designer/market_data_storage.md)上で実行してください。入力ルールを変更したい場合は、まず[コピーを作成](designer/user_interface/schemas.md)してください。これにより、元の戦略は比較のために常に利用可能になります。
+
 ## 推奨コンテンツ
 
 [Designer のインストール](designer/installing_designer.md)

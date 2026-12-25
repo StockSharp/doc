@@ -11,6 +11,10 @@ The parameters of the scheme itself - for example, the lengths of the moving ave
 
 The remote control settings of the strategy are opened with the **Settings** button in the strategy row on the [Live panel](../../live_execution/strategies_dashboard.md).
 
+## What properties to verify when transferring
+
+Check the instrument, trading venue, portfolio, and diagram parameters in the trading copy. For example, the short code may match between futures and spot pairs. On the [Strategies Panel](../../live_execution/strategies_dashboard.md), verify the selected connection and full identifier. To observe without sending orders, use the [candle chart example](../../live_execution/live_execution_sample.md).
+
 ## Recommended content
 
 [Chart](chart.md)

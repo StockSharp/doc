@@ -1,5 +1,13 @@
 # Cloud-Tests
 
+## Bevor eine Cloud-Aufgabe eingereicht wird
+
+Führen Sie zunächst einen kurzen Rücktest lokal aus. Aktivieren Sie die Cloud-Ausführung. Der lokale Pfad und der Speicherformat bestimmen die Datenquelle nicht mehr. Melden Sie sich an, geben Sie im Cloud-Katalog mindestens drei Zeichen wie `SBER` ein und überprüfen Sie den Handelsplatz. Ein Instrument in Ihrer lokalen Datenbank kann in der Cloud keine Daten haben.
+
+Wenn das Programm Sie auf Anmelden oder die Bestätigung des Instruments fragt, wurde die Berechnung noch nicht gesendet. Bevor Sie bestätigen, prüfen Sie bitte die Daten, Parameter und Dienstbedingungen. Der Status des angenommenen Auftrags finden Sie auf der **Cloud**-Registerkarte.
+
+![Cloud-Test im Menüband](../../../images/designer-cloud-toggle.png)
+
 Um Strategien in der Cloud zu testen, müssen Sie zunächst alle gewünschten Instrumente finden. Öffnen Sie dazu im **Designer** im Tab **Cloud** das Suchfenster für Instrumente, die für Tests verfügbar sind:
 
 ![Cloud-Tests 01](../../../images/designer-backtest-cloud-01.png)

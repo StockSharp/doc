@@ -8,7 +8,9 @@ The top left corner of each chart shows all the graphical elements added to the 
 
 ![Candle series settings](../../../../images/designer-candle-series-settings.png)
 
-In the graphical element settings, you can set the required chart style: Japanese candles, bars, box chart, cluster profile, etc.
+## Choose a price view
+
+Open the style selector on the chart toolbar. Candles and OHLC bars show all four prices per period. Choose the closing price line to compare closes without candle wicks. You can also plot the open, high or low, switch to an area chart or use point and figure.
 
 ![Candle cluster profile](../../../../images/designer-cluster-profile.png)
 
@@ -18,11 +20,25 @@ For a box chart candles can be additionally grouped, the grouping order is set i
 
 The **Clipboard (as image)** button on the button bar copies the chart picture so that you can paste it into a message or a document. A right-click on the button bar itself opens the list of its buttons: clearing a check box hides the button, selecting it brings the button back; which buttons are shown is saved together with the chart. The chart settings window, the crosshair and the scroll and zoom keys are described in the Terminal [Chart](../../../terminal/user_interface/components/chart.md) section.
 
-There is a toolbar above the chart, where you can select auto scroll, auto-zoom, legend modes and other general chart settings. You can also select the elements to draw on the chart: lines, levels, pointers, rectangle, text.
+## Mark up a price move
+
+To review an entry after a run, open the drawing tools and mark the entry, risk level and target. The [chart guide](../../../terminal/user_interface/components/chart.md) covers channels, Fibonacci levels, position drawings and editing.
 
 You can add and move drawings on the chart of a completed backtest. Double-click a drawing to open its settings. Starting a new backtest clears the previous drawings.
 
+On the results chart, open the shapes menu on the left. To review a reversal, select ABCD and mark four turning points. Circle an entry with the pen or highlight part of the move.
+
+[Toolbar and drawing tools](../../../api/graphical_user_interface/charts/candle_chart_panel.md)
+
 ![Designer chart with drawings](../../../../images/designer-schedule-03.png)
+
+## Inspect a signal across two chart areas
+
+Move the oscillator to a separate area and connect it to the same candle stream. Assign distinct line colors and series names. Drag the area divider to increase the oscillator's height. Dragging the price scale changes the axis scale.
+
+Set the candle pointer and compare the time in the legend with the trade table. In the example, the purchase at 18:26 for 324.91 falls within the five-minute candle starting at 18:25. If the marker closes the line, temporarily hide the series in the legend.
+
+![Candles, moving averages and fills on the chart](../../../../images/designer-signal-chart.png)
 
 ## Recommended content
 

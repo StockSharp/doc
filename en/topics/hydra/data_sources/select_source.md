@@ -25,3 +25,7 @@ Common settings for all sources can be found in the [Common connection settings]
 Each connection has its own characteristics. The link [List of connectors](../data_sources.md) provides a list of connectors and their settings.
 
 **Watch [video tutorial](../videos/sources_samples.md)**
+
+## Two instances of the same source
+
+Assign different names to instances based on their purpose, for example "Archive 5 minutes" and "Current Day". For each instance, verify the list of instruments, time period, and real-time data retrieval. Before starting, leave only the required task enabled. The name in the header of the open panel and the checkbox in the task list correspond to different actions.

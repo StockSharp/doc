@@ -32,6 +32,14 @@ The emulation settings are opened with the **Emulator** button on the **Backtest
 
 The testing period, the instrument, the market data storage and its format are set on the **Backtest** tab itself ([User interface](../../backtesting/user_interface.md)), and the scheme parameters are set on the **Strategy parameters** panel at the right edge of the strategy tab.
 
+## Test how the settings affect order fills
+
+Use a short recording of ticks and one limit order. Compare two runs at zero latency, first with **Match on touch** disabled and then enabled. Compare the time of the first qualifying market trade with the time when the order was registered.
+
+In the third backtest, leave the checkbox enabled and add three seconds to the delay. In the example, the price manages to reach the limit before registration. Such contact cannot execute an order that does not yet exist in the emulator.
+
+![Limit order in the backtest table](../../../../images/designer-order-touch.png)
+
 ## Recommended content
 
 [Chart](chart.md)

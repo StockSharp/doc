@@ -23,6 +23,10 @@ El esquema `Sample candles` muestra velas de cinco minutos de BTCUSDT de Binance
 
    ![Estrategia de ejemplo detenida](../../../images/designer-example-of-live-trading-04.png)
 
+## Verifique el flujo de datos después de un reinicio
+
+El demo utiliza `BTCUSDT@BNBFT`. Espere a que se actualice la vela de cinco minutos actual. Para una verificación adicional, mantenga el gráfico abierto y reinicie la estrategia desde el [panel de estrategias](strategies_dashboard.md). Los valores y la marca de tiempo de la vela muestran cuándo se reanuda el flujo. El diagrama no debe enviar órdenes ni modificar la posición. Cuando termine, detenga la estrategia y luego desconéctese.
+
 ## Véase también
 
 [Interfaz de negociación en vivo](user_interface.md)

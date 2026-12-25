@@ -21,6 +21,10 @@ An element is used to compare two input objects.
 
 When you change the operator, the cube name automatically changes to the operator name.
 
+## State and transition
+
+To check whether the first moving average is above the second, select `>`. The result can stay true for several candles. [Crossover](crossing.md) detects a change in their relative order. Set breakpoints on both outputs and compare how often each fires. A missing event and a false value have different meanings.
+
 ## Recommended content
 
 [Indicator](indicator.md)

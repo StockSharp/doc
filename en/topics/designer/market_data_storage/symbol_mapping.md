@@ -17,3 +17,11 @@ The **Securities and connections** item of the drop-down list of the **Connect**
 The **Portfolios and connections** item of the same list opens the same kind of window for portfolios: the **Portfolio** column specifies the portfolio, and the **Connection** column specifies the connection through which orders for it are sent.
 
 In [Terminal](../../terminal.md), both windows are opened from the **Settings** menu of the [main menu](../../terminal/user_interface/ribbon.md).
+
+## Use one local symbol for two data providers
+
+Set a local code, for example `BTCLOCAL@BNB`, and separately map it to the code of each source. Include the required mapping. For verification, select one day and one candle interval. Load data from each provider into its own data store.
+
+Verify that both series match one local code. For a full day of continuous five-minute data, expect 288 opening times from 00:00 to 23:55 UTC. Matching the number of entries does not prove price alignment. Compare candles by time. The order routing path is set separately.
+
+![Mapping the local BTCLOCAL symbol to BTCUSDT on Binance](../../../images/designer-instrument-mapping.png)

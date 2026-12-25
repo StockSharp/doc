@@ -12,6 +12,10 @@ The [Order Book](../../../../user_interface/components/order_book.md) component 
 - **Order** - an order, the volume of which needs to be displayed in the *Own Volume* column.
 - **Order Error** - an error in the registration or cancellation of an order, for which animation needs to be shown.
 
+## Why is the table empty?
+
+Check sequentially the output [order book](order_book.md), connection to the panel, and the selected source of the graphical component. If multiple strategies are open, ensure that the table belongs to the correct document. After completing the test, switch to the adjacent tab and back. The last obtained snapshot should remain visible.
+
 ## See Also
 
 [Grouped Order Book](grouped_order_book.md)

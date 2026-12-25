@@ -1,5 +1,7 @@
 # Elements
 
+Check the input purpose according to the tooltip. The output **Candles** passes a candle object, and the numeric value socket expects a number. To obtain the price, use [Converter](elements/converters/converter.md). For two indicators receiving one series, draw two [separate lines](lines.md) from a single output.
+
 Inside each cube, an icon is displayed that characterizes it, as well as a name that can be changed to a user-defined one in the **Element parameters** panel. A tooltip for the cube shows a description of what this cube is for. When you select a cube with a mouse, you can view its properties in the **Element parameters** panel and, if necessary, change some parameters.
 
 ![Designer Description of cubes 00](../../../../images/designer-description-of-elements-00.png)

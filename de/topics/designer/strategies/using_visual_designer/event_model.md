@@ -8,7 +8,12 @@ Im Beispiel übergibt der Würfel [Orderbuch](elements/market_depths/order_book.
 
 ![Designer Ereignismodell 00](../../../../images/designer-event-model-00.png)
 
+## Zwei Ereignisse innerhalb einer Kerze
+
+Verbinden **Kerzen** mit SMA 3 und SMA 7. Sobald beide Durchschnitte bereit sind, kann eine Kerze-Update-Aktion das [Verknüpfung](elements/common/combination.md)-Block zweimal auslösen. Legen Sie einen Breakpoint auf dessen Ausgabe fest. Bei jeder Pause notieren Sie die Uhrzeit der Quellkerze und den resultierenden Wert. Zwei Aufrufe mit derselben Uhrzeit bedeuten nicht, dass zwei Kerzen eingetroffen sind.
+
+![Zwei Durchschnittszweige mit gemeinsamem Ausgang](../../../../images/designer-branch-events.png)
+
 ## Empfohlene Inhalte
 
 [Erste Strategie](first_strategy.md)
-

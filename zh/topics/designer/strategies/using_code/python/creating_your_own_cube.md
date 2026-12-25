@@ -51,7 +51,7 @@ class empty_diagram_element(DiagramExternalElement):
 	def add_Output1(self, handler: Action[Unit]):
 		"""
 		订阅 Output1 事件。
-		
+
 		:param handler: 触发 Output1 时要调用的可调用方法。
 		"""
 		self._output1_handlers.append(handler)
@@ -59,7 +59,7 @@ class empty_diagram_element(DiagramExternalElement):
 	def remove_Output1(self, handler):
 		"""
 		取消订阅 Output1 事件。
-		
+
 		:param handler: 要从 Output1 订阅者中移除的可调用方法。
 		"""
 		if handler in self._output1_handlers:
@@ -69,7 +69,7 @@ class empty_diagram_element(DiagramExternalElement):
 	def add_Output2(self, handler: Action[Unit]):
 		"""
 		订阅 Output2 事件。
-		
+
 		:param handler: 触发 Output2 时要调用的可调用方法。
 		"""
 		self._output2_handlers.append(handler)
@@ -77,7 +77,7 @@ class empty_diagram_element(DiagramExternalElement):
 	def remove_Output2(self, handler):
 		"""
 		取消订阅 Output2 事件。
-		
+
 		:param handler: 要从 Output2 订阅者中移除的可调用方法。
 		"""
 		if handler in self._output2_handlers:
@@ -90,13 +90,13 @@ class empty_diagram_element(DiagramExternalElement):
 	# @property
 	# def WaitAllInput(self):
 	#     return False
-	
+
 	@diagram_external
 	def Process(self, candle: ICandleMessage, diff: Unit) -> None:
 		"""
 		输入插槽是带有 DiagramExternal 属性的方法参数。
 		处理一根 K 线和一个 diff 值，然后根据逻辑调用输出事件。
-		
+
 		:param candle: 表示 K 线的 CandleMessage 输入。
 		:param diff: 表示要处理的差值的 Unit。
 		"""
@@ -150,7 +150,7 @@ def Process(self, candle: ICandleMessage, diff: Unit) -> None:
 def add_Output1(self, handler: Action[Unit]):
 	"""
 	订阅 Output1 事件。
-	
+
 	:param handler: 触发 Output1 时要调用的可调用方法。
 	"""
 	self._output1_handlers.append(handler)
@@ -158,7 +158,7 @@ def add_Output1(self, handler: Action[Unit]):
 def remove_Output1(self, handler):
 	"""
 	取消订阅 Output1 事件。
-	
+
 	:param handler: 要从 Output1 订阅者中移除的可调用方法。
 	"""
 	if handler in self._output1_handlers:
@@ -168,7 +168,7 @@ def remove_Output1(self, handler):
 def add_Output2(self, handler: Action[Unit]):
 	"""
 	订阅 Output2 事件。
-	
+
 	:param handler: 触发 Output2 时要调用的可调用方法。
 	"""
 	self._output2_handlers.append(handler)
@@ -176,7 +176,7 @@ def add_Output2(self, handler: Action[Unit]):
 def remove_Output2(self, handler):
 	"""
 	取消订阅 Output2 事件。
-	
+
 	:param handler: 要从 Output2 订阅者中移除的可调用方法。
 	"""
 	if handler in self._output2_handlers:
@@ -213,6 +213,18 @@ self._minValue = self.AddParam("MinValue", 10)\
 
 > [!WARNING]
 > 使用 Python 代码创建的模块不能用于同样使用 Python 代码创建的策略，只能用于通过[模块](../../using_visual_designer.md)创建的策略。
+
+## 检查输出类型和值
+
+以 `PyPrice` 的单个示例为例，输入端保留一根K线，输出端保留收盘价。在每个实例的构造函数中创建一个订阅者列表。订阅和取消订阅方法的名称在 `add_` 和 `remove_` 之后的部分必须相同。Designer 通过检查处理器注解，检测到输出端接收一个单一的十进制数值。
+
+1. 编译该元素，并将其从 **自己的元素** 拖拽到流程图中。将其连接到五分钟K线。
+2. 在右侧的输出端口设置断点。在输入端可以确认是否收到了 K线，在输出端可以核对具体价格。
+3. 对于2021年12月1日至6日的Sberbank股票，设置价格区间为250至390卢布。运行回测。红色标记表示条件在哪个输出上满足。
+
+![在 PyPrice 的收盘价输出端暂停](../../../../../images/designer-python-price-output.png)
+
+将上下限都设为 0.20 并重新计算。使用相同的历史数据时，调试器不会再暂停。二十戈比可能是开盘价和收盘价之差，而该模块输出的是完整的收盘价。
 
 ## 另请参阅
 

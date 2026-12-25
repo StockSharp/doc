@@ -1,5 +1,13 @@
 # Introdução
 
+## Verificando dois armazenamentos de dados
+
+Em **Dados de mercado**, adicione armazenamento local e selecione a pasta raiz. Realize a verificação, salve o registro, especifique o formato e escolha uma data no calendário. Repita com a segunda pasta. Ao alternar, monitore o caminho nas configurações.
+
+Compare o código com a bolsa, o intervalo, a primeira e a última vela, em seguida os preços e volumes em todos os momentos correspondentes. Um calendário vazio após a mudança de pasta geralmente indica que foi selecionado um formato ou nível de aninhamento diferente.
+
+![Configuração do armazenamento local antes de salvar](../../../images/designer-storage-check.png)
+
 Para criar um armazenamento de dados históricos, clique no botão ![Designer Criação de um repositório de dados históricos 00](../../../images/designer-creating-repository-of-historical-data-00.png) no separador **Dados de mercado**. Clique em ![Designer Criação de um repositório de dados históricos 01](../../../images/designer-creating-repository-of-historical-data-01.png) para alterar os parâmetros do armazenamento atual. Clique em ![Designer Criação de um repositório de dados históricos 02](../../../images/designer-creating-repository-of-historical-data-02.png) para eliminar o armazenamento atual da lista de armazenamentos.
 
 ![Designer Criação de um repositório de dados históricos 03](../../../images/designer-creating-repository-of-historical-data-03.png)

@@ -22,3 +22,16 @@ Liste der Provisionstypen
 - **Umsatz** - die Provision für den Umsatz.
 - **Börsenplatz** - die Börsenplatz-Provision.
 
+## Pro Handel oder pro Volumeneinheit
+
+In den erweiterten Emulatoren-Einstellungen öffnen Sie **Provision**. Führen Sie drei Rücktests mit einem einzigen Buy-Order von einem Volumen von 3 durch. Zuerst entfernen Sie die Gebühren, dann wählen Sie **Trade**, dann ersetzen Sie diese Regel durch **Tradevolumen**. Legen Sie beide Regeln auf einen absoluten Wert von 2 und eine Mindestmenge von 0 fest.
+
+| Regel | Provision | Netter Ergebnis bei 2,94 P/L |
+|---|---:|---:|
+| Nr. | 0 | 2,94 |
+| Pro Ausführung | 2 | 0,94 |
+| pro Einheit | 6 | -3,06 |
+
+In diesem Beispiel bleibt die Position offen. Falls das Ergebnis abweicht, prüfen Sie, ob beide Regeln gleichzeitig aktiv sind, und vergleichen Sie die Anzahl der Ausführungen.
+
+![Provisionsregel im Simulator auswählen](../../../images/designer-trade-fee.png)

@@ -16,6 +16,18 @@ Wenn Sie auf die Schaltfläche ![Designer Fehlersuche 01](../../../../images/des
 
 ![Designer Haltepunkt 02](../../../../images/designer-stopping-point-02.png)
 
+## Bruch am Ausgangsanschluss
+
+Klicken Sie mit der rechten Maustaste auf den kleinen Ausgangsanschluss rechts vom **Kerzen**-Block. Fügen Sie einen Breakpoint hinzu und überprüfen Sie den Blocknamen und den Ausgabename in der Liste. Ein roter Punkt zeigt den Breakpoint an. Während des Rücktests zeigt der hervorgehobene Block den aktuellen Schritt an.
+
+![Kerzenausgabe vor der Verarbeitung durch beide Durchschnitte](../../../../images/designer-candle-output-breakpoint.png)
+
+Für eine numerische Ausgabe öffnen Sie die Eigenschaften des Punktes und legen die Grenzwerte fest. Identische Mindest- und Höchstwerte ermöglichen das Warten auf einen einzelnen Wert. Diese Grenzwerte definieren die Abbruchbedingung des Debuggers. Die Parameter des Blocks werden getrennt geändert.
+
+## Stop an bestimmten Anschluss
+
+Klicken Sie mit der rechten Maustaste auf den Eingangs- oder Ausgangsanschluss, den Sie überprüfen möchten. Damit können Sie den Moment erkennen, zu dem der Block seine Eingabe erhält, vom Moment abweichen, zu dem er das Ergebnis sendet. Führen Sie zum Breakpoint, wählen dann **Fortfahren** aus, um auf das nächste Ereignis zu warten. Klicken Sie erneut mit der rechten Maustaste auf den gleichen Anschluss, um diesen Breakpoint nur zu entfernen. Die anderen Markierungen bleiben unverändert.
+
 ## Empfohlene Inhalte
 
 [Schrittweise Ausführung](step_by_step_execution.md)

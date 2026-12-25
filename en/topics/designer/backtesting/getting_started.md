@@ -35,6 +35,20 @@ The **Positions (chart)** chart shows that the strategy position moves between 0
 
 The **P&L** chart shows how the profit and loss of the strategy changed over the test, as well as the commission.
 
+## How to compare two runs
+
+Fix the period, series, instrument, and initial volume. Record the time and price of the first fill, the number of trades, and the position at the end of the backtest. Change only the period of the short moving average. Wait for the completion of the second backtest and compare the same metrics.
+
+On the chart, first find the candle where the lines have changed their relative position. Then, in the trades table, locate the first fill after the signal. Based on a single intersection point, it is impossible to determine either the actual entry price or the result of the second run.
+
+## Compare two moving average periods
+
+Run the **Sma** on minute-level data `SBER@MICEX` for December 2, 2021, with periods 10 and 80. For the five-minute source, check the boxes **Only formed** and **Smaller time frame**. Record the time of crossover, execution price, and remaining position.
+
+Change only 10 to 5. In the tutorial, both backtests end with a position of +1. With a volume of 1 and zero commission, the results are 1.63 and 1.24 respectively. To verify, return the period to 10 and rerun the test. When [exporting](../export_import/export.md), also save the simulation conditions if you want to reproduce the results in another application.
+
+![Two moving averages crossing in the selected period](../../../images/designer-sma-comparison.png)
+
 ## Recommended content
 
 [Live execution](../live_execution/getting_started.md)

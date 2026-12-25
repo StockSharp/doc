@@ -18,7 +18,7 @@ The "Order Registration" component is used for placing trading orders for a sele
 - **Error** – Information about any error during order registration.
 - **Transaction** – Information about the transaction made on the order.
 - **Cancellation** – Signal that the order has been cancelled.
-- **Executed** – Signal that the order has been fully executed.
+- **Fully filled** – signal that the order was completely filled.
 - **Completed** – Signal that combines events of error, cancellation, or full execution of the order.
 
 ## Parameters
@@ -57,6 +57,14 @@ Open **Extra conditions** in the element parameters. This example uses **Take + 
 ## Note
 
 Working with orders is a low-level method of managing positions. For higher-level management, it is recommended to use the "Modify Position" component, described in [Modify Position](../positions/modify.md).
+
+## From submission to execution
+
+Set breakpoints on the order and own trade outputs. After the first response, record the order number, status and remaining quantity. On each fill, compare the trade quantity with the change in the remaining quantity. An order can reach a final state after a full fill, a cancellation or an error.
+
+To verify rejection in the local emulator, temporarily set **Errors percentage** to 100. Ensure that an error response does not create a trade. Set it back to zero and repeat on the same data.
+
+![Price and volume inputs for placing an order](../../../../../../images/designer-order-response.png)
 
 ## See Also
 

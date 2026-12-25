@@ -23,6 +23,10 @@ Das Schema `Sample candles` zeigt Fünf-Minuten-Kerzen für BTCUSDT von Binance 
 
    ![Beispielstrategie nach dem Stoppen](../../../images/designer-example-of-live-trading-04.png)
 
+## Prüfen Sie den Datendurchgang nach einem Neustart
+
+Das Beispiel verwendet `BTCUSDT@BNBFT`. Warten Sie auf das Aktualisieren der aktuellen fünfminütigen Kerze. Für eine zweite Überprüfung lassen Sie das Diagramm offen und starten Sie die Strategie erneut vom [Strategie-Dashboard](strategies_dashboard.md). Die Zeitstempel und Werte der Kerze zeigen an, wann der Stream wieder aufgenommen wird. Das Diagramm sollte weder Aufträge einreichen noch die Position ändern. Sobald Sie fertig sind, beenden Sie die Strategie und trennen dann die Verbindung.
+
 ## Siehe auch
 
 [Oberfläche für den Live-Handel](user_interface.md)

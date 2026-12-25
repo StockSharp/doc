@@ -1,5 +1,13 @@
 # Connections settings
 
+## Test the connection on a demo account
+
+To test a connection, open the **Common** tab, click the arrow next to **Connect** and choose **Connection settings**. Add **Binance**, enable **Demo** and select only **Futures**. Opening the demo account link and enabling demo mode are separate actions. A historical data source cannot test a trading connection.
+
+Click **Verify** when the fields are empty. Below the form, missing parameter names will appear. Enter the key and secret specifically for the demo environment and verify again. Save the parameters and click **Connect** separately. Check the status at the bottom of the window and the appearance of the **Disconnect** command. Running the strategy to verify the connection is not required.
+
+![Binance futures market selected in Designer](../../images/designer-demo-sections.png)
+
 1. When clicking the arrow next to the **Connect** ![Designer The quick access toolbar 00](../../images/designer-quick-access-toolbar-00.png) button, the **Connection settings** button appears:
 
 ![Designer The connection settings 00](../../images/designer-connection-settings-00.png)

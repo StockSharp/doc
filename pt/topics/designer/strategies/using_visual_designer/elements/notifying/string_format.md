@@ -1,6 +1,6 @@
-# Formatação de strings
+# Formatação de string
 
-![Captura de ecrã de Formatação de strings](../../../../../../images/designer-string-format-00.png)
+![Campos do formatador de texto](../../../../../../images/designer-string-format-00.png)
 
 O cubo converte um valor recebido de qualquer tipo numa string de texto. A
 conversão é executada de acordo com um modelo com marcadores de posição entre chavetas.
@@ -10,19 +10,13 @@ dois pontos para controlar como números, datas ou outros objetos aparecem no te
 
 ### Conectores de entrada
 
-Conectores de entrada
-
 - **Entrada** - o valor a formatar. O conector aceita dados de qualquer tipo.
 
 ### Conectores de saída
 
-Conectores de saída
-
 - **Texto** - o resultado da aplicação do modelo ao valor recebido.
 
 ### Parâmetros
-
-Parâmetros
 
 - **Modelo** - modelo de formatação de strings aplicado ao valor recebido. O
   modelo predefinido é `{0}`, o que significa que o valor é inserido sem formatação
@@ -38,6 +32,10 @@ Parâmetros
   `{ Trade = { Price = 100, Volume = 2 } }` produz `100 - 2`.
 - O modelo `Time: {Time:HH:mm:ss}` com um objeto de entrada com `Time =
   2024-05-01T09:15:00` produz `Time: 09:15:00`.
+
+## Preço com duas casas decimais e volume fracionário
+
+Na paleta, selecione **Formatador de strings**. Forneça o tick como entrada e defina o modelo `{Price:F2} × {Volume}`. O formato do preço limita a saída a duas casas decimais. Se `{Volume}` for substituído por `{Volume:0}`, um valor de volume fracionário será arredondado para um inteiro na tela. Para combinar dados de fontes diferentes, use [Conjunção de strings](string_concat.md).
 
 ## Conteúdo recomendado
 

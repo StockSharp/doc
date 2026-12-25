@@ -23,3 +23,9 @@ Para construir **Velas**, também está disponível a opção de construir velas
 Por exemplo, se existirem velas com um período de 1 minuto, pode construir velas com um período de 5 minutos a partir delas, selecionando o tipo adequado na linha **Construir a partir de**.
 
 **Veja o [tutorial em vídeo](../videos/building_order_books.md)**
+
+## Por que a profundidade do livro de ofertas difere?
+
+Compare o mesmo instante nas três opções de **Construir a partir de**. Os dados gravados do livro mostram os níveis salvos. Se usar apenas os melhores preços do Level 1, verá a melhor compra e a melhor venda. Ao usar o registro de ordens, o resultado depende da sequência de registros, execuções e cancelamentos.
+
+Após alterar a fonte, pressione **Procurar** novamente. Compare a melhor oferta antes da execução da ordem e após ela. Se não houver volume neste nível, o melhor preço deverá ser o próximo preço disponível. Para verificação, salve o horário do retrato e o método de construção.

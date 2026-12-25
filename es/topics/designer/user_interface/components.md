@@ -1,5 +1,7 @@
 # Componentes
 
+La ventana del programa y el documento de estrategia tienen sus propios paneles. Por ejemplo, el panel **Registros** en la pestaña **Común** muestra los mensajes de la aplicación, mientras que el panel **Operaciones** en la pestaña **Prueba histórica** está relacionado con la estrategia seleccionada. Antes de mover un panel, compruebe el encabezado de su grupo. Para obtener información sobre cómo fijarlo a un borde deseado, consulte [Área de trabajo](workspace.md).
+
 Durante las pruebas o la negociación surge la necesidad de controlar completamente el proceso. Para control y análisis completos, [Designer](../../designer.md) incluye componentes gráficos que pueden añadirse seleccionándolos en la **Cinta**, en el grupo **Componentes**:
 
 ![Designer componentes](../../../images/designer-components.png)

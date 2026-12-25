@@ -32,6 +32,14 @@ La configuración de la emulación se abre con el botón **Emulador** de la pest
 
 El período de prueba, el instrumento, el almacenamiento de datos de mercado y su formato se definen en la propia pestaña **Backtest** ([Interfaz](../../backtesting/user_interface.md)), y los parámetros del esquema, en el panel **Parámetros de estrategia** junto al borde derecho de la pestaña de estrategia.
 
+## Probar cómo afectan las configuraciones las ejecuciones de órdenes
+
+Use una grabación breve de ticks y una orden límite. Compara dos ejecuciones con latencia cero, la primera con **Emparejar al tocar** desactivado y luego activado. Compara el tiempo del primer comercio en el mercado que cumple con los criterios con el tiempo en que se registró la orden.
+
+En el tercer ensayo histórico, mantenga la casilla activada y agregue tres segundos al retraso. En el ejemplo, el precio logra alcanzar el límite antes de la registración. Tal contacto no puede ejecutar una orden que aún no existe en el emulador.
+
+![Orden limitada en la tabla de la simulación histórica](../../../../images/designer-order-touch.png)
+
 ## Contenido recomendado
 
 [Gráfico](chart.md)

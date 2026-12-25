@@ -1,17 +1,44 @@
 # Кластеры
 
-ClusterChart \- специальный тип графика для отображения объемов в виде кластеров с гистограммами. Для использования этого типа графика необходимо задать специальный стиль [IChartCandleElement.DrawStyle](xref:StockSharp.Charting.IChartCandleElement.DrawStyle) \= [ChartCandleDrawStyles.ClusterProfile](xref:StockSharp.Charting.ChartCandleDrawStyles.ClusterProfile). В качестве исходных данных этот график использует информацию из свойства [PriceLevels](xref:StockSharp.Messages.CandleMessage.PriceLevels). 
+Режим `ClusterProfile` показывает профиль объёма внутри каждой свечи. Чем больше объём сделок на ценовом уровне, тем шире полоса. По положению самых широких полос в соседних свечах можно проследить, как менялась цена максимального объёма.
 
-![GUI кластерный график](../../../../images/gui-cluster-chart.png)
+![Профили пятиминутных свечей с синей рамкой на уровне максимального объёма](../../../../images/gui-cluster-chart.png)
 
-**Основные свойства**
+На снимке синим контуром отмечен максимум каждой свечи. Например, в колонке 14:15 рамка проходит через значение 628. На [Box-графике](box_chart.md) тот же уровень выделен заливкой. Для переключения между этими режимами можно использовать один набор данных.
 
-- [ChartCandleElement.ClusterLineColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.ClusterLineColor) \- цвет базовой линии кластера. 
-- [ChartCandleElement.ClusterTextColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.ClusterTextColor) \- цвет цифр объемов на графике. 
-- [ChartCandleElement.ClusterColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.ClusterColor) \- основной цвет баров в гистограммах кластеров. 
-- [ChartCandleElement.ClusterMaxColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.ClusterMaxColor) \- цвет бара максимального объема в гистограммах кластеров.
+## Переключение в Avalonia
 
-Пример использования этого типа графика расположен в Samples\/Common\/SampleChart. 
+Выберите кластерный вид в списке сверху на левой панели. Чтобы сделать это из кода, после добавления свечной серии измените `SelectedCandleStyle`. Для чтения чисел на снимке в окне оставлено 12 свечей.
 
-> [!TIP]
-> Для переключения между типами графиков используйте кнопку настроек (шестерёнка), расположенную в левом верхнем углу графика.
+```cs
+using StockSharp.Charting;
+using StockSharp.Xaml.Charting.Controls;
+
+namespace Guide;
+
+public static class ClusterChartExample
+{
+    public static void Configure(ChartPanel panel)
+    {
+        panel.SelectedCandleStyle = ChartCandleDrawStyles.ClusterProfile;
+        panel.Chart.VisibleCandleCount = 12;
+    }
+}
+```
+
+Если на панели несколько свечных серий и поменять нужно одну, задайте ей `DrawStyle = ChartCandleDrawStyles.ClusterProfile`. На уровне [IChartCandleElement](xref:StockSharp.Charting.IChartCandleElement) можно настроить оформление.
+
+| Свойство | Что меняет |
+|---|---|
+| `ClusterLineColor` | Цвет границ |
+| `ClusterTextColor` | Цвет подписей объёма |
+| `ClusterColor` | Цвет нейтральной части профиля |
+| `ClusterMaxColor` | Выделение уровня с максимальным объёмом |
+
+## Проверка входных данных
+
+Для каждой свечи нужны заполненные [ценовые уровни](xref:StockSharp.Messages.CandleMessage.PriceLevels). Передайте на график само сообщение свечи вместе с уровнями. Если передать только цены и общий объём за интервал, у графика не будет данных для построения полос.
+
+Чтобы увидеть распределение по направлениям, проверьте `BuyVolume` и `SellVolume` на каждом уровне. Если источник передаёт только общий объём, разбиение на покупки и продажи из него получить нельзя.
+
+[Как запросить объём по уровням](box_chart.md) · [Как добавить свечную серию](candle_chart.md)

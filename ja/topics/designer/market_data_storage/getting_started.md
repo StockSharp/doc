@@ -1,5 +1,13 @@
 # はじめに
 
+## 2つのデータストアを確認する
+
+**マーケットデータ**でローカルストレージを追加し、ルートフォルダを選択します。チェックを行い、記録を保存し、形式を指定し、カレンダーで日付を選びます。2番目のフォルダについても同様の手順を繰り返します。切り替えを行う際は、設定でパスを確認してください。
+
+取引所、間隔、最初のローソク足および最後のローソク足を比較し、すべての一致する時刻における価格とボリュームを比較する。フォルダの変更後に空のカレンダーが表示される場合、異なる形式またはネストレベルが選択された可能性がある。
+
+![保存前のローカルストレージ設定](../../../images/designer-storage-check.png)
+
 履歴データストレージを作成するには、**市場データ** タブの ![Designer 履歴データリポジトリの作成 00](../../../images/designer-creating-repository-of-historical-data-00.png) ボタンをクリックします。現在のストレージパラメーターを変更するには、![Designer 履歴データリポジトリの作成 01](../../../images/designer-creating-repository-of-historical-data-01.png) をクリックします。現在のストレージをストレージ一覧から削除するには、![Designer 履歴データリポジトリの作成 02](../../../images/designer-creating-repository-of-historical-data-02.png) をクリックします。
 
 ![Designer 履歴データリポジトリの作成 03](../../../images/designer-creating-repository-of-historical-data-03.png)

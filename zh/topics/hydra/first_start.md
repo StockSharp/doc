@@ -85,4 +85,14 @@
 
 下载的数据可以[查看](working_with_data/view_and_export.md)，可以据此[构建K线](working_with_data/candles_generation.md)，也可以[导出](working_with_data/export_data.md)为各种格式。
 
+## 为什么计数器大于K线的数量？
+
+首先，检查左侧列出的任务。源处的开关用于启用启动。点击**开始**按钮即可开始加载过程。在工具栏中，确认时间间隔、两个日期以及**关闭**复选框。要关闭某天的实时数据接收，取消勾选实时数据接收选项。
+
+![数据源任务中的两个现货交易对及其 5 分钟K线](../../images/hydra-source-two-pairs.png)
+
+在一个交易品种中，一天内无间隔地有288根五分钟K线。在两个交易对的示例中，BTCUSDT的一天数据已经保存在磁盘上。首次启动时，先到达了288根ETHUSDT的K线，随后是最后一根BTCUSDT的K线。消息计数器显示为289条消息。在后续重启时，仅到达了最近的两根K线。两个文件的内容均未发生变化。
+
+为了验证结果，停止源并打开[保存的K线](working_with_data/view_and_export/candles.md)。分别对比每个交易品种的唯一开盘时间数量。
+
 **观看[视频教程](videos/first_start.md)**。

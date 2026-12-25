@@ -1,5 +1,13 @@
 # Criar um indicador em C#
 
+## Crie um indicador de intervalo de preço de fechamento em C#
+
+Em **Indicadores**, adicione a opção **C#**. No exemplo `CloseSpan`, herde de `DecimalLengthIndicator` e retorne a diferença entre o preço de fechamento máximo e mínimo nos últimos N velas. Defina o período para 3 e compile o código. No diagrama, selecione o tipo criado no bloco **Indicador** e alimente-o com velas.
+
+Para velas de cinco minutos do instrumento `SBER@MICEX` no dia 1 de abril de 2025, a janela completa inicial produz 0,10 e a próxima produz 0,11. Após um reinício, o primeiro resultado deverá novamente ser 0,10. Com um período de 5, o primeiro ponto aparece na quinta vela e é igual a 0,13. Compara-se com a [variação entre os extremos da janela](../fsharp/create_own_indicator.md).
+
+![Cálculo da amplitude dos preços no indicador](../../../../../images/designer-close-span.png)
+
 A criação do seu próprio indicador na [API](../../../../api.md) é descrita na secção [Indicador personalizado](../../../../api/indicators/custom_indicator.md). Esses indicadores são totalmente compatíveis com o **Designer**.
 
 Para criar um indicador, no painel **Esquema** é necessário selecionar a pasta **Indicadores**, clicar com o botão direito e, no menu de contexto, selecionar **Adicionar**:

@@ -1,5 +1,9 @@
 # コードエディタ
 
+Designer（Avalonia）でストラテジーを作成する場合は、[コードエディターとデバッガー](../../../designer/strategies/using_code/editor.md)をご覧ください。
+
+[Shell で戦略をデバッグする](../../../shell/create_strategy.md)
+
 ![スクリーンショット: 構文強調表示のあるコードエディタ](../../../../images/gui-code-panel.png)
 
 [CodePanel](xref:StockSharp.Xaml.CodeEditor.CodePanel) - 構文強調表示、行番号、入力補完、コンパイル用ツールバーを備えたソースコードエディタです。戦略、インジケータ、スクリプトなど、アプリケーション内でコードを編集するあらゆる場面で使われます。

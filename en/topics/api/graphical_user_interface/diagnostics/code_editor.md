@@ -1,5 +1,9 @@
 # Code editor
 
+For writing strategies in Designer (Avalonia), see the [code editor and debugger](../../../designer/strategies/using_code/editor.md).
+
+[Debug a strategy in Shell](../../../shell/create_strategy.md)
+
 ![Screenshot: code editor with syntax highlighting](../../../../images/gui-code-panel.png)
 
 [CodePanel](xref:StockSharp.Xaml.CodeEditor.CodePanel) - a source code editor with syntax highlighting, line numbers, completion and a compilation toolbar. It is used everywhere code is edited inside the application \- in strategies, indicators and scripts.

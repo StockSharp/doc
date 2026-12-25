@@ -16,3 +16,11 @@ Podem ser importados os seguintes tipos:
 - [Transações](importing/transactions.md)
 
 **Ver [tutorial em vídeo](videos/import_task.md)**
+
+## O que verificar antes da importação
+
+Abra o arquivo de origem como texto. Se uma linha conter quatro delimitadores de campo, espera-se cinco colunas. No arquivo de tutorial, os campos são separados por ponto-e-vírgula, e a parte fracionária de um número é separada por ponto. Essas são configurações diferentes.
+
+![Separador, cabeçalho ignorado e dois primeiros campos do ativo](../../images/hydra-csv-map.png)
+
+Para um arquivo com um cabeçalho e duas registros, pule a primeira linha. Confira os campos na ordem do arquivo e clique em **Pré-visualização**. A tabela deverá conter duas linhas. Caso haja três linhas, verifique se os cabeçalhos foram incluídos na referência. A ausência de erros de parsing não garante que os campos estejam corretamente alinhados.

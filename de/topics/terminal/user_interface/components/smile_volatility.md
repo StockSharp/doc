@@ -8,6 +8,14 @@ Das Chart zeigt sieben Kurven: die implizite Volatilität der Calls und Puts zum
 
 ![Terminal Volatilitäts-Smile 00](../../../../images/terminal-smile-of-volatility-00.png)
 
+## Vergleich zweier Linien
+
+Öffnen Sie Optionskette und Volatilitätssmile nebeneinander. Wählen Sie denselben Basiswert, Verfall und Basispreisbereich. Lassen Sie in der Legende die zwei Volatilitätskurven desselben Optionstyps sichtbar, eine auf Basis des besten Geldkurses und eine auf Basis des besten Briefkurses. Vergleichen Sie für einen Basispreis die Werte zum selben Zeitpunkt mit der Optionskette.
+
+![Implizite Volatilität der Geld- und Briefkurse von Calls für fünf Basispreise](../../../../images/terminal-volatility-bid-ask.png)
+
+Nach dem Neustart prüfen Sie getrennt die wiederhergestellten Filter und die eingehenden neue Angebote. Die gespeicherten Skalengrenzen und markierten Linien beheben nicht die Optionssprache.
+
 ## Empfohlene Inhalte
 
 [Optionsdesk](option_desk.md)

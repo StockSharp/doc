@@ -1,4 +1,4 @@
-# Debugging a DLL with Visual Studio
+# Debug a DLL in Visual Studio and Visual Studio Code
 
 Visual Studio provides a mechanism for attaching to running processes using the Visual Studio debugger. The Visual Studio debugger is described in more detail in the documentation [Attach to running processes](https://learn.microsoft.com/en-us/visualstudio/debugger/attach-to-running-processes-with-the-visual-studio-debugger?view=vs-2022). The debugging process will be demonstrated using the example of a strategy added in the section [Using DLL](../using_dll.md).
 
@@ -34,6 +34,18 @@ If the process is running under a different user account, you need to check the 
 
 > [!WARNING] 
 > When the code is stopped under the debugger, all processes inside the **Designer** program are suspended. If the program is connected to real trading, then in the case of a long stop under the debugger, disconnections will occur.
+
+## Attach from Visual Studio Code
+
+Build the library with debug symbols. Open the source for that build and place its `.pdb` file next to the DLL. In Designer, load the [strategy from the library](../using_dll.md). In the editor, choose a managed debugger configuration for attaching to a process and enter the process ID of the running Designer instance.
+
+1. Set a breakpoint on the executable line inside the order book handler and attach to the process. Verify that the debugger has loaded the symbols.
+2. Run a local backtest. On pause, check `book.Bids[0]` and `book.Asks[0]`. In the first screenshot example, the prices are 305.23 and 305.25.
+3. Step over the line with **F10**, press **F5** and compare the next snapshot. Remove the breakpoint and resume execution before detaching.
+
+For this `netcoredbg` setup on Windows, use only Latin letters and digits in the path names leading to the debugger executable. If a breakpoint remains inactive, check the process, DLL path and matching symbol file first.
+
+![Best bid and ask at a breakpoint](../../../../images/designer-debugger-depth.png)
 
 ## See Also
 

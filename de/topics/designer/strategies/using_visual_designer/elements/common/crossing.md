@@ -1,25 +1,16 @@
 # Kreuzung
 
-![Designer Kreuzung 00](../../../../../../images/designer-crossing-00.png)
+Platzieren Sie die erste Zeile auf **Oben**, die zweite auf **Nach unten**. Der Block verfolgt den Wechsel der Reihenfolge zweier vergleichbarer Werte. Auf der Ausgabe erscheint das **Flagge**-Ereignis nur bei einem Übergang.
 
-Dieses Element wird verwendet, um die Position zweier Werte relativ zueinander zu verfolgen, zum Beispiel um den Zeitpunkt der Kreuzung zweier Linien zu bestimmen.
+| Im vorherigen Vergleich | Jetzt | Ereignis |
+|---|---|---|
+| Erstes unterhalb zweites | Erstes größer oder gleich zweitem | Wahr |
+| Erstes größer oder gleich zweitem | Erstes kleiner als zweites | Falsch |
+| Erstes liegt unter dem zweiten | Erstes bleibt unter dem zweiten | Kein Ereignis |
+| Erstes ist größer oder gleich zweitem | Erstes bleibt größer oder gleich | Kegelevent |
 
-Der Vergleich erfolgt anhand der Werte an den beiden Anschlüssen **Aufwärts** und **Abwärts**.
+Wenn die erste Linie von unten her annähert und mit der zweiten übereinstimmt, ist die Aufwärtsbewegung bereits erfolgt. Weitere Entwicklung erzeugt kein neues Ereignis. Bei der Bewegung von oben hinunter muss streng unterhalb abgebaut werden, um eine Abwärtsübertragung zu erreichen. Um die Position bei jeder Aktualisierung zu überprüfen, verwenden Sie [Vergleich](comparison.md).
 
-## Eingehende Anschlüsse
+![Zwei gleitende Durchschnitte an den Eingängen des Kreuzungsblocks](../../../../../../images/designer-crossing-inputs.png)
 
-- **Aufwärts** – Werte, die einen Vergleich erlauben (zum Beispiel ein numerischer Wert, ein Indikatorwert usw.).
-- **Abwärts** – Werte, die einen Vergleich erlauben (zum Beispiel ein numerischer Wert, ein Indikatorwert usw.).
-
-## Ausgehende Anschlüsse
-
-- **Markierung** – true, wenn **Aufwärts** größer als **Abwärts** ist, andernfalls false.
-
-![Designer Kreuzung 01](../../../../../../images/designer-crossing-01.png)
-
-Ein Beispiel für die Verwendung des Blocks Crossing zur Verfolgung der Kreuzungen zweier [SMA-Indikatoren](../../../../../api/indicators/list_of_indicators/sma.md). Es werden zwei Crossing-Blöcke verwendet, und jeder gibt separat true aus, je nachdem, ob der lange SMA größer als der kurze ist oder kleiner.
-
-## Siehe auch
-
-[Wertverzögerung](delay_value.md)
-
+Siehe auch [Erstellen eines Komposit-Elements](../../composite_elements.md) und [Wertverzögerung](delay_value.md).

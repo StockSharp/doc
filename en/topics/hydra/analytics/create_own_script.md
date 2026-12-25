@@ -102,3 +102,11 @@ By implementing [IAnalyticsScript](xref:StockSharp.Algo.Analytics.IAnalyticsScri
 ## Execution Result
 
 ![hydra_analytics_chart](../../../images/hydra-analytics-chart.png)
+
+## Compare script versions across languages
+
+Click the **+** in the **Analytics** panel. In the script creation window, select the language tab and the same template. In the example **Intraday volume**, the options are available in C#, F#, and Python.
+
+![Language and template for an analytics script](../../../images/hydra-script-languages.png)
+
+Use the same instrument, interval, dates and storage drive for each variant. Check the active tab because the three instances may share a name. Compare results by time first, then sort by volume. To verify a full hour manually, add up the volumes of twelve five-minute candles. If only the Python variant fails to start, check the Python environment and whether the referenced assemblies are available.

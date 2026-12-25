@@ -1,5 +1,13 @@
 # Testes na nuvem
 
+## Antes de enviar um trabalho na nuvem
+
+Execute um teste histórico curto localmente primeiro. Ative a execução na nuvem. O caminho local e o formato de armazenamento já não determinam a fonte de dados. Faça login, insira pelo menos três caracteres, como `SBER`, no catálogo da nuvem e verifique a bolsa. Um instrumento no seu banco de dados local pode não ter dados na nuvem.
+
+Se o programa pedir que entre na conta ou confirme o instrumento, o cálculo ainda não foi enviado. Antes de confirmar, verifique as datas, os parâmetros e as condições do serviço. Consulte o estado da tarefa aceita na aba **Nuvem**.
+
+![Opção de teste histórico na nuvem na faixa de opções](../../../images/designer-cloud-toggle.png)
+
 Para testar estratégias na nuvem, é necessário encontrar primeiro todos os instrumentos de interesse. Para isso, no **Designer**, abra o painel de pesquisa de instrumentos disponíveis para teste no separador **Nuvem**:
 
 ![Testes na nuvem 01](../../../images/designer-backtest-cloud-01.png)

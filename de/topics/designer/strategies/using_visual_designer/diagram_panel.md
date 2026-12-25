@@ -1,5 +1,7 @@
 # Strategie-Designer
 
+Auf dem Canvas wählen Sie einen Block aus. Rechts öffnet sich das **Elementparameter**. Zuerst ändern Sie den Namen, um Instanzen derselben Art zu unterscheiden. Danach wählen Sie die erforderlichen Gruppen und legen deren Werte fest. Der Schalter **Erweiterte Einstellungen** öffnet eine vollständige Menge an Eigenschaften, einschließlich Anschluss- und kompositiver Elementparameter-Publikation [kompositives Element](composite_elements.md).
+
 Der Hauptprozess zum Entwerfen einer Strategie und ihrer Komponentenelemente findet im Panel **Schema** statt, indem Blöcke kombiniert und mit Linien verbunden werden. Das Panel Schema besteht aus den Panels **Elemente-Palette**, **Designer** und **Elementparameter**.
 
 ![Designer Designer-Schemata, Strategien und Komponentenelemente 00](../../../../images/designer-designer-schemes-strategies-and-component-elements-00.png)
@@ -64,4 +66,3 @@ Ausführliche Informationen zu den Eigenschaften jedes Blocks finden Sie im Absc
 ## Siehe auch
 
 [Beschreibung der Blöcke](elements.md)
-

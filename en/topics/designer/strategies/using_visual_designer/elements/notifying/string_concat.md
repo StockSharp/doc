@@ -2,26 +2,17 @@
 
 ![Designer String Concat 00](../../../../../../images/designer-string-concat-00.png)
 
-The cube concatenates several incoming values into a single text string according to
-a template with placeholders in curly braces. Each placeholder name adds an input
-socket with the same name. You can reference nested properties through dots and
-specify formatting after a colon.
+The block combines several inputs into a string using a template with placeholders in braces. Each distinct name before the first dot creates one input socket. Use dots to access nested properties and a colon to specify a format.
 
 ### Incoming sockets
-
-Incoming sockets
 
 - Created dynamically from placeholder names. Each socket accepts data of any type.
 
 ### Outgoing sockets
 
-Outgoing sockets
-
 - **Text** – the concatenated and formatted string.
 
 ### Parameters
-
-Parameters
 
 - **Template** – string concatenation and formatting template. Editing the template
   updates the list of input sockets.
@@ -35,8 +26,15 @@ Parameters
 - Template `{side} {volume} @ {trade.Price}` with sockets `side = Buy`,
   `volume = 1`, `trade.Price = 100` produces `Buy 1 @ 100`.
 
+## Two properties of one input
+
+Start with `{t.Price} × {t.Volume}`. Both references start with `t`, so the block has one input. Connect a tick to it. Add `{s}` to the template to create a second input for a prepared string. Use short names in Latin letters.
+
+If all fields are taken from one object, a [string formatter](string_format.md) will suffice. On output, compare the number with the original tick, especially if the volume is fractional.
+
+![String concatenation settings and message template](../../../../../../images/designer-message-template.png)
+
 ## Recommended content
 
 [String format](string_format.md)
 [Notification](notification.md)
-

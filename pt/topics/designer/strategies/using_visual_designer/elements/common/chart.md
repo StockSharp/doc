@@ -22,6 +22,12 @@ As linhas horizontal e vertical mostram a quantidade de eixos em cada direção.
 
 O painel [Gráfico](../../../../user_interface/components/chart.md) apresenta todos os dados recebidos nos cubos **Painel do gráfico**. Para diferentes séries de velas, tem de usar diferentes cubos **Painel do gráfico**. Nesse caso, os gráficos serão colocados uns sobre os outros, mas apenas os elementos gráficos correspondentes (série de velas, indicador, negócios, etc.) serão apresentados em cada um. O exemplo mostra que o gráfico superior apresenta velas, dois indicadores e negócios, que correspondem a quatro parâmetros de entrada do cubo superior. No gráfico inferior são mostradas apenas velas. Para mais informações sobre o painel [Gráfico](../../../../user_interface/components/chart.md), consulte a secção [Gráfico](../../../../user_interface/components/chart.md).
 
+## Como conectar a primeira série
+
+No **Painel de gráfico**, adicione uma série de velas. Conecte a saída **Velas** à entrada recém-aparecida e abra o componente **Gráfico**. Após iniciar o aplicativo, passe o mouse sobre uma vela específica. Na legenda, verifique os valores de abertura, máxima, mínima, fechamento e volume em relação [aos dados desse intervalo](../../schema_samples/display_candles_on_chart.md).
+
+![Hora, preços e volume na legenda da vela](../../../../../../images/designer-candle-legend.png)
+
 ## Conteúdo recomendado
 
 [Cruzamento](crossing.md)

@@ -18,6 +18,10 @@ The block can be used to determine when trading is conducted for multiple instru
 
 ![Designer Working time 01](../../../../../../images/designer-working-time-01.png)
 
+## Schedule boundaries
+
+To verify, set **From** to 07:05 and **To** to 07:10 UTC. Compare events at the beginning, at the end, and after the interval. Both boundaries are inclusive. During the break, when no input arrives, there is also no new logical response. Verify this by placing a breakpoint on the source [time](current_time.md).
+
 ## See Also
 
 [Is Trading Allowed](trade_allow.md)

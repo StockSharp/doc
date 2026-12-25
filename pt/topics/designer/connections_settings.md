@@ -1,5 +1,13 @@
 # Definições de ligações
 
+## Testar a conexão em uma conta de demonstração
+
+Para testar a conexão, abra a aba **Comum**, clique na seta ao lado de **Conectar** e escolha **Configurações de conexão**. Adicione **Binance**, ative **Demonstração** e selecione apenas **Futuros**. Abrir o link da conta de demonstração e ativar o modo demonstração são ações separadas. Uma fonte de dados históricos não pode testar uma conexão de negociação.
+
+Clique em **Verificar** quando os campos estiverem vazios. Abaixo do formulário, serão exibidos os nomes dos parâmetros faltantes. Insira a chave e o segredo especificamente para o ambiente de demonstração e verifique novamente. Salve os parâmetros e clique em **Conectar** separadamente. Verifique o estado no final da janela e a aparência do comando **Desconectar**. É desnecessário executar a estratégia para verificar a conexão.
+
+![Mercado de futuros da Binance selecionado no Designer](../../images/designer-demo-sections.png)
+
 1. Ao clicar na seta junto ao botão **Ligar** ![Designer Barra de ferramentas de acesso rápido 00](../../images/designer-quick-access-toolbar-00.png), aparece o botão **Definições de ligação**:
 
 ![Designer Definições de ligação 00](../../images/designer-connection-settings-00.png)

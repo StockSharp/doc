@@ -35,6 +35,10 @@
 - **Price shift** - Price shift from the last trade, determining boundaries of maximal and minimal prices for the next session.
 - **Add extra volume** - Add extra volume to the book order when registering large volume orders.
 
+## Check the trading session
+
+Find **Session state** in advanced settings. Use a recording that includes a change in session status. Compare order handling during a trading halt with the status check enabled and disabled. Repeat when trading is allowed. Keep the same quantity, price, latency and [matching rule](../user_interface/components/backtesting_settings.md). Check that the recording contains a trading status message.
+
 ## Recommended content
 
 [Chart](../user_interface/components/chart.md)

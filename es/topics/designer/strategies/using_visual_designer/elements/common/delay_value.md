@@ -19,6 +19,10 @@ Este componente se usa para retrasar la transmisión de un valor durante un núm
 
 ![Designer retraso 01](../../../../../../images/designer-delay-01.png)
 
+## ¿Cómo contar eventos?
+
+En el panel, encuentre **Retraso de señal**. Establezca el disparador en verdadero, y conecte la entrada a velas completadas. Para un retraso de 2, verifique la segunda vela. Para un retraso de 3, verifique la tercera vela. Una vez activado el disparador, un disparador persistente en verdadero puede iniciar un nuevo conteo. En el ejemplo con un retraso de 2, la próxima parada ocurre en la cuarta vela. Cuando el disparador es falso, los datos pasan, pero el conteo no comienza.
+
 ## Véase también
 
 - [Comparación](comparison.md)

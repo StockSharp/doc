@@ -23,3 +23,9 @@ To build **Candles**, the option of building candles of a larger Time Frame from
 For example, if there are candles with a Time Frame of 1 minute, you can build candles with a Time Frame of 5 minutes from them by selecting the appropriate type in the **Build from** line.
 
 **Watch [video tutorial](../videos/building_order_books.md)**
+
+## Why does the order book depth differ?
+
+Compare one moment for three **Build from** options. Saved levels are shown in the snapshots. When building only from best prices, Level 1 displays the best bid and best ask. When building from order log, the result depends on the sequence of order registrations, fills, and cancellations.
+
+After changing the source, press **Find** again. Match the best offer before the order execution and after it. If there is no volume at this level, the best price should become the next available price. For verification, save the snapshot time and the method of construction.

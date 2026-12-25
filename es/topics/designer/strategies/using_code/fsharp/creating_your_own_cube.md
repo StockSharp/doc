@@ -123,6 +123,16 @@ Para añadir el cubo resultante al diagrama, debe seleccionar el cubo creado en 
 > [!WARNING]
 > Los cubos creados con código F# no pueden usarse en estrategias creadas con código F#. Solo pueden usarse en estrategias creadas [a partir de cubos](../../using_visual_designer.md).
 
+## Distinga un evento ausente de un resultado cero
+
+Cree a partir de la plantilla un bloque `BodyF` con una entrada para velas. Declare un evento `Event<decimal>` para el resultado decimal. Conserve los atributos `[<CLIEvent>]` y `[<DiagramExternal>]` en la propiedad pública del evento. Envíe el valor absoluto de la diferencia entre el cierre y la apertura solo cuando alcance el umbral indicado.
+
+Conecte la fuente de velas de cinco minutos a la entrada `BodyF`. En las propiedades del bloque, fije `Limit` en 0,20. Coloque un punto de interrupción en la salida con ambos límites en 0,20.
+
+![Entrada de velas de BodyF con un umbral de 0,20](../../../../../images/designer-fsharp-body-limit.png)
+
+En el ejemplo con el historial de la acción de Sberbank del 1 al 6 de diciembre de 2021, el depurador se detiene. Aumente el umbral a 0,30, manteniendo las fronteras de punto de interrupción previo. El valor de 0,20 ahora está excluido de activar el evento. El siguiente bloque para él no recibe nada. Si se pasa cero, el manejador sigue siendo llamado.
+
 ## Véase también
 
 [Creación de un indicador](create_own_indicator.md)

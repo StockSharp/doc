@@ -1,60 +1,70 @@
-# ピッカー
+# 銘柄の選択
 
-[SecurityPicker](xref:StockSharp.Xaml.SecurityPicker) コンポーネントは、銘柄を検索して選択するために設計されています。単一選択と複数選択の両方をサポートします。このコンポーネントでは、銘柄の種類で銘柄リストをフィルターできます。また、[テーブル](table.md)セクションに示すように、金融情報（level1 フィールド）の表示にも使用できます。
+コードで銘柄を検索し、1つ以上を選択できるようにするため、`SecurityPicker` を追加します。Avalonia では、このコンポーネントは検索バー、フィルター、および[銘柄テーブル](table.md)を組み合わせています。
 
-![GUI 銘柄セレクター](../../../../images/gui-security-picker.png)
+![最終約定値と売買気配値が並ぶ株式一覧とその上の検索欄](../../../../images/gui-security-picker.png)
 
-[SecurityPicker](xref:StockSharp.Xaml.SecurityPicker) は次の要素で構成されます。
+スクリーンショットでは**すべて**がタイプフィルターに表示されています。`AAPL`を入力し、結果で取引所を確認してください。異なる取引所に存在する銘柄は同じシンボルを共有できます。取引所をフィルタリングするには、`ShowBoardFilter`を有効にして`BoardFilter`を設定してください。
 
-1. 銘柄のコード（または Id）を入力するためのテキストフィールド。入力すると、入力された部分文字列でリストがフィルターされます。
-2. 銘柄の種類で銘柄をフィルターするための特殊な [SecurityTypeComboBox](xref:StockSharp.Xaml.SecurityTypeComboBox) コンボボックス。
-3. 銘柄リストを表示するための [SecurityGrid](xref:StockSharp.Xaml.SecurityGrid) テーブル。
+## 行の単一選択
 
-**主なプロパティ**
-
-- [SecurityPicker.SelectionMode](xref:StockSharp.Xaml.SecurityPicker.SelectionMode) - 銘柄選択モード: 単一、複数。
-- [SecurityPicker.ShowCommonStatColumns](xref:StockSharp.Xaml.SecurityPicker.ShowCommonStatColumns) - 主な列を表示します。
-- [SecurityPicker.ShowCommonOptionColumns](xref:StockSharp.Xaml.SecurityPicker.ShowCommonOptionColumns) - オプション用の主な列を表示します。
-- [SecurityPicker.Title](xref:StockSharp.Xaml.SecurityPicker.Title) - コンポーネントの上部に表示されるタイトル。
-- [SecurityPicker.Securities](xref:StockSharp.Xaml.SecurityPicker.Securities) - 銘柄のリスト。
-- [SecurityPicker.SelectedSecurity](xref:StockSharp.Xaml.SecurityPicker.SelectedSecurity) - 選択された銘柄。
-- [SecurityPicker.SelectedSecurities](xref:StockSharp.Xaml.SecurityPicker.SelectedSecurities) - 選択された銘柄のリスト。
-- [SecurityPicker.FilteredSecurities](xref:StockSharp.Xaml.SecurityPicker.FilteredSecurities) - フィルターされた銘柄のリスト。
-- [SecurityPicker.ExcludeSecurities](xref:StockSharp.Xaml.SecurityPicker.ExcludeSecurities) - 非表示の銘柄のリスト。
-- [SecurityPicker.SelectedType](xref:StockSharp.Xaml.SecurityPicker.SelectedType) - 選択された銘柄の種類。
-- [SecurityPicker.SecurityProvider](xref:StockSharp.Xaml.SecurityPicker.SecurityProvider) - 銘柄に関する情報のプロバイダー。
-- [SecurityPicker.MarketDataProvider](xref:StockSharp.Xaml.SecurityPicker.MarketDataProvider) - マーケットデータのプロバイダー。
-
-以下は、*Samples\/InteractiveBrokers\/SampleIB* の例から取得した使用例のコードスニペットです。
+`None` モードでは、複数選択が無効です。ユーザーは依然として1つの銘柄を選択できます。`ShowCommonStatColumns` パラメータは、最後の取引および最良取引の列も表示します。
 
 ```xaml
-<Window x:Class="Sample.SecuritiesWindow"
-	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-	xmlns:loc="clr-namespace:StockSharp.Localization;assembly=StockSharp.Localization"
-	xmlns:xaml="http://schemas.stocksharp.com/xaml"
-	Title="{x:Static loc:LocalizedStrings.Securities}" Height="415" Width="1081">
-	<Grid>
-		<Grid.RowDefinitions>
-			<RowDefinition Height="*" />
-			<RowDefinition Height="Auto" />
-		</Grid.RowDefinitions>
-		<xaml:SecurityPicker x:Name="SecurityPicker" x:FieldModifier="public" SecuritySelected="SecurityPicker_OnSecuritySelected" ShowCommonStatColumns="True" />
-	</Grid>
-</Window>
-	  	
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="using:StockSharp.Xaml"
+             x:Class="Guide.InstrumentPicker">
+    <DockPanel>
+        <TextBlock x:Name="CurrentCode" DockPanel.Dock="Bottom" />
+        <ui:SecurityPicker x:Name="Picker" SelectionMode="None"
+                           ShowTypeFilter="True" ShowCommonStatColumns="True" />
+    </DockPanel>
+</UserControl>
 ```
+
+1つの`SetSecurities`呼び出しで準備リストを渡します。ユーザーが行を選択したとき、`SecuritySelected`ハンドラがテーブルの下に識別子を表示します。選択が削除されたとき、ラベルをクリアします。
+
 ```cs
-private void ConnectClick(object sender, RoutedEventArgs e)
+using System;
+using System.Collections.Generic;
+using Avalonia.Controls;
+using StockSharp.BusinessEntities;
+
+namespace Guide;
+
+public partial class InstrumentPicker : UserControl, IDisposable
 {
-	......................................
-	_connector.SecurityReceived += (sub, security) => _securitiesWindow.SecurityPicker.Securities.Add(security);
-	_securitiesWindow.SecurityPicker.MarketDataProvider = _connector;
-	......................................
-}
-private void SecurityPicker_OnSecuritySelected(Security security)
-{
-	NewStopOrder.IsEnabled = NewOrder.IsEnabled =
-	Level1.IsEnabled = Depth.IsEnabled = security != null;
+    public InstrumentPicker()
+    {
+        InitializeComponent();
+        Picker.SecuritySelected += OnSelected;
+    }
+
+    public Security Selected => Picker.SelectedSecurity;
+
+    public void LoadInstruments(IEnumerable<Security> instruments)
+        => Picker.SetSecurities(instruments);
+
+    private void OnSelected(Security instrument)
+        => CurrentCode.Text = instrument?.Id ?? string.Empty;
+
+    public void Dispose()
+    {
+        Picker.SecuritySelected -= OnSelected;
+        Picker.Dispose();
+    }
 }
 ```
+
+ビューを永続的に閉じた場合、`Dispose` を呼び出してください。現在の選択を取得するには `Picker.SelectedSecurity` を読み取ります。コードでプロパティを割り当てると、ユーザーによる選択に対するハンドラがスキップされる可能性があります。
+
+## リストの検索と更新
+
+- `SearchText` は検索クエリを設定し、`SecurityTypeFilter` は銘柄の種類を設定する。`FilteredSecurities` には、両方のフィルタに一致する行が含まれる。
+- 複数の行を選択するには、`SelectionMode="Row"` を設定し、`SelectedSecurities` を読み取る。複数のセルを選択する機能は `Cell` モードで利用可能。
+- `AddSecurity` および `RemoveSecurity` は、銘柄リストを個々に変更します。特定の銘柄を結果から除外するには、`ExcludeSecurities` を使用します。
+- アプリケーションが参照データを管理している場合、`SecurityProvider` を割り当てることができます。市場価格は別途 `MarketDataProvider` によって処理されます。アプリケーションが既に受信したデータを表示するには `ProcessLevel1` を使用します。
+- `ShowCommonOptionColumns` は、ストライクとボラティリティを含むオプションフィールドを表示します。ネストされたテーブルにアクセスするには `UnderlyingGrid` を使用します。
+
+WPFの場合、[SecurityPicker](xref:StockSharp.Xaml.SecurityPicker)に銘柄を読み込む例は `Samples/01_Basic/01_ConnectAndDownloadInstruments` にあります。

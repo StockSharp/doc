@@ -257,6 +257,24 @@ O Terminal está compilado com automatização e o catálogo é como no exemplo 
 7. `ui_screenshot` com o mesmo `node`: o caminho para o ficheiro com a captura do editor, para o mostrar ao utilizador.
 8. `ui_release_application`: o Terminal fecha-se.
 
+## Verifique o resultado na interface do usuário
+
+Para uma cópia de teste já aberta, passe para `ui_attach_application` o arquivo contendo o endereço gravado por essa cópia. Salve o nome retornado como `instance`. Se você alterou as estratégias ou reopenou o painel, encontre novamente o elemento por meio de `ui_find`. Antes da comparação, certifique-se de que está lendo a aba correta.
+
+### Designer — de uma vela para um sinal
+
+1. Abra o diagrama com duas médias. Encontre o editor de diagrama por meio de `ui_find`. Utilize seu endereço em `ui_diagram_nodes` e `ui_diagram_connections`.
+2. Na lista de blocos, encontre o bloco de origem para as velas. Verifique quais conexões partem dele. No exemplo, uma vai para o gráfico e duas outras vão para médias com períodos diferentes.
+3. Rastreie ambas as trajetórias até que se intersectem. As saídas das médias móveis deverão chegar a **inputs diferentes** do mesmo bloco. No diagrama verificado há 16 blocos e 22 conexões. Os números para outra estratégia poderão ser diferentes. As viradas da linha não aumentam o número de conexões.
+
+### Shell — o contador no painel de estratégia
+
+No exemplo do [painel personalizado](../shell/create_strategy_panel.md), o contador possui um identificador `LessonTrades`. Após parar o cálculo, leia `state.text.value` por meio de `ui_snapshot`. Utilizando `ui_grid_rows`, localize a linha pelo nome e pelo instrumento da mesma instância e compare `TradesCount`. No cálculo do tutorial, ambos os valores são iguais a 564. Crie uma nova instância e verifique que exibe 0 antes de iniciar o cálculo. A estratégia padrão pode não incluir tal painel.
+
+### Hydra e Terminal — uma vela na tabela e no gráfico
+
+Selecione uma vela fechada pelo horário de abertura. Certifique-se de que o instrumento, o intervalo e a zona horária estejam alinhados. Verifique os quatro preços e o volume. Ordenar a tabela por volume alterará o número da linha, mas o horário de abertura permanecerá inalterado. Para o livro de ofertas atual, registre o horário de cada leitura. Enquanto uma captura está sendo feita, o melhor preço ou volume pode já ter mudado.
+
 ## Ver também
 
 [Ligação de agentes de IA (MCP)](../mcp.md)

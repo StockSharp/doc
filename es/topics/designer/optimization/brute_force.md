@@ -17,11 +17,19 @@ El ejemplo prueba dos valores para cada uno de los dos períodos de SMA. El pane
 
 ## Tabla de parámetros y botones del panel
 
-En la tabla de parámetros, cada fila muestra cuántos valores da con los valores **De**, **Hasta** y **Paso** indicados (columna **Conteo**) y qué está mal en ella (columna **Error**), por ejemplo, un paso con el que la iteración no llega al límite superior. Debajo de la tabla se indica cuántas ejecuciones dará la iteración de todos los parámetros juntos y el primer error, si lo hay.
+En la tabla de parámetros, cada fila muestra cuántos valores produce dado el especificado **De**, **Hasta** y **Paso** (columna **Conteo**), y qué error contiene la fila (columna **Error**) — por ejemplo, un paso nulo. Debajo de la tabla, indica cuántos ensayos históricos generará la combinación completa de parámetros y el primer error, si lo hay.
 
 Los botones **Inicio**, **Detener** y **Reiniciar** están directamente en el panel del optimizador y, debajo de ellos, está la barra de progreso de la ejecución actual. En la tabla de resultados hay una columna **Instrumento**, con el instrumento en el que se realizó la ejecución.
 
 ![Designer Optimización 04](../../../images/designer-optimization-04.png)
+
+## Verificación de nueve combinaciones
+
+Habilite los períodos de media móvil rápida y lenta. Establezca los valores en 5, 10, 15 y 20, 25, 30 respectivamente. Esto da como resultado 3 × 3 = 9 pares. Deje todos los demás parámetros, instrumento y historial sin cambios.
+
+Después de la finalización, ordene la tabla por beneficio neto. Repita una fila como un ensayo histórico regular. Para `SBER@MICEX` el 1 de abril de 2025, con periodos 15 y 30, se realizó una compra a 305,28. El precio final de 305,64 con una posición de +1 produce 0,36. El máximo de 0,51 corresponde a otro momento.
+
+![Curvas de beneficio para combinaciones de dos periodos](../../../images/designer-optimization-results.png)
 
 ## Véase también
 

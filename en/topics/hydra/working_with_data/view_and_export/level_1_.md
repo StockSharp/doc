@@ -9,3 +9,5 @@ The **Fields** list sets which Level 1 values are shown in the table and include
 ![hydra export security change selected](../../../../images/hydra-export-security-change-selected.png)
 
 The received values can be [exported to the required format](../export_data.md).
+
+If some fields are empty, compare consecutive messages. In one line, only the best bid may update, and after several seconds, only the best ask may update. An empty update field does not mean zero price. Leave the price, volume, and time for each side to be verified.

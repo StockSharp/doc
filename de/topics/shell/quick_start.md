@@ -1,22 +1,27 @@
 # Schnellstart
 
-[Shell](../shell.md) ist Quellcode in [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)), den man in Visual Studio, Rider oder einer beliebigen anderen Umgebung öffnet und wie eine gewöhnliche Anwendung startet:
-
-```
-dotnet run --project Shell.Avalonia/Shell.Avalonia/Shell.Avalonia.csproj
-```
-
-Eine Vorbereitung ist nicht nötig: Das Projekt startet so, wie es ist, und arbeitet sofort mit den Strategien, die zum Lieferumfang gehören.
+Starten Sie die installierte Anwendung oder [bauen Sie Shell aus Quellcode](installing_shell.md). Für den ersten Rücktest sind lokale Historie und eine Strategie aus der Verteilung ausreichend.
 
 ## Hauptfenster
 
-Nach dem Start öffnet sich ein Fenster der folgenden Art:
+Über die Registerkarten oben wechseln Sie zwischen [Allgemein](user_interface/common.md), [Echtzeit](user_interface/real_time.md) und [Emulation](user_interface/emulation.md). Unten unter [Protokolle](user_interface/log.md) sehen Sie die Meldungen der Strategie.
 
-![Shell Schnellstart 01](../../images/shell-quick-start-01.png)
-
-Links befindet sich die Liste der Arbeitsbereiche, zwischen denen die Anwendung umschaltet. Oben ist die Befehlsleiste: die Schaltfläche für die Verbindungseinstellungen, die Schaltfläche **Verbinden** und das Speichern der aktuellen Anordnung der Panels. Unten ist die Statusleiste mit dem aktuellen Zustand der Verbindung.
+![Strategieliste, Einstellungen der gewählten Instanz und Ergebnisbereich](../../images/shell-run-workspace.png)
 
 Alles, was Shell schreibt — Verbindungseinstellungen, Fensteranordnung, die Liste der Strategien, importierte Designer-Schemata und der lokale Kursspeicher —, liegt im Ordner `Data` neben der ausführbaren Datei.
+
+## Eine Strategie an historischen Daten ausführen
+
+1. Öffnen Sie **Emulation** und klicken Sie auf das grüne **+** im oberen Panel.
+2. Wählen Sie **SMA-Strategie** aus und klicken Sie auf **OK**. Jede Auswahl fügt eine separate Instanz hinzu.
+
+![Shell-Vorlagen mit ausgewähltem C# und Strategy.cs](../../images/shell-code-templates.png)
+
+3. Klicken Sie auf das Schraubenschlüssel-Symbol in der neuen Strategiezeile. Im **Einstellungen**-Panel öffnen Sie **Parameter**. Prüfen Sie das Instrument, das `backtest`-Portfolio, das Volumen, den Kerzenintervall und die Perioden der gleitenden Durchschnitte.
+4. Auf der **Historie**-Registerkarte geben Sie den Zeitraum, den Ordner und das Format für die gespeicherten Daten an. Keinen Zurück zur Strategiezeile und klicken Sie auf das grüne Dreieck links.
+5. Warten Sie auf das Abschließen der Berechnung. Auf der rechten Seite öffnen Sie **Eigene Trades** und überprüfen Sie die erste Operation mit dem Label auf dem Diagramm. Wenn die Liste leer ist, prüfen Sie die [Verfügbarkeit der Historie](user_interface/emulation.md).
+
+Um Ihr eigenes Logik zu testen, [wählen Sie einen Codevorlage und starten Sie den Debugger](create_strategy.md).
 
 ## Verbindung
 
@@ -32,23 +37,7 @@ Nach dem Verbinden erscheinen auf der Registerkarte [Allgemein](user_interface/c
 
 Wechseln Sie zur Registerkarte [Echtzeit](user_interface/real_time.md).
 
-![Shell Schnellstart 03](../../images/shell-quick-start-03.png)
-
-Klicken Sie auf **Hinzufügen** und wählen Sie im geöffneten Fenster eine Strategie aus.
-
-![Auswahl einer Strategie in Shell](../../images/shell-add-strategy-00.png)
-
-Die Strategie erscheint in der Tabelle **Strategien**, und ihre Parameter erscheinen links im Panel **Strategie**. Füllen Sie **Instrument**, **Portfolio**, Volumen und die Parameter der Strategie selbst aus und klicken Sie dann auf **Start**.
-
-Solange keine Verbindung besteht, sind die Schaltflächen zum Hinzufügen und Starten in diesem Bereich nicht verfügbar — darauf weist der Hinweis unter der Tabelle hin.
-
-## Strategie auf historischen Daten
-
-Dasselbe auf der Registerkarte [Emulation](user_interface/emulation.md) startet die Strategie nicht im Handel, sondern auf historischen Daten.
-
-![Shell Schnellstart 05](../../images/shell-quick-start-05.png)
-
-Eine Verbindung ist dafür nicht nötig: Jeder Durchlauf liest die Historie über einen eigenen Emulationskonnektor von der Festplatte.
+Beim ersten Start verwenden Sie das Demo-Konto. Fügen Sie eine Strategie über **+** hinzu, wählen Sie das Instrument und das Portfolio für diese spezifische Verbindung. Überprüfen Sie offene Orders und Position. Führen Sie nur die benötigte Zeile aus. Die Shutdown-Prozedur und die Kontoabgleichung werden in der [Echtzeit](user_interface/real_time.md) -Sektion beschrieben.
 
 ## Siehe auch
 

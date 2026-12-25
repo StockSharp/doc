@@ -1,181 +1,71 @@
-# Gráfico de posición
+# Gráfico de posiciones en opciones
 
-El componente gráfico [OptionPositionChart](xref:StockSharp.Xaml.Charting.OptionPositionChart) es un gráfico que muestra la posición y las "griegas" de opciones relacionadas con el activo subyacente.
+El `OptionPositionChart` en Avalonia muestra cómo cambia una métrica de posición seleccionada en función de los precios del activo subyacente. El eje horizontal representa el precio del activo subyacente, y el eje vertical representa el valor calculado. Dos líneas permiten comparar la valuación actual con la valuación en la fecha de vencimiento.
 
-A continuación se muestra el ejemplo SampleOptionQuoting, en el que se usa este gráfico. El código fuente del ejemplo se encuentra en la carpeta *Samples\/06\_Strategies\/09\_LiveOptionsQuoting*.
+![Valor actual en azul y al vencimiento en naranja para precios del subyacente de 150 a 210](../../../../images/option-volatility-smile.png)
 
-![Captura de Gráfico de posición](../../../../images/option-volatility-smile.png)
+La captura de pantalla utiliza datos de ejemplo. En `180` la curva azul pasa por `−4,5` y la curva naranja por `−8`. La leyenda muestra los valores en el borde derecho del gráfico, donde el precio subyacente es `210`. Este ejemplo grafica valores precalculados. Para calcularlos para un portafolio, use un modelo de posición.
 
-## Ejemplo SampleOptionQuoting
+## Reproducir el gráfico de la captura
 
-1. En el código XAML, agregue el elemento [OptionPositionChart](xref:StockSharp.Xaml.Charting.OptionPositionChart) y asígnele el nombre **PosChart**.
+Agregue un componente del espacio de nombres `StockSharp.Xaml.Charting.Specialized`. La propiedad `ShowExpiration` habilita la segunda línea.
 
-   ```xaml
-   <Window x:Class="OptionCalculator.MainWindow"
-           xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-           xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-           xmlns:loc="clr-namespace:StockSharp.Localization;assembly=StockSharp.Localization"
-           xmlns:xaml="http://schemas.stocksharp.com/xaml"
-           Title="{x:Static loc:LocalizedStrings.XamlStr396}" Height="400" Width="1030">
-       <Grid Margin="5,5,5,5">
+```xaml
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:charts="using:StockSharp.Xaml.Charting.Specialized"
+             x:Class="Guide.OptionView">
+    <charts:OptionPositionChart x:Name="PositionChart" ShowExpiration="True" />
+</UserControl>
+```
 
-   	    .........................................................
+Para cada precio, complete el `OptionPositionValuePoint`. En el constructor, se pasan el precio, el valor actual y el valor en la fecha de vencimiento. El método `SetValues` reemplaza los puntos anteriores y selecciona una escala para el rango completo.
 
-   	    <xaml:OptionPositionChart x:Name="PosChart" Grid.Row="7" Grid.Column="0" Grid.ColumnSpan="6" />
-   	</Grid>
-   </Window>
+```cs
+using System;
+using System.Collections.Generic;
+using Avalonia.Controls;
+using StockSharp.Algo.Derivatives;
+using StockSharp.Xaml.Charting.Specialized;
 
-   ```
+namespace Guide;
 
-2. En el código C#, cree una conexión y suscríbase a los eventos necesarios.
+public partial class OptionView : UserControl
+{
+    public OptionView()
+    {
+        InitializeComponent();
+        var points = new List<OptionPositionValuePoint>();
 
-   ```cs
-   ...
-   public readonly Connector Connector = new Connector();
-   ...
-   // suscribirse al evento de conexión correcta
-   Connector.Connected += () =>
-   {
-   	// actualizar etiquetas de la GUI
-   	this.GuiAsync(() => ChangeConnectStatus(true));
-   };
-   // suscribirse al evento de desconexión
-   Connector.Disconnected += () =>
-   {
-   	// actualizar etiquetas de la GUI
-   	this.GuiAsync(() => ChangeConnectStatus(false));
-   };
-   // suscribirse al evento de error de conexión
-   Connector.ConnectionError += error => this.GuiAsync(() =>
-   {
-   	// actualizar etiquetas de la GUI
-   	ChangeConnectStatus(false);
-   	MessageBox.Show(this, error.ToString(), LocalizedStrings.ErrorConnection);
-   });
-   // llenar la lista de activos subyacentes
-   Connector.SecurityReceived += (sub, security) =>
-   {
-   	if (security.Type == SecurityTypes.Future)
-   		_assets.Add(security);
-   };
-   Connector.Level1Received += (sub, security) =>
-   {
-   	if (_model.UnderlyingAsset == security || _model.UnderlyingAsset.Id == security.UnderlyingSecurityId)
-   		_isDirty = true;
-   };
-   // suscribirse a precios tick y actualizar el precio del activo
-   Connector.TickTradeReceived += (sub, trade) =>
-   {
-   	if (_model.UnderlyingAsset == trade.Security || _model.UnderlyingAsset.Id == trade.Security.UnderlyingSecurityId)
-   		_isDirty = true;
-   };
-   Connector.NewPosition += position => this.GuiAsync(() =>
-   {
-   	var asset = SelectedAsset;
-   	if (asset == null)
-   		return;
-   	var assetPos = position.Security == asset;
-   	var newPos = position.Security.UnderlyingSecurityId == asset.Id;
-   	if (!assetPos && !newPos)
-   		return;
-   	RefreshChart();
-   });
-   Connector.PositionChanged += position => this.GuiAsync(() =>
-   {
-   	if ((PosChart.AssetPosition != null && PosChart.AssetPosition == position) || PosChart.Positions.Cache.Contains(position))
-   		RefreshChart();
-   });
-   try
-   {
-   	if (File.Exists(_settingsFile))
-   		Connector.Load(new JsonSerializer<SettingsStorage>().Deserialize(_settingsFile));
-   }
-   ...
-   ```
+        for (decimal price = 150; price <= 210; price += 2)
+        {
+            var distance = price - 180m;
+            var current = distance * distance / 26m - 4.5m;
+            var atExpiry = Math.Abs(distance) - 8m;
+            points.Add(new OptionPositionValuePoint(price, current, atExpiry));
+        }
 
-3. Al conectar, establezca la configuración inicial del control:
+        PositionChart.SetValues(points);
+    }
 
-   1. Restablecer el modelo del control [OptionPositionChart.Model](xref:StockSharp.Xaml.Charting.OptionPositionChart.Model);
-   2. Redibujar el gráfico con los valores iniciales [OptionPositionChart.Refresh](xref:StockSharp.Xaml.Charting.OptionPositionChart.Refresh(System.Nullable{System.Decimal},System.Nullable{System.DateTimeOffset},System.Nullable{System.DateTimeOffset}))**(**assetPrice [System.Nullable\<System.Decimal\>](xref:System.Nullable`1), currentTime [System.Nullable\<System.DateTimeOffset\>](xref:System.Nullable`1), expiryDate [System.Nullable\<System.DateTimeOffset\>](xref:System.Nullable`1) **)**;
-   3. Especificar el proveedor de mensajes para datos de mercado e instrumentos.
+    public void ShowDelta(BasketBlackScholes model, decimal assetPrice,
+        DateTime currentTimeUtc, DateTime expirationUtc)
+    {
+        PositionChart.Model = model;
+        PositionChart.ChartParam = BlackScholesGreeks.Delta;
+        PositionChart.Refresh(assetPrice, currentTimeUtc, expirationUtc);
+    }
+}
+```
 
-   ```cs
-   private void ConnectClick(object sender, RoutedEventArgs e)
-   {
-   	if (!_isConnected)
-   	{
-   		ConnectBtn.IsEnabled = false;
-   ...
-   		PosChart.Model = null;
-   ...
-   		PosChart.MarketDataProvider = Connector;
-   		PosChart.SecurityProvider = Connector;
-   		PosChart.PositionProvider = Connector;
-   		Connector.Connect();
-   	}
-   	else
-   		Connector.Disconnect();
-   }
-   ```
+## Cálculo con un modelo de valoración
 
-4. Al recibir instrumentos, agregamos los activos subyacentes a la lista.
+Para representar el delta, pase un modelo de portafolio configurado [modelo de cartera de opciones](xref:StockSharp.Algo.Derivatives.BasketBlackScholes), un precio subyacente positivo y dos marcas de tiempo UTC a `ShowDelta`. El instrumento subyacente debe tener un tamaño de tick positivo. `Refresh` utiliza ese incremento para representar puntos desde el 80% hasta el 120% del precio proporcionado. Sin un modelo, el método no recalcula los valores.
 
-   ```cs
-   Connector.SecurityReceived += (sub, security) =>
-   {
-   	if (security.Type == SecurityTypes.Future)
-   		_assets.Add(security);
-   };
-   ```
+- `ChartParam` define lo que se muestra en el eje vertical. Las opciones disponibles son premium, delta, gamma, theta, vega y rho. El cálculo de volatilidad requiere premium, por lo que el valor `IV` no está disponible aquí.
+- `ShowSeparated = true` grafica una serie separada para cada modelo en `Model.InnerModels`. Use `false` para mostrar la posición combinada.
+- Después de que cambien los precios, los parámetros del modelo o la composición de la posición, llame nuevamente a `Refresh` con datos actualizados. Para marcar el precio en un gráfico ya construido, use `UpdateAssetPriceAnnotation`.
 
-5. Al cambiar el Level1 del instrumento subyacente o de las opciones, así como al obtener una nueva operación, establecemos la bandera \_isDirty. Esto permite llamar al método RefreshChart (ver más abajo) en el evento del temporizador (el código se omite) para redibujar el gráfico. Así controlamos la frecuencia de redibujo.
+El ejemplo de WPF en `Samples/06_Strategies/09_LiveOptionsQuoting` muestra el [gráfico de posición](xref:StockSharp.Xaml.Charting.OptionPositionChart) y otro gráfico para la sonrisa de volatilidad.
 
-   ```cs
-   Connector.Level1Received += (sub, security) =>
-   {
-   	if (_model.UnderlyingAsset == security || _model.UnderlyingAsset.Id == security.UnderlyingSecurityId)
-   		_isDirty = true;
-   };
-   Connector.TickTradeReceived += (sub, trade) =>
-   {
-   	if (_model.UnderlyingAsset == trade.Security || _model.UnderlyingAsset.Id == trade.Security.UnderlyingSecurityId)
-   		_isDirty = true;
-   };
-   ```
-
-6. En el manejador del evento de aparición de una nueva posición, llamamos a `RefreshChart` para redibujar el gráfico.
-
-   ```cs
-   Connector.NewPosition += position => this.GuiAsync(() =>
-   {
-   	var asset = SelectedAsset;
-   	if (asset == null)
-   		return;
-   	var assetPos = position.Security == asset;
-   	var newPos = position.Security.UnderlyingSecurityId == asset.Id;
-   	if (!assetPos && !newPos)
-   		return;
-   	RefreshChart();
-   });
-   Connector.PositionChanged += position => this.GuiAsync(() =>
-   {
-   	if ((PosChart.AssetPosition != null && PosChart.AssetPosition == position) || PosChart.Positions.Cache.Contains(position))
-   		RefreshChart();
-   });
-   ```
-
-7. Este método redibuja el gráfico:
-
-   ```cs
-   private void RefreshChart()
-   {
-   	var asset = SelectedAsset;
-   	var trade = asset.LastTrade;
-   	if (trade != null)
-   		PosChart.Refresh(trade.Price);
-   }
-   ```
-
-## Contenido recomendado
-
-[Negociación de volatilidad](../../options/volatility_trading.md)
+Véase también [cotización de volatilidad](../../options/volatility_trading.md).

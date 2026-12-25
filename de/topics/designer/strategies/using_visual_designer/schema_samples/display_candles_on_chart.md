@@ -10,7 +10,10 @@ Für den Würfel [Chart](../elements/common/chart.md) wurde ein grafisches Eleme
 
 Nach dem Hinzufügen der erforderlichen grafischen Elemente zum Chart-Panel wird die Verbindung zwischen den Elementen [Kerzen](../elements/data_sources/candles.md) und [Chart](../elements/common/chart.md) hinzugefügt. Über diese Verbindung werden die erstellten Kerzen zur Ausgabe an den Chart übergeben.
 
+## Intervallprüfung
+
+Um eine Fünf-Minuten-Kerze nachzubilden, nehmen Sie ab dem Intervallbeginn fünf aufeinanderfolgende Ein-Minuten-Kerzen. Verwenden Sie die Eröffnung der ersten, den Schluss der letzten sowie das Hoch und Tief des gesamten Intervalls. Addieren Sie die Volumina. Prüfen Sie bei Abweichungen Zeitzone, Eröffnungszeit und Status der [Kerze](../elements/data_sources/candles.md).
+
 ## Empfohlene Inhalte
 
 [Besten Preis für ein Instrument abrufen](get_best_price_for_instrument.md)
-

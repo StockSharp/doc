@@ -7,6 +7,14 @@ O Designer permite importar qualquer tipo de dados: estratégias, blocos e indic
 
 ![Designer Importar estratégias 00](../../../images/designer-import-strategies-00.png)
 
-Se já existirem dados com o mesmo nome, será apresentada uma janela a oferecer a opção de substituir ou adicionar com outro nome:
+Quando os nomes coincidirem, o Designer sugerirá a seleção de uma ação.
 
 ![Designer Importar estratégias 01](../../../images/designer-import-strategies-01.png)
+
+## Reimportar o mesmo diagrama
+
+Para preservar ambas as opções, selecione **Adicionar**. No campo agora disponível, especifique um nome diferente e confirme a importação. Use **Substituir** quando precisar substituir uma opção existente.
+
+Verifique a árvore **Esquemas**. Por exemplo, após reimportar um esquema independente com um bloco personalizado, apareceram duas estratégias e um bloco comum. Tenha isso em mente antes de editar seu código-fonte.
+
+Abra ambos os diagramas e verifique a conexão com a entrada do bloco. Defina um ponto de interrupção na saída e execute um teste histórico. Se a estratégia carregar sem produzir nenhum valor, verifique o instrumento, a faixa de datas e o caminho dos dados históricos.

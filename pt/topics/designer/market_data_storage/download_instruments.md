@@ -6,6 +6,14 @@ Ao clicar no botão **Transferir instrumentos** ![Transferir instrumentos](../..
 
 Ao clicar no botão **Adicionar ligação**, abre-se a janela [Definições de ligações](../connections_settings.md).
 
+## Verifique se os detalhes do instrumento foram salvos
+
+Em **Dados de mercado**, selecione a conexão e defina o código do instrumento, por exemplo `BTCUSDT`. Verifique o diagrama e a bolsa de negociação. Para um par de spot no exemplo, `BTCUSDT@BNB` é usado. Salve o instrumento encontrado e registre o passo de preço, passo e volume mínimo.
+
+Desconecte a fonte de dados, reabra o aplicativo com a conexão automática desabilitada e localize o ID completo do instrumento na lista local. Uma segunda busca pode não retornar novas entradas se o instrumento já estiver na lista.
+
+![Ativos encontrados pela conexão](../../../images/designer-lookup-result.png)
+
 ## Consulte também
 
 [Criar instrumento](create_instrument.md)

@@ -32,6 +32,14 @@ As definições da emulação abrem-se com o botão **Emulador** do separador **
 
 O período de teste, o instrumento, o armazenamento de dados de mercado e o seu formato definem-se no próprio separador **Backtest** ([Interface](../../backtesting/user_interface.md)), e os parâmetros do esquema, no painel **Parâmetros de estratégia**, junto à margem direita do separador da estratégia.
 
+## Testar como as configurações afetam as execuções de ordem
+
+Use um registro curto de ticks e uma ordem limite. Compare duas execuções com latência zero, a primeira com o **Corresponder ao tocar** desativado e depois ativado. Compare o tempo do primeiro negócio de mercado qualificado com o tempo de registro da ordem.
+
+No terceiro teste histórico, mantenha a caixa de seleção ativada e adicione três segundos ao atraso. No exemplo, o preço consegue atingir o limite antes do registro. Esse contato não pode executar uma ordem que ainda não existe no simulador.
+
+![Ordem limitada na tabela do teste histórico](../../../../images/designer-order-touch.png)
+
 ## Conteúdo recomendado
 
 [Gráfico](chart.md)

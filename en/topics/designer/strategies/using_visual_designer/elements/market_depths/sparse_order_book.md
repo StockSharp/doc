@@ -18,6 +18,14 @@ The cube fills gaps on both sides of the order book and between the best bid and
 
 - **Price range** – the step between inserted levels, in price units.
 
+## Distinguish an empty price level from an order
+
+Compare the same snapshot at intervals of 0.01 and 0.02. The added rows have zero volume. To read the actual best prices in such a table, find the first non-zero volume on each side. For spread calculation based on original orders, use the order book before inserting empty levels.
+
+![Step for inserting missing price levels](../../../../../../images/designer-sparse-depth.png)
+
 ## Recommended content
 
 [IV book](../options/iv_book.md)
+
+[Truncated order book](truncated_order_book.md)

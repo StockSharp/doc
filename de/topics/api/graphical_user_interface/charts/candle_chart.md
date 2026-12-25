@@ -1,266 +1,168 @@
 # Kerzendiagramm
 
-[Chart](xref:StockSharp.Xaml.Charting.Chart) ist eine grafische Komponente zum Erstellen von Börsendiagrammen: Kerzen, Indikatoren sowie Order- und Trade-Marker in Diagrammen.
+Fügen Sie in Avalonia ein `ChartPanel` hinzu, erstellen Sie einen Kursbereich und weisen Sie ihm eine Kerzenreihe zu. Die Daten können aus einem Speicher oder über einen Konnektor stammen. In beiden Fällen entspricht jede Kerze einem Zeitpunkt im Diagramm.
 
-Unten sehen Sie ein Beispiel für den Aufbau eines Diagramms mit der Komponente [Chart](xref:StockSharp.Xaml.Charting.Chart). Das Beispiel basiert auf Samples/02_Candles/01_Realtime mit einigen Änderungen.
+![Fünf-Minuten-Kerzen für AAPL mit Legende und Werkzeugleiste links](../../../../images/gui-chart-sample.png)
 
-![Kerzendiagramm Bildschirmfoto](../../../../images/gui-chart-sample.png)
+In dem Screenshot zeigt `m5` einen Zeitraum von fünf Minuten an. In der Legende stehen `O`, `H`, `L` und `C` für Offen, Hoch, Tief und Schluss. `Vol` ist das Volumen für diesen Zeitraum. Panel und Abonnement müssen den gleichen Zeitraum verwenden.
 
-## Beispiel für den Aufbau eines Diagramms mit Chart
+## Diagrammbereich in Avalonia
 
-1. In XAML erstellen wir ein Fenster und fügen die grafische Komponente [Chart](xref:StockSharp.Xaml.Charting.Chart) hinzu. Wir weisen der Komponente den Namen **Chart** zu. Beachten Sie, dass beim Erstellen des Fensters der Namespace *http:\/\/schemas.stocksharp.com\/xaml* hinzugefügt werden muss.
+Im Projekt mit StockSharp-Komponenten und [Avalonia-Thema](../themes_light_and_dark.md) erstellen Sie `CandleView.axaml`. Der Parameter `x:Name` ermöglicht den Zugriff auf das Panel im View-Code.
 
-   ```xaml
-   <Window x:Class="SampleCandles.ChartWindow"
-           xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-           xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-           xmlns:charting="http://schemas.stocksharp.com/xaml"
-           Title="ChartWindow" Height="300" Width="300">
-      <charting:Chart x:Name="Chart" x:FieldModifier="public" />
-   </Window>
-   ```
+```xaml
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:charts="using:StockSharp.Xaml.Charting.Controls"
+             x:Class="Guide.CandleView">
+    <charts:ChartPanel x:Name="PricePanel" />
+</UserControl>
+```
 
-2. Im Code des Hauptfensters deklarieren wir Variablen für Diagrammbereiche, Diagrammelemente, Indikatoren und Abonnements.
+## Kerzen und gleitender Durchschnitt
 
-   ```cs
-   private readonly Dictionary<Subscription, ChartWindow> _chartWindows = new Dictionary<Subscription, ChartWindow>();
-   private readonly Connector _connector = new Connector();
-   private readonly LogManager _logManager;
-   private ChartArea _candlesArea;
-   private ChartArea _indicatorsArea;
-   private ChartIndicatorElement _smaChartElement;
-   private ChartIndicatorElement _macdChartElement;
-   private ChartCandleElement _candlesElem;
-   private SimpleMovingAverage _sma;
-   private MovingAverageConvergenceDivergence _macd;
-   ```
-
-3. Im **Click**-Ereignishandler der Schaltfläche **Verbinden** abonnieren wir neben den Connector-Ereignissen und dem Aufruf der Methode [IConnector.Connect](xref:StockSharp.BusinessEntities.IConnector.Connect) auch das Ereignis [Connector.CandleReceived](xref:StockSharp.Algo.Connector.CandleReceived). In diesem Ereignishandler wird das Diagramm gezeichnet, wenn eine neue Kerze empfangen wird.
-
-   ```cs
-   private void ConnectClick(object sender, RoutedEventArgs e)
-   {
-       _connector.CandleReceived += OnCandleReceived;
-
-       // Weitere erforderliche Ereignisse abonnieren
-       _connector.Connected += () => this.GuiAsync(() => { /* Verbindung verarbeiten */ });
-       _connector.Disconnected += () => this.GuiAsync(() => { /* Trennung verarbeiten */ });
-
-       // Mit dem Handelssystem verbinden
-       _connector.Connect();
-   }
-   ```
-
-4. Im Handler der Schaltfläche **Diagramm anzeigen** erstellen wir Indikatorobjekte, Bereiche und Diagrammelemente. Wir fügen Elemente zu Bereichen und Bereiche zum Diagramm hinzu. Dann öffnen wir das Diagrammfenster und starten ein Kerzenabonnement.
-
-   ```cs
-   private void ShowChartClick(object sender, RoutedEventArgs e)
-   {
-       var security = SelectedSecurity;
-
-       // Kerzenabonnement erstellen
-       var subscription = new Subscription(
-           DataType.TimeFrame(TimeSpan.FromMinutes(5)),
-           security)
-       {
-           MarketData =
-           {
-               // Historische Daten für 30 Tage anfordern
-               From = DateTime.Today.Subtract(TimeSpan.FromDays(30)),
-               To = DateTime.Now,
-               // Nur abgeschlossene Kerzen abrufen
-               IsFinishedOnly = true
-           }
-       };
-
-       // Diagrammfenster erstellen
-       _chartWindows.SafeAdd(subscription, key =>
-       {
-           var wnd = new ChartWindow
-           {
-               Title = $"{security.Code} {TimeSpan.FromMinutes(5)}"
-           };
-           wnd.MakeHideable();
-
-           // Indikatoren initialisieren
-           _sma = new SimpleMovingAverage() { Length = 11 };
-           _macd = new MovingAverageConvergenceDivergence();
-
-           // Diagrammelemente initialisieren
-           _smaChartElement = new ChartIndicatorElement();
-           _macdChartElement = new ChartIndicatorElement();
-           _candlesElem = new ChartCandleElement();
-
-           // MACD-Anzeigestil als Histogramm setzen
-           _macdChartElement.DrawStyle = DrawStyles.Histogram;
-
-           // Diagrammbereiche initialisieren
-           _candlesArea = new ChartArea();
-           _indicatorsArea = new ChartArea();
-
-           // Bereiche zum Diagramm hinzufügen
-           wnd.Chart.Areas.Add(_candlesArea);
-           wnd.Chart.Areas.Add(_indicatorsArea);
-
-           // Elemente zu Bereichen hinzufügen
-           _candlesArea.Elements.Add(_candlesElem);
-           _candlesArea.Elements.Add(_smaChartElement);
-           _indicatorsArea.Elements.Add(_macdChartElement);
-
-           // Diagrammelemente für automatisches Zeichnen an das Abonnement binden
-           wnd.Chart.AddElement(_candlesArea, _candlesElem, subscription);
-           wnd.Chart.AddElement(_candlesArea, _smaChartElement, subscription);
-           wnd.Chart.AddElement(_indicatorsArea, _macdChartElement, subscription);
-
-           return wnd;
-       }).Show();
-
-       // Kerzenabonnement starten
-       _connector.Subscribe(subscription);
-   }
-   ```
-
-5. Im Ereignishandler [Connector.CandleReceived](xref:StockSharp.Algo.Connector.CandleReceived) zeichnen wir die Kerze und die Indikatorwerte für jede abgeschlossene Kerze.
-
-   ```cs
-   private void OnCandleReceived(Subscription subscription, ICandleMessage candle)
-   {
-       var wnd = _chartWindows.TryGetValue(subscription);
-       if (wnd == null)
-           return;
-
-       // Nur abgeschlossene Kerzen verarbeiten
-       if (candle.State != CandleStates.Finished)
-           return;
-
-       // Indikatorwerte berechnen
-       var smaValue = _sma.Process(candle);
-       var macdValue = _macd.Process(candle);
-
-       // Daten zum Zeichnen erstellen
-       var data = new ChartDrawData();
-       data
-           .Group(candle.OpenTime)
-               .Add(_candlesElem, candle)
-               .Add(_smaChartElement, smaValue)
-               .Add(_macdChartElement, macdValue);
-
-       // Daten im UI-Thread in das Diagramm zeichnen
-       this.GuiAsync(() => wnd.Chart.Draw(data));
-   }
-   ```
-
-## Beispiel mit automatischem Zeichnen des Diagramms
-
-Ab den neueren Versionen von StockSharp ist es möglich, das automatische Zeichnen von Diagrammen einzurichten, ohne die Draw-Methode explizit aufzurufen. Dazu wird bei der Konfiguration von Chart die AddElement-Methode verwendet, die das Diagrammelement mit einem Abonnement verknüpft:
+Erstellen Sie die Serie einmal in `CandleView.axaml.cs`. Dieses Beispiel überlagert eine 20-periodige einfache gleitende Mittelwertlinie auf die Kerzen. Deaktivieren Sie das Kontrollkästchen in der Legende, um die SMA-Linie zu verbergen.
 
 ```cs
-private void SetupAutoDrawingChart()
+using System;
+using System.Collections.Generic;
+using Avalonia.Controls;
+using StockSharp.Algo.Indicators;
+using StockSharp.Charting;
+using StockSharp.Messages;
+
+namespace Guide;
+
+public partial class CandleView : UserControl
 {
-	var security = SelectedSecurity;
+    public static readonly TimeSpan Interval = TimeSpan.FromMinutes(5);
 
-	// Diagrammelemente erstellen
-	var candleElement = new ChartCandleElement();
-	var smaElement = new ChartIndicatorElement { Title = "SMA" };
+    private readonly IChart _chart;
+    private readonly IChartCandleElement _candles;
+    private readonly IChartIndicatorElement _average;
+    private readonly SimpleMovingAverage _sma = new() { Length = 20 };
 
-	// Diagrammbereiche erstellen
-	var area = new ChartArea();
+    public CandleView()
+    {
+        InitializeComponent();
+        PricePanel.SelectedTimeFrame = Interval;
+        _chart = PricePanel;
+        _chart.ShowLegend = true;
 
-	// Bereich zum Diagramm hinzufügen
-	Chart.Areas.Add(area);
+        var area = _chart.CreateArea();
+        _chart.AddArea(area);
 
-	// Kerzenabonnement erstellen
-	var subscription = new Subscription(
-		DataType.TimeFrame(TimeSpan.FromMinutes(5)),
-		security)
-	{
-		MarketData =
-		{
-			From = DateTime.Today.Subtract(TimeSpan.FromDays(30)),
-			To = DateTime.Now
-		}
-	};
+        _candles = _chart.CreateCandleElement();
+        _average = _chart.CreateIndicatorElement();
+        _average.FullTitle = "SMA 20";
+        _chart.AddElement(area, _candles);
+        _chart.AddElement(area, _average);
+    }
 
-	// Elemente an Diagrammbereich und Abonnement binden
-	Chart.AddElement(area, candleElement, subscription);
-	Chart.AddElement(area, smaElement, subscription);
+    public void Append(IEnumerable<ICandleMessage> candles)
+    {
+        var data = _chart.CreateData();
+        foreach (var candle in candles)
+        {
+            if (candle.State != CandleStates.Finished)
+                continue;
 
-	// Indikator erstellen
-	var sma = new SimpleMovingAverage { Length = 14 };
+            var point = data.Group(candle.OpenTime);
+            point.Add(_candles, candle);
 
-	// Ereignis für Kerzenempfang zur Indikatorverarbeitung abonnieren
-	_connector.CandleReceived += (sub, candle) =>
-	{
-		if (sub == subscription && candle.State == CandleStates.Finished)
-		{
-			// Kerze mit dem Indikator verarbeiten und Wert abrufen
-			var smaValue = sma.Process(candle);
+            var value = _sma.Process(candle);
+            if (_sma.IsFormed)
+                point.Add(_average, value);
+        }
 
-			// Indikatorwert zeichnen
-			var data = new ChartDrawData();
-			data
-				.Group(candle.OpenTime)
-					.Add(smaElement, smaValue);
+        _chart.Draw(data);
+    }
 
-			this.GuiAsync(() => Chart.Draw(data));
-		}
-	};
-
-	// Abonnement starten
-	_connector.Subscribe(subscription);
+    public void ClearSeries()
+    {
+        _chart.Reset([_candles, _average]);
+        _sma.Reset();
+    }
 }
 ```
 
-## Orders und Trades im Diagramm anzeigen
+Geben Sie die abgeschlossenen Kerzen eines Instruments in aufsteigender Reihenfolge nach `OpenTime` an `Append` weiter, ohne Doppelungen. Für die Historie werden die vollständige Folge übermittelt. Ein Aufruf von `Draw` aktualisiert beide Serien in einem einzigen Batch. Der erste SMA-Punkt erscheint nach zwanzig Kerzen. Um eine neue Berechnung durchzuführen, rufen Sie `ClearSeries` auf, um frühere Werte zu entfernen, die die Berechnung des Mittelwerts beeinflussen könnten.
 
-Sie können Order- und Trade-Marker direkt im Diagramm anzeigen:
+## Kerzen abonnieren
 
-```cs
-// Elemente zur Anzeige von Orders und Trades erstellen
-var orderElement = new ChartOrderElement();
-var tradeElement = new ChartTradeElement();
-
-// Elemente zum Diagrammbereich hinzufügen
-_candlesArea.Elements.Add(orderElement);
-_candlesArea.Elements.Add(tradeElement);
-
-// Ereignisse für Order- und Trade-Empfang abonnieren
-_connector.OrderReceived += (sub, order) =>
-{
-	if (order.Security != _security)
-		return;
-
-	// Order im Diagramm zeichnen
-	var data = new ChartDrawData();
-	data.Group(order.Time).Add(orderElement, order);
-
-	this.GuiAsync(() => Chart.Draw(data));
-};
-
-_connector.OwnTradeReceived += (sub, trade) =>
-{
-	if (trade.Order.Security != _security)
-		return;
-
-	// Trade im Diagramm zeichnen
-	var data = new ChartDrawData();
-	data.Group(trade.Time).Add(tradeElement, trade);
-
-	this.GuiAsync(() => Chart.Draw(data));
-};
-```
-
-## Diagramm leeren
-
-Zum Leeren des Diagramms können Sie die Reset-Methode verwenden:
+Im folgenden Beispiel wird ein bereits verbundener Connector verwendet. Bei der Erstellung einer Abonnementangabe werden das Instrument und der Beginn der Periode in UTC angegeben. Ohne `To` kann das Abonnement von der Historie auf neue Kerzen wechseln, wenn die Quelle beide Modi unterstützt.
 
 ```cs
-// Gesamtes Diagramm leeren
-Chart.Reset();
+using System;
+using Avalonia.Threading;
+using StockSharp.Algo;
+using StockSharp.BusinessEntities;
+using StockSharp.Messages;
 
-// Bestimmten Bereich leeren
-_candlesArea.Reset();
+namespace Guide;
 
-// Bestimmtes Element leeren
-_candlesElem.Reset();
+public sealed class CandleFeed : IDisposable
+{
+    private readonly Connector _connector;
+    private readonly CandleView _view;
+    private readonly Subscription _subscription;
+    private bool _disposed;
+
+    public CandleFeed(Connector connector, CandleView view,
+        Security security, DateTime fromUtc)
+    {
+        _connector = connector;
+        _view = view;
+        _subscription = new Subscription(CandleView.Interval.TimeFrame(), security)
+        {
+            From = fromUtc
+        };
+        _subscription.MarketData.IsFinishedOnly = true;
+
+        _connector.CandleReceived += OnCandle;
+        try
+        {
+            _connector.Subscribe(_subscription);
+        }
+        catch
+        {
+            _connector.CandleReceived -= OnCandle;
+            throw;
+        }
+    }
+
+    private void OnCandle(Subscription subscription, ICandleMessage candle)
+    {
+        if (subscription != _subscription)
+            return;
+
+        Dispatcher.UIThread.Post(() =>
+        {
+            if (!_disposed)
+                _view.Append([candle]);
+        });
+    }
+
+    public void Dispose()
+    {
+        if (_disposed)
+            return;
+
+        _disposed = true;
+        _connector.CandleReceived -= OnCandle;
+        _connector.UnSubscribe(_subscription);
+    }
+}
 ```
+
+Erstellen Sie einen `CandleFeed` auf der Benutzeroberflächen-Thread und behalten Sie ihn für die gesamte Lebensdauer des Fensters. Bei Wechseln der Instrumente entfernen Sie den vorherigen `CandleFeed`, leeren die Serie und abonnieren erneut. Rufen Sie `Dispose` auf, wenn das Fenster geschlossen wird. Die Prüfung der Abonnementstatus in `OnCandle` sorgt dafür, dass die Kerzen getrennt bleiben, wenn mehrere Fenster einen Connector teilen.
+
+Für eine lange Geschichte ist es bequemer, zuerst die Kerzen in einem Batch zu laden und dann nur die neuen Daten über den Dispatcher zu leiten. Verarbeiten Sie die letzte historische Kerze nicht erneut, wenn auf den Stream umgeschaltet wird.
+
+## Orders und eigene Trades
+
+Um Markierungen anzuzeigen, fügen Sie die durch `CreateOrderElement()` und `CreateTradeElement()` zurückgegebenen Elemente zur Preisskala hinzu. In den Handler-Methoden `OrderReceived` und `OwnTradeReceived` filtern Sie die Ereignisse nach Instrument und Portfolio. Fügen Sie Orders zum Batch mit `data.Group(order.Time).Add(orders, order)` und Ausführungen mit `data.Group(trade.Trade.ServerTime).Add(trades, trade)` hinzu, wobei `trade` ein [MyTrade](xref:StockSharp.BusinessEntities.MyTrade) ist. Übergeben Sie den Batch an `Draw` auf der Benutzeroberflächen-Thread. Abonnieren Sie beide Handler auf dem Fenster schließt.
+
+In WPF befindet sich ein Beispiel zur Erhaltung von Kerzen und zum Arbeiten mit [Chart](xref:StockSharp.Xaml.Charting.Chart) im `Samples/02_Candles/01_Realtime`.
+
+[Bereiche des Diagramms und Volumen](../charts.md) · [Leerlauf](candle_chart_panel.md) · [Volumen pro Preis](box_chart.md)

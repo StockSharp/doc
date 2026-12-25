@@ -2,7 +2,7 @@
 
 可以在专用面板中查看 [Hydra](../../hydra.md) 接收到的数据。
 
-为此，请在 **市场数据** 菜单中选择以下任一项：[逐笔成交](view_and_export/ticks.md)、[订单簿](view_and_export/order_books.md)、[生成K线](candles_generation.md)、[订单日志](view_and_export/order_log.md)、[Level 1](view_and_export/level_1_.md)、[新闻](view_and_export/news.md)、[交易事务](view_and_export/transactions.md)、[期权面板](view_and_export/option_desk.md)、[指标](view_and_export/indicators.md)、[持仓](view_and_export/positions.md)。
+为此，请在 **市场数据** 菜单中选择以下任一项：[逐笔成交](view_and_export/ticks.md)、[订单簿](view_and_export/order_books.md)、[生成K线](view_and_export/candles.md)、[订单日志](view_and_export/order_log.md)、[Level 1](view_and_export/level_1_.md)、[新闻](view_and_export/news.md)、[交易事务](view_and_export/transactions.md)、[期权面板](view_and_export/option_desk.md)、[指标](view_and_export/indicators.md)、[持仓](view_and_export/positions.md)。
 
 也可以从任务的交易品种表格中打开包含其数据的面板：双击数据类型，或选择上下文菜单中的 **打开数据** 项，如图所示。
 
@@ -22,3 +22,9 @@
 数据值表格的上下文菜单可用于：启用自动滚动、将所选行复制到剪贴板、查找值、使用表达式筛选行、将表格导出到文件、剪贴板或打印、选择要显示的列以及重置列布局。
 
 ![Hydra 导出上下文](../../../images/hydra-export-context.png)
+
+## 如果表格为空
+
+检查与交易所、周期边界、磁盘及存储格式相关的完整代码。如果数据以二进制格式保存，而在同一目录中选择CSV格式将产生不同的结果。更改读取格式不会转换文件。
+
+在读取[预构建的K线](view_and_export/candles.md)时，请指定原始间隔并设置**构建从 → 不构建**。每次更改后，点击**找**。考虑时区因素，比较第一条和最后一条记录的时间戳。

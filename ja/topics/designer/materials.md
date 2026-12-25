@@ -1,5 +1,9 @@
 # 学習用リソース
 
+## 例を選び方
+
+コードなしで初めて実行する場合、[2つの移動平均線を含むダイアグラム](videos/beginning.md)で十分です。データの送信方法を確認するには、インジケーターの出力に[ブレークポイントを設定](backtesting/debugging.md)してください。自社の言語で開発する場合、まずは[C#で計算](strategies/using_code/csharp/create_own_indicator.md)、[F#で計算](strategies/using_code/fsharp/create_own_indicator.md)、または[Pythonで計算](strategies/using_code/python/create_own_indicator.md)から始めましょう。同じ歴史期間の結果を比較してください。
+
 このドキュメントは、「Designer」プログラムの学習と利用のために StockSharp が提供する主要なリソースを紹介することを目的としています。これらの資料は、ユーザーがすばやく作業を開始し、プログラムを効果的に利用するのに役立ちます。
 
 ## 教育用動画
@@ -27,4 +31,3 @@ StockSharp 公式 Web サイトのストラテジーギャラリーには、「D
 - **Telegram の「Designer」チャット**: [チャットに参加](https://stocksharp.com/ja/chat/)
 
 これらのリソースは、「Designer」プログラムを効果的に学習し利用するために必要なものをすべて提供します。取引で最良の結果を得るために、提供されているすべての資料を活用することをお勧めします。
-

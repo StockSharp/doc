@@ -89,7 +89,9 @@ new RiskOrderFreqRule
 
 ### RiskOrderVolumeRule -- controlo do volume da ordem
 
-Aciona quando o volume de uma única ordem é excedido.
+Dispara quando o volume de uma única ordem é igual à threshold positiva `Volume` ou excede esse valor. Quando `Volume = 0`, a verificação é desativada.
+
+Quando o `StopTrading` está ativo, a ordem que disparou o evento é rejeitada antes de ser enviada para o corretor. Um exemplo de verificação na fronteira é fornecido no [Guia do Terminal](../../terminal/user_interface/risk_management.md).
 
 ### RiskOrderPriceRule -- controlo do preço da ordem
 

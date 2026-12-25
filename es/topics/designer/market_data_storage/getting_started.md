@@ -1,5 +1,13 @@
 # Primeros pasos
 
+## Verificación de dos almacenes de datos
+
+En **Datos del mercado**, agregue almacenamiento local y seleccione la carpeta raíz. Realice la verificación, guarde el registro, especifique el formato y elija una fecha en el calendario. Repita con la segunda carpeta. Al cambiar, monitoree la ruta en las configuraciones.
+
+Compare el código con el mercado, el intervalo, la primera y última vela, luego los precios y volúmenes en todos los momentos coincidentes. Un calendario vacío tras cambiar de carpeta suele indicar que se ha seleccionado un formato o nivel de anidación diferente.
+
+![Configuración del almacenamiento local antes de guardar](../../../images/designer-storage-check.png)
+
 Para crear un almacenamiento de datos históricos, haga clic en el botón ![Designer Creación de un repositorio de datos históricos 00](../../../images/designer-creating-repository-of-historical-data-00.png) en la pestaña **Datos de mercado**. Haga clic en ![Designer Creación de un repositorio de datos históricos 01](../../../images/designer-creating-repository-of-historical-data-01.png) para cambiar los parámetros del almacenamiento actual. Haga clic en ![Designer Creación de un repositorio de datos históricos 02](../../../images/designer-creating-repository-of-historical-data-02.png) para eliminar el almacenamiento actual de la lista de almacenamientos.
 
 ![Designer Creación de un repositorio de datos históricos 03](../../../images/designer-creating-repository-of-historical-data-03.png)

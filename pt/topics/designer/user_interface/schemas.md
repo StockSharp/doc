@@ -1,26 +1,42 @@
-# Painel de esquemas
+# Panel de Diagrama
 
-Para abrir o painel **Esquemas**, tem de clicar no botão **Esquemas** no separador **Comum**. O painel **Esquemas** contém uma árvore de scripts, agrupados em pastas por finalidade. Os esquemas de estratégias e os blocos personalizados não são diferentes. São editados com um editor comum, [Designer de estratégias](../strategies/using_visual_designer/diagram_panel.md). No entanto, para evitar confusão entre eles, estão divididos em duas listas independentes e guardados em pastas diferentes (estratégias na pasta **Teste histórico**, blocos personalizados na pasta **Elementos próprios**). A seleção de um esquema para edição é feita com duplo clique no item necessário na lista. O esquema selecionado será então aberto no designer para visualização e edição. Abaixo encontra-se uma descrição das pastas no painel **Esquemas**:
+Na aba **Comum**, clique em **Esquemas**. Selecione a pasta, depois clique duas vezes no nome da estratégia ou elemento. O editor abrirá no centro. Se vários exemplos tiverem o mesmo nome, compare seus ícones e descrições. Por exemplo, o esquema **Sma** tem um ícone com blocos conectados.
 
-![Designer Painel de circuitos 00](../../../images/designer-panel-circuits-00.png)
+![Descrição completa da estratégia em uma linha](../../../images/designer-single-line-description.png)
 
-A combinação **Ctrl+F** sobre a árvore abre a linha de pesquisa: encontra um esquema pelo nome, pela descrição, pelo identificador e pelo tipo, e **Esc** fecha-a.
+## Pesquisa e Descrição
 
-1. A pasta **Teste histórico** contém estratégias de negociação criadas tanto como esquemas a partir de um conjunto de elementos e ligações entre eles, como a partir de código. Pode adicionar uma nova estratégia premindo o botão **Adicionar** ![Designer Painel de circuitos 01](../../../images/designer-panel-circuits-01-button.png) no separador **Geral** e selecionando **Estratégia**. Ou clicando com o botão direito do rato na pasta **Teste histórico** no painel **Esquemas** e premindo o botão **Adicionar** ![Designer Painel de circuitos 01](../../../images/designer-panel-circuits-01-button.png) no menu pendente. Na janela que se abre, selecione exatamente como pretende criar uma estratégia.
+Clique na árvore e pressione **Ctrl+F**. A busca considera o nome, descrição, identificador e tipo. Pressione **Esc** para fechar a barra de busca e visualizar novamente a árvore inteira.
 
-    ![Designer Painel de circuitos 04](../../../images/designer-panel-circuits-04.png)
+A coluna **Descrição** ajusta sua largura de acordo com o conteúdo. Textos longos permanecem em uma única linha. Se apenas uma parte for visível, expanda a panela ou role horizontalmente. Para editar a descrição, clique duas vezes na célula, insira o texto e pressione **Enter**. Os valores dos parâmetros da estratégia permanecem inalterados.
 
-    As estratégias podem ser criadas usando um designer visual sem programação ou usando o editor de código-fonte integrado. Além disso, podem ser ligados ficheiros DLL externos com estratégias escritas no Microsoft Visual Studio. As informações detalhadas sobre **Estratégias** são descritas na secção [Usar blocos](../strategies/using_visual_designer.md).
+## Como testar uma ideia em cópias
 
-    Se não for possível ler a biblioteca DLL selecionada no separador ou se não contiver um tipo de estratégia adequado, a causa é escrita a vermelho por baixo dos separadores e o botão **Confirmar** fica indisponível.
+1. No pasta **Teste histórico**, encontre o diagrama parado **Sma**. Clique com o botão direito nele e selecione **Copiar**.
+2. Abra o menu de contexto na nova linha, escolha **Renomear**, digite **SMA Teste** e pressione **Enter**. Verifique o nome na árvore e na aba do editor.
 
-2. A pasta **Elementos próprios** contém elementos que representam uma funcionalidade completa e podem ser usados em vários esquemas ou num esquema várias vezes com valores de propriedades diferentes. Esses conjuntos de elementos podem ser extraídos para um bloco separado, que será depois usado como qualquer elemento padrão. **Bloco personalizado** é um esquema normal que é guardado/carregado/editado como qualquer esquema de estratégia. Adicione um novo elemento composto premindo o botão **Adicionar** ![Designer Painel de circuitos 01](../../../images/designer-panel-circuits-01-button.png) no separador **Geral** e selecionando **Elementos próprios**. Ou clicando com o botão direito do rato na pasta **Elementos próprios** no painel **Esquemas** e premindo o botão **Adicionar** ![Designer Painel de circuitos 01](../../../images/designer-panel-circuits-01-button.png) no menu pendente. Ao adicionar novos blocos personalizados, estes são adicionados automaticamente à **Paleta de elementos**, no grupo **Elementos próprios**, e podem ser usados na criação de outros esquemas de estratégias e blocos personalizados. As informações detalhadas sobre **Blocos personalizados** são descritas na secção [Criação de elementos compostos](../strategies/using_visual_designer/composite_elements.md).
+![Nova cópia da estratégia na árvore de testes históricos](../../../images/designer-strategy-copy.png)
 
-3. A pasta **Ao vivo** contém estratégias adicionadas para negociação. As estratégias iniciadas são marcadas com o ícone ![Designer Painel de circuitos 02](../../../images/designer-panel-circuits-02.png), e as que estão paradas são marcadas com o ícone ![Designer Painel de circuitos 03](../../../images/designer-panel-circuits-03.png). A forma de adicionar estratégias à pasta **Ao vivo** e de as iniciar é descrita na secção [Negociação ao vivo](../live_execution/getting_started.md).
+3. Na aba da cópia, selecione a média móvel superior. Altere o período de 20 para 15. Abra o diagrama original e selecione o mesmo indicador. O período deve continuar em 20.
+4. Para remover a versão de avaliação, localize-a pela palavra **Teste**. Compare a linha destacada com o cabeçalho da aba e selecione **Excluir** no menu de contexto dessa linha. Pressione **Esc** e verifique que o diagrama original permanece.
 
-4. A pasta **Indicadores** contém os seus próprios indicadores para estratégias de negociação, escritos por si. Não é possível criar novos indicadores com esquemas; apenas estão disponíveis código e ficheiros DLL externos. O uso de indicadores personalizados em esquemas está disponível através do bloco [Indicador](../strategies/using_visual_designer/elements/common/indicator.md) ao selecionar o tipo de indicador.
+## O que está armazenado nas pastas
 
-5. A pasta **Remotamente** contém estratégias localizadas num servidor remoto. Um duplo clique numa destas estratégias abre o seu separador, a partir do qual a estratégia pode ser iniciada e parada no servidor e, se estiver em execução, a sua posição pode ser fechada.
+| Pasta | O que você pode fazer nela |
+| --- | --- |
+| **Teste histórico** | Crie uma estratégia [a partir de blocos](../strategies/using_visual_designer.md), [escreva código](../strategies/using_code.md) ou [carregue uma biblioteca](../strategies/using_dll.md). |
+| **Em tempo real** | Abra a [cópia de negociação](../live_execution/getting_started.md), verifique o instrumento e o portfólio, inicie ou pare a estratégia. |
+| **Elementos próprios** | Assemble [bloco composto](../strategies/using_visual_designer/composite_elements.md). Ele aparecerá no grupo da paleta correspondente. Múltiplas instâncias do bloco podem ser usadas em um único diagrama com parâmetros diferentes. |
+| **Indicadores** | Escreva um [indicador no editor](../strategies/using_code/csharp/create_own_indicator.md) ou [carregue um DLL](../strategies/using_dll/create_element_and_indicator.md). Para usá-lo em um diagrama, selecione seu tipo nas configurações do bloco [Indicador](../strategies/using_visual_designer/elements/common/indicator.md). |
+| **Remotamente** | Abra uma estratégia no servidor, inicie ou pare-a. Você pode fechar uma posição para uma estratégia ativamente executando. |
+
+## Como adicionar um elemento
+
+Clique com o botão direito no diretório desejado e selecione **Adicionar**. Para uma estratégia, você também pode escolher **Comum → Adicionar → Estratégia**. As abas disponíveis dependem do tipo de elemento. Por exemplo, para um indicador, as abas incluem código e DLL.
+
+    ![Escolha do método de criação da estratégia](../../../images/designer-panel-circuits-04.png)
+
+Se o botão **DLL** na aba **OK** não estiver disponível, leia a mensagem abaixo das abas. Verifique se a biblioteca foi carregada e contém o tipo apropriado.
 
 ## Ver Também
 

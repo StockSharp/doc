@@ -1,5 +1,13 @@
 # Usar DLL
 
+## Como instalar e atualizar o assembly
+
+Em **Comum → Importar → Estratégia**, selecione **DLL**. Especifique o arquivo e o tipo específico de estratégia na lista. Verifique o caminho e a hora de modificação. Adicione as bibliotecas necessárias de versões compatíveis. Carregue apenas assemblies cuja origem você conhece.
+
+Pare a execução e substitua o DLL no mesmo caminho. No exemplo `DepthLab`, a reconstrução altera o nome da fonte de `Book A` para `Book B`. Verifique o resultado usando o mesmo retrato do livro de ofertas antes e depois de reiniciar o Designer. Para manter uma cópia editável, salve o diagrama ou o código-fonte ao [exportar](../export_import/export.md).
+
+![Caminho, versão e tipo selecionado na biblioteca de estratégias](../../../images/designer-dll-metadata.png)
+
 Usar DLLs prontas é familiar para quem pretende trabalhar continuamente em ambientes **Visual Studio** e **JetBrains Rider**. Esta abordagem oferece várias vantagens em relação à escrita de [código](using_code.md) dentro do **Designer**:
 
 - Editor de código mais avançado em comparação com o editor integrado no **Designer**.

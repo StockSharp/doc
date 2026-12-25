@@ -27,3 +27,21 @@ ThemeExtensions.ApplyDefaultTheme();
 Ein Wechsel des Themes wirkt sofort: Ein Neustart der Anwendung ist nicht nötig, alle geöffneten Panels und Diagramme werden in den neuen Farben neu gezeichnet.
 
 Farben, die für die Handelskomponenten typisch sind \- Anstieg und Rückgang, Kauf und Verkauf, Ebenen des Orderbuchs, Raster der Tabellen \- liegen in einem eigenen Satz von Ressourcen und ändern sich zusammen mit dem Theme. Deshalb wirkt ein eigenes Steuerelement, das seine Farben aus diesem Satz bezieht und sie nicht selbst festlegt, in beiden Themes gleichermaßen stimmig.
+
+## Eigene Farbpalette in Avalonia
+
+Binden Sie `StockSharpTheme.axaml` in `Application.Styles` ein. Legen Sie die Farben für das jeweilige Design in `App.Initialize` nach `AvaloniaXamlLoader.Load(this)` fest. Das Beispiel verwendet `Avalonia.Media`, `Avalonia.Styling` und `StockSharp.Xaml`.
+
+```cs
+var palette = new StockSharpPalette(
+    Window: Color.Parse("#121D1C"),
+    Panel:  Color.Parse("#1F3934"),
+    Header: Color.Parse("#32544F"),
+    Text:   Color.Parse("#F0FAF8"),
+    Border: Color.Parse("#4A6B64"),
+    Accent: Color.Parse("#5FE4B8"));
+
+palette.Apply(this, ThemeVariant.Dark);
+```
+
+`Panel` bestimmt den Hintergrund von Diagrammen, ihren Werkzeugleisten und Tabellenzeilen. `Header` legt den Hintergrund der Kopfzeilen fest und `Border` die Farbe von Rahmen und Gitterlinien. Wenden Sie für den hellen Modus eine zweite Palette auf `ThemeVariant.Light` an. Ein Diagramm behält sein explizit gewähltes Design.

@@ -1,22 +1,27 @@
 # Inicio rápido
 
-[Shell](../shell.md) es código fuente en [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) que se abre en Visual Studio, Rider o cualquier otro entorno y se ejecuta como una aplicación normal:
-
-```
-dotnet run --project Shell.Avalonia/Shell.Avalonia/Shell.Avalonia.csproj
-```
-
-No hace falta ninguna configuración previa: el proyecto se ejecuta tal cual y funciona de inmediato con las estrategias incluidas.
+Inicie la aplicación instalada o [construya Shell desde el código fuente](installing_shell.md). Para el primer ensayo histórico, la historia local y una estrategia de la distribución son suficientes.
 
 ## Ventana principal
 
-Después del inicio se abre una ventana como esta:
+Utilice las pestañas de la parte superior para pasar de [General](user_interface/common.md) a [Tiempo real](user_interface/real_time.md) o [Emulación](user_interface/emulation.md). En la parte inferior, abra [Registros](user_interface/log.md) para consultar los mensajes de la estrategia.
 
-![Shell Inicio rápido 01](../../images/shell-quick-start-01.png)
-
-A la izquierda está la lista de áreas de trabajo entre las que cambia la aplicación. Arriba está la barra de comandos: el botón de configuración de la conexión, el botón **Conectar** y el guardado de la disposición actual de los paneles. Abajo está la barra de estado con el estado actual de la conexión.
+![Lista de estrategias, ajustes de la instancia seleccionada y panel de resultados](../../images/shell-run-workspace.png)
 
 Todo lo que Shell escribe (la configuración de la conexión, la disposición de las ventanas, la lista de estrategias, los esquemas importados de Designer y el almacenamiento local de cotizaciones) está en la carpeta `Data` junto al ejecutable.
+
+## Ejecutar una estrategia en datos históricos
+
+1. Abra **Emulación** y haga clic en el verde **+** en el panel superior.
+2. Seleccione **Estrategia SMA** y haga clic en **OK**. Cada selección añade una instancia separada.
+
+![Plantillas de Shell con C# y Strategy.cs seleccionados](../../images/shell-code-templates.png)
+
+3. Haga clic en el engranaje en la fila de la nueva estrategia. En el panel **Configuraciones**, abra **Parámetros**. Verifique el instrumento, el portafolio `backtest`, el volumen, el intervalo de la vela y los períodos de la media móvil.
+4. En la pestaña **Historia**, especifique el período, el directorio y el formato para los datos guardados. Vuelva a la línea de la estrategia y haga clic en el triángulo verde de la izquierda.
+5. Esperar a que finalice el cálculo. En la derecha, abra **Mis operaciones** y verifique la primera operación con la etiqueta del gráfico. Si la lista está vacía, revise [la disponibilidad del historial](user_interface/emulation.md).
+
+Para probar su propia lógica, [elija un modelo de código y comience el depurador](create_strategy.md).
 
 ## Conexión
 
@@ -32,23 +37,7 @@ Después de conectarse, en la pestaña [Común](user_interface/common.md) aparec
 
 Vaya a la pestaña [Tiempo real](user_interface/real_time.md).
 
-![Shell Inicio rápido 03](../../images/shell-quick-start-03.png)
-
-Pulse **Añadir** y seleccione la estrategia en la ventana que se abre.
-
-![Shell selección de estrategia](../../images/shell-add-strategy-00.png)
-
-La estrategia aparecerá en la tabla **Estrategias** y sus parámetros, en el panel **Estrategia** de la izquierda. Rellene **Instrumento**, **Cartera**, el volumen y los parámetros de la propia estrategia y después pulse **Iniciar**.
-
-Mientras no se haya establecido la conexión, los botones para añadir e iniciar de esta área no están disponibles; lo indica una sugerencia debajo de la tabla.
-
-## Estrategia sobre historial
-
-Lo mismo en la pestaña [Emulación](user_interface/emulation.md) inicia la estrategia sobre datos históricos en lugar de en la negociación.
-
-![Shell Inicio rápido 05](../../images/shell-quick-start-05.png)
-
-Para ello no hace falta conexión: cada ejecución lee el historial del disco a través de su propio conector de emulación.
+Para la primera ejecución, use la cuenta de demo. Añada una estrategia mediante **+**, seleccione el instrumento y el portafolio para esta conexión específica. Verifique órdenes abiertas y posición. Ejecute solo la línea requerida. El procedimiento de cierre y la reconciliación de la cuenta se describen en la sección [Tiempo real](user_interface/real_time.md).
 
 ## Contenido recomendado
 

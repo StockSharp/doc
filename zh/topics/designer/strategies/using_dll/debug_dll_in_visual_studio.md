@@ -1,4 +1,4 @@
-# 使用 Visual Studio 调试 DLL
+# 在 Visual Studio 和 Visual Studio Code 中调试 DLL
 
 Visual Studio 支持使用调试器附加到正在运行的进程。有关该功能的详细说明，请参阅 Visual Studio 文档[附加到正在运行的进程](https://learn.microsoft.com/en-us/visualstudio/debugger/attach-to-running-processes-with-the-visual-studio-debugger?view=vs-2022)。下面使用[使用 DLL](../using_dll.md)章节中添加的策略演示调试过程。
 
@@ -34,6 +34,18 @@ Visual Studio 支持使用调试器附加到正在运行的进程。有关该功
 
 > [!WARNING]
 > 代码在调试器中暂停时，**Designer** 内部的所有进程也会暂停。如果程序连接到真实交易环境，长时间停留在断点处可能导致连接中断。
+
+## 从 Visual Studio Code 添加
+
+生成带调试符号的库。打开同一版本的源代码，将配套的 `.pdb` 文件放在 DLL 旁边。在 Designer 中[从库加载策略](../using_dll.md)。在编辑器中选择附加托管调试器的配置，填写正在运行的 Designer 的进程 ID。
+
+1. 在订单簿处理程序内的可执行行上设置断点，并附加到进程。验证调试器是否已加载符号。
+2. 运行本地回测。暂停时，检查 `book.Bids[0]` 和 `book.Asks[0]`。在第一个截图示例中，价格分别为 305.23 和 305.25。
+3. 按 **F10** 跨过该线，按 **F5** 并比较下一个快照。在断开前移除断点并继续执行。
+
+对于此 Windows 环境下的 `netcoredbg` 配置，路径名中仅允许使用拉丁字母和数字指向调试器可执行文件。如果断点保持未激活状态，请首先检查进程、DLL 路径以及匹配的符号文件。
+
+![断点处的最优买价和卖价](../../../../images/designer-debugger-depth.png)
 
 ## 另请参阅
 

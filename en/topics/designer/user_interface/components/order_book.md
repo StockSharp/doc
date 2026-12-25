@@ -8,6 +8,10 @@ In the strategy, you can use several different types of order books (or from dif
 
 The screenshot shows the `Raw book` source in a backtest on BTCUSDT history. The selector also offers the grouped book and the book with missing price levels filled in for the same strategy.
 
+## How to match the order book with a trade
+
+First, check the code and the trading venue. To execute a buy order, find the best sell order before the trade and the first snapshot after it. Match the times with milliseconds. The snapshot shows remaining orders at each level. The volume of the executed trade can be found in [the feed](tick_trades.md), and your own fill can be verified in [strategy trades](trades.md).
+
 ## Recommended content
 
 [Positions](positions.md)

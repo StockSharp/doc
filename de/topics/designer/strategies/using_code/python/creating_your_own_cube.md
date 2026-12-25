@@ -214,6 +214,18 @@ Um den resultierenden Würfel zum Schema hinzuzufügen, wählen Sie den erstellt
 > [!WARNING]
 > Würfel aus Python-Code können nicht in Strategien verwendet werden, die in Python-Code erstellt wurden. Sie können nur in Strategien verwendet werden, die [aus Würfeln](../../using_visual_designer.md) erstellt wurden.
 
+## Prüfen Sie den Ausgabetyp und den Wert
+
+Für den individuellen Fall von `PyPrice` lassen Sie einen Eingang für die Kerze und einen Ausgang für den Schlusspreis zu. Erstellen Sie in dem Konstruktor jeder Instanz eine Liste von Abonnenten. Die Namen der Abonnement- und Abbestellmethoden müssen denselben Teil nach `add_` und `remove_` haben. Der Designer erkennt durch die Prüfung der Handler-Annotation, dass eine einzelne Dezimalzahl am Ausgang empfangen wird.
+
+1. Kompilieren Sie das Element und ziehen Sie es aus **Eigene Elemente** auf das Diagramm. Verbinden Sie es mit fünf Minuten Kerzen.
+2. Setzen Sie am rechten Ausgang einen Haltepunkt. Am Eingang prüfen Sie, ob eine Kerze ankommt, am Ausgang den konkreten Preis.
+3. Für Sberbank-Aktien vom 1. bis 6. Dezember 2021 legen Sie den Bereich von 250 bis 390 Rubel fest. Führen Sie den Rücktest durch. Ein roter Punkt zeigt an, auf welcher Ausgabe die Bedingung erfüllt ist.
+
+![Haltepunkt am Schlusskursausgang von PyPrice](../../../../../images/designer-python-price-output.png)
+
+Setzen Sie beide Grenzen auf 0,20 und wiederholen Sie die Berechnung. Mit denselben historischen Daten hält der Debugger jetzt nicht an. Zwanzig Kopeken könnten die Differenz zwischen Eröffnungs- und Schlusskurs sein. Der Block gibt den vollständigen Schlusskurs aus.
+
 ## Siehe auch
 
 [Indikator erstellen](create_own_indicator.md)

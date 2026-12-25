@@ -1,5 +1,9 @@
 # 学习资源
 
+## 如何选择一个示例
+
+首次运行且无代码时，[一个包含两条移动平均线的流程图](videos/beginning.md)即可满足需求。为了查看数据传输过程，[在指标输出处设置断点](backtesting/debugging.md)。若希望使用自己的语言开发，可先从用 [C#](strategies/using_code/csharp/create_own_indicator.md)、[F#](strategies/using_code/fsharp/create_own_indicator.md) 或 [Python](strategies/using_code/python/create_own_indicator.md) 实现计算开始。在相同的历史周期内对比结果。
+
 本文档介绍 StockSharp 为学习和使用 Designer 提供的主要资源。这些资料可以帮助用户快速入门并高效使用该程序。
 
 ## 教学视频

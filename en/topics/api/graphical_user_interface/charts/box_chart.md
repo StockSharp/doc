@@ -1,20 +1,43 @@
 ﻿# Box chart
 
-BoxChart - is the special type of chart for displaying the volumes in the form of a numbers grid. To use this chart type, you need to set the special style [ChartCandleElement.DrawStyle](xref:StockSharp.Xaml.Charting.ChartCandleElement.DrawStyle) \= [ChartCandleDrawStyles.BoxVolume](xref:StockSharp.Charting.ChartCandleDrawStyles.BoxVolume) This chart uses the information from the [PriceLevels](xref:StockSharp.Messages.CandleMessage.PriceLevels) property as source data.
+In `BoxVolume` mode each candle appears as a column of cells. Each cell shows the volume traded at a specific price during the interval. This lets you see which prices contributed to the total volume shown in the histogram below a standard chart.
 
-![Gui BoxChart](../../../../images/gui-box-chart.png)
+![Volume by price in five-minute candles with the highest volumes shown in blue](../../../../images/gui-box-chart.png)
 
-**Main properties**
+In the 14:15 candle, the blue cell marks the highest volume at a single price level, 628. The profile to the left of the columns shows how volume is distributed by price across several candles.
 
-- [ChartCandleElement.Timeframe2Multiplier](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2Multiplier) - the multiplier factor that is applied to the main timeframe specified in the constructor to get a second timeframe. The displayed candles are joined together in groups of size corresponding to the second timeframe. The groups are drawn on the chart by the grid and frame of the respective colors. 
-- [ChartCandleElement.Timeframe3Multiplier](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe3Multiplier) - is similarly to [ChartCandleElement.Timeframe2Multiplier](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2Multiplier), but for the third timeframe. The 3rd timeframe is drawn on the chart using the grid of the corresponding color. 
-- [ChartCandleElement.FontColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.FontColor) - the volumes values color on the chart. 
-- [ChartCandleElement.MaxVolumeColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.MaxVolumeColor) - the volumes values color on the chart for the maximum volume in the specified candle. 
-- [ChartCandleElement.Timeframe2Color](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2Color) - the 2nd timeframe grid color. 
-- [ChartCandleElement.Timeframe2FrameColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2FrameColor) - the 2nd timeframe frame color. 
-- [ChartCandleElement.Timeframe3Color](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe3Color) - the 3rd timeframe grid color. 
+## Enable Box mode in Avalonia
 
-An example of using this type of chart is in *Samples\/Common\/SampleChart*. 
+Open the price display menu at the top of the left toolbar and select the Box chart. In code, add a candle series before setting `ChartPanel.SelectedCandleStyle`. The setting affects all candle series in the panel. To change just one series, use `IChartCandleElement.DrawStyle`.
 
-> [!TIP]
-> To switch between the chart types, use the settings button (gear), located in the upper left corner of the chart.
+```cs
+using StockSharp.Charting;
+using StockSharp.Xaml.Charting.Controls;
+
+namespace Guide;
+
+public static class BoxChartExample
+{
+    public static void Configure(ChartPanel panel, IChartCandleElement candles)
+    {
+        panel.SelectedCandleStyle = ChartCandleDrawStyles.BoxVolume;
+        panel.Chart.VisibleCandleCount = 12;
+        candles.ShowHorizontalVolumes = true;
+        candles.LocalHorizontalVolumes = true;
+    }
+}
+```
+
+The settings `FontColor` and `MaxVolumeColor` define the color of labels and the highlighting of the maximum volume. `Timeframe2Multiplier` and `Timeframe3Multiplier` specify the size of groups relative to the original timeframe. For example, a multiplier of `3` for five-minute candles corresponds to a 15-minute group. Group colors are defined via `Timeframe2Color`, `Timeframe2FrameColor`, and `Timeframe3Color`.
+
+With `ShowHorizontalVolumes` enabled, turn on `LocalHorizontalVolumes` to calculate the side profile from visible candles only. Turn the latter setting off to include all loaded candles.
+
+## Required data
+
+The chart reads [CandleMessage.PriceLevels](xref:StockSharp.Messages.CandleMessage.PriceLevels). Each level has a price `Price`, total volume `TotalVolume`, and buy and sell volumes `BuyVolume` and `SellVolume`. For example, if orders initiated by buyers resulted in 400 units and orders initiated by sellers resulted in 228 units, the total volume of the level equals 628.
+
+When building candles from trades, set `subscription.MarketData.IsCalcVolumeProfile = true` **before** calling `Subscribe`. If the source supplies ready-made candles, check that it populates `PriceLevels`. OHLC prices and total volume alone cannot reconstruct a candle’s volume profile.
+
+If the label "no data" is visible, first check the input candle levels. If cells are present but numbers do not fit, increase the scale or decrease `VisibleCandleCount`.
+
+See also [candle transmission to chart](candle_chart.md) and [clustered representation](cluster_chart.md).

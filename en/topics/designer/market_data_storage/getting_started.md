@@ -1,5 +1,13 @@
 # Getting started
 
+## Checking two data stores
+
+In **Market Data**, add local storage and select the root folder. Perform the check, save the record, specify the format, and choose a date in the calendar. Repeat with the second folder. When switching, monitor the path in the settings.
+
+Compare the code with the trading venue, interval, first and last candle, then prices and volumes at all matching times. An empty calendar after folder change often indicates that a different format or nesting level has been selected.
+
+![Local storage settings before saving](../../../images/designer-storage-check.png)
+
 To create historical data storage, click the ![Designer Creating a repository of historical data 00](../../../images/designer-creating-repository-of-historical-data-00.png) button on the **Market data** tab. Click ![Designer Creating a repository of historical data 01](../../../images/designer-creating-repository-of-historical-data-01.png) to change the current storage parameters. Click ![Designer Creating a repository of historical data 02](../../../images/designer-creating-repository-of-historical-data-02.png) to delete the current storage from the list of storages.
 
 ![Designer Creating a repository of historical data 03](../../../images/designer-creating-repository-of-historical-data-03.png)

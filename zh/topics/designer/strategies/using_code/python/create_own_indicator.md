@@ -1,5 +1,13 @@
 # 创建指标
 
+## 用 Python 计算滚动最大值
+
+在**指标**下，添加一个**Python**指标。在此示例中，`RollingTop` 存储最近三个收盘价。使用相同的窗口来查找最大值并检查准备状态。在 `Reset` 中，清除存储的价格并重置基类状态。
+
+在前三个闭合价格305.22、305.24和305.32中，结果为305.32。即使K线上涨，最大值也可能因旧高点已退出窗口而下降。将长度更改为4，使用相同名称编译该类并重复测试。确保第一个生成的点已移动到第四根K线。
+
+![用 Python 检查指标就绪状态并重置指标的方法](../../../../../images/designer-rolling-top.png)
+
 有关在 [API](../../../../api.md) 中创建自定义指标的方法，请参阅[自定义指标](../../../../api/indicators/custom_indicator.md)。此类指标与 **Designer** 完全兼容。
 
 要创建指标，请在 **策略图** 面板中选择 **指标** 文件夹，右键单击该文件夹，然后在上下文菜单中选择 **添加**：
@@ -23,7 +31,7 @@ class empty_indicator(BaseIndicator):
 	演示保存和加载参数的示例指标。
 
 	文档 https://doc.stocksharp.com/topics/designer/strategies/using_code/python/create_own_indicator.html
-	
+
 	将输入价格调整 +20% 或 -20%。
 	"""
 	def __init__(self):
@@ -54,7 +62,7 @@ class empty_indicator(BaseIndicator):
 	def OnProcess(self, input):
 		"""
 		处理传入的指标值并应用随机变化。
-		
+
 		:param input: 传入的指标值。
 		:return: 应用变化后的新 DecimalIndicatorValue。
 		"""
@@ -80,7 +88,7 @@ class empty_indicator(BaseIndicator):
 	def Load(self, storage):
 		"""
 		从持久化存储加载指标参数。
-		
+
 		:param storage: 要从中加载的设置存储。
 		"""
 		super(empty_indicator, self).Load(storage)
@@ -89,7 +97,7 @@ class empty_indicator(BaseIndicator):
 	def Save(self, storage):
 		"""
 		将指标参数保存到持久化存储。
-		
+
 		:param storage: 要保存到的设置存储。
 		"""
 		super(empty_indicator, self).Save(storage)

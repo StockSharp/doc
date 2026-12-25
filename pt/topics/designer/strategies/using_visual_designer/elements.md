@@ -1,5 +1,7 @@
 # Elementos
 
+Verifique o propósito de entrada de acordo com a dica. A saída **Velas** passa um objeto de vela, e o valor numérico do conector espera um número. Para obter o preço, use [Conversor](elements/converters/converter.md). Para dois indicadores recebendo uma única série, desenhe duas [linhas separadas](lines.md) a partir de uma única saída.
+
 Dentro de cada cubo é apresentado um ícone que o caracteriza, bem como um nome que pode ser alterado para um nome definido pelo utilizador no painel **Parâmetros de elemento**. A dica de contexto do cubo mostra uma descrição da finalidade desse cubo. Ao selecionar um cubo com o rato, pode ver as suas propriedades no painel **Parâmetros de elemento** e, se necessário, alterar alguns parâmetros.
 
 ![Designer Descrição dos cubos 00](../../../../images/designer-description-of-elements-00.png)

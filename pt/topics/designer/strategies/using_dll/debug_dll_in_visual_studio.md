@@ -1,4 +1,4 @@
-# Depurar uma DLL com o Visual Studio
+# Depure uma DLL no Visual Studio e no Visual Studio Code
 
 O Visual Studio fornece um mecanismo para anexar a processos em execução usando o depurador do Visual Studio. O depurador do Visual Studio é descrito com mais detalhe na documentação [Anexar a processos em execução](https://learn.microsoft.com/en-us/visualstudio/debugger/attach-to-running-processes-with-the-visual-studio-debugger?view=vs-2022). O processo de depuração será demonstrado usando o exemplo de uma estratégia adicionada na secção [Usar DLL](../using_dll.md).
 
@@ -34,6 +34,18 @@ Se o processo estiver em execução com outra conta de utilizador, tem de marcar
 
 > [!WARNING]
 > Quando o código está parado no depurador, todos os processos dentro do programa **Designer** ficam suspensos. Se o programa estiver ligado a negociação real, então, no caso de uma paragem longa no depurador, ocorrerão perdas de ligação.
+
+## Anexar do Visual Studio Code
+
+Compile a biblioteca com símbolos de depuração. Abra o código-fonte dessa compilação e coloque o arquivo `.pdb` correspondente ao lado da DLL. No Designer, carregue [a estratégia da biblioteca](../using_dll.md). No editor, escolha a configuração para anexar o depurador de código gerenciado e informe o ID do processo do Designer em execução.
+
+1. Defina um ponto de interrupção na linha executável dentro do manipulador do livro de ofertas e conecte ao processo. Verifique se o depurador carregou os símbolos.
+2. Execute um teste histórico local. Em pausa, verifique `book.Bids[0]` e `book.Asks[0]`. No exemplo do primeiro screenshot, os preços são 305,23 e 305,25.
+3. Passe pela linha com **F10**, pressione **F5** e compare a próxima captura. Remova o ponto de interrupção e continue a execução antes de desligar.
+
+Para esta configuração do `netcoredbg` no Windows, utilize apenas letras latinas e dígitos nos nomes dos caminhos que levam ao executável do depurador. Se um ponto de interrupção permanecer inativo, verifique primeiro o processo, o caminho do DLL e o arquivo de símbolo correspondente.
+
+![Melhores ofertas de compra e venda no ponto de interrupção](../../../../images/designer-debugger-depth.png)
 
 ## Ver Também
 

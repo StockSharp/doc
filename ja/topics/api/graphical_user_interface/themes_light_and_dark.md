@@ -27,3 +27,21 @@ ThemeExtensions.ApplyDefaultTheme();
 テーマの変更は直ちに反映されます。アプリケーションを再起動する必要はなく、開いているパネルとチャートはすべて新しい色で描き直されます。
 
 取引コンポーネントに固有の色 \- 上昇と下落、買いと売り、オーダーブックの各レベル、テーブルのグリッド線 \- は別のリソースのまとまりとして存在し、テーマとともに変化します。そのため、色を自分で決めるのではなくこのまとまりから取得する独自のコントロールは、どちらのテーマでも同じようになじんで見えます。
+
+## Avalonia のカスタムパレット
+
+`Application.Styles` に `StockSharpTheme.axaml` を追加します。`App.Initialize` で `AvaloniaXamlLoader.Load(this)` を呼び出した後、テーマごとに色を設定します。この例では `Avalonia.Media`、`Avalonia.Styling`、`StockSharp.Xaml` を使用します。
+
+```cs
+var palette = new StockSharpPalette(
+    Window: Color.Parse("#121D1C"),
+    Panel:  Color.Parse("#1F3934"),
+    Header: Color.Parse("#32544F"),
+    Text:   Color.Parse("#F0FAF8"),
+    Border: Color.Parse("#4A6B64"),
+    Accent: Color.Parse("#5FE4B8"));
+
+palette.Apply(this, ThemeVariant.Dark);
+```
+
+`Panel` はチャート、チャートのツールバー、表の各行の背景色を指定します。`Header` は見出しの背景色、`Border` は枠線とグリッド線の色を指定します。ライトモードには別のパレットを `ThemeVariant.Light` に適用します。チャートに個別のテーマを指定した場合、その設定が維持されます。

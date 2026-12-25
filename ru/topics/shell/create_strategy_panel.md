@@ -29,16 +29,57 @@
 public Control Build(object data)
 	=> data switch
 	{
-		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKind.Backtest, TemplateKind: StrategyTemplateKind.Sma } => new SmaTestingView(),
-		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKind.Realtime, TemplateKind: StrategyTemplateKind.Sma } => new SmaMonitoringView(),
-		...
-		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKind.Backtest } => new TestingView(),
-		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKind.Realtime } => new MonitoringView(),
+		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKinds.Backtest, TemplateKind: StrategyTemplateKinds.Sma } => new SmaTestingView(),
+		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKinds.Realtime, TemplateKind: StrategyTemplateKinds.Sma } => new SmaMonitoringView(),
+		// Здесь обработайте остальные типы шаблонов.
+		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKinds.Backtest } => new TestingView(),
+		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKinds.Realtime } => new MonitoringView(),
 		_ => null,
 	};
 ```
 
 Две последние строки \- это и есть панели по умолчанию: стратегия, для которой ничего не добавлено, получает их.
+
+## Счётчик без ручного обновления
+
+Для [стратегии пробоя](create_strategy.md) добавьте отдельный вариант перед общим `Backtest`. Проверьте два свойства модели, чтобы панель использовалась только для этого шаблона в эмуляции.
+
+```cs
+StrategyDraftViewModel
+{
+    WorkspaceKind: StrategyWorkspaceKinds.Backtest,
+    TemplateTypeId: BuiltInStrategyTemplates.BreakoutTypeId,
+} => new BreakoutTestingView(),
+```
+
+В первой строке сетки привяжите текстовые блоки к `Name` и `Performance.Trades`. Во второй разместите `TestingView`. После остановки сравните число с колонкой **Количество сделок**. Во время расчёта обновления могут приходить в разные моменты. Нажмите шестерёнку у обычной SMA. Над параметрами нет дополнительной строки. Вернитесь к стратегии пробоя через её шестерёнку. Счётчик снова показывает результат этого экземпляра.
+
+![У пробоя 564 сделки в заголовке и в таблице, у соседней SMA отдельный результат](../../images/shell-breakout-repeat.png)
+
+Для проверки через [DesktopDriver](../mcp/desktop_driver.md) присвойте текстовому блоку `AutomationProperties.AutomationId="LessonTrades"`. Найдите его через `ui_find`. В ответе `ui_snapshot` прочитайте `state.text.value`. Сопоставьте число с `TradesCount` нужной строки в `ui_grid_rows` после остановки. У вновь созданного экземпляра до запуска значение равно нулю.
+
+## Как вывести свечи и среднюю
+
+Класс стратегии может реализовать `IShellStrategyChartSource`. Метод `PrepareChart` получает график от Shell. Добавьте на одну область свечи через `AddCandles()` и среднюю через `AddIndicator(average)`.
+
+В обработчике свечи сформируйте данные и отправьте их графику одним вызовом. Для свечи и точки индикатора используйте одно время.
+
+```cs
+var value = average.Process(candle);
+var data = chart.CreateData();
+var group = data.Group(candle.OpenTime).Add(candles, candle);
+
+if (average.IsFormed)
+    group.Add(line, value);
+
+chart.Draw(data);
+```
+
+На запуске сбрасывайте состояние индикатора. В `ReleaseChart` освободите ссылки на элементы и график. В примере средняя используется только для отображения. В примере на мартовской истории BTCUSDT с интервалом 15 минут первое значение SMA(20) равно 61 310,105. Сложите первые 20 цен закрытия и разделите на 20. Точка относится к свече 04:45 UTC 1 марта, её значение известно после закрытия свечи.
+
+Запустите **тот же экземпляр** повторно. В легенде должны остаться одна серия свечей и одна линия. В обоих расчётах получилось по 2 879 свечей, 2 860 значений средней и 564 исполнения. При проверке сделок совпали время, направление, цена и объём каждой операции.
+
+![Свечи и оранжевая линия SMA 20 на общей области графика](../../images/shell-custom-chart-00.png)
 
 ## Что показывать не нужно
 

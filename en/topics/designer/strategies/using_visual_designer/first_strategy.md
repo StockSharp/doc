@@ -71,6 +71,19 @@ To process the current position, you can use the ready-made schema described in 
 
 ![Designer Algorithm creation of cubes 12](../../../../images/designer-algorithm-creation-of-elements-12.png)
 
+## Close or reverse a position with one signal
+
+Leave the signal source unchanged and perform two backtests with a zero initial position. Open a long position of one unit. When the next reverse signal occurs, compare the two conditions of the block [Modify Position](elements/positions/modify.md).
+
+| Condition | Sales volume | New position |
+|---|---:|---:|
+| Close | 1 | 0 |
+| Reverse | 2 | −1 |
+
+When reversing from +2 to -2, the volume of sales equals 4. To verify, take the actually filled position. Before re-entering, check [active orders](elements/positions/current.md).
+
+![Position change condition in the order settings](../../../../images/designer-exit-condition.png)
+
 ## Recommended content
 
 [Composite elements](composite_elements.md)

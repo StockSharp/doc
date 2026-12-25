@@ -21,7 +21,7 @@ Así, la estrategia indicará al código externo (en este caso, al panel [Libro 
 
 ```cs
 var bookSubscription = new Subscription(DataType.MarketDepth, Security);
-			
+
 bookSubscription
 	.WhenOrderBookReceived(this)
 	.Do(book =>
@@ -30,7 +30,7 @@ bookSubscription
 			DrawOrderBook(bookSubscription, _bookSource, book);
 	})
 	.Apply(this);
-			
+
 Subscribe(bookSubscription);
 ```
 
@@ -43,3 +43,11 @@ En el manejador Do se llama al método [DrawOrderBook](xref:StockSharp.Algo.Stra
 5. Después de iniciar la estrategia para pruebas, el libro de órdenes se llenará con datos:
 
   ![Designer libro de órdenes con código fuente 01](../../../../../images/designer-source-code-order-book-01.png)
+
+## Verifique la suscripción y el gráfico
+
+Suscribirse al libro de órdenes del instrumento seleccionado. En el manejador, pase la misma suscripción, la fuente del panel y la instantánea obtenida a `DrawOrderBook`. En el componente gráfico, seleccione el nombre de la fuente correspondiente. Establezca un punto de interrupción en el manejador y compara los primeros niveles con la tabla tras reanudar.
+
+En la historia del tutorial del 1 de abril de 2025, habían 828 capturas de pantalla. Revise el inicio rápido y completo, luego repita la prueba. Una suscripción no debe convertirse en múltiples manejadores tras un reinicio.
+
+![Gestor de cambios del libro de órdenes en el código de la estrategia](../../../../../images/designer-depth-handler.png)

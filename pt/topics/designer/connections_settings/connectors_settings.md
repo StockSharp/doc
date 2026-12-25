@@ -1,5 +1,7 @@
 # Definições de conectores
 
+Primeiro, determine o modo necessário. Em [configurações gerais de conexão](../connections_settings.md), verifique o suporte para dados de mercado e transações. Para uma conexão de aprendizagem, selecione o ambiente de demonstração nas configurações do adaptador, se disponível. Para um provedor específico, verifique a seção sobre requisitos de conta e a possibilidade de necessidade de um terminal externo, conforme indicado na lista.
+
 Alguns conectores requerem configuração prévia. Abaixo estão ligações para páginas com as respetivas definições.
 
 ## Ações, futuros e opções

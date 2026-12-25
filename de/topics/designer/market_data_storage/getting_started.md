@@ -1,5 +1,13 @@
 # Erste Schritte
 
+## Prüfung von zwei Datenstores
+
+In **Marktdaten**, fügen Sie lokale Speicherung hinzu und wählen Sie den Stammpfad. Führen Sie die Prüfung durch, speichern Sie das Protokoll, geben Sie den Formattyp an und wählen Sie ein Datum im Kalender aus. Wiederholen Sie dies mit dem zweiten Ordner. Bei Wechseln überwachen Sie den Pfad in den Einstellungen.
+
+Vergleichen Sie den Code mit dem Handelsplatz, dem Intervall, der ersten und letzten Kerze, dann Preisen und Volumen zu allen übereinstimmenden Zeiten. Ein leerer Kalender nach einem Ordnerwechsel deutet oft darauf hin, dass eine andere Formatierung oder eine andere Verzeichnissebene ausgewählt wurde.
+
+![Lokale Speichereinstellungen vor dem Speichern](../../../images/designer-storage-check.png)
+
 Um einen Speicher für historische Daten zu erstellen, klicken Sie im Tab **Marktdaten** auf die Schaltfläche ![Designer Erstellen eines Repositorys historischer Daten 00](../../../images/designer-creating-repository-of-historical-data-00.png). Klicken Sie auf ![Designer Erstellen eines Repositorys historischer Daten 01](../../../images/designer-creating-repository-of-historical-data-01.png), um die aktuellen Speicherparameter zu ändern. Klicken Sie auf ![Designer Erstellen eines Repositorys historischer Daten 02](../../../images/designer-creating-repository-of-historical-data-02.png), um den aktuellen Speicher aus der Liste der Speicher zu löschen.
 
 ![Designer Erstellen eines Repositorys historischer Daten 03](../../../images/designer-creating-repository-of-historical-data-03.png)

@@ -51,7 +51,7 @@ class empty_diagram_element(DiagramExternalElement):
 	def add_Output1(self, handler: Action[Unit]):
 		"""
 		Subscribe to the Output1 event.
-		
+
 		:param handler: A callable method to be invoked when Output1 is triggered.
 		"""
 		self._output1_handlers.append(handler)
@@ -59,7 +59,7 @@ class empty_diagram_element(DiagramExternalElement):
 	def remove_Output1(self, handler):
 		"""
 		Unsubscribe from the Output1 event.
-		
+
 		:param handler: The callable method to be removed from the Output1 subscribers.
 		"""
 		if handler in self._output1_handlers:
@@ -69,7 +69,7 @@ class empty_diagram_element(DiagramExternalElement):
 	def add_Output2(self, handler: Action[Unit]):
 		"""
 		Subscribe to the Output2 event.
-		
+
 		:param handler: A callable method to be invoked when Output2 is triggered.
 		"""
 		self._output2_handlers.append(handler)
@@ -77,7 +77,7 @@ class empty_diagram_element(DiagramExternalElement):
 	def remove_Output2(self, handler):
 		"""
 		Unsubscribe from the Output2 event.
-		
+
 		:param handler: The callable method to be removed from the Output2 subscribers.
 		"""
 		if handler in self._output2_handlers:
@@ -90,13 +90,13 @@ class empty_diagram_element(DiagramExternalElement):
 	# @property
 	# def WaitAllInput(self):
 	#     return False
-	
+
 	@diagram_external
 	def Process(self, candle: ICandleMessage, diff: Unit) -> None:
 		"""
 		Input sockets are method parameters marked with the DiagramExternal attribute.
 		Processes a candle and a diff value, then invokes output events based on the logic.
-		
+
 		:param candle: CandleMessage input representing a candlestick.
 		:param diff: Unit representing the difference value to be processed.
 		"""
@@ -150,7 +150,7 @@ Outgoing sockets are defined by applying the @diagram_external decorator to an e
 def add_Output1(self, handler: Action[Unit]):
 	"""
 	Subscribe to the Output1 event.
-	
+
 	:param handler: A callable method to be invoked when Output1 is triggered.
 	"""
 	self._output1_handlers.append(handler)
@@ -158,7 +158,7 @@ def add_Output1(self, handler: Action[Unit]):
 def remove_Output1(self, handler):
 	"""
 	Unsubscribe from the Output1 event.
-	
+
 	:param handler: The callable method to be removed from the Output1 subscribers.
 	"""
 	if handler in self._output1_handlers:
@@ -168,7 +168,7 @@ def remove_Output1(self, handler):
 def add_Output2(self, handler: Action[Unit]):
 	"""
 	Subscribe to the Output2 event.
-	
+
 	:param handler: A callable method to be invoked when Output2 is triggered.
 	"""
 	self._output2_handlers.append(handler)
@@ -176,7 +176,7 @@ def add_Output2(self, handler: Action[Unit]):
 def remove_Output2(self, handler):
 	"""
 	Unsubscribe from the Output2 event.
-	
+
 	:param handler: The callable method to be removed from the Output2 subscribers.
 	"""
 	if handler in self._output2_handlers:
@@ -213,6 +213,18 @@ To add the resulting cube to the scheme, you need to select the created cube in 
 
 > [!WARNING] 
 > Cubes from Python code cannot be used in strategies created in Python code. They can only be used in strategies created [from cubes](../../using_visual_designer.md).
+
+## Check the output type and value
+
+For the individual example of `PyPrice`, leave one input for the candle and one output for the closing price. Create a list of subscribers in the constructor of each instance. The names of subscription and unsubscription methods must have the same part after `add_` and `remove_`. The Designer, by examining the handler annotation, detects that a single decimal number is received on the output.
+
+1. Compile the element and drag it from **Own elements** to the diagram. Connect it to five-minute candles.
+2. Set a breakpoint on the output on the right. At the input, check that a candle arrived. At the output, check the exact price.
+3. For Sberbank stocks from December 1 to 6, 2021, set the range from 250 to 390 rubles. Run the backtest. A red marker indicates on which output the condition is met.
+
+![Breakpoint at the PyPrice closing price output](../../../../../images/designer-python-price-output.png)
+
+Set both bounds to 0.20 and repeat the calculation. The debugger no longer pauses on the same historical data. Twenty kopecks could represent the difference between the open and close, whereas this block outputs the full closing price.
 
 ## See Also
 

@@ -18,6 +18,14 @@ The cube combines price levels on each side of the order book and sums their vol
 
 - **Price range** - the price range in which orders will be grouped.
 
+## Verify the sum of the volumes
+
+Set the range to 0.02 and compare the first snapshot with the original order book. Sum the volumes of the original levels entering the first group and verify the price at the boundary of the next group. Repeat on the other side and change the range to 0.03.
+
+With an unchanged full snapshot, the sum on each side is preserved. At the end of the control record for `SBER@MICEX`, this amounts to 13,031 on the buy side and 17,386 on the sell side. Do not compare sums after additional depth restriction.
+
+![Grouping orders by price in the order book](../../../../../../images/designer-grouped-depth.png)
+
 ## Recommended content
 
 [Sparse order book](sparse_order_book.md)

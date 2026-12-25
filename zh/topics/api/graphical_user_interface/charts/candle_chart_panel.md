@@ -1,59 +1,21 @@
-# K线图面板
+# 图表面板
 
-[ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel) 是用于创建股票图表的高级组件，具有工具栏和附加功能。使用 [ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel) 绘图的技术与[K线图](candle_chart.md)并没有显著差异。
+`StockSharp.Xaml.Charting.Controls.ChartPanel`
 
-下图显示了组件的外观以及工具栏按钮的功能。
+在 Avalonia 中，工具栏位于图表左侧。窗口较矮时，将指针放到工具栏上并滚动鼠标滚轮。最下方的按钮可以显示已加载的全部时段。
 
-![K线图面板 截图 1](../../../../images/gui-chart-panel.png)
+![图表面板](../../../../images/gui-chart-panel.png)
 
-1 - 横线；
+## 工具栏和绘图工具
 
-2 - 竖线；
+在顶部选择价格显示方式和 K 线周期。点击 **ƒx** 打开添加图表元素的菜单。点击带加号的双窗格图标，可在图表下方添加一个窗格，例如用于显示指标。
 
-3 - 提示；
+中部有趋势线、斐波那契回撤、画笔和荧光笔。点击荧光笔下方的几何图形图标，可以选择其他绘图工具。
 
-4 - 趋势线；
+![ABCD 的四个点和左侧选中的橡皮擦](../../../../images/gui-chart-panel-tools.png)
 
-5 - 区域；
+点击底部的 **…** 可以切换图例和十字光标、调整缩放、复制图像或保存为 PNG。可用的交易命令取决于应用程序。
 
-6 - 这是文本。
+右键点击工具栏可隐藏或恢复单个按钮。图表会保存所选设置。
 
-**工具栏功能**
-
-![K线图面板 截图 2](../../../../images/gui-chart-panel-tools.png)
-
-1 - 添加面板；
-
-2 - 启用自动滚动；
-
-3 - 启用自动缩放；
-
-4 - 启用图例；
-
-5 - 启用预览区；
-
-6 - 启用十字线；
-
-7 - 启用柱提示；
-
-8 - 在轴上显示数值；
-
-9 - 绘制趋势线；
-
-10 - 绘制指针；
-
-11 - 绘制垂直线；
-
-12 - 绘制水平线；
-
-13 - 选择区域；
-
-14 - 文本标签；
-
-15 - 显示FPS统计；
-
-16 - 订单注册；
-
-17 - 保存数据；
-
-18 - 发布；
+[K线](candle_chart.md) · [注释](annotations.md) · [在 Terminal 中标记价格走势](../../../terminal/user_interface/components/chart.md)

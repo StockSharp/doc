@@ -1,43 +1,62 @@
 # Основные и дополнительные свойства
 
-![Снимок экрана: панель свойств в основном режиме](../../../../images/gui-basic-advanced-properties-basic.png)
+Панель `BasicAdvPropertiesPanel` в Avalonia позволяет начать с короткой формы и при необходимости открыть все доступные свойства того же объекта. Изменения сохраняются в объекте при переключении режима.
 
-![Снимок экрана: панель свойств в расширенном режиме](../../../../images/gui-basic-advanced-properties-advanced.png)
+На снимке редактируется акция AAPL. В основном режиме видны код, площадка, шаг цены и шаг объёма. Некоторые поля пусты. Состав базовых полей и правила обязательного заполнения задаются независимо.
 
-[BasicAdvPropertiesPanel](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel) - панель свойств с двумя режимами. В основном режиме показывается короткий список обязательных полей, в расширенном \- все свойства объекта, сгруппированные по категориям.
+![Основной режим для AAPL с шагом цены 0,01 и шагом объёма 1](../../../../images/gui-basic-advanced-properties-basic.png)
 
-**Основные свойства**
+Включите **Продвинутые настройки**. Теперь можно найти название компании и валюту, а также раскрыть группу **Внешний идентификатор**. Чтобы вернуться к короткой форме, выключите переключатель.
 
-- [BasicAdvPropertiesPanel.SelectedObject](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel.SelectedObject) - редактируемый объект.
-- [BasicAdvPropertiesPanel.IsAdvancedMode](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel.IsAdvancedMode) - признак расширенного режима.
-- [BasicAdvPropertiesPanel.PlainMaxDepth](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel.PlainMaxDepth) - глубина раскрытия вложенных свойств в основном режиме.
-- [BasicAdvPropertiesPanel.PostImmediately](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel.PostImmediately) - применять значение сразу при вводе, не дожидаясь перехода к другому полю.
+![Расширенный режим с поиском и идентификаторами Bloomberg, ISIN и других систем](../../../../images/gui-basic-advanced-properties-advanced.png)
 
-Разделение на два режима решает обычную проблему настроек коннектора: обязательных полей три\-четыре, а всего свойств несколько десятков. Основной режим показывает только то, без чего подключение не заработает; всё остальное остаётся доступным в расширенном.
+## Как задать состав короткой формы
 
-Ниже показаны фрагменты кода с его использованием:
+Пометьте часто используемые свойства атрибутом `[BasicSetting]` из `Ecng.ComponentModel`. Панель также распознаёт `[BasicProperty]` из `StockSharp.Xaml.PropertyGrid`. Атрибут `[Required]` отвечает за обязательность поля и сам по себе не включает его в короткую форму.
+
+В примере пользователь обычно меняет период средней. Для редких изменений точности он открывает расширенный режим.
 
 ```xaml
-<Window x:Class="Sample.SettingsWindow"
-	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-	xmlns:pg="clr-namespace:StockSharp.Xaml.PropertyGrid;assembly=StockSharp.Xaml"
-	Height="500" Width="400">
-	<pg:BasicAdvPropertiesPanel x:Name="PropertiesPanel" />
-</Window>
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:pg="using:StockSharp.Xaml.PropertyGrid"
+             x:Class="Guide.SettingsView">
+    <pg:BasicAdvPropertiesPanel x:Name="Settings" ShowSearchBox="True" />
+</UserControl>
 ```
 
 ```cs
-// Показываем свойства адаптера
-PropertiesPanel.SelectedObject = _adapter;
+using System.ComponentModel.DataAnnotations;
+using Avalonia.Controls;
+using Ecng.ComponentModel;
 
-// Переключаемся в расширенный режим
-PropertiesPanel.IsAdvancedMode = true;
+namespace Guide;
 
-// Отмечаем изменение настроек
-PropertiesPanel.CellValueChanged += (sender, e) => _isModified = true;
+public sealed class AverageSettings
+{
+    [BasicSetting]
+    [Display(Name = "Период")]
+    public int Period { get; set; } = 20;
+
+    [Display(Name = "Знаков после запятой")]
+    public int Decimals { get; set; } = 2;
+}
+
+public partial class SettingsView : UserControl
+{
+    public SettingsView()
+    {
+        InitializeComponent();
+        Settings.SelectedObject = new AverageSettings();
+    }
+}
 ```
 
-## См. также
+## Управление режимом
 
-[Редакторы значений](../editors.md)
+- После назначения `SelectedObject` проверьте `IsBasicModeAvailable`. Если у объекта нет видимых базовых свойств, панель открывает расширенную форму.
+- Установите `IsAdvancedMode = true`, чтобы показать все свойства, или `IsBasicMode = true`, чтобы вернуться к короткой форме, когда она доступна.
+- `PlainMaxDepth` задаёт глубину раскрытия вложенных базовых свойств. При значении `0` панель не разворачивает их в отдельные строки.
+- `PostImmediately` управляет передачей введённого значения в объект. События `PropertyValueChanged` и `CellValueChanged` сообщают об одной и той же правке. Подпишитесь на одно из них, чтобы отметить настройки как изменённые. Для сохранения в файл используйте отдельную команду приложения.
+
+Если нужны собственные редакторы, источники инструментов и портфелей или проверка значений, см. [таблицу свойств](../object_properties_editing_table.md) и [редакторы значений](../editors.md).

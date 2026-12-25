@@ -12,6 +12,10 @@ El componente [Libro de órdenes](../../../../user_interface/components/order_bo
 - **Orden** - orden cuyo volumen debe mostrarse en la columna *Volumen propio*.
 - **Error de orden** - error de registro o cancelación de una orden, para el que debe mostrarse animación.
 
+## ¿Por qué está vacío la tabla?
+
+Revise secuencialmente el [libro de órdenes](order_book.md), la conexión al panel y la fuente seleccionada del componente gráfico. Si se han abierto múltiples estrategias, asegúrese de que la tabla pertenezca al documento correcto. Una vez finalizado el test, cambie a la pestaña adjunta y vuelva. El último instantánea obtenido debería permanecer visible.
+
 ## Véase también
 
 [Libro de órdenes agrupado](grouped_order_book.md)

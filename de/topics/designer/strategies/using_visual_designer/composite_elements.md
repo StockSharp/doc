@@ -1,10 +1,20 @@
 # Zusammengesetzte Elemente
 
+## Welche Eingaben, Ausgaben und Eigenschaften sieht der Strategie-Autor?
+
+Öffnen Sie **Allgemein → Hinzufügen → Eigene Elemente → Diagramm**. Erstellen Sie zwei Zweige zum Vergleich der aktuellen Werte mit denen der vorherigen Kerze. Für jeden inneren Block entscheiden Sie unabhängig davon, was extern ausgegeben wird.
+
+1. In **Erweiterte Einstellungen → Allgemein**, aktivieren Sie **Sockets** für die Quellen der beiden Linien sowie für das endgültige **UND**. Äußere Ausgangsanschlüsse dieser Elemente erscheinen. Der dynamische Eingang kann einen zusätzlichen Freiheitsanpassungsanschluss besitzen.
+2. Im Vergleich zwischen **Jetzt** und **Zuvor** aktivieren Sie **Parameter**, damit Operatoren in der Strategie verändert werden können. Deaktivieren Sie das Flag für vorherige Werte von Hilfsgrößen.
+3. Speichern Sie das Element und fügen Sie es der Strategie aus der Palette hinzu. Überprüfen Sie die Namen der externen Anschlüsse und die Eigenschaften jeder Instanz.
+
+![Anschlüsse und Parameter eines zusammengesetzten Blocks freigeben](../../../../images/designer-composite-ports.png)
+
 Beim Zusammenstellen von Schemas gibt es häufig Elementgruppen, die eine vollständige Funktionalität bilden und in verschiedenen Schemas oder mehrfach in einem Schema mit unterschiedlichen Eigenschaftswerten verwendet werden können. Solche Elementgruppen können in ein eigenes zusammengesetztes Element ausgelagert werden, das anschließend wie jeder gewöhnliche Würfel verwendet wird.
 
 Ein zusammengesetztes Element ist ein gewöhnliches Schema, das wie jedes Strategieschema gespeichert, geladen und bearbeitet wird.
 
-Wenn Sie ein zusammengesetztes Element zu einem Schema hinzufügen, werden ihm alle nicht verbundenen Parameter aller inneren Würfel automatisch hinzugefügt. Nicht verbundene Parameter am Eingang von Würfeln werden als Eingang hinzugefügt, nicht verbundene Parameter am Ausgang als Ausgang. Jeder hinzugefügte Parameter wird genauso benannt wie das Quell-Element und dessen Parameter. Zusätzlich werden für dieses Element die Eigenschaften aller Elemente hinzugefügt, für die die Eigenschaft **Parameter** festgelegt wurde.
+Das Kontrollkästchen **Anschlüsse** bestimmt, welche Anschlüsse nach außen sichtbar sind. Über **Parameter** legen Sie fest, welche Eigenschaften der Instanz verfügbar sind. Prüfen Sie beide Einstellungen für jedes interne Element.
 
 Wir betrachten die Verwendung zusammengesetzter Elemente am Beispiel der Strategie für die Kreuzung gleitender Durchschnitte, die die mehrfache Verwendung des zusammengesetzten Elements [Kreuzung](elements/common/crossing.md) zeigt. Die Strategie kann eine Long-Position eröffnen, wenn der kurze gleitende Durchschnitt den langen von unten nach oben kreuzt, und eine Short-Position, wenn der kurze gleitende Durchschnitt den langen von oben nach unten kreuzt. Das Schema des Teils der Strategie zur Kreuzung gleitender Durchschnitte, in dem der Kreuzungszeitpunkt bestimmt wird, ist in der folgenden Abbildung dargestellt:
 
@@ -20,7 +30,14 @@ Für die Würfel CurrComparison und PrevComparison ist das Flag **Parameter** de
 
 ![Designer Kreuzung 00](../../../../images/designer-crossing-00.png)
 
+## Ein Vorlage aktualisieren und die Einstellungen im Diagramm beibehalten
+
+Zwei Instanzen hinzufügen. Bei der ersten ändern Sie **Jetzt** von `>=` auf `>`. Prüfen Sie das ursprüngliche Element und die zweite Instanz. Danach setzen Sie in der Vorlage **Jetzt** auf `>` und **Zuvor** auf `<=`. Fügen Sie eine dritte Instanz aus der Palette hinzu, um deren Anfangswerte zu sehen.
+
+Bestehende Instanzen können ihre Einstellungen speichern. Prüfen Sie die Operatoren für jede, entfernen Sie den Testblock und [exportieren Sie das Diagramm mit Abhängigkeiten](../../export_import/export.md). Die Importierung in ein separates Profil zeigt, ob eine einzelne Datei ausreicht, um den Transfer abzubilden.
+
+![Zwei Werte in aufeinanderfolgenden Kerzen vergleichen](../../../../images/designer-composite-instance.png)
+
 ## Empfohlene Inhalte
 
 [Kerzen im Chart anzeigen](schema_samples/display_candles_on_chart.md)
-

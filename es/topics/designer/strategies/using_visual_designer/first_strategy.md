@@ -71,6 +71,19 @@ Para procesar la posición actual, puede usar el esquema listo descrito en [Obte
 
 ![Designer Creación algorítmica de cubos 12](../../../../images/designer-algorithm-creation-of-elements-12.png)
 
+## Cerrar o invertir una posición con una señal
+
+Deje el origen de la señal sin cambios y realice dos ensayos históricos con una posición inicial nula. Abra una posición larga de una unidad. Cuando ocurra la próxima señal inversa, compara las dos condiciones del bloque [Modificar Posición](elements/positions/modify.md).
+
+| Condición | Volumen de ventas | Posición nueva |
+|---|---:|---:|
+| Cierre | 1 | 0 |
+| Invertir | 2 | −1 |
+
+Al invertirse desde +2 hasta -2, el volumen de ventas es de 4. Para verificarlo, tome la posición realmente ejecutada. Antes de reingresar, revise [órdenes activas](elements/positions/current.md).
+
+![Condición de cambio de posición en los ajustes de la orden](../../../../images/designer-exit-condition.png)
+
 ## Contenido recomendado
 
 [Elementos compuestos](composite_elements.md)

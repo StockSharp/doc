@@ -19,6 +19,14 @@ Above the table there are the **Start all** and **Stop all** buttons, which star
 
 Double-clicking on a selected row will open the panel with the strategy.
 
+## Check for duplicate starts
+
+Connect to the demo environment and select the row **Sample candles**. Run only this instance. After the first chart update, stop it, wait for the state change, and restart it. Compare the time of the last candle, the area composition, and the number of runs. The second attempt should work without reopening the tab.
+
+The **Start all** and **Stop all** commands apply to multiple rows. To check a single instance, use its individual actions. After completion, verify **Orders**, **Trades**, and **Positions**.
+
+![Demo strategy running on the dashboard](../../../images/designer-demo-strategy.png)
+
 ## Recommended content
 
 [Live execution sample](live_execution_sample.md)

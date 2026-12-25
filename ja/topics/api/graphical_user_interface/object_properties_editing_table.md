@@ -1,101 +1,61 @@
 # オブジェクトプロパティ編集テーブル
 
-[PropertyGridEx](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx) は、オブジェクトプロパティを編集するためのテーブルです。このコンポーネントには、システム型および [S#](../../api.md) 型向けの追加エディターのセットが含まれています。 
+`PropertyGridEx` は Avalonia で、`SelectedObject` に渡されたオブジェクトのプロパティに基づいてテーブルを構築します。左側にはプロパティ名、右側には値の編集欄があります。編集欄の種類はプロパティの型によって異なります。たとえば、取引所の場合はリストから値を選択でき、価格タックの場合は数値を入力できます。
 
-![オブジェクトプロパティ編集テーブル のスクリーンショット](../../../images/gui-property-data-grid.png)
+![検索欄、基本とデリバティブのグループがある AAPL の詳細プロパティ一覧](../../../images/gui-property-data-grid.png)
 
-[PropertyGridEx](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx) には、次の型に対する独自のエディターがあります。 
+スクリーンショットでは拡張モードが開かれています。**基本設定**をクリックしてよく使う項目を表示します。テーブルの上部にあるリンクは、切り替え可能なモードを示しています。**外部ID**を展開して、異なるシステムにおける銘柄コードを確認できます。
 
-- [Unit](xref:StockSharp.Messages.Unit)。 
-- [Security](xref:StockSharp.BusinessEntities.Security)。 
-- [Portfolio](xref:StockSharp.BusinessEntities.Portfolio)。 
-- [ExchangeBoard](xref:StockSharp.BusinessEntities.ExchangeBoard)。 
-- [Exchange](xref:StockSharp.BusinessEntities.Exchange)。 
-- **ExtensionInfo** ディレクトリ。 
-- [System.TimeSpan](xref:System.TimeSpan)、[System.DateTime](xref:System.DateTime)、および [System.DateTimeOffset](xref:System.DateTimeOffset)。 
-- [System.Net.EndPoint](xref:System.Net.EndPoint) および [System.Net.IPAddress](xref:System.Net.IPAddress)。 
-- [System.Security.SecureString](xref:System.Security.SecureString)。 
-- [System.Text.Encoding](xref:System.Text.Encoding)。 
-- [System.Enum](xref:System.Enum)。 
+## 銘柄のプロパティを表示する
 
-**主なプロパティ**
-
-- [PropertyGridEx.SecurityProvider](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx.SecurityProvider) - 銘柄に関する情報のプロバイダー。 
-- [PropertyGridEx.ExchangeInfoProvider](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx.ExchangeInfoProvider) - 取引所情報のプロバイダー。 
-- [PropertyGridEx.Portfolios](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx.Portfolios) - 利用可能なポートフォリオのリスト。 
-- **SelectedObject** - テーブルにプロパティが表示されるオブジェクト。 
-
-以下は、その使用例のコード断片です。コード例は *Samples\/Fix\/SampleFix* から取得されています。 
+ビューのマーカップにテーブルを追加します。例では、選択されたプロパティの検索および説明が明示的に含まれています。
 
 ```xaml
-<Window x:Class="SampleFix.MainWindow"
-		xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-		xmlns:loc="clr-namespace:StockSharp.Localization;assembly=StockSharp.Localization"
-		xmlns:propertyGrid="http://schemas.stocksharp.com/xaml"
-		Title="{x:Static loc:LocalizedStrings.XamlStr540}" Height="110" Width="512">
-	<Grid>
-		<Grid.ColumnDefinitions>
-			<ColumnDefinition />
-			<ColumnDefinition />
-			<ColumnDefinition />
-			<ColumnDefinition />
-			<ColumnDefinition />
-		</Grid.ColumnDefinitions>
-		<Grid.RowDefinitions>
-			<RowDefinition Height="24" />
-			<RowDefinition Height="Auto" />
-			<RowDefinition Height="Auto" />
-		</Grid.RowDefinitions>
-		<StackPanel Grid.Column="0" Grid.Row="0" Grid.ColumnSpan="5" Orientation="Horizontal">
-			<xctk:DropDownButton Content="{x:Static loc:LocalizedStrings.TransactionalSession}">
-				<xctk:DropDownButton.DropDownContent>
-					<propertyGrid:PropertyGridEx x:Name="TransactionSessionSettings" />
-				</xctk:DropDownButton.DropDownContent>
-			</xctk:DropDownButton>
-			<xctk:DropDownButton Content="{x:Static loc:LocalizedStrings.MarketDataSession}">
-				<xctk:DropDownButton.DropDownContent>
-					<propertyGrid:PropertyGridEx x:Name="MarketDataSessionSettings" />
-				</xctk:DropDownButton.DropDownContent>
-			</xctk:DropDownButton>
-		</StackPanel>
-		
-		<Button x:Name="ConnectBtn" Background="LightPink" Grid.Column="0" Grid.Row="1" Grid.RowSpan="2" Content="{x:Static loc:LocalizedStrings.Connect}" Click="ConnectClick" />
-		<Button x:Name="ShowSecurities" Grid.Column="1" Grid.Row="1" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.Securities}" Click="ShowSecuritiesClick" />
-		<Button x:Name="ShowPortfolios" Grid.Column="2" Grid.Row="1" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.Portfolios}" Click="ShowPortfoliosClick" />
-		<Button x:Name="ShowStopOrders" Grid.Column="3" Grid.Row="1" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.StopOrders}" Click="ShowStopOrdersClick" />
-		<Button x:Name="ShowNews" Grid.Column="4" Grid.Row="1" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.News}" Click="ShowNewsClick" />
-		
-		<Button x:Name="ShowTrades" Grid.Column="1" Grid.Row="2" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.Ticks}" Click="ShowTradesClick" />
-		<Button x:Name="ShowMyTrades" Grid.Column="2" Grid.Row="2" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.MyTrades}" Click="ShowMyTradesClick" />
-		<Button x:Name="ShowOrders" Grid.Column="3" Grid.Row="2" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.Orders}" Click="ShowOrdersClick" />
-	</Grid>
-</Window>
-	  				
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:pg="using:StockSharp.Xaml.PropertyGrid"
+             x:Class="Guide.InstrumentProperties">
+    <pg:PropertyGridEx x:Name="Properties" ShowSearchBox="True"
+                       ShowDescription="True" IsCategorized="True" />
+</UserControl>
 ```
+
+アプリケーションの参照リストから銘柄を渡します。スクリーンに表示されるレイアウトを確認するには、オブジェクトを割り当てた**後**に高度モードに切り替えてください。オブジェクトを切り替えると、テーブルがオブジェクトが基本的なプロパティを持っているかどうかを再評価します。
+
 ```cs
-private readonly Connector _connector = new Connector();
-public MainWindow()
+using Avalonia.Controls;
+using StockSharp.BusinessEntities;
+
+namespace Guide;
+
+public partial class InstrumentProperties : UserControl
 {
-	InitializeComponent();
-	Title = Title.Put("FIX");
-	_ordersWindow.MakeHideable();
-	_myTradesWindow.MakeHideable();
-	_tradesWindow.MakeHideable();
-	_securitiesWindow.MakeHideable();
-	_stopOrdersWindow.MakeHideable();
-	_portfoliosWindow.MakeHideable();
-	_newsWindow.MakeHideable();
-	if (File.Exists(_settingsFile))
-	{
-		_connector_connector.Load(new JsonSerializer<SettingsStorage>().Deserialize(_settingsFile));
-	}
-	MarketDataSessionSettings.SelectedObject = ((ChannelMessageAdapter)_connector.MarketDataAdapter).InnerAdapter;
-	TransactionSessionSettings.SelectedObject = ((ChannelMessageAdapter)_connector.TransactionAdapter).InnerAdapter;
-	Instance = this;
-	_connector.LogLevel = LogLevels.Debug;
-	_logManager.Sources.Add(_connector);
-	_logManager.Listeners.Add(new FileLogListener { LogDirectory = "StockSharp_Fix" });
+    public InstrumentProperties()
+    {
+        InitializeComponent();
+        Properties.PropertyValueChanged += (_, _) => IsModified = true;
+    }
+
+    public bool IsModified { get; private set; }
+    public bool CanSave => IsModified && !Properties.HasValidationErrors;
+
+    public void ShowInstrument(Security instrument)
+    {
+        Properties.SelectedObject = instrument;
+        Properties.IsBasicMode = false;
+        IsModified = false;
+    }
 }
-	  				
 ```
+
+例での `IsModified` は変更を追跡しています。テーブルは渡されたインスタンスを直接編集します。ダイアログが **キャンセル** ボタンを必要とする場合、テーブルにワークコピーを渡し、確認後に変更を元のオブジェクトにのみ転送してください。
+
+## フィールドとエディターの選択
+
+- `UseBasicSettings` は属性に応じてモードを自動選択します。常にすべての項目を表示する場合は `false` に設定します。基本プロパティの指定方法は[両モードを使う例](editors/basic_adv_properties_panel.md)をご覧ください。
+- `HiddenProperties` は指定されたプロパティを除外し、`IsReadOnly` は編集を防ぎます。`SearchText` は検索文字列をプログラムで設定します。
+- `SecurityProvider`、`ExchangeInfoProvider` および `PortfolioProvider` は、銘柄、取引所の参照データ、およびポートフォリオのソースを定義しています。既成のポートフォリオセットを使用する場合は、`Portfolios` を利用できます。
+- 組み込みのエディタは、[銘柄](xref:StockSharp.BusinessEntities.Security)、[ポートフォリオ](xref:StockSharp.BusinessEntities.Portfolio)、[取引所](xref:StockSharp.BusinessEntities.ExchangeBoard)、[単位](xref:StockSharp.Messages.Unit)、列挙型、日付、および時間区間と連携します。カスタムエディタは `EditorProviders` で接続できます。
+- 追加の検証のために `ValueValidator` を設定してください。`HasValidationErrors` がコマンドの有効性に影響を与える場合、`ValidationChanged` にサブスクライブしてください。
+
+WPF ウィンドウで [PropertyGridEx](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx) を使用する例は `Samples/06_Strategies/10_LiveTerminal/StrategyEditWindow.xaml` にあります。

@@ -18,6 +18,12 @@ Al hacer clic en el botón **Modificar orden**, aparece una ventana. Para cambia
 
 ![Terminal panel de órdenes 02](../../../../images/terminal-order-panel-02.png)
 
+## ¿Dónde se dirigió la orden?
+
+Después de eliminar la orden, cambie el filtro de órdenes activas a todas y encuentre la fila por número. Verifique el estado, la cantidad original y el monto restante. Abra [compras](trades.md) y localice las ejecuciones correspondientes a la misma orden. Una orden completamente ejecutada y la orden cancelada desaparecerán ambos de la lista activa, pero cambiarán de posición de forma diferente.
+
+Para la cancelación masiva, prefija el instrumento y el portafolio. Una vez recibido la respuesta, verifica cada una de las líneas originales, incluyendo órdenes que hayan sido parcialmente ejecutadas.
+
 ## Contenido recomendado
 
 [Operaciones](../../../designer/user_interface/components/trades.md)

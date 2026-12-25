@@ -1,101 +1,61 @@
-# 对象属性编辑表
+# 用于编辑对象属性的表格
 
-[PropertyGridEx](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx) - 用于编辑对象属性的表格。该组件包括一组用于系统类型和[S#](../../api.md)类型的附加编辑器。
+`PropertyGridEx` 在 Avalonia 中基于传递给 `SelectedObject` 的对象的属性构建一个表格。左侧是属性名称，右侧是值编辑器。编辑器的类型取决于属性的类型。例如，对于交易品种，可以从列表中选择一个值；对于价格步长，则可以输入一个数字。
 
-![对象属性编辑表 截图](../../../images/gui-property-data-grid.png)
+![AAPL 高级属性表中的搜索框、基本属性组和衍生品组](../../../images/gui-property-data-grid.png)
 
-[PropertyGridEx](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx) 为以下类型提供了自己的编辑器：
+在截图中，扩展模式已打开。点击 **基本设置** 以保留常用字段。表格上方的链接指示了您可以切换的模式。展开 **外部标识符** 以查看不同系统中的交易品种代码。
 
-- [单位](xref:StockSharp.Messages.Unit)。
-- [Security](xref:StockSharp.BusinessEntities.Security)。
-- [投资组合](xref:StockSharp.BusinessEntities.Portfolio). 
-- [交易板](xref:StockSharp.BusinessEntities.ExchangeBoard)。
-- [交易](xref:StockSharp.BusinessEntities.Exchange)。
-- **ExtensionInfo** 目录。
-- [System.TimeSpan](xref:System.TimeSpan)、[System.DateTime](xref:System.DateTime) 和 [System.DateTimeOffset](xref:System.DateTimeOffset)。
-- [System.Net.EndPoint](xref:System.Net.EndPoint) 和 [System.Net.IPAddress](xref:System.Net.IPAddress)。
-- [System.Security.SecureString](xref:System.Security.SecureString)。 
-- [System.Text.Encoding](xref:System.Text.Encoding)。 
-- [System.Enum](xref:System.Enum)。 
+## 显示交易品种的属性
 
-**主要属性**
-
-- [PropertyGridEx.SecurityProvider](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx.SecurityProvider) - 关于交易品种信息的提供者。
-- [PropertyGridEx.ExchangeInfoProvider](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx.ExchangeInfoProvider) - 网站信息提供者。
-- [PropertyGridEx.Portfolios](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx.Portfolios) - 可用投资组合的列表。
-- **SelectedObject** - 将在表格中显示其属性的对象。
-
-下面是带有使用示例的代码片段。代码示例取自 *Samples/Fix/SampleFix*。
+在视图的标记中添加一个表格。在示例中，明确包含了所选属性的搜索和描述。
 
 ```xaml
-<Window x:Class="SampleFix.MainWindow"
-		xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-		xmlns:loc="clr-namespace:StockSharp.Localization;assembly=StockSharp.Localization"
-		xmlns:propertyGrid="http://schemas.stocksharp.com/xaml"
-		Title="{x:Static loc:LocalizedStrings.XamlStr540}" Height="110" Width="512">
-	<Grid>
-		<Grid.ColumnDefinitions>
-			<ColumnDefinition />
-			<ColumnDefinition />
-			<ColumnDefinition />
-			<ColumnDefinition />
-			<ColumnDefinition />
-		</Grid.ColumnDefinitions>
-		<Grid.RowDefinitions>
-			<RowDefinition Height="24" />
-			<RowDefinition Height="Auto" />
-			<RowDefinition Height="Auto" />
-		</Grid.RowDefinitions>
-		<StackPanel Grid.Column="0" Grid.Row="0" Grid.ColumnSpan="5" Orientation="Horizontal">
-			<xctk:DropDownButton Content="{x:Static loc:LocalizedStrings.TransactionalSession}">
-				<xctk:DropDownButton.DropDownContent>
-					<propertyGrid:PropertyGridEx x:Name="TransactionSessionSettings" />
-				</xctk:DropDownButton.DropDownContent>
-			</xctk:DropDownButton>
-			<xctk:DropDownButton Content="{x:Static loc:LocalizedStrings.MarketDataSession}">
-				<xctk:DropDownButton.DropDownContent>
-					<propertyGrid:PropertyGridEx x:Name="MarketDataSessionSettings" />
-				</xctk:DropDownButton.DropDownContent>
-			</xctk:DropDownButton>
-		</StackPanel>
-		
-		<Button x:Name="ConnectBtn" Background="LightPink" Grid.Column="0" Grid.Row="1" Grid.RowSpan="2" Content="{x:Static loc:LocalizedStrings.Connect}" Click="ConnectClick" />
-		<Button x:Name="ShowSecurities" Grid.Column="1" Grid.Row="1" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.Securities}" Click="ShowSecuritiesClick" />
-		<Button x:Name="ShowPortfolios" Grid.Column="2" Grid.Row="1" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.Portfolios}" Click="ShowPortfoliosClick" />
-		<Button x:Name="ShowStopOrders" Grid.Column="3" Grid.Row="1" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.StopOrders}" Click="ShowStopOrdersClick" />
-		<Button x:Name="ShowNews" Grid.Column="4" Grid.Row="1" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.News}" Click="ShowNewsClick" />
-		
-		<Button x:Name="ShowTrades" Grid.Column="1" Grid.Row="2" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.Ticks}" Click="ShowTradesClick" />
-		<Button x:Name="ShowMyTrades" Grid.Column="2" Grid.Row="2" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.MyTrades}" Click="ShowMyTradesClick" />
-		<Button x:Name="ShowOrders" Grid.Column="3" Grid.Row="2" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.Orders}" Click="ShowOrdersClick" />
-	</Grid>
-</Window>
-	  				
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:pg="using:StockSharp.Xaml.PropertyGrid"
+             x:Class="Guide.InstrumentProperties">
+    <pg:PropertyGridEx x:Name="Properties" ShowSearchBox="True"
+                       ShowDescription="True" IsCategorized="True" />
+</UserControl>
 ```
+
+从应用程序的品种列表中传入交易品种。要得到截图中的布局，请在指定对象**之后**切换到高级模式。每次更换对象时，表格都会重新判断该对象是否有基础属性。
+
 ```cs
-private readonly Connector _connector = new Connector();
-public MainWindow()
+using Avalonia.Controls;
+using StockSharp.BusinessEntities;
+
+namespace Guide;
+
+public partial class InstrumentProperties : UserControl
 {
-	InitializeComponent();
-	Title = Title.Put("FIX");
-	_ordersWindow.MakeHideable();
-	_myTradesWindow.MakeHideable();
-	_tradesWindow.MakeHideable();
-	_securitiesWindow.MakeHideable();
-	_stopOrdersWindow.MakeHideable();
-	_portfoliosWindow.MakeHideable();
-	_newsWindow.MakeHideable();
-	if (File.Exists(_settingsFile))
-	{
-		_connector_connector.Load(new JsonSerializer<SettingsStorage>().Deserialize(_settingsFile));
-	}
-	MarketDataSessionSettings.SelectedObject = ((ChannelMessageAdapter)_connector.MarketDataAdapter).InnerAdapter;
-	TransactionSessionSettings.SelectedObject = ((ChannelMessageAdapter)_connector.TransactionAdapter).InnerAdapter;
-	Instance = this;
-	_connector.LogLevel = LogLevels.Debug;
-	_logManager.Sources.Add(_connector);
-	_logManager.Listeners.Add(new FileLogListener { LogDirectory = "StockSharp_Fix" });
+    public InstrumentProperties()
+    {
+        InitializeComponent();
+        Properties.PropertyValueChanged += (_, _) => IsModified = true;
+    }
+
+    public bool IsModified { get; private set; }
+    public bool CanSave => IsModified && !Properties.HasValidationErrors;
+
+    public void ShowInstrument(Security instrument)
+    {
+        Properties.SelectedObject = instrument;
+        Properties.IsBasicMode = false;
+        IsModified = false;
+    }
 }
-	  				
 ```
+
+示例中的 `IsModified` 跟踪修改情况。表格会直接编辑传入的实例。如果对话框需要一个 **取消** 按钮，应向表格传递一个工作副本，并且只有在确认后才将更改回传到原始对象。
+
+## 选择字段和编辑器
+
+- `UseBasicSettings` 根据特性自动选择模式。若要始终显示全部字段，请设为 `false`。如何标记基本属性，请参阅[两种模式的示例](editors/basic_adv_properties_panel.md)。
+- `HiddenProperties` 排除指定的属性，`IsReadOnly` 阻止编辑。`SearchText` 通过程序设置搜索字符串。
+- `SecurityProvider`、`ExchangeInfoProvider` 和 `PortfolioProvider` 定义了交易品种、交易所参考数据和组合的来源。对于现成的组合集合，可以使用 `Portfolios`。
+- 内置编辑器支持 [交易品种](xref:StockSharp.BusinessEntities.Security)、[组合](xref:StockSharp.BusinessEntities.Portfolio)、[交易所](xref:StockSharp.BusinessEntities.ExchangeBoard)、[计量单位](xref:StockSharp.Messages.Unit)、枚举、日期和时间间隔。自定义编辑器可通过 `EditorProviders` 连接。
+- 为了进行额外验证，设置一个 `ValueValidator`。如果命令的可用性取决于 `HasValidationErrors`，则订阅 `ValidationChanged`。
+
+在 `Samples/06_Strategies/10_LiveTerminal/StrategyEditWindow.xaml` 中，展示了如何在 WPF 窗口中使用 [PropertyGridEx](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx)。

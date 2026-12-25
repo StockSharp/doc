@@ -1,5 +1,7 @@
 # 用户界面
 
+指定存储位置、格式、交易品种与交易所，以及时间段的上下边界。进行本地测试时，禁用云计算。打开 **仿真器** 并记录订单执行条件。启动后，对比 [订单](../user_interface/components/orders.md) 和 [成交](../user_interface/components/trades.md)。由于 [延迟](../user_interface/components/backtesting_settings.md)，流程图中命令提交时间可能与注册时间存在差异。
+
 要使用历史数据运行测试，请先选择需要回测的策略图。在策略文件夹的[策略图面板](../user_interface/schemas.md)中，双击所需策略即可选中该策略。将策略添加到工作区后，会显示一个新的策略选项卡；切换到该选项卡时，功能区中会自动打开 **回测** 选项卡。
 
 ![Designer 回测界面 00](../../../images/designer-interface-backtesting-00.png)

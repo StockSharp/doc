@@ -71,6 +71,19 @@ Para processar a posição atual, pode utilizar o esquema pronto descrito em [Ob
 
 ![Designer Criação algorítmica de cubos 12](../../../../images/designer-algorithm-creation-of-elements-12.png)
 
+## Fechar ou inverter uma posição com um sinal
+
+Deixe a fonte de sinal inalterada e realize dois testes históricos com uma posição inicial nula. Abra uma posição longa de uma unidade. Quando o próximo sinal reverso ocorrer, compare as duas condições do bloco [Modificar Posição](elements/positions/modify.md).
+
+| Condição | Volumes de vendas | Nova posição |
+|---|---:|---:|
+| Fechar | 1 | 0 |
+| Inverter | 2 | −1 |
+
+Ao inverter de +2 para -2, o volume de vendas é igual a 4. Para verificar, considere a posição realmente executada. Antes de reentrar, verifique [ordens ativas](elements/positions/current.md).
+
+![Condição de alteração da posição nas configurações da ordem](../../../../images/designer-exit-condition.png)
+
 ## Conteúdo recomendado
 
 [Elementos compostos](composite_elements.md)

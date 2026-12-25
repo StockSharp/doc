@@ -20,6 +20,12 @@ Este bloque se usa para calcular valores de indicadores.
 
 ![Designer indicador 01](../../../../../../images/designer-indicator-01.png)
 
+## ¿Cuándo comienza un indicador a producir valores?
+
+Conecte la misma serie de velas cerradas a dos SMA de períodos 3 y 7. Active **Formado** en ambos indicadores. Cree dos líneas en el gráfico y conecte cada una por separado. La primera SMA está lista en la tercera vela y la segunda en la séptima. Compare la media de los tres precios de cierre con el valor de la primera línea. Al cambiar el campo a **Precio más alto**, el cálculo usa los máximos.
+
+![Dos medias móviles de distintos periodos en la leyenda](../../../../../../images/designer-sma-warmup.png)
+
 ## Véase también
 
 [Lista de indicadores](../../../../../api/indicators/list_of_indicators.md)

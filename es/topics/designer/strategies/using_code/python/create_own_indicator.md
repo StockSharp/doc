@@ -1,5 +1,13 @@
 # Creación de un indicador
 
+## Calcular un máximo móvil en Python
+
+Bajo **Indicadores**, añada un **Python**. En este ejemplo, `RollingTop` almacena los últimos tres precios de cierre. Utilice la misma ventana para encontrar el máximo y para verificar la preparación. En `Reset`, elimine los precios almacenados y reinicie el estado de la clase base.
+
+En las primeras tres cierres 305,22, 305,24 y 305,32, el resultado es 305,32. El máximo puede disminuir incluso en una vela ascendente si el antiguo pico ha salido del intervalo. Cambie la longitud a 4, compile la clase con el mismo nombre y repita la prueba. Asegúrese de que el primer punto generado se haya desplazado a la cuarta vela.
+
+![Métodos de Python para comprobar si el indicador está listo y reiniciarlo](../../../../../images/designer-rolling-top.png)
+
 La creación de un indicador personalizado en la [API](../../../../api.md) se describe en la sección [Indicador personalizado](../../../../api/indicators/custom_indicator.md). Estos indicadores son totalmente compatibles con **Designer**.
 
 Para crear un indicador, debe seleccionar la carpeta **Indicadores** en el panel **Esquemas**, hacer clic con el botón derecho y seleccionar **Añadir** en el menú contextual:

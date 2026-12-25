@@ -1,5 +1,13 @@
 # Indikator erstellen
 
+## Preisänderung in F#
+
+Erstellen Sie einen **F#**-Indikator namens `WindowChange`. Speichern Sie die letzten N Schlusspreise und subtrahieren Sie den ersten Preis im Fenster vom letzten Preis. Verbinden Sie den Indikator mit abgeschlossenen Kerzen und testen Sie ihn bei sinkenden Preisen. Das Ergebnis kann negativ sein, während der [Preisbereich](../csharp/create_own_indicator.md) immer null oder positiv ist.
+
+Im Steuerungseingang `SBER@MICEX` im Zeitraum 3 sind die ersten Werte 0,10, 0,11 und −0,04. Im Zeitraum 5 um 10:20 UTC beträgt der Wert 0,06. Starten Sie die Berechnung erneut und überprüfen Sie, dass die vorherige Indikatorhistorie gelöscht wurde.
+
+![Differenz zwischen letztem und erstem Fensterwert in F#](../../../../../images/designer-window-change.png)
+
 Das Erstellen eines eigenen Indikators in der [API](../../../../api.md) wird im Abschnitt [Benutzerdefinierter Indikator](../../../../api/indicators/custom_indicator.md) beschrieben. Solche Indikatoren sind vollständig mit **Designer** kompatibel.
 
 Um einen Indikator zu erstellen, wählen Sie im Panel **Schema** den Ordner **Indikatoren** aus, klicken mit der rechten Maustaste und wählen im Kontextmenü **Hinzufügen**:
@@ -111,4 +119,3 @@ Der Parameter **Änderung**, der zuvor im Indikatorcode festgelegt wurde, wird i
 
 > [!WARNING]
 > Indikatoren aus F#-Code können nicht in Strategien verwendet werden, die in F#-Code erstellt wurden. Sie können nur in Strategien verwendet werden, die [aus Würfeln](../../using_visual_designer.md) erstellt wurden.
-

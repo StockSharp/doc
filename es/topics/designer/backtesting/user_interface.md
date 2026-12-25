@@ -1,5 +1,7 @@
 # Interfaz de usuario
 
+Especifique el almacenamiento, el formato, el instrumento con mercado, y ambos límites del período. Para pruebas locales, desactive el cálculo en la nube. Inicie el **Emulador** y registre las condiciones de ejecución de órdenes. Tras el inicio, compara [órdenes](../user_interface/components/orders.md) y [compras](../user_interface/components/trades.md). El tiempo de envío de la orden en el diagrama puede diferir del tiempo de registro debido a [retraso](../user_interface/components/backtesting_settings.md).
+
 Para ejecutar la prueba sobre historial, debe seleccionar una estrategia cuyo esquema se probará sobre datos históricos. La estrategia se selecciona en el panel [Esquemas](../user_interface/schemas.md), dentro de la carpeta de estrategias, haciendo doble clic en la estrategia de interés. Al seleccionar una estrategia, en el espacio de trabajo aparece una nueva pestaña con la estrategia; al cambiar a esta pestaña, la pestaña **Backtest** se abrirá automáticamente en la cinta.
 
 ![Designer Interfaz de pruebas históricas 00](../../../images/designer-interface-backtesting-00.png)

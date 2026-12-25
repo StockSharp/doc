@@ -123,7 +123,18 @@ Um den resultierenden Würfel zum Diagramm hinzuzufügen, wählen Sie den erstel
 > [!WARNING]
 > Würfel aus C#-Code können nicht in Strategien verwendet werden, die in C#-Code erstellt wurden. Sie können nur in Strategien verwendet werden, die [aus Würfeln](../../using_visual_designer.md) erstellt wurden.
 
+## Testen Sie beide Ausgaben eines Blocks
+
+Erstellen Sie eine Kopie des Beispiels und nennen Sie es `Split`. Fügen Sie einen `Limit`-Parameter für jede Instanz hinzu. Führen Sie eine Kerze als Eingabe aus. Berechnen Sie den absoluten Unterschied zwischen dem Schluss- und dem Öffnungspreis. Wenn das Ergebnis größer oder gleich dem Schwellenwert ist, leiten Sie es über den ersten Ausgang weiter. Ansonsten leiten Sie es über den zweiten Ausgang weiter.
+
+1. Kompilieren Sie den Block. Bewegen Sie ihn aus **Eigene Elemente** auf das Diagramm zweimal. Verbinden Sie beide Eingänge mit einer einzigen Quelle von fünf Minuten Kerzen.
+2. Stellen Sie den Schwellenwert des oberen Blocks auf 0,20 und den des unteren auf 0,30. Setzen Sie Haltepunkte am ersten Ausgang des oberen Blocks und am zweiten Ausgang des unteren Blocks. Stellen Sie für beide Haltepunkte Minimum und Maximum auf 0,20.
+3. Führen Sie den Rücktest aus. Im Beispiel werden Aktien von Sberbank und eine einminütige historische Datenmenge vom 2. Dezember 2021 verwendet. Sobald die Größe des Kerzenkörpers 0,20 erreicht, wird der obere Block ausgelöst. Klicken Sie auf **Fortfahren**. Auf derselben Kerze tritt der Stop bei dem unteren Ausgang des zweiten Blocks ein.
+
+![Zwei Split-Blöcke für dieselbe Kerzenreihe mit Haltepunkt am zweiten Ausgang und Schwelle 0,30](../../../../../images/designer-split-two-limits.png)
+
+Setzen Sie den Schwellenwert des unteren Blocks auf 0,20 und wiederholen Sie die Prüfung. Bei Gleichheit reagiert der erste Ausgang. Am zweiten Ausgang hält der Debugger bei diesem Wert nicht mehr an.
+
 ## Siehe auch
 
 [Indikator erstellen](create_own_indicator.md)
-

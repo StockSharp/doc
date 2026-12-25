@@ -2,7 +2,7 @@
 
 Los datos recibidos por [Hydra](../../hydra.md) se pueden ver en paneles especiales.
 
-Para ello, en el menú **Datos del mercado** seleccione una de las siguientes opciones: [Ticks](view_and_export/ticks.md), [Libros de órdenes](view_and_export/order_books.md), [Generación de velas](candles_generation.md), [Registro de órdenes](view_and_export/order_log.md), [Level 1](view_and_export/level_1_.md), [Noticias](view_and_export/news.md), [Transacciones](view_and_export/transactions.md), [Panel de opciones](view_and_export/option_desk.md), [Indicadores](view_and_export/indicators.md), [Posiciones](view_and_export/positions.md).
+Para ello, en el menú **Datos del mercado** seleccione una de las siguientes opciones: [Ticks](view_and_export/ticks.md), [Libros de órdenes](view_and_export/order_books.md), [Generación de velas](view_and_export/candles.md), [Registro de órdenes](view_and_export/order_log.md), [Level 1](view_and_export/level_1_.md), [Noticias](view_and_export/news.md), [Transacciones](view_and_export/transactions.md), [Panel de opciones](view_and_export/option_desk.md), [Indicadores](view_and_export/indicators.md), [Posiciones](view_and_export/positions.md).
 
 El panel con los datos de una tarea también se abre desde su tabla de instrumentos: con un doble clic en el tipo de datos o con la opción **Abrir datos** del menú contextual, como se muestra en la figura.
 
@@ -22,3 +22,9 @@ Cada panel contiene una interfaz general de configuración como la siguiente:
 El menú contextual de la tabla de valores permite activar el desplazamiento automático, copiar las filas seleccionadas al portapapeles, buscar un valor, filtrar las filas con una expresión, exportar la tabla a un archivo, al portapapeles o a la impresora, elegir las columnas que se muestran y restablecer su disposición.
 
 ![Hydra contexto de exportación](../../../images/hydra-export-context.png)
+
+## Si la tabla está vacía
+
+Revise el código completo con el mercado, los límites de período, el disco y el formato de almacenamiento. Si los datos se guardan en formato binario, seleccionar CSV en el mismo directorio producirá un resultado diferente. Cambiar el formato de lectura no convierte los archivos.
+
+Al leer [velas pre-construidas](view_and_export/candles.md), especifique el intervalo original y **Construir desde → No construir**. Después de cada cambio, haga clic en **Buscar**. Compare las fechas y horas de los primeros y últimos registros teniendo en cuenta la zona horaria.

@@ -9,3 +9,9 @@ Um den Chart der Werte anzuzeigen, klicken Sie einfach auf die Schaltfläche ![H
 ![Hydra Indikatoransicht exportieren](../../../../images/hydra-export-indicator-view.png)
 
 Die empfangenen Werte können [in das erforderliche Format exportiert](../export_data.md) werden.
+
+## Prüfung der Berechnung
+
+Für eine SMA mit einer Periode von 3 summieren Sie die ersten drei Schlusskurse und teilen das Ergebnis durch 3. Für den zweiten vollständigen Wert wird der erste Schlusskurs ausgeschlossen und der vierte hinzugefügt. Die Punkte werden nach der Kerzenzeit abgeglichen. Wenn sich der Zeitraum von fünf auf fünfzehn Minuten ändert, deckt die gleiche Periode von 3 nun 45 Minuten anstatt 15 Minuten ab.
+
+![SMA-Einstellungen und Werte nach Uhrzeit](../../../../images/hydra-indicator-values.png)

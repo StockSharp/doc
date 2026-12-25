@@ -53,3 +53,11 @@ Para importar velas, seleccione **Importar \=\> Velas** en el menú principal de
    El usuario puede configurar una gran cantidad de propiedades para los datos descargados. Basándose en la plantilla del archivo importado, debe especificar la propiedad y asignarle el número requerido en la secuencia.
 3. Para previsualizar los datos, haga clic en el botón **Vista previa**.![Hydra vista previa de importación de velas](../../../images/hydra-import-preview-candles.png)
 4. Haga clic en el botón **Importar**.
+
+## Revise dos filas
+
+Aclare qué hora registra el proveedor. Para esta verificación, es necesario el momento de apertura. Si el archivo contiene el momento de cierre de un intervalo de cinco minutos, convierta primero dicho momento al inicio de ese intervalo. Establezca la zona horaria original.
+
+![Vista previa de dos filas de velas antes de importar](../../../images/hydra-csv-bars-preview.png)
+
+Después de importar, abra las [velas desde disco](../working_with_data/view_and_export/candles.md) sin construir a partir de otro tipo de datos. En el archivo de tutorial, las filas comienzan a las 12:00 y 12:05 UTC. Cuando se muestren en tiempo de Moscú, espere las 15:00 y 15:05. Verifique el orden de los valores máximos y mínimos, así como la parte fraccional del volumen.

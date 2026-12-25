@@ -32,6 +32,14 @@ Die Emulationseinstellungen werden mit der Schaltfläche **Emulator** auf der Re
 
 Der Testzeitraum, das Instrument, der Marktdatenspeicher und sein Format werden direkt auf der Registerkarte **Backtest** festgelegt ([Benutzeroberfläche](../../backtesting/user_interface.md)), die Parameter des Schemas im Panel **Strategieparameter** am rechten Rand der Strategieregisterkarte.
 
+## Testen Sie, wie die Einstellungen die Ausführungen von Orders beeinflussen
+
+Ein kurzes Tick-Protokoll und eine Limit-Order verwenden. Zwei Laufzeiten mit null Latenz vergleichen: zuerst ohne **Bei Berührung abgleichen** deaktiviert und dann aktiviert. Die Zeit des ersten qualifizierenden Markttreffers im Vergleich zur Zeit, zu der die Order registriert wurde.
+
+Im dritten Rücktest aktivieren Sie das Kontrollkästchen und fügen drei Sekunden zur Verzögerung hinzu. Im Beispiel erreicht der Preis den Limit vor der Registrierung. Solche Kontakte können eine Order nicht ausführen, die noch nicht im Simulator existiert.
+
+![Limitorder in der Tabelle für historische Tests](../../../../images/designer-order-touch.png)
+
 ## Empfohlene Inhalte
 
 [Chart](chart.md)

@@ -1,5 +1,13 @@
 # Configuración de conexiones
 
+## Pruebe la conexión en una cuenta de demo
+
+Para probar la conexión, abra la pestaña **Común**, haga clic en la flecha junto a **Conectar** y elija **Configuración de conexión**. Agregue **Binance**, active **Demostración** y seleccione solo **Futuros**. Abrir el enlace de la cuenta de demostración y activar el modo de demostración son acciones separadas. Una fuente de datos históricos no puede probar una conexión de negociación.
+
+Haga clic en **Verificar** cuando los campos estén vacíos. Debajo del formulario, aparecerán los nombres de los parámetros faltantes. Ingrese la clave y el secreto específicos para el entorno de demostración y verifique nuevamente. Guarde los parámetros y haga clic en **Conectar** por separado. Revise el estado en la parte inferior de la ventana y la aparición del comando **Desconectar**. No es necesario ejecutar la estrategia para verificar la conexión.
+
+![Mercado de futuros de Binance seleccionado en Designer](../../images/designer-demo-sections.png)
+
 1. Al hacer clic en la flecha junto al botón **Conectar** ![Designer Barra de herramientas de acceso rápido 00](../../images/designer-quick-access-toolbar-00.png), aparece el botón **Configuración de conexión**:
 
 ![Designer Configuración de conexión 00](../../images/designer-connection-settings-00.png)

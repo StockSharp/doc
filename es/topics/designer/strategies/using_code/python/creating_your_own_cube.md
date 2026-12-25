@@ -214,6 +214,18 @@ Para añadir el cubo resultante al esquema, debe seleccionar el cubo creado en l
 > [!WARNING]
 > Los cubos creados con código Python no pueden usarse en estrategias creadas con código Python. Solo pueden usarse en estrategias creadas [a partir de cubos](../../using_visual_designer.md).
 
+## Revise el tipo y el valor de salida
+
+Para el ejemplo individual de `PyPrice`, deje un entrada para la vela y una salida para el precio de cierre. Crea una lista de suscriptores en el constructor de cada instancia. Los nombres de los métodos de suscripción y desuscripción deben tener la misma parte después de `add_` y `remove_`. El Diseñador, al examinar la anotación del manejador, detecta que se recibe un número decimal único en la salida.
+
+1. Compilar el elemento y arrastrarlo desde **Elementos propios** al diagrama. Conectarlo con velas de cinco minutos.
+2. Coloque un punto de interrupción en la salida de la derecha. Compruebe en la entrada si llegó una vela y en la salida el precio exacto.
+3. Para las acciones de Sberbank del 1 al 6 de diciembre de 2021, establezca el rango desde 250 hasta 390 rublos. Ejecute el ensayo histórico. Un marcador rojo indica en qué salida se cumple la condición.
+
+![Pausa en la salida del precio de cierre de PyPrice](../../../../../images/designer-python-price-output.png)
+
+Fije ambos límites en 0,20 y repita el cálculo. Con los mismos datos históricos, el depurador ya no se detiene. Veinte kopeks podrían ser la diferencia entre apertura y cierre. El bloque devuelve el precio de cierre completo.
+
 ## Véase también
 
 [Creación de un indicador](create_own_indicator.md)

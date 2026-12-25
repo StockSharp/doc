@@ -53,3 +53,11 @@ Um Kerzen zu importieren, wählen Sie im Hauptmenü der Anwendung den Eintrag **
    Der Benutzer kann eine große Anzahl von Eigenschaften für die heruntergeladenen Daten konfigurieren. Auf Basis der Vorlage der importierten Datei müssen Sie die Eigenschaft angeben und ihr die erforderliche Nummer in der Reihenfolge zuweisen.
 3. Um eine Vorschau der Daten anzuzeigen, klicken Sie auf die Schaltfläche **Vorschau**.![Hydra Import Kerzenvorschau](../../../images/hydra-import-preview-candles.png)
 4. Klicken Sie auf die Schaltfläche **Importieren**.
+
+## Zwei Zeilen überprüfen
+
+Klären Sie, zu welcher Zeit der Anbieter die Daten aufzeichnet. Dazu ist die Öffnungszeit erforderlich. Wenn die Datei die Schließzeit eines fünfminütigen Intervalls enthält, wird diese zunächst in die Startzeit des Intervalls umgerechnet. Die ursprüngliche Zeitzone wird festgelegt.
+
+![Vorschau zweier Kerzenzeilen vor dem Import](../../../images/hydra-csv-bars-preview.png)
+
+Nach der Importierung öffnen Sie das [Kerze aus der Festplatte](../working_with_data/view_and_export/candles.md) ohne Build aus einem anderen Datentyp. In der Tutorial-Datei beginnen die Zeilen um 12:00 und 12:05 UTC. Wenn sie in Moskauer Zeit angezeigt werden, erwarten Sie 15:00 und 15:05. Überprüfen Sie die Reihenfolge der maximalen und minimalen Werte sowie den Bruchteil des Volumens.

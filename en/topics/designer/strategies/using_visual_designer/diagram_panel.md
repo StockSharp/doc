@@ -1,5 +1,7 @@
 # Strategy Designer
 
+On the canvas, select a block. To the right, **Element parameters** will open. First, change the name to distinguish instances of the same type. Then, select the required groups and set their values. The toggle **Advanced settings** opens a full set of properties, including socket and composite element parameter publication [composite element](composite_elements.md).
+
 The main process of designing a strategy and its component elements takes place in the **Scheme** panel by combining blocks and connecting lines. The Scheme panel consists of the panels: **Palette**, **Designer**, and **Element parameters**.
 
 ![Designer Designer schemes strategies and component elements 00](../../../../images/designer-designer-schemes-strategies-and-component-elements-00.png)

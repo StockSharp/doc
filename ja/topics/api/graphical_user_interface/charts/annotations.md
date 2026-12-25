@@ -2,6 +2,39 @@
 
 [S#](../../../api.md) は、テキスト、線などの形式でチャートに注釈を追加する機能を提供します。
 
+[Terminal の対話型描画ツール](../../../terminal/user_interface/components/chart.md)
+
+## Avalonia
+
+Avalonia では `ChartControl.DrawingTool` でツールを選択します。コードで描く場合は `ChartAnnotationData` に最初の 2 点を設定し、残りを `AdditionalPoints` に順番に渡します。次の例では、時間軸のある既存の領域に ABCD を追加します。
+
+```cs
+var element = chart.CreateAnnotation();
+element.Type = ChartAnnotationTypes.LineAnnotation;
+element.IsLegend = false;
+chart.AddElement(area, element);
+
+var time = new DateTimeOffset(2026, 3, 10, 10, 0, 0, TimeSpan.Zero);
+var data = chart.CreateData();
+data.Add(element, new ChartAnnotationData
+{
+    Tool = ChartDrawingTool.HarmonicABCD,
+    X1 = time,
+    Y1 = 101m,
+    X2 = time.AddMinutes(15),
+    Y2 = 106m,
+    AdditionalPoints = [(time.AddMinutes(25), 103m), (time.AddMinutes(40), 108m)],
+    IsEditable = true,
+});
+chart.Draw(data);
+```
+
+![ABCD の 4 点と左側で選択中の消しゴム](../../../../images/gui-chart-panel-tools.png)
+
+[ツールバーと描画ツール](candle_chart_panel.md)
+
+## WPF の例
+
 ![注釈 のスクリーンショット](../../../../images/chart-annotations.png)
 
 注釈の追加は、チャートに他の情報を追加する場合と同じです。まず [ChartAnnotation](xref:StockSharp.Xaml.Charting.ChartAnnotation) を作成し、チャート領域に追加する必要があります。

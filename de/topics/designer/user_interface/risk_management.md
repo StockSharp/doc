@@ -25,3 +25,11 @@ Liste der Risikoregeln
 - **Ausführung (Volumen)** - eine Risikoregel, die das Volumen eines Trades überwacht.
 - **Ausführung (Frequenz)** - eine Risikoregel, die die Häufigkeit der Ausführung von Trades überwacht.
 - **Fehler** - eine Risikoregel, die die Anzahl beliebiger Fehler überwacht.
+
+## Testen Sie die Grenze eines Risikolimits
+
+Im **Rücktest → Risiken** fügen Sie eine Regel **Ordervolumen** mit der Aktion **Handel stoppen** hinzu. Für eine Order von 3 Einheiten werden drei unabhängige Tests mit Schwellwerten von 4, 3 und 2 durchgeführt. Ersetzen Sie die gleiche Regel.
+
+Im ersten Fall wird die Order ausgeführt. In den anderen beiden Fällen aktiviert sich das Schutzmechanismus. Gleichheit mit dem Schwellwert ist bereits ausreichend. Prüfen Sie den Wert in der Warnung gegenüber dem Ordervolumen, dann öffnen Sie **Ausführungen** und überprüfen Sie, ob die tatsächliche Ausführung stattgefunden hat.
+
+![Risikoregel für die Ordermenge](../../../images/designer-volume-risk.png)

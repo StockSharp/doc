@@ -8,6 +8,14 @@ The chart has seven curves: the implied volatility of calls and puts by the best
 
 ![Terminal smile of volatility 00](../../../../images/terminal-smile-of-volatility-00.png)
 
+## Comparison of two lines
+
+Open the option chain and the volatility smile side by side. Use the same underlying, expiry and strike range in both panels. In the legend, keep the two volatility curves for the same option type, one based on the best bid and one on the best ask. Pick a strike and compare the values with the chain at the same instant.
+
+![Bid and ask volatility of call options at five strikes](../../../../images/terminal-volatility-bid-ask.png)
+
+After restart, separately verify the restored filters and incoming new quotes. Saved scale boundaries and marked lines do not fix the option price.
+
 ## Recommended content
 
 [Option desk](option_desk.md)

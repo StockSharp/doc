@@ -122,6 +122,15 @@ Shell 始终使用策略设置中的时间段测试策略：如果传入 `StartT
 4. `designer_list_strategies` — 策略状态已改变。
 5. 如果需要中断测试，使用相同的 `strategyId` 调用 `designer_stop_backtest`。
 
+## 验证一条命令是否已执行
+
+发送命令后，再次请求状态。如果连接丢失，首先通过其标识符查找之前的操作。重发可能会创建另一个任务或订单。
+
+- **Hydra.** 在 `hydra_list_sources` 中根据 `hydra_add_source` 中的标识符查找源。通过 `hydra_enable_source` 和 `hydra_start_source` 分别启用并启动该源。在调用 `hydra_stop_source` 后，源可能仍处于启用状态。确保存储中出现所选类型和间隔的数据。
+- **Designer**。在 `designer_list_strategies` 中找到类型为 `Backtest` 的实例。如果名称匹配，则比较标识符。传入所需的UTC时间段，并验证该特定策略的状态是否已发生变化。在发出新请求之前，短时间的计算可能已完成。在这种情况下，检查回测结果。
+- **Shell.** 直接在策略中设置周期。在 `shell_start_backtest` 中，传递来自 `shell_list_strategies` 的 `StrategyId`，以及对两个日期都传入 `null`。将手动停止的回测与完成的回测进行对比。在两种情况下，机器人均不再活跃。验证最后处理的K线和交易表。
+- **终端。** 为了在演示账户中验证，找到您的测试委托，在 `terminal_list_orders` 中定位。将交易编号传递给 `terminal_cancel_order` 进行取消。取消后，检查交易所中剩余数量和成交情况。在示例中，订单已完成，剩余数量等于初始数量，且无成交记录。仅“已完成”状态不足以排除部分成交的情况。
+
 ## 另请参阅
 
 [连接 AI 代理 (MCP)](../mcp.md)

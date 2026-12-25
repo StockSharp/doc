@@ -17,3 +17,11 @@ Der Eintrag **Instrumente und Verbindungen** in der Dropdown-Liste der Schaltfl�
 Der Eintrag **Portfolios und Verbindungen** derselben Liste öffnet ein gleichartiges Fenster für Portfolios: In der Spalte **Portfolio** wird das Portfolio angegeben und in der Spalte **Verbindung** die Verbindung, über die Aufträge dafür gesendet werden.
 
 Im [Terminal](../../terminal.md) werden beide Fenster über das Menü **Einstellungen** des [Hauptmenüs](../../terminal/user_interface/ribbon.md) geöffnet.
+
+## Ein lokales Symbol für zwei Datenanbieter verwenden
+
+Setzen Sie einen lokalen Code, beispielsweise `BTCLOCAL@BNB`, und kartieren Sie diesen getrennt auf den Code jedes Quellsystems. Fügen Sie die erforderliche Karte hinzu. Für die Überprüfung wählen Sie einen Tag und einen Kerzenintervall. Laden Sie die Daten von jedem Anbieter in sein eigenes Datenlager.
+
+Überprüfen Sie, dass beide Serien einen lokalen Code teilen. Für einen ganzen Tag mit fünf Minuten Intervall erwartet man 288 Öffnungszeiten von 00:00 bis 23:55 UTC. Die Anzahl der Einträge allein beweist nicht die Preisanpassung. Vergleichen Sie die Kerzen nach der Zeit. Der Routenweg für die Orders wird separat festgelegt.
+
+![Zuordnung des lokalen Kürzels BTCLOCAL zu BTCUSDT bei Binance](../../../images/designer-instrument-mapping.png)

@@ -1,10 +1,12 @@
 # Debugging
 
+For C#, F# and Python strategies, see [debugging source code](../strategies/using_code/editor.md). The steps below cover visual strategies.
+
 In the process of strategy testing, it often becomes necessary to check what data enters the input of a given cube or is passed at its output. To do that, the [Designer](../../designer.md) features the **Debugger**.
 
 ![Designer Debug 00](../../../images/designer-debug-00.png)
 
-The debugger buttons are located on the toolbar of the scheme itself, above the canvas. Most of them have keys: **F9** — add a breakpoint, **F10** — go to the next element, **F11** — step into the composite element, **Shift+F11** — step out of the composite element. A right-click on a socket sets and removes a breakpoint on that socket, and the **Start** (**F5**) button on the **Backtest** tab continues testing up to the next breakpoint.
+Debugger buttons are located on the diagram toolbar, above the canvas. Most of them have the following keys: **F9** — add a breakpoint, **F10** — go to the next element, **F11** — enter a composite element, **Shift+F11** — exit a composite element. A breakpoint on a socket is set and removed by right-clicking on the socket. To resume after a pause, use the **Continue** (**F5**) command on the **Backtest** tab.
 
 The debugger buttons:
 
@@ -14,7 +16,15 @@ The debugger buttons:
 - **Step to out** – when the breakpoint is triggered, moves to the output of the current element, is used to check the values, passed at the element output.
 - ![Designer Debug 04](../../../images/designer-debug-04.png)**Step in** – when the breakpoint is triggered, moves inside the composite element. Automatically opens the composite element scheme and stops at the element to which the data is first transmitted.
 - ![Designer Debug 05](../../../images/designer-debug-05.png)**Step out** – when the breakpoint is triggered and is within the composite element, it exits one level up where an open composite element is used.
-- ![Designer Debug 06](../../../images/designer-debug-06.png)**Continue** – Continues until the next breakpoint is triggered. This is the **Start** button of the **Backtest** tab: while the test is running, it is named **Cont-ue**.
+- ![Designer debugging 06](../../../images/designer-debug-06.png) **Continue** – continues execution until the next breakpoint is reached. Until the backtest starts, **Start** is displayed in its place.
+
+## Find the incorrect branch
+
+Start at the output of the candle block. Check the timestamp and instrument. Inspect both inputs of the comparison block, write down the upper and lower values, and work out the result by hand. If the condition triggers in the opposite direction, check the order of the connections.
+
+Pause the calculation, correct the branch, and restart the same interval. The **Continue** command after a pause preserves the accumulated data from the current backtest.
+
+![Candle value at a diagram breakpoint](../../../images/designer-debug-socket.png)
 
 ## Recommended content
 

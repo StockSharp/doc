@@ -2,7 +2,7 @@
 
 Die empfangenen [Hydra](../../hydra.md)-Daten können in speziellen Panels angezeigt werden.
 
-Wählen Sie dazu im Menü **Marktdaten** einen der folgenden Einträge: [Ticks](view_and_export/ticks.md), [Orderbücher](view_and_export/order_books.md), [Kerzengenerierung](candles_generation.md), [Orderprotokoll](view_and_export/order_log.md), [Level 1](view_and_export/level_1_.md), [Nachrichten](view_and_export/news.md), [Transaktionen](view_and_export/transactions.md), [Optionsdesk](view_and_export/option_desk.md), [Indikatoren](view_and_export/indicators.md), [Positionen](view_and_export/positions.md).
+Wählen Sie dazu im Menü **Marktdaten** einen der folgenden Einträge: [Ticks](view_and_export/ticks.md), [Orderbücher](view_and_export/order_books.md), [Kerzengenerierung](view_and_export/candles.md), [Orderprotokoll](view_and_export/order_log.md), [Level 1](view_and_export/level_1_.md), [Nachrichten](view_and_export/news.md), [Transaktionen](view_and_export/transactions.md), [Optionsdesk](view_and_export/option_desk.md), [Indikatoren](view_and_export/indicators.md), [Positionen](view_and_export/positions.md).
 
 Das Panel mit den Daten einer Aufgabe wird auch aus ihrer Instrumententabelle geöffnet: per Doppelklick auf einen Datentyp oder mit dem Eintrag **Daten öffnen** des Kontextmenüs, wie in der Abbildung gezeigt.
 
@@ -22,3 +22,9 @@ Jedes Panel enthält eine allgemeine Oberfläche mit folgenden Einstellungen:
 Das Kontextmenü der Tabelle mit den Werten ermöglicht es, das automatische Scrollen einzuschalten, die markierten Zeilen in die Zwischenablage zu kopieren, einen Wert zu suchen, Zeilen mit einem Ausdruck zu filtern, die Tabelle in eine Datei, in die Zwischenablage oder zum Drucken zu exportieren, die angezeigten Spalten auszuwählen und ihre Anordnung zurückzusetzen.
 
 ![Hydra Datenexport Kontext](../../../images/hydra-export-context.png)
+
+## Wenn die Tabelle leer ist
+
+Prüfen Sie den vollständigen Code mit dem Handelsplatz, den Zeitrahmen-Grenzen, der Festplatte und dem Speicherformat. Wenn die Daten im binären Format gespeichert sind, führt die Auswahl von CSV in derselben Verzeichnis zu einem anderen Ergebnis. Änderung des Leseformats führt nicht zu einer Umwandlung der Dateien.
+
+Beim Lesen von [vorgefertigten Kerzen](view_and_export/candles.md) geben Sie den ursprünglichen Intervallwert an und wählen **Build from → Keine Erstellung**. Nach jeder Änderung klicken Sie auf **Suchen**. Vergleichen Sie die Zeitstempel der ersten und letzten Aufzeichnungen mit Berücksichtigung der Zeitzone.

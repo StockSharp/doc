@@ -123,7 +123,16 @@ Um den resultierenden Würfel zum Diagramm hinzuzufügen, wählen Sie den erstel
 > [!WARNING]
 > Würfel aus F#-Code können nicht in Strategien verwendet werden, die in F#-Code erstellt wurden. Sie können nur in Strategien verwendet werden, die [aus Würfeln](../../using_visual_designer.md) erstellt wurden.
 
+## Unterscheiden Sie einen fehlenden Ereigniswert von einem Nullergebnis
+
+Erstellen Sie aus der Vorlage den Block `BodyF` mit einem Kerzeneingang. Deklarieren Sie für das Ergebnis ein Ereignis vom Typ `Event<decimal>`. Behalten Sie an der öffentlichen Ereigniseigenschaft die Attribute `[<CLIEvent>]` und `[<DiagramExternal>]` bei. Geben Sie den Betrag der Differenz zwischen Schluss- und Eröffnungskurs erst ab dem angegebenen Schwellenwert aus.
+
+Verbinden Sie die Quelle der Fünf-Minuten-Kerzen mit dem Eingang `BodyF`. Setzen Sie `Limit` in den Blockeigenschaften auf 0,20. Legen Sie am Ausgang einen Haltepunkt mit beiden Grenzen bei 0,20 fest.
+
+![Kerzeneingang von BodyF mit Schwelle 0,20](../../../../../images/designer-fsharp-body-limit.png)
+
+Im Beispiel mit der Geschichte des Sberbank-Aktiens von dem 1. bis zum 6. Dezember 2021 wird der Debugger angehalten. Erhöhen Sie die Schwelle auf 0,30 und behalten Sie die vorherigen Breakpoint-Grenzen bei. Der Wert von 0,20 wird nun nicht mehr zum Auslösen des Ereignisses führen. Der nächste Block erhält nichts. Wenn null übergeben wird, wird der Handler weiterhin aufgerufen.
+
 ## Siehe auch
 
 [Indikator erstellen](create_own_indicator.md)
-

@@ -1,5 +1,7 @@
 # Configuración de conectores
 
+Primero, determine el modo requerido. En [configuración general de conexión](../connections_settings.md), verifique el soporte para datos de mercado y transacciones. Para una conexión de aprendizaje, seleccione el entorno de demostración en las configuraciones del adaptador, si está disponible. Para un proveedor específico, revise la sección sobre los requisitos de cuenta y la posible necesidad de un terminal externo, según lo indicado en la lista.
+
 Algunos conectores requieren configuración previa. A continuación se muestran enlaces a las páginas con su configuración.
 
 ## Acciones, futuros y opciones

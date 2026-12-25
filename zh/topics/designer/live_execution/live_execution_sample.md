@@ -23,6 +23,10 @@
 
    ![已停止的示例策略](../../../images/designer-example-of-live-trading-04.png)
 
+## 重启后验证数据流
+
+演示使用 `BTCUSDT@BNBFT`。等待当前五分钟K线更新。为进行二次验证，请保持图表打开，并从[策略仪表板](strategies_dashboard.md)重新启动策略。K线的时间戳和数值会显示流恢复的时间。流程图既不应提交委托，也不应改变仓位。完成操作后，请停止策略，然后断开连接。
+
 ## 另请参阅
 
 [实时交易界面](user_interface.md)

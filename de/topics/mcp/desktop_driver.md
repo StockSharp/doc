@@ -257,6 +257,24 @@ Terminal ist mit Automatisierung gebaut, der Katalog ist wie im Beispiel oben. D
 7. `ui_screenshot` mit demselben `node` — der Pfad zur Datei mit der Aufnahme des Editors, um sie dem Benutzer zu zeigen.
 8. `ui_release_application` — Terminal wird geschlossen.
 
+## Prüfen Sie das Ergebnis in der Benutzeroberfläche
+
+Für eine bereits offene Testkopie geben Sie der Funktion `ui_attach_application` die Datei mit der Adresse weiter, die von dieser Kopie aufgezeichnet wurde. Speichern Sie den zurückgegebenen Namen `instance`. Wenn Sie Strategien gewechselt oder das Panel neu geöffnet haben, finden Sie das Element erneut über `ui_find`. Vor dem Vergleich stellen Sie sicher, dass Sie die richtige Registerkarte lesen.
+
+### Designer — von einer Kerze zu einem Signal
+
+1. Öffnen Sie das Diagramm mit zwei Durchschnitten. Finden Sie den Diagramm-Editor über `ui_find`. Verwenden Sie seine Adresse in `ui_diagram_nodes` und `ui_diagram_connections`.
+2. In der Liste der Blöcke finden Sie die Quellblock für Kerzen. Prüfen Sie, welche Verbindungen von diesem ausgehen. Im Beispiel führt eine Verbindung zum Chart, und zwei andere führen zu Durchschnitten mit unterschiedlichen Perioden.
+3. Verfolgen Sie beide Pfade bis zu ihrem Durchschnittspunkt. Die Ausgaben der gleitenden Mittelwerte sollten an **verschiedene Eingänge** des gleichen Blocks gelangen. Im überprüften Diagramm gibt es 16 Blöcke und 22 Verbindungen. Die Zahlen für eine andere Strategie können sich unterscheiden. Kurvenverzüge erhöhen die Anzahl der Verbindungen nicht.
+
+### Shell — der Zähler auf dem Strategiepanel
+
+Im [Beispiel für einen benutzerdefinierten Panel](../shell/create_strategy_panel.md) besitzt der Zähler eine Identifikator `LessonTrades`. Nach Beendigung der Berechnung wird `state.text.value` über `ui_snapshot` gelesen. Mit `ui_grid_rows` wird die Zeile nach Namen und Instrument der gleichen Instanz gefunden und `TradesCount` verglichen. Im Tutorialberechnung sind beide Werte gleich 564. Erstellen Sie eine neue Instanz und überprüfen Sie, dass sie vor Beginn der Berechnung 0 anzeigt. Die Standardstrategie enthält möglicherweise kein solches Panel.
+
+### Hydra und Terminal — eine Kerze in der Tabelle und auf dem Diagramm
+
+Wählen Sie eine abgeschlossene Kerze nach der Öffnungszeit aus. Stellen Sie sicher, dass Instrument, Intervall und Zeitzone übereinstimmen. Überprüfen Sie die vier Preise und das Volumen. Die Sortierung der Tabelle nach Volumen ändert die Zeilennummer, aber die Öffnungszeit bleibt unverändert. Für das aktuelle Orderbuch notieren Sie die Zeit jedes Lesens. Während ein Schnappschuss erfasst wird, könnte der beste Preis oder das Volumen bereits geändert worden sein.
+
 ## Siehe auch
 
 [KI-Agenten anbinden (MCP)](../mcp.md)

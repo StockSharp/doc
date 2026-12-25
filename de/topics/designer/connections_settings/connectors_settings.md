@@ -1,5 +1,7 @@
 # Connector-Einstellungen
 
+Zunächst wird der erforderliche Modus bestimmt. In den [allgemeinen Verbindungseinstellungen](../connections_settings.md) wird die Unterstützung für Marktdaten und Transaktionen überprüft. Für eine lernende Verbindung wird im Adapterbereich im Falle der Verfügbarkeit die Demonstrationumgebung ausgewählt. Für einen bestimmten Anbieter werden die Abschnitte zu Kontoanforderungen und möglicher Notwendigkeit eines externen Terminals, wie in der Liste angegeben, geprüft.
+
 Einige Connectors erfordern eine Vorkonfiguration. Unten finden Sie Links zu Seiten mit ihren Einstellungen.
 
 ## Aktien, Futures und Optionen

@@ -89,7 +89,9 @@ new RiskOrderFreqRule
 
 ### 风险订单量规则 -- 订单量控制
 
-当单个订单的数量超出时触发。
+当单笔委托的成交量等于或超过正阈值 `Volume` 时触发。当 `Volume = 0` 时，该检查被禁用。
+
+当 `StopTrading` 有效时，触发该事件的委托在发送到经纪商之前会被拒绝。边界检查的一个示例在 [Terminal 使用指南](../../terminal/user_interface/risk_management.md) 中提供。
 
 ### 风险订单价格规则 -- 订单价格控制
 

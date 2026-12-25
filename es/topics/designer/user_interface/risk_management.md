@@ -25,3 +25,11 @@ Lista de reglas de riesgo
 - **Operación (volumen)** - regla de riesgo que monitorea el volumen de una operación.
 - **Operación (frecuencia)** - regla de riesgo que monitorea la frecuencia de realización de operaciones.
 - **Error** - regla de riesgo que monitorea el número de cualquier error.
+
+## Probar el límite de riesgo
+
+En **Ensayo histórico → Riesgos**, agregue una regla **Volumen de la orden** con acción **Detener la negociación**. Para una orden de 3 unidades, realice tres pruebas independientes con umbral de 4, 3 y 2. Reemplace la misma regla.
+
+En el primer caso, la orden se ejecuta. En los otros dos casos, se activa el mecanismo de protección. La igualdad al umbral ya es suficiente. Verifique el valor en la advertencia contra el volumen de la orden, luego abra **Operaciones** y verifique que efectivamente se produjera la ejecución.
+
+![Regla de riesgo por volumen de la orden](../../../images/designer-volume-risk.png)

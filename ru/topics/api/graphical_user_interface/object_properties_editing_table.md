@@ -1,101 +1,61 @@
 # Таблица редактирования свойств объектов
 
-[PropertyGridEx](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx) \- таблица для редактирования свойств объектов. В состав компонента входит набор дополнительных редакторов для системных типов и типов [S\#](../../api.md). 
+`PropertyGridEx` в Avalonia строит таблицу по свойствам объекта, переданного в `SelectedObject`. Слева находятся названия свойств, справа — редакторы значений. Тип редактора зависит от типа свойства. Например, для площадки можно выбрать значение из списка, а для шага цены — ввести число.
 
-![Снимок экрана: Таблица редактирования свойств объектов](../../../images/gui-property-data-grid.png)
+![Расширенная таблица свойств AAPL с поиском, группами «Основные» и «Деривативы»](../../../images/gui-property-data-grid.png)
 
-[PropertyGridEx](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx) имеет собственные редакторы для следующих типов: 
+На снимке открыт расширенный режим. Нажмите **Базовые настройки**, чтобы оставить часто используемые поля. Ссылка над таблицей показывает режим, в который можно перейти. Раскройте **Внешний идентификатор**, чтобы увидеть коды инструмента в разных системах.
 
-- [Unit](xref:StockSharp.Messages.Unit). 
-- [Security](xref:StockSharp.BusinessEntities.Security). 
-- [Portfolio](xref:StockSharp.BusinessEntities.Portfolio). 
-- [ExchangeBoard](xref:StockSharp.BusinessEntities.ExchangeBoard). 
-- [Exchange](xref:StockSharp.BusinessEntities.Exchange). 
-- Словарь **ExtensionInfo**. 
-- [System.TimeSpan](xref:System.TimeSpan), [System.DateTime](xref:System.DateTime) и [System.DateTimeOffset](xref:System.DateTimeOffset). 
-- [System.Net.EndPoint](xref:System.Net.EndPoint) и [System.Net.IPAddress](xref:System.Net.IPAddress). 
-- [System.Security.SecureString](xref:System.Security.SecureString). 
-- [System.Text.Encoding](xref:System.Text.Encoding). 
-- [System.Enum](xref:System.Enum). 
+## Как показать свойства инструмента
 
-**Основные свойства**
-
-- [PropertyGridEx.SecurityProvider](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx.SecurityProvider) \- поставщик информации об инструментах. 
-- [PropertyGridEx.ExchangeInfoProvider](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx.ExchangeInfoProvider) \- поставщик информации о площадках. 
-- [PropertyGridEx.Portfolios](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx.Portfolios) \- список доступных портфелей. 
-- **SelectedObject** \- объект, чьи свойства будут отображены в таблице. 
-
-Ниже показаны фрагменты кода с его использованием. Пример кода взят из *Samples\/01\_Basic\/01\_ConnectAndDownloadInstruments*.
+Добавьте таблицу в разметку представления. В примере поиск и описание выбранного свойства включены явно.
 
 ```xaml
-<Window x:Class="SampleFix.MainWindow"
-		xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-		xmlns:loc="clr-namespace:StockSharp.Localization;assembly=StockSharp.Localization"
-		xmlns:propertyGrid="http://schemas.stocksharp.com/xaml"
-		Title="{x:Static loc:LocalizedStrings.XamlStr540}" Height="110" Width="512">
-	<Grid>
-		<Grid.ColumnDefinitions>
-			<ColumnDefinition />
-			<ColumnDefinition />
-			<ColumnDefinition />
-			<ColumnDefinition />
-			<ColumnDefinition />
-		</Grid.ColumnDefinitions>
-		<Grid.RowDefinitions>
-			<RowDefinition Height="24" />
-			<RowDefinition Height="Auto" />
-			<RowDefinition Height="Auto" />
-		</Grid.RowDefinitions>
-		<StackPanel Grid.Column="0" Grid.Row="0" Grid.ColumnSpan="5" Orientation="Horizontal">
-			<xctk:DropDownButton Content="{x:Static loc:LocalizedStrings.TransactionalSession}">
-				<xctk:DropDownButton.DropDownContent>
-					<propertyGrid:PropertyGridEx x:Name="TransactionSessionSettings" />
-				</xctk:DropDownButton.DropDownContent>
-			</xctk:DropDownButton>
-			<xctk:DropDownButton Content="{x:Static loc:LocalizedStrings.MarketDataSession}">
-				<xctk:DropDownButton.DropDownContent>
-					<propertyGrid:PropertyGridEx x:Name="MarketDataSessionSettings" />
-				</xctk:DropDownButton.DropDownContent>
-			</xctk:DropDownButton>
-		</StackPanel>
-		
-		<Button x:Name="ConnectBtn" Background="LightPink" Grid.Column="0" Grid.Row="1" Grid.RowSpan="2" Content="{x:Static loc:LocalizedStrings.Connect}" Click="ConnectClick" />
-		<Button x:Name="ShowSecurities" Grid.Column="1" Grid.Row="1" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.Securities}" Click="ShowSecuritiesClick" />
-		<Button x:Name="ShowPortfolios" Grid.Column="2" Grid.Row="1" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.Portfolios}" Click="ShowPortfoliosClick" />
-		<Button x:Name="ShowStopOrders" Grid.Column="3" Grid.Row="1" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.StopOrders}" Click="ShowStopOrdersClick" />
-		<Button x:Name="ShowNews" Grid.Column="4" Grid.Row="1" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.News}" Click="ShowNewsClick" />
-		
-		<Button x:Name="ShowTrades" Grid.Column="1" Grid.Row="2" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.Ticks}" Click="ShowTradesClick" />
-		<Button x:Name="ShowMyTrades" Grid.Column="2" Grid.Row="2" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.MyTrades}" Click="ShowMyTradesClick" />
-		<Button x:Name="ShowOrders" Grid.Column="3" Grid.Row="2" IsEnabled="False" Content="{x:Static loc:LocalizedStrings.Orders}" Click="ShowOrdersClick" />
-	</Grid>
-</Window>
-	  				
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:pg="using:StockSharp.Xaml.PropertyGrid"
+             x:Class="Guide.InstrumentProperties">
+    <pg:PropertyGridEx x:Name="Properties" ShowSearchBox="True"
+                       ShowDescription="True" IsCategorized="True" />
+</UserControl>
 ```
+
+Передайте инструмент из справочника приложения. Для вида, как на снимке, переключитесь в расширенный режим **после** назначения объекта. При смене объекта таблица заново определяет, есть ли у него базовые свойства.
+
 ```cs
-private readonly Connector _connector = new Connector();
-public MainWindow()
+using Avalonia.Controls;
+using StockSharp.BusinessEntities;
+
+namespace Guide;
+
+public partial class InstrumentProperties : UserControl
 {
-	InitializeComponent();
-	Title = Title.Put("FIX");
-	_ordersWindow.MakeHideable();
-	_myTradesWindow.MakeHideable();
-	_tradesWindow.MakeHideable();
-	_securitiesWindow.MakeHideable();
-	_stopOrdersWindow.MakeHideable();
-	_portfoliosWindow.MakeHideable();
-	_newsWindow.MakeHideable();
-	if (File.Exists(_settingsFile))
-	{
-		_connector.Load(new JsonSerializer<SettingsStorage>().Deserialize(_settingsFile));
-	}
-	MarketDataSessionSettings.SelectedObject = ((ChannelMessageAdapter)_connector.MarketDataAdapter).InnerAdapter;
-	TransactionSessionSettings.SelectedObject = ((ChannelMessageAdapter)_connector.TransactionAdapter).InnerAdapter;
-	Instance = this;
-	_connector.LogLevel = LogLevels.Debug;
-	_logManager.Sources.Add(_connector);
-	_logManager.Listeners.Add(new FileLogListener { LogDirectory = "StockSharp_Fix" });
+    public InstrumentProperties()
+    {
+        InitializeComponent();
+        Properties.PropertyValueChanged += (_, _) => IsModified = true;
+    }
+
+    public bool IsModified { get; private set; }
+    public bool CanSave => IsModified && !Properties.HasValidationErrors;
+
+    public void ShowInstrument(Security instrument)
+    {
+        Properties.SelectedObject = instrument;
+        Properties.IsBasicMode = false;
+        IsModified = false;
+    }
 }
-	  				
 ```
+
+`IsModified` в примере отслеживает правки. Сама таблица редактирует переданный экземпляр. Если в диалоге нужна кнопка **Отмена**, передайте в таблицу рабочую копию и переносите изменения в исходный объект только после подтверждения.
+
+## Выбор полей и редакторов
+
+- `UseBasicSettings` включает автоматический выбор режима по атрибутам. Установите `false`, если таблица всегда должна показывать полный набор полей. Как пометить базовые свойства, показано в [примере с двумя режимами](editors/basic_adv_properties_panel.md).
+- `HiddenProperties` исключает указанные свойства, `IsReadOnly` запрещает редактирование. `SearchText` задаёт строку поиска программно.
+- `SecurityProvider`, `ExchangeInfoProvider` и `PortfolioProvider` задают источники инструментов, биржевых справочников и портфелей. Для готового набора портфелей можно использовать `Portfolios`.
+- Встроенные редакторы работают в том числе с [инструментами](xref:StockSharp.BusinessEntities.Security), [портфелями](xref:StockSharp.BusinessEntities.Portfolio), [площадками](xref:StockSharp.BusinessEntities.ExchangeBoard), [единицами измерения](xref:StockSharp.Messages.Unit), перечислениями, датами и интервалами времени. Свои редакторы можно подключить через `EditorProviders`.
+- Для дополнительной проверки задайте `ValueValidator`. Подпишитесь на `ValidationChanged`, если доступность команды сохранения зависит от `HasValidationErrors`.
+
+Пример использования [PropertyGridEx](xref:StockSharp.Xaml.PropertyGrid.PropertyGridEx) в окне WPF находится в `Samples/06_Strategies/10_LiveTerminal/StrategyEditWindow.xaml`.

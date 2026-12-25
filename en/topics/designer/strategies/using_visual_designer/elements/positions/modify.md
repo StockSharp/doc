@@ -9,7 +9,7 @@ The "Modify Position" component is used to change a trading position based on sp
 - **Security**: The instrument for which the position will be modified.
 - **Trigger**: Signal to activate the modification of the position.
 - **Portfolio**: The portfolio within which the operation occurs.
-- **Volume** (optional): The volume for "Increase" and "Decrease" operations. Not used for "Reverse" and "Close Position".
+- **Volume** is required for operations without conditions, opening, increasing, and decreasing positions. For closing and reversal, the volume is determined based on the current position.
 - **Last Price** and **Last Volume**: For "VWAP" and "Iceberg" algorithms, data about the last price and volume of the transaction are required.
 - **Cancel**: Signal to cancel the position setup, for example, due to a timeout.
 
@@ -25,12 +25,12 @@ The "Modify Position" component is used to change a trading position based on sp
 ## Parameters
 
 - **Condition**: Position Modification Conditions:
-  - `None`: Performs no actions.
-  - `OpenPosition`: Opens a position in the specified direction.
+  - **None** — an order of specified volume in the specified direction, including when the position is non-zero.
+  - **Open position** — entry of the specified volume when the position is zero.
   - `ClosePosition`: Closes the current position.
   - `Decrease`: Reduces the size of the current position.
   - `Increase`: Increases the size of the current position.
-  - `Reverse`: Closes the current position and opens a new one in the opposite direction.
+  - `Reverse`: Places an order for double the absolute volume of the current position to obtain a position of the opposite sign after full execution.
 - **Direction**: Specifies the direction for "OpenPosition" and "None", and serves as an optional filter for other conditions.
 - **Algorithm**: Options include "Market Order", "VWAP", "Iceberg".
 - **Part**: The fraction of the total volume that will be divided into smaller segments when using algorithms like "VWAP" or "Iceberg".
@@ -40,6 +40,14 @@ If the component receives a trigger while it has already started changing the vo
 ## Note
 
 For low-level order management, the [Order Registration](../orders/register.md) component can be used. For higher-level position management, this "Modify Position" component is recommended.
+
+## Verify the resulting position
+
+Choose buy, market execution and **Open position**. Connect the crossover signal to the trigger and a variable with value 1 to the volume input. If you leave the instrument and portfolio inputs unconnected, the block uses the strategy settings.
+
+With an initial position of zero, find a buy in **Trades**. Check the **Balance** output. A zero value indicates that the entire required volume has been processed. After opening, a subsequent signal with the same condition returns −1. The command does not generate a second order.
+
+![Buy signal connected to the position block](../../../../../../images/designer-position-fill.png)
 
 ## See Also
 

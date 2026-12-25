@@ -1,5 +1,13 @@
 # Cloud Testing
 
+## Before submitting a cloud job
+
+Run a short backtest locally first. Enable cloud execution. The local path and storage format no longer determine the data source. Sign in, enter at least three characters such as `SBER` in the cloud catalog and check the venue. An instrument in your local database may have no data in the cloud.
+
+If the program asks you to log in or confirm the instrument, the calculation has not yet been sent. Before confirming, verify the dates, parameters, and service conditions. The status of the accepted task can be found on the **Cloud** tab.
+
+![Cloud backtest option on the ribbon](../../../images/designer-cloud-toggle.png)
+
 To test strategies in the cloud, it's necessary to first find all the instruments of interest. For this, in the **Designer**, you need to open the instrument search panel available for testing in the **Cloud** tab:
 
 ![Designer_Backtest_Cloud_01](../../../images/designer-backtest-cloud-01.png)

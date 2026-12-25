@@ -1,24 +1,29 @@
-# Einstellungsverzeichnis
+# Profil und manuelle Wiederherstellung von Daten
 
-Die folgenden Verzeichnisse sind für [Designer](../../designer.md) wichtig:
+## Wo werden die Dateien gespeichert?
 
-1. Das Verzeichnis, in dem [Designer](../../designer.md) installiert ist. Aus diesem Ordner können Sie [Designer](../../designer.md) durch Ausführen von **Designer.exe** starten oder [Designer](../../designer.md) durch Ausführen von **Designer.Update.exe** aktualisieren. Das Löschen dieses Verzeichnisses entfernt [Designer](../../designer.md), die Einstellungen von [Designer](../../designer.md) werden jedoch nicht gelöscht.
+Die Avalonia-Version speichert das Profil typischerweise unter **Dokumente → StockSharp → DesignerAvalonia**. Die WPF-Version verwendet **Dokumente → StockSharp → Designer**. Wenn die Avalonia-Ordner nicht existieren, kann das Programm beim Start Daten aus dem bestehenden WPF-Profil migrieren. Programm und Profil befinden sich in unterschiedlichen Verzeichnissen. Für [Aktualisierung](../update_to_the_new_version.md) verwenden Sie den Installer.
 
-2. **Designer** speichert Einstellungen und Strategien im Dokumentenordner des Benutzers. Die Avalonia-Version verwendet `StockSharp/DesignerAvalonia`, die WPF-Version verwendet `StockSharp/Designer`. Fehlt der Avalonia-Ordner, legt Designer ihn an und kopiert Einstellungen und Daten aus dem WPF-Ordner, sofern dieser vorhanden ist. Beim Löschen des Avalonia-Ordners gehen die darin gespeicherten Daten verloren. Beim nächsten Start kann Designer die WPF-Daten erneut importieren.
+| Datei oder Ordner | Zweck |
+|---|---|
+| `Backtest`, `Live`, `Remote`, `Optimization` | Konfigurationen für Rücktests, Live-Handel, remote-Ausführungen und Optimierung |
+| `Custom`, `Indicator` | Benutzerdefinierte Elemente und Indikatoren |
+| `settings.json` | Layout, Anwendungseinstellungen und Verbindungen |
+| `platform_config.json`, `logManager.json` | Plattform-Einstellungen und Protokolldaten |
+| `Logs` | Protokolldateien, wenn sie in diesen Ordner geschrieben werden |
+| `exchange.csv`, `exchangeboard.csv`, `security.csv` | Handelsplätze, Handelsplattformen und Instrumente |
+| `portfolio.csv`, `position.csv` | Portfolio- und Positionsdaten bei Verwendung dieser Dateien |
+| `Storage` | Lokale Historie, wenn dies das ausgewählte Speicherverzeichnis ist |
 
-Dieses Verzeichnis enthält die folgenden Ordner und Dateien:
+## Eine Konfiguration wiederherstellen
 
-- Die Ordner `Backtest`, `Live`, `Remote`, `Optimization`, `Custom` und `Indicator` entsprechen den Ordnern **Backtest**, **Live-Handel**, **Ferngesteuert**, den Optimierungen, **Eigene Elemente** und **Indikatoren** im [Schemata-Panel](../user_interface/schemas.md). Jede Strategie, jeder Block und jeder Indikator wird in einer eigenen JSON-Datei gespeichert, die statt eines Namens eine Kennung trägt. Das Löschen einer Datei entfernt die entsprechende Strategie bzw. den Block aus dem [Schemata-Panel](../user_interface/schemas.md). Bearbeiten Sie diese Dateien nicht manuell; dadurch kann die entsprechende Strategie bzw. der Block beschädigt werden. Eine Datei, die nicht gelesen werden kann, wird beim Start übersprungen: Die übrigen Strategien werden geladen, und der Grund wird ins Protokoll geschrieben. Wenn Sie eine Strategiedatei manuell in einen dieser Ordner legen und [Designer](../../designer.md) neu starten, erscheint die Strategie im entsprechenden Ordner des [Schemata-Panels](../user_interface/schemas.md).
-- **Logs** enthält alle Absturzprotokolle von [Designer](../../designer.md), was die Fehlerbehebung im [Designer](../../designer.md) vereinfacht.
-- **Speicher** enthält Marktdaten, die [Designer](../../designer.md) in den entsprechenden [Marktdatenspeicher](../market_data_storage.md) heruntergeladen hat. Der Ordner wird erstellt, wenn der [Marktdatenspeicher](../market_data_storage.md) erstellt wird, und der Standardpfad zeigt auf diesen Ordner. Das Löschen dieses Ordners entfernt alle heruntergeladenen Marktdaten aus dem entsprechenden Speicher. Wenn der Speicher CSV-Dateien enthält, können diese in einem Standard-Texteditor oder in MS Excel bearbeitet werden. BIN-Dateien können nicht manuell bearbeitet werden.
-- **exchange.csv** und **exchangeboard.csv** enthalten die Liste der **Börsen**, Instrumentcodes und Handelsmodi. Diese Dateien können in einem Standard-Texteditor oder MS Excel bearbeitet werden.
-- **security.csv** enthält alle empfangenen und erstellten Instrumente aus allen Quellen. Das Löschen dieser Datei entfernt alle Instrumente aus dem [Designer](../../designer.md). Das Hinzufügen neuer Instrumente wird unter [Instrumente herunterladen](../market_data_storage/download_instruments.md) und [Instrument erstellen](../market_data_storage/create_instrument.md) beschrieben. Diese Datei kann in einem Standard-Texteditor oder MS Excel bearbeitet werden.
-- **portfolio.csv** und **position.csv** enthalten alle empfangenen und erstellten Portfolios sowie deren aktuelle Positionen. Das Löschen dieser Dateien entfernt die entsprechenden Daten aus dem [Designer](../../designer.md). Wenn [Designer](../../designer.md) bei jeder Verbindung Portfolioinformationen empfängt, können Positionsinformationen dennoch dauerhaft verloren gehen. Diese Dateien können in einem Standard-Texteditor oder MS Excel bearbeitet werden.
-- **settings.json** enthält aktuelle Einstellungen. [Designer](../../designer.md) erstellt diese Datei, wenn sich Einstellungen ändern oder wenn das Programm geschlossen wird. Das Löschen dieser Datei setzt die aktuellen Einstellungen auf Standardwerte zurück. Bearbeiten Sie diese Datei nicht manuell; dadurch kann [Designer](../../designer.md) beschädigt werden.
+Um die Bezeichnung zu korrigieren, genügt es, die [Beschreibung in der Tabelle](../user_interface/schemas.md) zu bearbeiten. Falls das Kartenobjekt beschädigt ist, wird eine gespeicherte Kopie benötigt.
 
-Erstellen Sie Sicherungskopien der Dateien, die Sie ändern, oder des gesamten Verzeichnisses, bevor Sie einzelne Dateien manuell bearbeiten oder die Einstellungen von [Designer](../../designer.md) zurücksetzen.
+1. Stoppen Sie die Berechnungen, trennen Sie sich vom Handel und schließen Sie den Designer. Speichern Sie das aktuelle Profil vollständig in einem sicheren Ort. Wenn die Historie getrennt gespeichert ist, notieren Sie den Pfad.
+2. Vergleichen Sie die Datei im `Backtest` mit ihrer Sicherungskopie. Überprüfen Sie die externe `Id`, die `Description` und den Namen des Diagramms. Die Identifikator des geschachtelten Zusammensetzungs- und die Konfigurationsidentifikator dienen unterschiedlichen Zwecken.
+3. Prüfen Sie die Unterschiede. Wenn die gesamte Datei ersetzt wird, werden frühere Parameter, Verbindungen und Quellcode wiederhergestellt. Wenn sie in ihrer aktuellen Form benötigt werden, speichern Sie beide Versionen getrennt.
+4. Wiederherstellen Sie nur die erforderliche Datei unter ihrem ursprünglichen Namen. Nach dem Start überprüfen Sie den Namen und die Eigenschaften der Strategie, die benachbarten Zeilen sowie die Verfügbarkeit der Historie.
 
-## Siehe auch
+![Diagrammname und ID der Komposition in der Konfigurationsdatei](../../../images/designer-configuration-identity.png)
 
-[Auf die neue Version aktualisieren](../update_to_the_new_version.md)
-
+In der Testversion wurde ein Volumen von 25 angegeben, während der tatsächliche Variablenwert 1 betrug. Nach der Wiederherstellung einer Karte aus einer Archivdatei entsprachen beide Werte. Die Arbeitsplatz-Einstellungen wurden nicht ersetzt. Um eine Strategie an eine andere Person zu übergeben, verwenden Sie [Export](../export_import/export.md). Teilen Sie das Profil nicht mit Verbindungsdaten.

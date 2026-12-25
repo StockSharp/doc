@@ -16,6 +16,10 @@ O cubo é usado para combinar dados do mesmo tipo provenientes de diferentes cub
 
 - **Tipo** - especifica o tipo de dados recebidos e passados.
 
+## Quando são necessários entradas diferentes?
+
+Para o fluxo geral, defina o tipo **Valor do indicador** e conecte ambas as médias a uma única entrada. Cada valor recebido gerará um evento separado. Se for necessário comparar duas linhas, envie-as para entradas separadas [Comparação](comparison.md). Se os valores precisarem ser alinhados pelo tempo, use [Sincronização](sync.md).
+
 ## Conteúdo recomendado
 
 [Comparação](comparison.md)

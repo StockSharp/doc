@@ -27,3 +27,7 @@ Betrachten wir ein Beispiel, in dem wir eine [RangeCandleMessage](xref:StockShar
 4. Wir legen den Zeitraum fest.
 5. Klicken Sie auf Start, und der Datendownload beginnt.![Hydra Kerzentyp 00 08](../../../images/hydra-type-candle-00-08.png)
 6. Wechseln Sie zum Kerzenabschnitt und [sehen Sie sich die heruntergeladenen Daten an](../working_with_data/view_and_export.md).![Hydra Kerzentyp 00 09](../../../images/hydra-type-candle-00-09.png)
+
+## Ein Intervall von sieben Minuten festlegen
+
+Wählen Sie Kerzen für den Zeitrahmen. Setzen Sie Tage, Stunden und Sekunden auf null, geben Sie dann 7 in das Feld für Minuten ein. Wenn Sie ein einzelnes Feld sehen und der Typ der Tick-Kerze ausgewählt ist, wird der Wert auf die Anzahl der Handelsaktionen bezogen. Prüfen Sie den Typ vor dem Speichern. Wählen Sie die Eingabedaten und überprüfen Sie die Abdeckung für die benötigten Zeitperioden. Eine Quelle, die 1-Minuten- und 5-Minuten-Kerzen bereitstellt, kann keine 7-Minuten-Kerzen haben.

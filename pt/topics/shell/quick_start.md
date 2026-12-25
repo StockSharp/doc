@@ -1,22 +1,27 @@
 # Início rápido
 
-O [Shell](../shell.md) é código-fonte em [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) que se abre no Visual Studio, no Rider ou em qualquer outro ambiente e se executa como uma aplicação normal:
-
-```
-dotnet run --project Shell.Avalonia/Shell.Avalonia/Shell.Avalonia.csproj
-```
-
-Não é necessária nenhuma preparação prévia: o projeto executa-se tal como está e funciona de imediato com as estratégias incluídas.
+Inicie a aplicação instalada ou [construa o Shell a partir do código-fonte](installing_shell.md). Para o primeiro teste histórico, a história local e uma estratégia da distribuição são suficientes.
 
 ## Janela principal
 
-Depois do arranque, abre-se uma janela como esta:
+No topo da janela, alternar entre as aba [Geral](user_interface/common.md), [Tempo real](user_interface/real_time.md) e [Simulação](user_interface/emulation.md). No fundo, abrir [Registros](user_interface/log.md) para verificar as mensagens da estratégia.
 
-![Shell Início rápido 01](../../images/shell-quick-start-01.png)
-
-À esquerda está a lista de áreas de trabalho entre as quais a aplicação alterna. Em cima está a barra de comandos: o botão das definições de ligação, o botão **Conectar** e a gravação da disposição atual dos painéis. Em baixo está a barra de estado com o estado atual da ligação.
+![Lista de estratégias, parâmetros da instância selecionada e painel de resultados](../../images/shell-run-workspace.png)
 
 Tudo o que o Shell grava (as definições de ligação, a disposição das janelas, a lista de estratégias, os esquemas importados do Designer e o armazenamento local de cotações) está na pasta `Data` junto ao executável.
+
+## Executar uma estratégia com dados históricos
+
+1. Abra **Emulação** e clique no verde **+** no painel superior.
+2. Selecione **Estratégia SMA** e clique em **OK**. Cada seleção adiciona uma instância separada.
+
+![Modelos do Shell com C# e Strategy.cs selecionados](../../images/shell-code-templates.png)
+
+3. Clique no engrenagem na linha da nova estratégia. No painel **Configurações**, abra **Parâmetros**. Verifique o instrumento, o portfólio `backtest`, o volume, o intervalo da vela e os períodos da média móvel.
+4. Na aba **Histórico**, especifique o período, a pasta e o formato dos dados salvos. Volte à linha da estratégia e clique no triângulo verde à esquerda.
+5. Aguarde o cálculo ser concluído. Na direita, abra **Meus negócios** e verifique a primeira operação com a etiqueta no gráfico. Se a lista estiver vazia, verifique [disponibilidade de histórico](user_interface/emulation.md).
+
+Para testar sua própria lógica, [escolha um modelo de código e inicie o depurador](create_strategy.md).
 
 ## Ligação
 
@@ -32,23 +37,7 @@ Depois de estabelecida a ligação, no separador [Comum](user_interface/common.m
 
 Aceda ao separador [Tempo real](user_interface/real_time.md).
 
-![Shell Início rápido 03](../../images/shell-quick-start-03.png)
-
-Prima **Adicionar** e selecione a estratégia na janela que se abre.
-
-![Shell seleção de estratégia](../../images/shell-add-strategy-00.png)
-
-A estratégia aparece na tabela **Estratégias** e os seus parâmetros, no painel **Estratégia** à esquerda. Preencha **Instrumento**, **Portfólio**, o volume e os parâmetros da própria estratégia e, em seguida, prima **Iniciar**.
-
-Enquanto a ligação não estiver estabelecida, os botões para adicionar e iniciar desta área ficam indisponíveis; é isso que indica a dica por baixo da tabela.
-
-## Estratégia no histórico
-
-O mesmo no separador [Emulação](user_interface/emulation.md) inicia a estratégia nos dados históricos em vez de na negociação.
-
-![Shell Início rápido 05](../../images/shell-quick-start-05.png)
-
-Para isso não é necessária ligação: cada execução lê o histórico do disco através do seu próprio conector de emulação.
+Na primeira execução, use a conta de demonstração. Adicione uma estratégia via **+**, selecione o instrumento e o portfólio para esta conexão específica. Verifique ordens abertas e posição. Execute apenas a linha necessária. O procedimento de encerramento e a reconciliação da conta são descritos na seção [Tempo real](user_interface/real_time.md).
 
 ## Conteúdo recomendado
 

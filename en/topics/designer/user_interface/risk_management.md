@@ -25,3 +25,11 @@ List of Risk Rules
 - **Trade (Volume)** - a risk rule that monitors the volume of a trade.
 - **Trade (Frequency)** - a risk rule that monitors the frequency of making trades.
 - **Error** - a risk rule that monitors the number of any errors.
+
+## Test the boundary of a risk limit
+
+In **Backtest → Risks**, add a rule **Order volume** with action **Stop trading**. For an order of 3 units, conduct three independent tests with thresholds of 4, 3, and 2. Replace the same rule.
+
+In the first case, the order is executed. In the other two cases, the protection mechanism triggers. Equality to the threshold is already sufficient. Verify the value in the warning against the order volume, then open **Trades** and check that the actual execution occurred.
+
+![Order size risk rule](../../../images/designer-volume-risk.png)

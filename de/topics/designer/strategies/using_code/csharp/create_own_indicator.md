@@ -1,5 +1,13 @@
 # Indikator in C# erstellen
 
+## Bauen Sie einen Indikator für den Preisspannungsbereich im C#
+
+In **Indikatoren**, fügen Sie die **C#**-Option hinzu. Im Beispiel `CloseSpan` erben Sie von `DecimalLengthIndicator` und geben die Differenz zwischen dem maximalen und minimalen Schlusspreis über die letzten N Kerzen zurück. Legen Sie die Periode auf 3 fest und kompilieren Sie den Code. Im Diagramm wählen Sie den erstellten Typ unter dem **Indikator**-Block aus und führen Sie ihn mit Kerzen aus.
+
+Für fünfminütige `SBER@MICEX`-Kerzen am 1. April 2025 ergibt sich im ersten vollständigen Fenster der Wert 0,10 und im nächsten der Wert 0,11. Nach einem Neustart sollte der erste Wert erneut 0,10 betragen. Bei einer Periode von 5 erscheint der erste Punkt auf der fünften Kerze und beträgt 0,13. Vergleichen Sie diesen mit dem [Wechsel zwischen den Enden des Fensters](../fsharp/create_own_indicator.md).
+
+![Berechnung der Preisspanne im Indikator](../../../../../images/designer-close-span.png)
+
 Das Erstellen eines eigenen Indikators in der [API](../../../../api.md) wird im Abschnitt [Benutzerdefinierter Indikator](../../../../api/indicators/custom_indicator.md) beschrieben. Solche Indikatoren sind vollständig mit **Designer** kompatibel.
 
 Um einen Indikator zu erstellen, wählen Sie im Panel **Schema** den Ordner **Indikatoren** aus, klicken mit der rechten Maustaste und wählen im Kontextmenü **Hinzufügen**:
@@ -102,4 +110,3 @@ Der Parameter **Änderung**, der zuvor im Indikatorcode festgelegt wurde, wird i
 
 > [!WARNING]
 > Indikatoren aus C#-Code können nicht in Strategien verwendet werden, die in C#-Code erstellt wurden. Sie können nur in Strategien verwendet werden, die [aus Würfeln](../../using_visual_designer.md) erstellt wurden.
-

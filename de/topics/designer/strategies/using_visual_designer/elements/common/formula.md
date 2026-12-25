@@ -37,7 +37,20 @@ Zusammen mit den standardmäßigen mathematischen Operatoren können Sie die fol
 - **tan(a)** - gibt den Tangens des angegebenen Winkels zurück.
 - **truncate(a)** - berechnet den ganzzahligen Teil der angegebenen Zahl.
 
+## Kerzenbereich und Schwellenwertüberschreitung
+
+Lesen Sie `HighPrice` und `LowPrice` aus der gleichen Kerze. Verbinden Sie das Hoch mit dem Eingang `a` und das Niedrigste mit `b`. Prüfen Sie drei verschiedene Ergebnisse.
+
+| Was zu lernen | Ausdruck |
+|---|---|
+| Bereichgröße | `a - b` |
+| Ist der Schwellenwert überschritten? | `a - b > 2` |
+| Überschussmenge unter derselben Auswahl | `a - b - 2` |
+
+Wenn Sie den Schwellenwert auf 1,50 ändern, schreiben Sie in den Ausdrücken `1.5`. Passen Sie sowohl die Bedingung als auch die Berechnung der Überschreitung an. Bei einer Kerze genau am Schwellenwert ergibt der strikte Vergleich „falsch“.
+
+![Hoch und Tief derselben Kerze als Formeleingaben](../../../../../../images/designer-range-formula.png)
+
 ## Empfohlene Inhalte
 
 [Indikator](indicator.md)
-

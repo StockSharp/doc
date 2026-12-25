@@ -1,5 +1,7 @@
 # Interface de utilizador
 
+Especifique o armazenamento, o formato, o instrumento com a bolsa, e ambos os limites do período. Para testes locais, desative o cálculo na nuvem. Abra o **Emulador** e registre as condições de execução de ordem. Após o início, compare [ordens](../user_interface/components/orders.md) e [negociações](../user_interface/components/trades.md). O tempo de envio do comando no diagrama pode diferir do tempo de registro devido a [atraso](../user_interface/components/backtesting_settings.md).
+
 Para executar o teste no histórico, deve selecionar uma estratégia cujo esquema será testado no histórico. A estratégia é selecionada no painel [Esquemas](../user_interface/schemas.md), na pasta da estratégia, fazendo duplo clique na estratégia pretendida. Ao selecionar uma estratégia, aparece na área de trabalho um novo separador com a estratégia; ao mudar para esse separador, o separador **Backtest** abre automaticamente no friso.
 
 ![Designer Interface de testes históricos 00](../../../images/designer-interface-backtesting-00.png)

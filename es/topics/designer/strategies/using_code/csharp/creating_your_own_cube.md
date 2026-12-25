@@ -122,6 +122,18 @@ Para añadir el cubo resultante al diagrama, debe seleccionar el cubo creado en 
 > [!WARNING]
 > Los cubos creados con código C# no pueden usarse en estrategias creadas con código C#. Solo pueden usarse en estrategias creadas [a partir de cubos](../../using_visual_designer.md).
 
+## Prueba ambos outputs de un bloque
+
+Haga una copia del ejemplo y denomínela `Split`. Agregue un parámetro `Limit` para cada instancia. Proporcione una vela como entrada. Calcule la diferencia absoluta entre el precio de cierre y el precio de apertura. Si el resultado es mayor o igual que el umbral, pase por la primera salida. En caso contrario, pase por la segunda.
+
+1. Compile el bloque. Desde **Elementos propios** móvileslo al diagrama dos veces. Conecte ambos entradas a una misma fuente de velas de cinco minutos.
+2. Fije el umbral del bloque superior en 0,20 y el del inferior en 0,30. Coloque puntos de interrupción en la primera salida del bloque superior y en la segunda del inferior. En ambos puntos, fije el mínimo y el máximo en 0,20.
+3. Ejecute el ensayo histórico. En el ejemplo, se utilizan las acciones de Sberbank y los datos históricos de un minuto del 2 de diciembre de 2021. Cuando el tamaño del cuerpo de la vela alcance 0,20, el bloque superior activará la señal. Haga clic en **Continuar**. En la misma vela, se producirá una orden de cierre en la salida inferior del segundo bloque.
+
+![Dos bloques Split con una serie de velas y una pausa en la segunda salida con umbral de 0,30](../../../../../images/designer-split-two-limits.png)
+
+Cambie el umbral del bloque inferior a 0,20 y repita la prueba. Si los valores coinciden, se activa la primera salida. El depurador ya no se detiene en la segunda salida para ese valor.
+
 ## Véase también
 
 [Creación de un indicador](create_own_indicator.md)

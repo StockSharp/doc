@@ -11,6 +11,10 @@
 
 策略的远程控制设置可以通过[实时面板](../../live_execution/strategies_dashboard.md)中策略行上的 **设置** 按钮打开。
 
+## 在传输时需要验证哪些属性
+
+检查交易复制中的交易品种、交易所、投资组合和流程图参数。例如，期货和现货对的短代码可能一致。在[策略面板](../../live_execution/strategies_dashboard.md)中，确认所选连接和完整标识符。若需观察而无需发送委托，可使用[K线图示例](../../live_execution/live_execution_sample.md)。
+
 ## 推荐内容
 
 [图表](chart.md)

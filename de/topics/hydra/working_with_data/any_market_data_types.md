@@ -23,3 +23,9 @@ Zum Erstellen von **Kerzen** ist auch die Option verfügbar, Kerzen mit größer
 Wenn zum Beispiel Kerzen mit einem Zeitrahmen von 1 Minute vorhanden sind, können Sie daraus Kerzen mit einem Zeitrahmen von 5 Minuten erstellen, indem Sie in der Zeile **Erstellen aus** den entsprechenden Typ auswählen.
 
 **Sehen Sie sich das [Video-Tutorial](../videos/building_order_books.md) an**
+
+## Warum unterscheidet sich die Tiefe des Orderbuchs?
+
+Vergleichen Sie einen Moment für drei **Aufbauen aus**-Optionen. Gespeicherte Levels werden in den Schnappschüssen angezeigt. Wenn nur aus den besten Preisen gebaut wird, zeigt Level 1 den besten Biet- und den besten Angebotspreis an. Wenn aus der Orderprotokolldatei gebaut wird, hängt das Ergebnis von der Reihenfolge der Bestellregistrierungen, Ausführungen und Stornierungen ab.
+
+Nach der Änderung der Quelle drücken Sie **Suchen** erneut. Passen Sie den besten Angebot vor der Ausführung und nach der Ausführung des Auftrags an. Wenn kein Volumen auf dieser Stufe vorhanden ist, sollte der beste Preis auf den nächsten verfügbaren Preis gesetzt werden. Für die Überprüfung speichern Sie die Zeit des Schnappschirms und die Konstruktionsmethode.

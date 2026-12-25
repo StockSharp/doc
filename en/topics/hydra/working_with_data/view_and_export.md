@@ -2,7 +2,7 @@
 
 The received [Hydra](../../hydra.md) data can be viewed in special panels. 
 
-To do this, select one of the following items in the **Market Data** menu: [Ticks](view_and_export/ticks.md), [Order books](view_and_export/order_books.md), [Candles generation](candles_generation.md), [Order log](view_and_export/order_log.md), [Level 1 ](view_and_export/level_1_.md), [News](view_and_export/news.md), [Transactions](view_and_export/transactions.md), [Option desk](view_and_export/option_desk.md), [Indicators](view_and_export/indicators.md), [Positions](view_and_export/positions.md).
+To do this, select one of the following items in the **Market Data** menu: [Ticks](view_and_export/ticks.md), [Order books](view_and_export/order_books.md), [Candles generation](view_and_export/candles.md), [Order log](view_and_export/order_log.md), [Level 1 ](view_and_export/level_1_.md), [News](view_and_export/news.md), [Transactions](view_and_export/transactions.md), [Option desk](view_and_export/option_desk.md), [Indicators](view_and_export/indicators.md), [Positions](view_and_export/positions.md).
 
 The panel with the data of a task is also opened from its instruments table: by double-clicking a data type or with the **Open data** item of the context menu, as shown in the figure.
 
@@ -22,3 +22,9 @@ Each panel contains a general interface of the settings as follows:
 The context menu of the table with values allows you to enable automatic scrolling, copy the selected rows to the clipboard, find a value, filter rows with an expression, export the table to a file, to the clipboard or for printing, select the shown columns and reset their layout.
 
 ![hydra export context](../../../images/hydra-export-context.png)
+
+## If the table is empty
+
+Check the full code with the trading venue, period boundaries, disk, and storage format. If data is saved in binary format, selecting CSV in the same directory will produce a different result. Changing the read format does not convert files.
+
+When reading [pre-built candles](view_and_export/candles.md), specify the original interval and **Build from → Do not build**. After each change, click **Find**. Compare the timestamps of the first and last records taking into account the time zone.

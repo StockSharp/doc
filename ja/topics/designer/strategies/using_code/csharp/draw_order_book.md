@@ -21,7 +21,7 @@ public override IEnumerable<IOrderBookSource> OrderBookSources
 
 ```cs
 var bookSubscription = new Subscription(DataType.MarketDepth, Security);
-			
+
 bookSubscription
 	.WhenOrderBookReceived(this)
 	.Do(book =>
@@ -30,7 +30,7 @@ bookSubscription
 			DrawOrderBook(bookSubscription, _bookSource, book);
 	})
 	.Apply(this);
-			
+
 Subscribe(bookSubscription);
 ```
 
@@ -43,3 +43,11 @@ Do ハンドラー内では、板情報を描画用に送信する [DrawOrderBoo
 5. テスト用にストラテジーを起動すると、板情報にデータが入力されます。
 
   ![Designer ソースコード板情報 01](../../../../../images/designer-source-code-order-book-01.png)
+
+## 購読の確認とチャートの確認
+
+選択された銘柄の板情報を購読します。ハンドラ内で、同じ購読、パネルソース、および取得したスナップショットを `DrawOrderBook` に渡します。グラフィカルコンポーネントで対応するソース名を選択します。ハンドラにブレークポイントを設定し、再実行後に最初のレベルをテーブルと比較します。
+
+2025年4月1日のチュートリアル記録には、828枚のスクリーンショットがありました。短縮起動とフル起動を確認の上、テストを繰り返してください。再起動後、1つのサブスクリプションが複数のハンドラーに変換されないことを確認してください。
+
+![戦略コード内の板更新ハンドラー](../../../../../images/designer-depth-handler.png)

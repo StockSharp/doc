@@ -1,7 +1,5 @@
 # Lista de instrumentos
 
-Configuración del instrumento para la descarga.
-
 Para varias fuentes, es posible configurar la descarga de los instrumentos necesarios.
 
 Tomemos como ejemplo la descarga de instrumentos desde la fuente **ByBit**:
@@ -20,5 +18,17 @@ Así, por ejemplo, el usuario puede seleccionar:
 - **Volúmenes mínimo y máximo**
 - **ID externo** ![Hydra selección de instrumentos 04](../../../images/hydra-choose-security-04.png)
 - Para opciones, permite establecer el **Activo subyacente** y el **Tipo de activo** (tipo del instrumento subyacente). ![Hydra selección de instrumentos 05](../../../images/hydra-choose-security-05.png)
+
+## Cómo seleccionar un par en el mercado deseado
+
+En el selector de instrumentos, la tabla de la izquierda muestra los instrumentos disponibles y la tabla de la derecha contiene su selección para esta tarea. Introduzca un símbolo encima de la tabla de la izquierda para filtrar el catálogo local. La casilla **Solo** con el nombre de origen limita la lista aún más. Si no hay coincidencias, elimine la casilla y verifique el mercado.
+
+1. Si el instrumento aún no está en la lista de referencias, haga clic en **Descargar**. Para solicitar un código específico, desmarque **Todo** y establezca una condición de búsqueda en la fuente.
+2. Después de completar la búsqueda, compara **Código**, **Mercado** y **Tipo**. En el ejemplo de Binance, el código coincide entre el par spot `BTCUSDT@BNB` y el par de futuros `BTCUSDT@BNBFT`.
+3. Mueva la fila requerida hacia la derecha utilizando la flecha derecha. Verifique la tabla derecha y haga clic en **OK**. Actualizar el libro de referencias no añade por sí mismo el instrumento a la tarea.
+
+![Par BTCUSDT del mercado al contado BNB seleccionado a la derecha](../../../images/hydra-pick-one-market.png)
+
+Después de volver a la tarea, especifique el tipo de datos y el período para la fila añadida. Cuando se seleccionan varias filas, los parámetros se aplican a todas ellas inmediatamente.
 
 **Ver [tutorial en video](../videos/instruments_downloading.md)**

@@ -122,6 +122,18 @@ Para adicionar o cubo resultante ao diagrama, é necessário selecionar o cubo c
 > [!WARNING]
 > Cubos em código C# não podem ser usados em estratégias criadas em código C#. Só podem ser usados em estratégias criadas [a partir de cubos](../../using_visual_designer.md).
 
+## Testar os dois outputs de um bloco
+
+Faça uma cópia do exemplo e nomeie-o `Split`. Adicione um parâmetro `Limit` para cada instância. Foque uma vela como entrada. Calcule a diferença absoluta entre o preço de fechamento e o preço de abertura. Se o resultado for maior ou igual ao limite, envie por meio da primeira saída. Caso contrário, envie por meio da segunda.
+
+1. Compile o bloco. Arraste-o duas vezes de **Elementos próprios** para o diagrama. Ligue as duas entradas à mesma fonte de velas de cinco minutos.
+2. Defina o limite do bloco superior como 0,20 e o do inferior como 0,30. Coloque pontos de interrupção na primeira saída do bloco superior e na segunda saída do inferior. Para ambos os pontos, defina o mínimo e o máximo como 0,20.
+3. Execute o teste histórico. No exemplo, são usadas ações da Sberbank e dados históricos de um minuto para o dia 2 de dezembro de 2021. Quando o tamanho do corpo da vela atingir 0,20, o bloco superior será ativado. Clique **Continuar**. Na mesma vela, a parada ocorrerá no ponto inferior do segundo bloco.
+
+![Dois blocos Split com a mesma série de velas e pausa na segunda saída com limite de 0,30](../../../../../images/designer-split-two-limits.png)
+
+Altere o limite do bloco inferior para 0,20 e repita o teste. Em caso de igualdade, a primeira saída é ativada. Para esse valor, o depurador já não para na segunda saída.
+
 ## Ver também
 
 [Criar um indicador](create_own_indicator.md)

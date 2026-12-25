@@ -1,23 +1,29 @@
-# 设置目录
+# 配置文件和手动数据恢复
 
-使用 [Designer](../../designer.md) 时，需要注意以下目录：
+## 文件存储在哪里？
 
-1. [Designer](../../designer.md) 的安装目录。可以在此目录中运行 **Designer.exe** 启动 [Designer](../../designer.md)，也可以运行 **Designer.Update.exe** 更新 [Designer](../../designer.md)。删除此目录会删除 [Designer](../../designer.md) 程序，但不会删除 [Designer](../../designer.md) 设置。
+Avalonia 版本通常将配置文件存储在 **文档 → StockSharp → DesignerAvalonia** 中。WPF 版本使用 **文档 → StockSharp → Designer**。如果 Avalonia 文件夹不存在，程序在启动时可能会从现有的 WPF 配置文件中迁移数据。程序和配置文件位于不同的目录中。对于 [更新](../update_to_the_new_version.md)，请使用安装程序。
 
-2. **Designer** 将设置和策略保存在用户的“文档”文件夹中。Avalonia 版使用 `StockSharp/DesignerAvalonia`，WPF 版使用 `StockSharp/Designer`。如果 Avalonia 文件夹不存在，Designer 会创建该文件夹，并在 WPF 文件夹存在时复制其中的设置和数据。删除 Avalonia 文件夹会删除其中保存的数据。下次启动时，Designer 可以再次导入 WPF 数据。
+| 文件或文件夹 | 目的 |
+|---|---|
+| `Backtest`, `Live`, `Remote`, `Optimization` | 回测、实时交易、远程运行和优化的配置 |
+| `Custom`, `Indicator` | 自定义元素和指标 |
+| `settings.json` | 布局、应用程序设置和连接 |
+| `platform_config.json`, `logManager.json` | 平台设置和日志记录 |
+| `Logs` | 将日志文件写入此文件夹时的日志文件 |
+| `exchange.csv`, `exchangeboard.csv`, `security.csv` | 交易所、交易场所和交易品种 |
+| `portfolio.csv`, `position.csv` | 使用这些文件时的组合和持仓数据 |
+| `Storage` | 本地历史记录，如果这是所选的存储目录 |
 
-该目录包含以下文件夹和文件：
+## 恢复一个配置
 
-- `Backtest`、`Live`、`Remote`、`Optimization`、`Custom` 和 `Indicator` 文件夹分别对应[策略图面板](../user_interface/schemas.md)中的 **回测**、**实时**、**远程**、优化、**自己的元素** 和 **指标** 文件夹。每个策略、模块或指标都单独保存为一个 JSON 文件，文件名使用标识符而不是名称。删除文件会从[策略图面板](../user_interface/schemas.md)中删除对应的策略或模块。请勿手动编辑这些文件，否则可能导致对应的策略或模块损坏。启动时会跳过无法读取的文件：其余策略照常加载，原因会写入日志。如果手动将策略文件添加到这些文件夹之一并重新启动 [Designer](../../designer.md)，该策略会显示在[策略图面板](../user_interface/schemas.md)的相应文件夹中。
-- **Logs** 包含 [Designer](../../designer.md) 的全部崩溃日志，可简化 [Designer](../../designer.md) 故障排查。
-- `Storage` 包含 [Designer](../../designer.md) 下载到相应[市场数据存储](../market_data_storage.md)的市场数据。创建[市场数据存储](../market_data_storage.md)时会创建该文件夹，默认路径也指向此文件夹。删除此文件夹会删除对应存储中的全部已下载市场数据。如果存储中包含 CSV 文件，可以使用标准文本编辑器或 MS Excel 编辑；BIN 文件不能手动编辑。
-- **exchange.csv** 和 **exchangeboard.csv** 包含**交易所**列表、交易品种代码和交易模式。这些文件可以使用标准文本编辑器或 MS Excel 编辑。
-- **security.csv** 包含所有来源接收和创建的全部交易品种。删除此文件会删除 [Designer](../../designer.md) 中的所有交易品种。添加新交易品种的方法请参阅[下载交易品种](../market_data_storage/download_instruments.md)和[创建交易品种](../market_data_storage/create_instrument.md)。该文件可以使用标准文本编辑器或 MS Excel 编辑。
-- **portfolio.csv** 和 **position.csv** 包含所有接收和创建的投资组合及其当前持仓。删除这些文件会删除 [Designer](../../designer.md) 中对应的全部数据。如果 [Designer](../../designer.md) 在每次连接时都会重新接收投资组合信息，持仓信息仍可能永久丢失。这些文件可以使用标准文本编辑器或 MS Excel 编辑。
-- **settings.json** 包含当前设置。[Designer](../../designer.md) 会在设置更改或程序关闭时创建此文件。删除此文件会将当前设置恢复为默认值。请勿手动编辑此文件，否则可能导致 [Designer](../../designer.md) 损坏。
+要更正标签，只需编辑[表中的描述](../user_interface/schemas.md)即可。如果卡片本身已损坏，则需要保存的副本。
 
-在手动编辑单个文件或重置 [Designer](../../designer.md) 设置之前，请先备份要修改的文件或整个目录。
+1. 停止计算，断开交易连接，并关闭 Designer。将当前整个配置文件安全地保存到指定位置。如果历史数据单独存储，请记录其路径。
+2. 将 `Backtest` 文件与其备份副本进行比较。验证外部 `Id`、`Description` 和流程图名称。嵌套组合的标识符和配置标识符具有不同的用途。
+3. 检查差异。当替换整个文件时，之前的参数、连接和源代码将被恢复。如果需要以当前形式保留，应分别保存两个版本。
+4. 仅恢复所需的文件并保留其原始名称。启动后，验证策略的名称和属性、相邻行以及历史数据的可用性。
 
-## 推荐内容
+![配置文件中的方案名称和组合标识符](../../../images/designer-configuration-identity.png)
 
-[更新到新版本](../update_to_the_new_version.md)
+在试用版本中，描述指定的成交量为25，而实际变量值为1。在从归档中恢复一张卡片后，两个值才匹配。在此过程中，工作区设置未被替换。要将策略传递给其他人，请使用[导出](../export_import/export.md)。不要与包含连接数据的配置文件共享。

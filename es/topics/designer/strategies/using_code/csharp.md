@@ -20,6 +20,8 @@ Pero en lugar de un diagrama, se mostrará un editor de código C#:
 
 ![Designer creación de elemento con código fuente 01](../../../../images/designer-creation-of-element-containing-source-code-01.png)
 
+La [guía del editor y el depurador](editor.md) explica cómo ejecutar una estrategia paso a paso con datos históricos e inspeccionar sus variables.
+
 La pestaña del editor de código consta de los paneles **Código fuente** y **Lista de errores**. El panel **Código fuente** contiene el propio editor de código C#. En la parte superior hay una barra de herramientas donde puede activar o desactivar el resaltado de elementos como **Línea actual**, **Número de línea**, etc. Para aumentar el tamaño de fuente, puede usar la combinación CTRL+MouseWheel.
 
 El panel **Lista de errores** es una tabla con la lista de errores en el código; al hacer doble clic en una fila, el cursor se moverá automáticamente en el panel **Código fuente** a la ubicación del error. Además, los errores y advertencias de compilación se subrayan con una línea ondulada directamente en el texto del código.

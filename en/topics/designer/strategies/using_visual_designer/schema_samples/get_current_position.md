@@ -10,6 +10,10 @@ Use `pos + 1` with **Validation** set to `pos == 0`. This branch returns a start
 
 Connect the two formula outputs to **Combination** and set its type to **Numeric value**. Only the branch whose validation passes produces a value.
 
+## Filled position and active orders
+
+Match the **Current Position** with fills for the same instrument and portfolio. If registration is delayed or if an order is partially filled, separately calculate the remaining unfilled order amount. A zero position prior to the first trade does not guarantee that a new entry order can be reissued.
+
 ## Recommended content
 
 [Get order book price level](get_order_book_price_level.md)

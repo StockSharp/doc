@@ -23,6 +23,16 @@ El ticket del panel **Comprar/Vender** del [área de trabajo](../workspace.md) a
 > [!WARNING]
 > **F9** y **F10** envían al mercado órdenes de mercado reales sin confirmación.
 
+## Dos tickets y enfoque de entrada
+
+Pulse **+** para abrir otro instrumento. Cada ticket tiene su propio instrumento, cartera y cantidad. Después de editar el precio, compruebe dónde está el cursor. Dentro del campo, **Esc** termina la edición. Fuera de él, la misma tecla puede cancelar órdenes. Pruebe los atajos solo en un perfil de demostración.
+
+## Cerrar o revertir una posición
+
+En la demo, tras comprar 0,0045 y vender 0,0015 queda una posición larga de 0,003. El campo de cantidad aún indica 0,0015. En modo unidireccional, el botón verde de invertir genera una orden de venta de 0,006. Si se ejecuta por completo, la posición pasa a −0,003. El botón rojo de cerrar genera una orden de compra de 0,003.
+
+El equipo calcula el volumen por posición. Espere una respuesta a la primera orden y verifique [ejecuciones](trades.md) y [posición](positions.md) hasta el siguiente clic.
+
 ## Contenido recomendado
 
 [Libro de órdenes](order_book.md)

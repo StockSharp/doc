@@ -14,6 +14,10 @@ Al añadir una estrategia a **En vivo**, Designer copia el [esquema](../strategi
 - **No** inicia la copia de negociación guardada.
 - **Cancelar** deja la estrategia detenida.
 
+## Conecte y inicie una instancia de estrategia
+
+Revise el estado de conexión por separado del estado de la estrategia en el [Panel de Estrategias](strategies_dashboard.md). Después de seleccionar el portafolio y el instrumento, ejecute solo la línea requerida. Asegúrese de que el gráfico correspondiente al documento actual se actualice. Para detener, seleccione la misma línea y espere a que finalice. El programa puede permanecer conectado después de detener la instancia de la estrategia.
+
 ## Véase también
 
 [Configuración de la conexión](../connections_settings.md)

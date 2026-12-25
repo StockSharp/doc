@@ -27,3 +27,7 @@ Considere um exemplo em que precisamos de obter uma [RangeCandleMessage](xref:St
 4. Definimos o período.
 5. Clique em Iniciar e os dados começam a ser descarregados.![Hydra tipo de vela 00 08](../../../images/hydra-type-candle-00-08.png)
 6. Vamos à secção de velas e [ver os dados descarregados](../working_with_data/view_and_export.md).![Hydra tipo de vela 00 09](../../../images/hydra-type-candle-00-09.png)
+
+## Defina um intervalo de sete minutos
+
+Escolha as velas do quadro de tempo. Defina dias, horas e segundos para zero, depois insira 7 no campo de minutos. Se você ver um único campo e o tipo de vela de tick estiver selecionado, o valor conta as operações. Verifique o tipo antes de salvar. Escolha os dados de entrada e verifique a cobertura para as datas que precisa. Uma fonte que fornece velas de 1 minuto e 5 minutos pode não ter uma série de 7 minutos.

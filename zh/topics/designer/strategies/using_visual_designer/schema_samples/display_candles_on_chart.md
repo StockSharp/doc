@@ -10,6 +10,10 @@
 
 向图表面板添加所需的图形元素后，在 [K线](../elements/data_sources/candles.md) 与 [图表](../elements/common/chart.md) 元素之间创建连接。构建完成的K线会通过该连接传递到图表中显示。
 
+## 间隔检查
+
+要还原五分钟 K线，请从该周期的起点取连续五根一分钟 K线。使用第一根的开盘价、最后一根的收盘价以及整个区间的最高价和最低价，并将成交量相加。若数值不一致，请检查时区、开盘时间和 [K线](../elements/data_sources/candles.md)状态。
+
 ## 推荐内容
 
 [获取交易品种的最佳价格](get_best_price_for_instrument.md)

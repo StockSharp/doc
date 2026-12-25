@@ -16,6 +16,18 @@ Si hace clic en el botón ![Designer control de depuración 01](../../../../imag
 
 ![Designer punto de parada 02](../../../../images/designer-stopping-point-02.png)
 
+## Romper en un conector de salida
+
+Haga clic con el botón derecho en el conector de salida pequeño a la derecha del bloque **Velas**. Añada un punto de interrupción y verifique el nombre del bloque y el nombre de salida en la lista. Un marcador rojo indica el punto de interrupción. Durante el ensayo histórico, el bloque resaltado muestra el paso actual.
+
+![Salida de la vela antes de calcular ambas medias](../../../../images/designer-candle-output-breakpoint.png)
+
+Para una salida numérica, abra las propiedades del punto y establezca los límites. Valores mínimos y máximos iguales permiten esperar a un valor único. Estos límites definen la condición de detención del depurador. Los parámetros del bloque se modifican de forma independiente.
+
+## Detenerse en un conector específico
+
+Haga clic derecho en el conector de entrada o salida que desee inspeccionar. Esto le permite distinguir el momento en que el bloque recibe su entrada del momento en que envía el resultado. Ejecute hasta el punto de interrupción, luego elija **Continuar** para esperar al siguiente evento. Haga clic derecho nuevamente en el mismo conector para eliminar solo ese punto de interrupción. Los demás marcadores deberían permanecer en su lugar.
+
 ## Contenido recomendado
 
 [Ejecución paso a paso](step_by_step_execution.md)

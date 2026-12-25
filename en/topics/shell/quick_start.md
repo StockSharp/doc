@@ -1,22 +1,27 @@
 # Quick start
 
-[Shell](../shell.md) is source code in [C#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) that is opened in Visual Studio, Rider or any other environment and started as a regular application:
-
-```
-dotnet run --project Shell.Avalonia/Shell.Avalonia/Shell.Avalonia.csproj
-```
-
-No preliminary setup is needed: the project starts as is and works right away on the strategies included in the delivery.
+Launch the installed application or [build Shell from source code](installing_shell.md). For the first backtest, local history and a strategy from the distribution are sufficient.
 
 ## Main window
 
-After the start, a window like this opens:
+At the top of the window, switch between tabs [General](user_interface/common.md), [Real-time](user_interface/real_time.md), and [Simulation](user_interface/emulation.md). At the bottom, open [Logs](user_interface/log.md) to check strategy messages.
 
-![Shell Quick start 01](../../images/shell-quick-start-01.png)
-
-On the left is the list of workspaces between which the application switches. At the top is the command bar: the connection settings button, the **Connect** button and saving the current panel layout. At the bottom is the status bar with the current connection state.
+![Strategy list, selected instance settings and results pane](../../images/shell-run-workspace.png)
 
 Everything Shell writes — connection settings, the window layout, the list of strategies, imported Designer schemes and the local quote storage — is located in the `Data` folder next to the executable file.
+
+## Run a strategy on historical data
+
+1. Open **Emulation** and click the green **+** on the top panel.
+2. Select **SMA strategy** and click **OK**. Each selection adds a separate instance.
+
+![Shell templates with C# and Strategy.cs selected](../../images/shell-code-templates.png)
+
+3. Click the gear in the new strategy row. In the **Settings** panel, open **Parameters**. Check the instrument, `backtest` portfolio, volume, candle interval and moving average periods.
+4. On the **History** tab, specify the period, folder, and format for saved data. Return to the strategy line and click the green triangle on the left.
+5. Wait for the calculation to complete. On the right, open **Own trades** and verify the first operation with the label on the chart. If the list is empty, check [history availability](user_interface/emulation.md).
+
+To try your own logic, [choose a code template and start the debugger](create_strategy.md).
 
 ## Connection
 
@@ -32,23 +37,7 @@ After connecting, the portfolios, securities, orders and own trades received fro
 
 Go to the [Real-time](user_interface/real_time.md) tab.
 
-![Shell Quick start 03](../../images/shell-quick-start-03.png)
-
-Click **Add** and select a strategy in the window that opens.
-
-![Shell strategy selection](../../images/shell-add-strategy-00.png)
-
-The strategy appears in the **Strategies** table, and its parameters appear on the **Strategy** panel on the left. Fill in the **Security**, **Portfolio**, volume and the parameters of the strategy itself, and then click **Start**.
-
-While there is no connection, the add and start buttons in this area are unavailable — the hint under the table says so.
-
-## Strategy on history
-
-The same on the [Emulation](user_interface/emulation.md) tab starts the strategy not in trading but on historical data.
-
-![Shell Quick start 05](../../images/shell-quick-start-05.png)
-
-No connection is needed for this: each run reads the history from the disk through its own emulation connector.
+For the first run, use the demo account. Add a strategy via **+**, select the instrument and portfolio for this specific connection. Verify open orders and position. Run only the required line. The shutdown procedure and account reconciliation are described in the [Real-time](user_interface/real_time.md) section.
 
 ## See also
 

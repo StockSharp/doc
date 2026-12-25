@@ -10,6 +10,10 @@ For the [Chart](../elements/common/chart.md) cube, one graphic element with a ca
 
 After adding the necessary graphic elements to the chart panel, the connection of the [Candles](../elements/data_sources/candles.md) and [Chart](../elements/common/chart.md) elements is added, through which the built candles will be passed for output to the chart.
 
+## Interval check
+
+To reconstruct a five-minute bar, take five consecutive one-minute candles starting at the same interval boundary. Use the first open, the last close, the highest high and the lowest low. Add up the volumes. If the results differ, check the time zone, opening time and [candle](../elements/data_sources/candles.md) state.
+
 ## Recommended content
 
 [Get best price for instrument](get_best_price_for_instrument.md)

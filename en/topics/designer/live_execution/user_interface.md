@@ -14,6 +14,10 @@ When you add a strategy to **Live**, Designer copies the original [diagram](../s
 - **No** starts the saved trading copy.
 - **Cancel** leaves the strategy stopped.
 
+## Connect and start a strategy instance
+
+Check the connection status separately from the strategy status in the [Strategies Panel](strategies_dashboard.md). After selecting the portfolio and instrument, run only the required line. Ensure that the chart for this specific document updates. To stop, select the same line and wait for completion. The program may remain connected after stopping the strategy instance.
+
 ## See also
 
 [Connection settings](../connections_settings.md)

@@ -1,5 +1,11 @@
 # Friso
 
+## Como encontrar o comando necessário
+
+Selecione **Comum → Dados de mercado**. Especifique o código, depois verifique a bolsa na linha encontrada. Este comando abre uma lista de referência. Para realizar cálculos, abra o documento da estratégia do **Esquemas** e navegue até **Teste histórico**. Se **Iniciar** estiver indisponível, verifique o documento ativo atual e o estado do cálculo anterior. Os comandos no grupo **Componentes** referem-se à estratégia selecionada.
+
+![Busca de ativo por código e mercado](../../../images/designer-market-panel.png)
+
 O principal elemento da interface de utilizador do [Designer](../../designer.md) é o **Friso**, que percorre a parte superior da janela da aplicação. O friso permite aceder rapidamente aos comandos necessários. Os comandos estão organizados em grupos lógicos, reunidos em separadores. Para navegar para o separador pretendido, basta clicar no respetivo título (nome). Cada separador está associado ao tipo de ação que está a ser executada.
 
 1. O separador **Geral**, que abre por predefinição após o arranque, contém elementos que podem ser necessários na fase inicial de trabalho. A partir do separador **Geral**, pode abrir [Definições de ligações](../connections_settings.md), [Painel de esquemas](schemas.md), [Painel de registos](logs.md), [Carteiras](portfolios.md), [Mercados de negociação](boards.md), [Introdução](../market_data_storage/getting_started.md). Também no separador **Geral**, pode adicionar, abrir, eliminar, importar e exportar estratégias. Se quiser partilhar a sua estratégia com a comunidade, pode fazê-lo clicando no botão *Publicar*. O botão adjacente, *Estratégias disponíveis*, abre algoritmos publicados por si e por outros utilizadores. À direita, existem botões de serviço para chamar a ajuda, bem como para contactar-nos. Pode comunicar um problema ou escrever-nos no chat do Telegram.

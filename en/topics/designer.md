@@ -7,6 +7,10 @@
 
 ![StockSharpTitle 0](../images/stocksharp-overview.png)
 
+## First launch without a connection
+
+To get familiar with Designer, open [a ready-made diagram](designer/videos/beginning.md) and run it on [local history](designer/market_data_storage.md). If you want to modify entry rules, first [make a copy](designer/user_interface/schemas.md). This way, the original strategy will remain available for comparison.
+
 ## Recommended content
 
 [Installing Designer](designer/installing_designer.md)

@@ -1,14 +1,15 @@
 # Restablecer configuración
 
-> [!CAUTION]
-> **Antes de restablecer la configuración, lea atentamente esta sección.**
+Si un panel ha desaparecido, primero ábralo desde la cinta o [restablezca en el espacio de trabajo](../user_interface/workspace.md). Un restablecimiento completo afectará también otras configuraciones.
 
-El **Panel de acceso rápido** se encuentra de forma predeterminada en la parte superior de la ventana del programa y contiene el botón de configuración ![Designer Barra de herramientas de acceso rápido 02](../../../images/designer-quick-access-toolbar-02.png). Al hacer clic en ![Designer Barra de herramientas de acceso rápido 02](../../../images/designer-quick-access-toolbar-02.png), puede cambiar el modo de inicio, cambiar el idioma de la interfaz o restablecer todos los ajustes.
+1. Detenga las simulaciones y desconecte la operativa. Cierre Designer y haga una copia de la [carpeta de configuración](settings_directory.md).
+2. Vuelva a abrir Designer. En **General**, abra el menú junto a **Configuración** y elija **Restablecer configuración**.
+3. Elija **No** para conservar la distribución. **Sí** restablece los ajustes y reinicia Designer.
 
-![Designer Restablecer configuración de idioma 00](../../../images/designer-reset-language-settings-00.png)
+![Confirmación del restablecimiento con el nombre del archivo](../../../images/designer-reset-dialog.png)
 
-Al seleccionar **Restablecer configuración**, se abre una ventana de confirmación.
+En la versión Avalonia, el reinicio afecta a `settings.json`, las configuraciones de plataforma y el registro. La posición de la ventana, la composición de pestañas abiertas y el estado de los gráficos puede cambiar. Las configuraciones de reconexión podrían necesitar ser reconfiguradas. Las estrategias guardadas, elementos personalizados, indicadores, referencia de instrumento y archivos de historial permanecen en el perfil. Un entorno vacío tras el reinicio no significa pérdida de diagramas. Abra **Esquemas → Ensayo histórico** y seleccione la fila requerida.
 
-![Designer Restablecer configuración de idioma 01](../../../images/designer-reset-language-settings-01.png)
+## Cómo restaurar su disposición
 
-Después de hacer clic en **Aceptar**, todos los ajustes se restablecen a sus valores predeterminados. El directorio de configuración del programa se limpia por completo. **Todas las estrategias creadas, instrumentos descargados y demás información almacenada en el directorio de configuración se eliminarán.**
+Cierre el Diseñador, guarde la nueva versión del archivo `settings.json` de forma separada, y restablezca el archivo anterior a partir de una copia de este perfil. Al hacerlo, se restablecerán también otros ajustes del archivo. Antes de reiniciar, tenga en cuenta las configuraciones de conexión automática. Revise el documento activo, los anchos de los paneles, la ruta de historial y el estado de conexión.

@@ -37,6 +37,20 @@ Juntamente com os operadores matemáticos padrão, pode usar as seguintes funç�
 - **tan(a)** - devolve a tangente do ângulo especificado.
 - **truncate(a)** - calcula a parte inteira do número especificado.
 
+## Alcance de vela e excedência de limiar
+
+Leia `HighPrice` e `LowPrice` da mesma vela. Conecte o alto ao entrada `a` e o baixo ao `b`. Verifique três resultados diferentes.
+
+| O que aprender | Expressão |
+|---|---|
+| Tamanho do intervalo | `a - b` |
+| O limite foi ultrapassado? | `a - b > 2` |
+| Quantidade excedente sob a mesma seleção | `a - b - 2` |
+
+Ao alterar o limite para 1,50, escreva `1.5` nas expressões. Atualize tanto a condição quanto o cálculo do excedente. Uma comparação estrita retorna falso para uma vela exatamente no limite.
+
+![Máxima e mínima da mesma vela na fórmula](../../../../../../images/designer-range-formula.png)
+
 ## Conteúdo recomendado
 
 [Indicador](indicator.md)

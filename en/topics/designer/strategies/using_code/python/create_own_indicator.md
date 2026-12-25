@@ -1,5 +1,13 @@
 # Creating an Indicator
 
+## Calculate a rolling maximum in Python
+
+Under **Indicators**, add a **Python** indicator. In this example, `RollingTop` stores the last three closing prices. Use the same window to find the maximum and to check readiness. In `Reset`, clear the stored prices and reset the base class state.
+
+On the first three closures 305.22, 305.24, and 305.32, the result is 305.32. The maximum can decrease even on a rising candle if the old peak has exited the window. Change the length to 4, compile the class under the same name and repeat the test. Ensure that the first generated point has shifted to the fourth candle.
+
+![Python methods for checking indicator readiness and resetting the indicator](../../../../../images/designer-rolling-top.png)
+
 Creating a custom indicator in [API](../../../../api.md) is described in the [Custom Indicator](../../../../api/indicators/custom_indicator.md) section. Such indicators are fully compatible with **Designer**.
 
 To create an indicator, you need to select the **Indicators** folder on the **Schemes** panel, right-click, and select **Add** from the context menu:
@@ -23,7 +31,7 @@ class empty_indicator(BaseIndicator):
 	Sample indicator demonstrating saving and loading parameters.
 
 	Doc https://doc.stocksharp.com/topics/designer/strategies/using_code/python/create_own_indicator.html
-	
+
 	Changes input price on +20% or -20%.
 	"""
 	def __init__(self):
@@ -54,7 +62,7 @@ class empty_indicator(BaseIndicator):
 	def OnProcess(self, input):
 		"""
 		Processes the incoming indicator value and applies a random change.
-		
+
 		:param input: The incoming indicator value.
 		:return: A new DecimalIndicatorValue after applying changes.
 		"""
@@ -80,7 +88,7 @@ class empty_indicator(BaseIndicator):
 	def Load(self, storage):
 		"""
 		Loads the indicator parameters from persistent storage.
-		
+
 		:param storage: The settings storage to load from.
 		"""
 		super(empty_indicator, self).Load(storage)
@@ -89,7 +97,7 @@ class empty_indicator(BaseIndicator):
 	def Save(self, storage):
 		"""
 		Saves the indicator parameters to persistent storage.
-		
+
 		:param storage: The settings storage to save to.
 		"""
 		super(empty_indicator, self).Save(storage)

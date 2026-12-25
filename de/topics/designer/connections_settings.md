@@ -1,5 +1,13 @@
 # Verbindungseinstellungen
 
+## Testen Sie die Verbindung an einem Demo-Konto
+
+Um eine Verbindung zu testen, öffnen Sie die **Allgemein**-Registerkarte, klicken Sie auf die Pfeilzeichen neben **Verbinden** und wählen Sie **Verbindungseinstellungen**. Fügen Sie **Binance** hinzu, aktivieren Sie **Demomodus** und wählen Sie ausschließlich **Terminkontrakte**. Das Öffnen des Links zum Demo-Konto und die Aktivierung des Demo-Modus sind getrennte Aktionen. Ein historischer Datensatz kann eine Handelsverbindung nicht testen.
+
+Klicken Sie auf **Überprüfen**, wenn die Felder leer sind. Unten im Formular werden fehlende Parameternamen angezeigt. Geben Sie den Schlüssel und Geheimnis speziell für die Demo-Umgebung ein und überprüfen Sie erneut. Speichern Sie die Parameter und klicken Sie separat auf **Verbinden**. Prüfen Sie den Status am unteren Rand des Fensters und das Erscheinen des Befehls **Trennen**. Die Ausführung der Strategie zum Überprüfen der Verbindung ist nicht erforderlich.
+
+![Binance-Terminmarkt im Designer ausgewählt](../../images/designer-demo-sections.png)
+
 1. Wenn Sie auf den Pfeil neben der Schaltfläche **Verbinden** ![Designer Symbolleiste für den Schnellzugriff 00](../../images/designer-quick-access-toolbar-00.png) klicken, erscheint die Schaltfläche **Verbindungseinstellungen**:
 
 ![Designer Verbindungseinstellungen 00](../../images/designer-connection-settings-00.png)

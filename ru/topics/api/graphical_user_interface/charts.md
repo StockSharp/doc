@@ -1,76 +1,64 @@
 # Графики
 
-[S\#](../../api.md) предоставляет удобные компоненты для построения графиков. Эти компоненты собраны в пространстве имен [StockSharp.Xaml.Charting](xref:StockSharp.Xaml.Charting). 
+В настольном приложении на Avalonia для свечей, индикаторов и графических инструментов используйте `StockSharp.Xaml.Charting.Controls.ChartPanel`. Панель содержит сам график и вертикальную панель инструментов слева. Для программной работы с областями и сериями используйте интерфейс [IChart](xref:StockSharp.Charting.IChart).
 
-Ключевым понятием в графической библиотеке является понятие *chart*. *Chart* \- это контейнер для других элементов, которые используются при построении графиков. В [S\#](../../api.md) имеется несколько типов *чартов*. 
+![Пятиминутные свечи AAPL и SMA 20 в верхней области, объём в нижней](../../../images/gui-chart-elements.png)
 
-- [Chart](xref:StockSharp.Xaml.Charting.Chart) \- графический компонент для отображения биржевых графиков.
-- [ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel) \- расширенный графический компонент для отображения биржевых графиков.
-- [EquityCurveChart](xref:StockSharp.Xaml.Charting.EquityCurveChart) \- графический компонент для отображения кривой доходности.
-- [BoxChart](charts/box_chart.md) \- график, представляющий объемы в виде сетки цифр.
-- [Кластеры](charts/cluster_chart.md) \- график, отображающий объемы в виде кластеров с гистограммами.
-- [OptionPositionChart](xref:StockSharp.Xaml.Charting.OptionPositionChart) \- графический компонент, показывающий позиции и "греки" опционов относительно базового актива. См. [график позиции](options/position_chart.md).
+На снимке показаны три серии в двух областях. Цена и скользящая средняя используют одну шкалу. Объём измеряется в других единицах, поэтому у него своя область и своя вертикальная шкала. Чтобы изменить высоту областей, потяните разделитель за середину. Флажок в легенде скрывает или показывает отдельную серию.
 
-Кроме того в состав [S\#](../../api.md) входят два типа графиков для анализа объемов [BoxChart](charts/box_chart.md) и [кластеры](charts/cluster_chart.md).
+## Как выбрать представление
 
-На следующем рисунке показаны основные элементы графического компонента. 
+| Задача | Что использовать |
+|---|---|
+| Показать цену открытия, максимум, минимум и цену закрытия за интервал | [Свечной график](charts/candle_chart.md) |
+| Наложить индикатор, добавить область или изменить вид цены | [Панель графика](charts/candle_chart_panel.md) |
+| Выделить диапазон или провести линию тренда | [Аннотации](charts/annotations.md) |
+| Прочитать объём на каждом ценовом уровне свечи | [Box-график](charts/box_chart.md) |
+| Сопоставить распределение объёма по ценам у соседних свечей | [Кластеры](charts/cluster_chart.md) |
+| Проследить изменение результата стратегии во времени | [График эквити](charts/equity_curve_chart.md) |
+| Сравнить оценку позиции по опционам при разных ценах базового актива | [График позиции](options/position_chart.md) |
 
-![Снимок экрана: Графики](../../../images/gui-chart-elements.png)
+## Области и серии
 
-## Элементы графического компонента
+Область [IChartArea](xref:StockSharp.Charting.IChartArea) задаёт место на графике и оси. Элемент [IChartElement](xref:StockSharp.Charting.IChartElement) определяет, как отобразить серию. Создайте область через `CreateArea`, добавьте её вызовом `AddArea`, затем привяжите к ней элементы через `AddElement`.
 
-## IChart
+Например, к существующей области цены можно добавить нижнюю область для объёма. Обеим областям присваивается один `GroupId`. Для гистограммы используется линейный элемент со стилем `Histogram`.
 
-[IChart](xref:StockSharp.Charting.IChart) является базовым интерфейсом для всех видов графиков. Он содержит методы для добавления и удаления "дочерних" элементов, свойства для настройки внешнего вида компонента и способа отрисовки графиков, а также метод отрисовки самих графиков. *Chart* может содержать несколько областей ([IChartArea](xref:StockSharp.Charting.IChartArea)) для построения графиков (см. рисунок). [Chart](xref:StockSharp.Xaml.Charting.Chart) также содержит область предварительного просмотра **OverView** (см. рисунок). В этой области при помощи ползунков можно выбрать зону просмотра графика. Кроме того, можно скроллировать и зуммировать график при помощи перетаскивания области [IChartArea](xref:StockSharp.Charting.IChartArea), оси X и при помощи колесика мыши. 
+```cs
+using Ecng.Drawing;
+using StockSharp.Charting;
 
-**Основные свойства и методы [IChart](xref:StockSharp.Charting.IChart)**
+namespace Guide;
 
-- [IChart.Areas](xref:StockSharp.Charting.IChart.Areas) \- список областей [IChartArea](xref:StockSharp.Charting.IChartArea).
-- [IThemeableChart.ChartTheme](xref:StockSharp.Charting.IThemeableChart.ChartTheme) \- тема компонента.
-- [IChart.IndicatorTypes](xref:StockSharp.Charting.IChart.IndicatorTypes) \- список индикаторов, которые можно отображать на чарте.
-- [IChart.CrossHair](xref:StockSharp.Charting.IChart.CrossHair) \- включить\/выключить отображение перекрестья.
-- [IChart.CrossHairAxisLabels](xref:StockSharp.Charting.IChart.CrossHairAxisLabels) \- включить\/выключить отображение меток перекрестья на осях.
-- [IChart.IsAutoRange](xref:StockSharp.Charting.IChart.IsAutoRange) \- включить\/выключить автоматическое масштабирование оси X.
-- [IChart.IsAutoScroll](xref:StockSharp.Charting.IChart.IsAutoScroll) \- включить\/выключить автопрокрутку по оси X.
-- [IChart.ShowLegend](xref:StockSharp.Charting.IChart.ShowLegend) \- включить\/выключить отображение легенды.
-- [IChart.ShowOverview](xref:StockSharp.Charting.IChart.ShowOverview) \- включить\/выключить отображение области предпросмотра *OverView*.
-- [IChart.AddArea](xref:StockSharp.Charting.IChart.AddArea(StockSharp.Charting.IChartArea))**(**[StockSharp.Charting.IChartArea](xref:StockSharp.Charting.IChartArea) area **)** \- добавить [IChartArea](xref:StockSharp.Charting.IChartArea).
-- [IChart.AddElement](xref:StockSharp.Charting.IChart.AddElement(StockSharp.Charting.IChartArea,StockSharp.Charting.IChartElement))**(**[StockSharp.Charting.IChartArea](xref:StockSharp.Charting.IChartArea) area, [StockSharp.Charting.IChartElement](xref:StockSharp.Charting.IChartElement) element **)** \- добавить элемент серии данных. Имеет несколько перегрузок.
-- [IChart.Reset](xref:StockSharp.Charting.IChart.Reset(System.Collections.Generic.IEnumerable{StockSharp.Charting.IChartElement}))**(**[System.Collections.Generic.IEnumerable\<StockSharp.Charting.IChartElement\>](xref:System.Collections.Generic.IEnumerable`1) elements **)** \- "сбросить" ранее отрисованные значения.
-- [IChart.Draw](xref:StockSharp.Charting.IThemeableChart.Draw(StockSharp.Charting.IChartDrawData))**(**[StockSharp.Charting.IChartDrawData](xref:StockSharp.Charting.IChartDrawData) data **)** \- отрисовать значение на графике.
-- [IChart.OrderCreationMode](xref:StockSharp.Charting.IChart.OrderCreationMode) \- Режим создания заявок, когда установлен позволяет создавать заявки из графика. По умолчанию выключено.
+public static class VolumeSeries
+{
+    public static IChartLineElement Add(IChart chart, IChartArea priceArea)
+    {
+        priceArea.GroupId = "instrument";
+        priceArea.Height = 3;
 
-## IChartArea
+        var area = chart.CreateArea();
+        area.GroupId = priceArea.GroupId;
+        area.Height = 1;
+        area.Title = "Объём";
+        chart.AddArea(area);
 
-[IChartArea](xref:StockSharp.Charting.IChartArea) \- область построения графика, является контейнером для элементов [IChartElement](xref:StockSharp.Charting.IChartElement) (индикаторы, свечи и т.п.), которые отрисовываются на графике, и осей ([IChartAxis](xref:StockSharp.Charting.IChartAxis)) графика. 
+        var volume = chart.CreateLineElement();
+        volume.FullTitle = "Объём";
+        volume.Style = DrawStyles.Histogram;
+        chart.AddElement(area, volume);
+        return volume;
+    }
+}
+```
 
-**Основные свойства [IChartArea](xref:StockSharp.Charting.IChartArea)**
+Создавайте области и элементы один раз. При поступлении очередной свечи получите пакет через `chart.CreateData()`. В одну группу `data.Group(candle.OpenTime)` добавьте свечу и значение `(double)candle.TotalVolume` для элемента `volume`. Передайте пакет в `chart.Draw(data)`. Для истории можно собрать в пакет несколько групп. Так цена и столбец объёма окажутся на одной временной отметке.
 
-- [IChartArea.Elements](xref:StockSharp.Charting.IChartArea.Elements) \- список элементов [IChartElement](xref:StockSharp.Charting.IChartElement).
-- [IChartArea.XAxises](xref:StockSharp.Charting.IChartArea.XAxises) \- список горизонтальных осей.
-- [IChartArea.YAxises](xref:StockSharp.Charting.IChartArea.YAxises) \- список вертикальных осей.
+## Как настроить отображение
 
-## IChartElement
+- `ShowLegend` управляет легендой. `CrossHair` включает перекрестие, а `CrossHairAxisLabels` — подписи его координат на осях.
+- `IsAutoScroll` сдвигает окно вслед за новыми данными. `IsAutoRange` управляет автоматическим подбором диапазона по оси времени. Для просмотра уже загруженной истории можно отключить автопрокрутку.
+- `ShowOverview` включает полосу предварительного просмотра. На снимке она выключена.
+- `Reset` принимает коллекцию элементов, у которых нужно очистить данные. При смене инструмента очистите связанные серии и сбросьте состояние рассчитанных индикаторов.
 
-Все элементы, которые отображаются на графике, должны реализовывать интерфейс [IChartElement](xref:StockSharp.Charting.IChartElement). В [S\#](../../api.md) имеются следующие классы, реализующие этот интерфейс:
-
-- [ChartCandleElement](xref:StockSharp.Xaml.Charting.ChartCandleElement) \- элемент для отображения свечей.
-- [ChartIndicatorElement](xref:StockSharp.Xaml.Charting.ChartIndicatorElement) \- элемент для отображения индикаторов.
-- [ChartOrderElement](xref:StockSharp.Xaml.Charting.ChartOrderElement) \- элемент для отображения заявок.
-- [ChartTradeElement](xref:StockSharp.Xaml.Charting.ChartTradeElement) \- элемент для отображения сделок.
-
-Классы визуальных элементов имеют ряд свойств для настройки внешнего вида графика. Можно настроить цвета, толщину линий и стиль элементов. Например, при помощи свойства [IChartCandleElement.DrawStyle](xref:StockSharp.Charting.IChartCandleElement.DrawStyle) можно изменять внешний вид свечи (свеча или бар). При помощи свойства [ChartIndicatorElement.DrawStyle](xref:StockSharp.Xaml.Charting.ChartIndicatorElement.DrawStyle) можно установить стиль линии индикатора. Так чтобы отображать индикатор в виде гистограммы нужно использовать значение [DrawStyles.Histogram](xref:Ecng.Drawing.DrawStyles.Histogram). Свойства [ChartCandleElement.ShowAxisMarker](xref:StockSharp.Xaml.Charting.ChartCandleElement.ShowAxisMarker) и [ChartIndicatorElement.ShowAxisMarker](xref:StockSharp.Xaml.Charting.ChartIndicatorElement.ShowAxisMarker) позволяют включать\/выключать отображения маркёров (см. рисунок) на осях графика. 
-
-## См. также
-
-[JavaScript-графики](../javascript_ui/charts.md)
-
-[Свечной график](charts/candle_chart.md)
-
-[График\-панель](charts/candle_chart_panel.md)
-
-[График эквити](charts/equity_curve_chart.md)
-
-[Box-график](charts/box_chart.md)
-
-[Кластеры](charts/cluster_chart.md)
+Регистрацию осей, индикаторов, заявок и сделок можно посмотреть в `Samples/Avalonia/ChartingSample.Avalonia/TradingChartScenario.cs`. В WPF для построения графика доступны [Chart](xref:StockSharp.Xaml.Charting.Chart) и [ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel). Для браузера см. [графики на JavaScript](../javascript_ui/charts.md).

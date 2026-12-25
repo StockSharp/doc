@@ -1,5 +1,13 @@
 # Creating an Indicator
 
+## Price change in F#
+
+Create an **F#** indicator named `WindowChange`. Keep the last N closing prices and subtract the first price in the window from the last. Connect the indicator to completed candles and test it when prices fall. The result can be negative, whereas the [price range](../csharp/create_own_indicator.md) is always zero or positive.
+
+In the control record `SBER@MICEX` at period 3, the first values are 0.10, 0.11, and −0.04. At period 5 at 10:20 UTC, the value is 0.06. Restart the calculation and verify that the previous indicator history has been cleared.
+
+![Difference between the last and first values in an F# window](../../../../../images/designer-window-change.png)
+
 Creating your own indicator in [API](../../../../api.md) is described in the section [Custom Indicator](../../../../api/indicators/custom_indicator.md). Such indicators are fully compatible with **Designer**.
 
 To create an indicator, on the **Scheme** panel you need to select the **Indicators** folder, right-click and in the context menu select **Add**:

@@ -23,6 +23,16 @@ O ticket do painel **Compra/Venda** da [área de trabalho](../workspace.md) aber
 > [!WARNING]
 > **F9** e **F10** enviam para o mercado ordens de mercado reais sem confirmação.
 
+## Dois tickets e foco de entrada
+
+Clique em **+** para abrir outro instrumento. Cada boleta tem seu próprio instrumento, carteira e quantidade. Após editar o preço, confira a posição do cursor. Dentro do campo, **Esc** encerra a edição. Fora dele, a mesma tecla pode cancelar ordens. Teste os atalhos apenas em um perfil de demonstração.
+
+## Fechar ou inverter uma posição
+
+Na demonstração, após comprar 0,0045 e vender 0,0015, resta uma posição comprada de 0,003. O campo de quantidade ainda indica 0,0015. No modo unidirecional, o botão verde de inversão gera uma ordem de venda de 0,006. A execução total resulta em uma posição de −0,003. O botão vermelho de fechamento gera uma ordem de compra de 0,003.
+
+A equipe calcula o volume por posição. Aguarde uma resposta ao primeiro comando e verifique [execuções](trades.md) e [posição](positions.md) até o próximo clique.
+
 ## Conteúdo recomendado
 
 [Livro de ofertas](order_book.md)

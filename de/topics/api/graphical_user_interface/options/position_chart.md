@@ -1,181 +1,71 @@
-# Positionsdiagramm
+# Diagramm für Optionspositionen
 
-Die grafische Komponente [OptionPositionChart](xref:StockSharp.Xaml.Charting.OptionPositionChart) ist ein Diagramm, das die Position und die Optionsgriechen zum Basiswert anzeigt.
+Das `OptionPositionChart` in Avalonia zeigt, wie ein ausgewählter Positionswert bei verschiedenen Preisen des zugrundeliegenden Vermögenswerts verändert wird. Die horizontale Achse stellt den Preis des zugrundeliegenden Vermögenswerts dar, während die vertikale Achse den berechneten Wert darstellt. Zwei Linien ermöglichen das Vergleichen der aktuellen Bewertung mit der Bewertung am Verfallstermin.
 
-Nachfolgend wird das Beispiel SampleOptionQuoting gezeigt, in dem dieses Diagramm verwendet wird. Der Quellcode des Beispiels befindet sich im Ordner *Samples\/06\_Strategies\/09\_LiveOptionsQuoting*.
+![Aktueller Wert in Blau und Wert am Verfallstag in Orange bei Basiswertkursen von 150 bis 210](../../../../images/option-volatility-smile.png)
 
-![Positionsdiagramm Bildschirmfoto](../../../../images/option-volatility-smile.png)
+Der Screenshot verwendet Beispiel-Daten. Bei `180` verläuft die blaue Kurve durch `−4,5` und die orangefarbene Kurve durch `−8`. Die Legende zeigt die Werte an der rechten Kante des Diagramms, wo der unterliegende Preis `210` beträgt. Dieses Beispiel zeigt vorberechnete Werte. Um sie für ein Portfolio zu berechnen, verwenden Sie ein Positionsmodell.
 
-## Beispiel SampleOptionQuoting
+## Diagramm aus der Abbildung nachbilden
 
-1. Fügen Sie im XAML-Code das Element [OptionPositionChart](xref:StockSharp.Xaml.Charting.OptionPositionChart) hinzu und weisen Sie ihm den Namen **PosChart** zu.
+Fügen Sie einen Komponente aus dem Namespace `StockSharp.Xaml.Charting.Specialized` hinzu. Die Eigenschaft `ShowExpiration` aktiviert die zweite Linie.
 
-   ```xaml
-   <Window x:Class="OptionCalculator.MainWindow"
-           xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-           xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-           xmlns:loc="clr-namespace:StockSharp.Localization;assembly=StockSharp.Localization"
-           xmlns:xaml="http://schemas.stocksharp.com/xaml"
-           Title="{x:Static loc:LocalizedStrings.XamlStr396}" Height="400" Width="1030">
-       <Grid Margin="5,5,5,5">
+```xaml
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:charts="using:StockSharp.Xaml.Charting.Specialized"
+             x:Class="Guide.OptionView">
+    <charts:OptionPositionChart x:Name="PositionChart" ShowExpiration="True" />
+</UserControl>
+```
 
-   	    .........................................................
+Für jeden Preis wird der `OptionPositionValuePoint` ausgefüllt. Im Konstruktor werden der Preis, der aktuelle Wert und der Wert am Ablaufdatum übergeben. Die Methode `SetValues` ersetzt die vorherigen Punkte und wählt eine Skala für den gesamten Bereich aus.
 
-   	    <xaml:OptionPositionChart x:Name="PosChart" Grid.Row="7" Grid.Column="0" Grid.ColumnSpan="6" />
-   	</Grid>
-   </Window>
+```cs
+using System;
+using System.Collections.Generic;
+using Avalonia.Controls;
+using StockSharp.Algo.Derivatives;
+using StockSharp.Xaml.Charting.Specialized;
 
-   ```
+namespace Guide;
 
-2. Erstellen Sie im C#-Code eine Verbindung und abonnieren Sie die erforderlichen Ereignisse.
+public partial class OptionView : UserControl
+{
+    public OptionView()
+    {
+        InitializeComponent();
+        var points = new List<OptionPositionValuePoint>();
 
-   ```cs
-   ...
-   public readonly Connector Connector = new Connector();
-   ...
-   // Ereignis für erfolgreiche Verbindung abonnieren
-   Connector.Connected += () =>
-   {
-   	// GUI-Beschriftungen aktualisieren
-   	this.GuiAsync(() => ChangeConnectStatus(true));
-   };
-   // Ereignis für Trennung abonnieren
-   Connector.Disconnected += () =>
-   {
-   	// GUI-Beschriftungen aktualisieren
-   	this.GuiAsync(() => ChangeConnectStatus(false));
-   };
-   // Ereignis für Verbindungsfehler abonnieren
-   Connector.ConnectionError += error => this.GuiAsync(() =>
-   {
-   	// GUI-Beschriftungen aktualisieren
-   	ChangeConnectStatus(false);
-   	MessageBox.Show(this, error.ToString(), LocalizedStrings.ErrorConnection);
-   });
-   // Liste der Basiswerte füllen
-   Connector.SecurityReceived += (sub, security) =>
-   {
-   	if (security.Type == SecurityTypes.Future)
-   		_assets.Add(security);
-   };
-   Connector.Level1Received += (sub, security) =>
-   {
-   	if (_model.UnderlyingAsset == security || _model.UnderlyingAsset.Id == security.UnderlyingSecurityId)
-   		_isDirty = true;
-   };
-   // Tick-Preise abonnieren und Asset-Preis aktualisieren
-   Connector.TickTradeReceived += (sub, trade) =>
-   {
-   	if (_model.UnderlyingAsset == trade.Security || _model.UnderlyingAsset.Id == trade.Security.UnderlyingSecurityId)
-   		_isDirty = true;
-   };
-   Connector.NewPosition += position => this.GuiAsync(() =>
-   {
-   	var asset = SelectedAsset;
-   	if (asset == null)
-   		return;
-   	var assetPos = position.Security == asset;
-   	var newPos = position.Security.UnderlyingSecurityId == asset.Id;
-   	if (!assetPos && !newPos)
-   		return;
-   	RefreshChart();
-   });
-   Connector.PositionChanged += position => this.GuiAsync(() =>
-   {
-   	if ((PosChart.AssetPosition != null && PosChart.AssetPosition == position) || PosChart.Positions.Cache.Contains(position))
-   		RefreshChart();
-   });
-   try
-   {
-   	if (File.Exists(_settingsFile))
-   		Connector.Load(new JsonSerializer<SettingsStorage>().Deserialize(_settingsFile));
-   }
-   ...
-   ```
+        for (decimal price = 150; price <= 210; price += 2)
+        {
+            var distance = price - 180m;
+            var current = distance * distance / 26m - 4.5m;
+            var atExpiry = Math.Abs(distance) - 8m;
+            points.Add(new OptionPositionValuePoint(price, current, atExpiry));
+        }
 
-3. Legen Sie beim Verbinden die anfänglichen Einstellungen des Steuerelements fest:
+        PositionChart.SetValues(points);
+    }
 
-   1. Zurücksetzen des Modells des Steuerelements [OptionPositionChart.Model](xref:StockSharp.Xaml.Charting.OptionPositionChart.Model);
-   2. Neuzeichnen des Diagramms mit den Anfangswerten [OptionPositionChart.Refresh](xref:StockSharp.Xaml.Charting.OptionPositionChart.Refresh(System.Nullable{System.Decimal},System.Nullable{System.DateTimeOffset},System.Nullable{System.DateTimeOffset}))**(**[System.Nullable\<System.Decimal\>](xref:System.Nullable`1) assetPrice, [System.Nullable\<System.DateTimeOffset\>](xref:System.Nullable`1) currentTime, [System.Nullable\<System.DateTimeOffset\>](xref:System.Nullable`1) expiryDate **)**;
-   3. Angeben des Nachrichtenproviders für Marktdaten und Instrumente.
+    public void ShowDelta(BasketBlackScholes model, decimal assetPrice,
+        DateTime currentTimeUtc, DateTime expirationUtc)
+    {
+        PositionChart.Model = model;
+        PositionChart.ChartParam = BlackScholesGreeks.Delta;
+        PositionChart.Refresh(assetPrice, currentTimeUtc, expirationUtc);
+    }
+}
+```
 
-   ```cs
-   private void ConnectClick(object sender, RoutedEventArgs e)
-   {
-   	if (!_isConnected)
-   	{
-   		ConnectBtn.IsEnabled = false;
-   ...
-   		PosChart.Model = null;
-   ...
-   		PosChart.MarketDataProvider = Connector;
-   		PosChart.SecurityProvider = Connector;
-   		PosChart.PositionProvider = Connector;
-   		Connector.Connect();
-   	}
-   	else
-   		Connector.Disconnect();
-   }
-   ```
+## Werte mit einem Preismodell berechnen
 
-4. Beim Empfang von Instrumenten fügen wir die Basiswerte zur Liste hinzu.
+Um Delta zu plotten, geben Sie ein konfiguriertes [Options-Portfolio-Modell](xref:StockSharp.Algo.Derivatives.BasketBlackScholes), einen positiven Grundpreis und zwei UTC-Zeitstempel an die Methode `ShowDelta`. Das Grundinstrument muss eine positive Tickgröße aufweisen. `Refresh` verwendet diese Einheit, um Punkte aus dem Bereich von 80 % bis 120 % des angegebenen Preises zu plotten. Ohne ein Modell wird der Wert nicht neu berechnet.
 
-   ```cs
-   Connector.SecurityReceived += (sub, security) =>
-   {
-   	if (security.Type == SecurityTypes.Future)
-   		_assets.Add(security);
-   };
-   ```
+- `ChartParam` definiert, was auf der vertikalen Achse angezeigt wird. Verfügbar sind premium, delta, gamma, theta, vega und rho. Die Volatilitätsberechnung erfordert premium, daher ist der `IV`-Wert hier nicht verfügbar.
+- `ShowSeparated = true` plottet eine separate Serie für jede Modell in `Model.InnerModels`. Verwenden Sie `false`, um die kombinierte Position anzuzeigen.
+- Nach Preisänderungen, Änderungen der Modellparameter oder einer Positionsumsetzung rufen Sie `Refresh` erneut mit den aktuellen Daten auf. Um den Preis auf einem bereits konstruierten Diagramm zu markieren, verwenden Sie `UpdateAssetPriceAnnotation`.
 
-5. Wenn sich Level1 des Basisinstruments oder der Optionen ändert und beim Empfang eines neuen Trades setzen wir das Flag \_isDirty. Dadurch kann die Methode RefreshChart (siehe unten) im Timer-Ereignis (Code ausgelassen) aufgerufen werden, um das Diagramm neu zu zeichnen. So steuern wir die Häufigkeit des Neuzeichnens.
+Das WPF-Beispiel unter `Samples/06_Strategies/09_LiveOptionsQuoting` zeigt ein [Positionsdiagramm](xref:StockSharp.Xaml.Charting.OptionPositionChart) und ein separates Diagramm für das Volatilitätslächeln.
 
-   ```cs
-   Connector.Level1Received += (sub, security) =>
-   {
-   	if (_model.UnderlyingAsset == security || _model.UnderlyingAsset.Id == security.UnderlyingSecurityId)
-   		_isDirty = true;
-   };
-   Connector.TickTradeReceived += (sub, trade) =>
-   {
-   	if (_model.UnderlyingAsset == trade.Security || _model.UnderlyingAsset.Id == trade.Security.UnderlyingSecurityId)
-   		_isDirty = true;
-   };
-   ```
-
-6. Im Ereignishandler für das Auftreten einer neuen Position rufen wir `RefreshChart` auf, um das Diagramm neu zu zeichnen.
-
-   ```cs
-   Connector.NewPosition += position => this.GuiAsync(() =>
-   {
-   	var asset = SelectedAsset;
-   	if (asset == null)
-   		return;
-   	var assetPos = position.Security == asset;
-   	var newPos = position.Security.UnderlyingSecurityId == asset.Id;
-   	if (!assetPos && !newPos)
-   		return;
-   	RefreshChart();
-   });
-   Connector.PositionChanged += position => this.GuiAsync(() =>
-   {
-   	if ((PosChart.AssetPosition != null && PosChart.AssetPosition == position) || PosChart.Positions.Cache.Contains(position))
-   		RefreshChart();
-   });
-   ```
-
-7. Diese Methode zeichnet das Diagramm neu:
-
-   ```cs
-   private void RefreshChart()
-   {
-   	var asset = SelectedAsset;
-   	var trade = asset.LastTrade;
-   	if (trade != null)
-   		PosChart.Refresh(trade.Price);
-   }
-   ```
-
-## Empfohlene Inhalte
-
-[Volatilitätshandel](../../options/volatility_trading.md)
+Siehe auch [Volatilitätspreisgabe](../../options/volatility_trading.md).

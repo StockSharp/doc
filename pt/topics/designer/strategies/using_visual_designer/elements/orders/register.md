@@ -18,7 +18,7 @@ O componente "Registo de ordem" é utilizado para colocar ordens de negociação
 - **Erro** - Informação sobre qualquer erro durante o registo da ordem.
 - **Transação** - Informação sobre a transação efectuada na ordem.
 - **Cancelamento** - Sinal de que a ordem foi cancelada.
-- **Executado** - Sinal de que a ordem foi totalmente executada.
+- **Executada integralmente** – sinal que a ordem foi completamente executada.
 - **Concluído** - Sinal que combina eventos de erro, cancelamento ou execução total da ordem.
 
 ## Parâmetros
@@ -57,6 +57,14 @@ Abra **Condições extras** nos parâmetros do bloco. O exemplo usa **Realizaç�
 ## Nota
 
 Trabalhar com ordens é um método de baixo nível para gerir posições. Para uma gestão de nível superior, recomenda-se utilizar o componente "Modificar posição", descrito em [Modificar posição](../positions/modify.md).
+
+## Da submissão à execução
+
+Defina pontos de interrupção nas saídas da ordem e da operação própria. Após a primeira resposta, anote o número da ordem, o estado e a quantidade restante. Compare a quantidade executada com a variação da quantidade restante. Uma ordem pode terminar por execução total, cancelamento ou erro.
+
+Para verificar a rejeição no emulador local, configure temporariamente a **Porcentagem de erro** para 100. Certifique-se de que a resposta de erro não gere uma operação. Retorne o valor para zero e repita com os mesmos dados.
+
+![Entradas de preço e volume para enviar uma ordem](../../../../../../images/designer-order-response.png)
 
 ## Ver também
 

@@ -35,6 +35,10 @@ O [Designer](../../designer.md) permite executar as estratégias criadas no modo
 - **Desvio de preço** - Desvio de preço face ao último negócio, que determina os limites dos preços máximo e mínimo para a sessão seguinte.
 - **Adicionar volume extra** - Adicionar volume extra à ordem no livro ao registar ordens de grande volume.
 
+## Verifique a sessão de negociação
+
+Nas configurações avançadas, localize **Estado da sessão de negociação**. Selecione uma gravação em que o estado da sessão mude. Compare o processamento da ordem durante uma suspensão, com e sem a verificação de estado. Repita com a negociação permitida. Mantenha o volume, o preço, a latência e a [regra de execução ao tocar no preço](../user_interface/components/backtesting_settings.md). Confira se a gravação contém mensagens de estado da sessão.
+
 ## Conteúdo recomendado
 
 [Gráfico](../user_interface/components/chart.md)

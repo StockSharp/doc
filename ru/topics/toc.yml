@@ -266,6 +266,8 @@
     - name: Использование кода
       href: designer/strategies/using_code.md
       items:
+      - name: Редактор кода и отладчик
+        href: designer/strategies/using_code/editor.md
       - name: C#
         href: designer/strategies/using_code/csharp.md
         items:

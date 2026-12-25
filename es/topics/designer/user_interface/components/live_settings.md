@@ -11,6 +11,10 @@ Los parámetros del propio esquema (por ejemplo, las longitudes de las medias m�
 
 La configuración del control remoto de la estrategia se abre con el botón **Configuraciones** de la fila de la estrategia en el [panel En vivo](../../live_execution/strategies_dashboard.md).
 
+## ¿Qué propiedades hay que verificar al transferir
+
+Revise los parámetros del instrumento, del mercado, del portafolio y del diagrama en la copia de negociación. Por ejemplo, el código corto puede coincidir entre pares futuros y spot. En el [Panel de Estrategias](../../live_execution/strategies_dashboard.md), verifique la conexión seleccionada y el identificador completo. Para observar sin enviar órdenes, utilice el [ejemplo de gráfico de vela](../../live_execution/live_execution_sample.md).
+
 ## Contenido recomendado
 
 [Gráfico](chart.md)

@@ -17,3 +17,11 @@ A opção **Instrumentos e conexões** da lista pendente do botão **Conectar** 
 A opção **Portfólios e Conexões** da mesma lista abre uma janela igual para os portefólios: na coluna **Portfólio** indica-se o portefólio e na coluna **Conexão**, a ligação através da qual são enviadas as suas ordens.
 
 No [Terminal](../../terminal.md), ambas as janelas abrem-se a partir do menu **Configurações** do [menu principal](../../terminal/user_interface/ribbon.md).
+
+## Use um símbolo local para dois provedores de dados
+
+Defina um código local, por exemplo `BTCLOCAL@BNB`, e mapeie separadamente esse código para o código de cada fonte. Inclua a mapeamento necessário. Para verificação, selecione um dia e um intervalo de vela. Carregue os dados de cada provedor em seu próprio armazenamento de dados.
+
+Verifique que ambas as séries correspondem a um mesmo código local. Para um dia completo de dados contínuos a cada cinco minutos, espera-se 288 horários de abertura, das 00:00 às 23:55 UTC. O número de entradas correspondente não prova alinhamento de preços. Compare as velas por hora. O caminho de roteamento de ordens é definido separadamente.
+
+![Mapeamento do código local BTCLOCAL para BTCUSDT na Binance](../../../images/designer-instrument-mapping.png)

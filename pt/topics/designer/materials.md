@@ -1,5 +1,9 @@
 # Recursos para aprendizagem
 
+## Como escolher um exemplo
+
+Para a primeira execução sem código, [um diagrama com duas médias móveis](videos/beginning.md) será suficiente. Para ver como os dados são transmitidos, [coloque um ponto de interrupção](backtesting/debugging.md) no output do indicador. Para desenvolver em sua própria linguagem, comece calculando [em C#](strategies/using_code/csharp/create_own_indicator.md), [em F#](strategies/using_code/fsharp/create_own_indicator.md) ou [em Python](strategies/using_code/python/create_own_indicator.md). Compare os resultados em um mesmo período histórico.
+
 Esta documentação destina-se a familiarizá-lo com os principais recursos fornecidos pela StockSharp para aprender e trabalhar com o programa "Designer". Estes materiais ajudarão os utilizadores a começar rapidamente a trabalhar e a usar o programa de forma eficaz.
 
 ## Vídeos educativos

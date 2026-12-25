@@ -122,6 +122,15 @@ O utilizador pede: «Inicia no Designer o teste da estratégia para janeiro e ve
 4. `designer_list_strategies`: o estado da estratégia mudou.
 5. `designer_stop_backtest` com o mesmo `strategyId`, se for preciso interromper o teste.
 
+## Verifique se um comando foi executado
+
+Após enviar o comando, solicite novamente o estado. Se a conexão for perdida, localize primeiro a operação anterior por meio do seu identificador. Reenviar pode criar outra tarefa ou ordem.
+
+- **Hydra.** No `hydra_list_sources` encontre a fonte pelo identificador fornecido por `hydra_add_source`. Ative e inicie a fonte separadamente por meio de `hydra_enable_source` e `hydra_start_source`. Após `hydra_stop_source`, a fonte pode permanecer ativa. Certifique-se de que os dados do tipo e intervalo selecionados apareçam no armazenamento.
+- **Designer.** No `designer_list_strategies` encontre uma instância do tipo `Backtest`. Se os nomes coincidirem, compare os identificadores. Passe o período necessário em UTC e verifique se o estado dessa estratégia específica mudou. Um cálculo breve pode ser concluído antes de uma nova solicitação ser emitida. Nesse caso, verifique os resultados do teste histórico.
+- **Shell.** Defina o período diretamente dentro da estratégia. Em `shell_start_backtest`, passe o `StrategyId` obtido em `shell_list_strategies` e `null` para ambas as datas. Compare um teste histórico interrompido manualmente com um concluído. Nos dois casos, o robô não está mais ativo. Verifique a última vela processada e a tabela de negócios.
+- **Terminal.** Para verificar no conta de demonstração, localize sua ordem de teste em `terminal_list_orders`. Passe o número da transação para `terminal_cancel_order`. Após a cancelamento, verifique o volume restante e as execuções na bolsa. No exemplo, a ordem foi concluída, o volume restante é igual ao volume inicial e não há negociações. Um único estado "Concluído" não é suficiente para excluir a execução parcial.
+
 ## Ver também
 
 [Ligação de agentes de IA (MCP)](../mcp.md)

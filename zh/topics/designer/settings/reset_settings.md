@@ -1,14 +1,15 @@
 # 重置设置
 
-> [!CAUTION]
-> **注意！！！重置前请务必完整阅读本段内容！**
+如果一个面板消失了，首先从选项卡栏中打开它，或者[恢复到工作区](../user_interface/workspace.md)。完全重置也会影响其他设置。
 
-默认位于 Designer 窗口顶部的 **快速访问面板** 中包含 **设置** ![Designer 快速访问工具栏 02](../../../images/designer-quick-access-toolbar-02.png) 按钮。单击 ![Designer 快速访问工具栏 02](../../../images/designer-quick-access-toolbar-02.png) 按钮，可以更改程序启动模式、界面语言，或完全重置 Designer 设置。
+1. 停止回测并断开交易连接。关闭 Designer，备份[设置目录](settings_directory.md)。
+2. 重新启动 Designer。在 **常规** 选项卡中，打开 **设置** 旁的菜单并选择 **重置设置**。
+3. 选择 **否** 可保留当前布局。选择 **是** 将重置设置并重启 Designer。
 
-![Designer 重置语言设置 00](../../../images/designer-reset-language-settings-00.png)
+![显示文件名的设置重置确认框](../../../images/designer-reset-dialog.png)
 
-选择 **重置设置** 后，会打开确认窗口。
+在 Avalonia 版本中，重置会影响 `settings.json`、平台设置和日志记录。窗口位置、打开的标签页组成以及图表状态可能会发生变化。重连设置可能需要重新配置。已保存的策略、自定义元素、指标、交易品种引用和历史文件仍保留在配置文件中。重启后工作区为空，并不意味着图表的丢失。请打开 **图式 → 回测**，并选择所需的行。
 
-![Designer 重置语言设置 01](../../../images/designer-reset-language-settings-01.png)
+## 如何恢复您的布局
 
-单击 **确定** 按钮后，所有 Designer 设置都会恢复为默认值。Designer 的设置目录将被完全清空，**所有已创建的策略、已下载的交易品种，以及保存在设置目录中的其他信息都将被销毁。**
+关闭 Designer，将新的 `settings.json` 版本单独保存，并从该配置文件的副本中恢复之前的文件。在此过程中，文件中的其他设置也将被恢复。重启前，请注意自动连接设置。检查当前文档、面板宽度、历史文件路径以及连接状态。

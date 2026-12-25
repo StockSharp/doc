@@ -12,6 +12,10 @@ O componente [Livro de ordens](../../../../user_interface/components/order_book.
 - **Ordem** - uma ordem, cujo volume tem de ser apresentado na coluna *Volume próprio*.
 - **Erro de ordem** - um erro no registo ou cancelamento de uma ordem, para o qual é necessário mostrar uma animação.
 
+## Por que a tabela está vazia?
+
+Verifique sequencialmente o [livro de ofertas](order_book.md), a conexão com o painel e a fonte selecionada do componente gráfico. Se múltiplas estratégias estiverem abertas, certifique-se de que a tabela pertença ao documento correto. Após completar o teste, mude para a aba adjacente e de volta. O último retrato obtido deve permanecer visível.
+
 ## Ver também
 
 [Livro de ordens agrupado](grouped_order_book.md)

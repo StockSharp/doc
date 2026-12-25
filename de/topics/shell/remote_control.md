@@ -26,6 +26,12 @@ Eine einzelne Strategie erscheint auf der Website nicht von selbst, sondern nur,
 
 Die Kanäle werden aus dem Konto genommen, deshalb erscheint die Liste nach der Anmeldung. Die Einrichtung eines Kanals in [Telegram](../telegram_services.md) ist im Abschnitt [Autorisierung](../telegram_services/authorization.md) beschrieben.
 
+![Benachrichtigungen für eine einzelne Strategieinstanz](../../images/shell-remote-strategy-00.png)
+
+Es gibt zwei Felder mit dem Namen **Protokollierebene** in den Einstellungen. Um Ereignisse an den Kanal zu senden, ändern Sie das untere Feld in der Gruppe **Ferngesteuert**. Zum Beispiel wird ein Volumenregel-Auslöser im [Rücktest](user_interface/emulation.md) als Warnung protokolliert. Er wird nicht auf der Ebene **Fehler** weitergeleitet. Legen Sie **Warnungen** fest, wenn Sie solche Ereignisse erhalten möchten.
+
+Um zu überprüfen, wählen Sie die benachbarte Zeile in der Tabelle aus und prüfen den Zustand ihres Kontrollkästchens. Keine Rückkehr zur ersten Zeile. Zwei Instanzen können unterschiedliche Berechtigungen und Kanäle haben. Die lokale Einstellung des Kontrollkästchens allein bestätigt keine Verbindung zum Site.
+
 ## Befehle
 
 Von der Website oder vom Bot kommen Befehle zweier Arten — für das Programm als Ganzes und für eine einzelne Strategie.
@@ -46,6 +52,12 @@ Ein Befehl an eine Strategie, der die Fernsteuerung nicht erlaubt ist, wird igno
 - Der Zustand des Programms selbst: gestartet, solange das Fenster geöffnet ist, und gestoppt, wenn es geschlossen wird.
 - Der Zustand jeder erlaubten Strategie — bei jeder Änderung.
 - Die Meldungen der Strategie ab der gewählten Stufe — in den gewählten Kanal. Gleiche Meldungen werden nicht wiederholt.
+
+## Wie Berechtigungen und Lieferung überprüfen
+
+Erlauben Sie die Fernsteuerung einer der beiden Beispielinstanzen. Während der Prüfung werden der Name und der Status beider Zeilen verglichen. Die Anweisung wird an die autorisierte Instanz gesendet und der Statusänderung wird direkt in Shell überprüft. Nach Deaktivierung des Zugriffs wird die Prüfung auf die gestoppte Strategie in der Simulation wiederholt.
+
+Prüfen Sie den Benachrichtigungschannel separat. Wählen Sie Empfänger und Nachrichtenebene, erstellen Sie eine neue Nachricht mit einem eindeutigen Text und finden Sie diese auf der Seite des Empfängers. Wenn die Shell registriert ist, aber Benachrichtigungen fehlen, überprüfen Sie die Bindung des Empfängers, die Schwelle der Ebene und die Nachrichtenwiederholung. Die Registrierung der Anwendung und die Sendung einer Nachricht an den Dienst stellen allein keine Bestätigung der Zustellung an Telegram dar.
 
 ## Siehe auch
 

@@ -1,20 +1,43 @@
 # Gráfico Box
 
-BoxChart - es un tipo especial de gráfico para mostrar volúmenes en forma de cuadrícula de números. Para usar este tipo de gráfico, debe establecer el estilo especial [ChartCandleElement.DrawStyle](xref:StockSharp.Xaml.Charting.ChartCandleElement.DrawStyle) \= [ChartCandleDrawStyles.BoxVolume](xref:StockSharp.Charting.ChartCandleDrawStyles.BoxVolume). Este gráfico usa la información de la propiedad [PriceLevels](xref:StockSharp.Messages.CandleMessage.PriceLevels) como datos de origen.
+En modo `BoxVolume` cada vela aparece como una columna de celdas. Cada celda muestra el volumen negociado en un precio específico durante el intervalo. Esto le permite ver qué precios contribuyeron al volumen total mostrado en el histograma situado debajo de un gráfico estándar.
 
-![Captura de Gráfico Box](../../../../images/gui-box-chart.png)
+![Volumen por precio en velas de cinco minutos con los máximos en azul](../../../../images/gui-box-chart.png)
 
-**Propiedades principales**
+En la vela de 14:15, la celda azul marca el volumen máximo en un nivel de precio único, 628. El perfil a la izquierda de las columnas muestra cómo se distribuye el volumen por precio a través de varias velas.
 
-- [ChartCandleElement.Timeframe2Multiplier](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2Multiplier) - factor multiplicador que se aplica al marco temporal principal especificado en el constructor para obtener un segundo marco temporal. Las velas mostradas se unen en grupos de tamaño correspondiente al segundo marco temporal. Los grupos se dibujan en el gráfico mediante la cuadrícula y el marco de los colores correspondientes.
-- [ChartCandleElement.Timeframe3Multiplier](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe3Multiplier) - funciona de forma similar a [ChartCandleElement.Timeframe2Multiplier](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2Multiplier), pero para el tercer marco temporal. El tercer marco temporal se dibuja en el gráfico usando la cuadrícula del color correspondiente.
-- [ChartCandleElement.FontColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.FontColor) - color de los valores de volumen en el gráfico. 
-- [ChartCandleElement.MaxVolumeColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.MaxVolumeColor) - color de los valores de volumen en el gráfico para el volumen máximo de la vela especificada. 
-- [ChartCandleElement.Timeframe2Color](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2Color) - color de la cuadrícula del segundo marco temporal.
-- [ChartCandleElement.Timeframe2FrameColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2FrameColor) - color del marco del segundo marco temporal.
-- [ChartCandleElement.Timeframe3Color](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe3Color) - color de la cuadrícula del tercer marco temporal.
+## Activar el modo Box en Avalonia
 
-Hay un ejemplo de uso de este tipo de gráfico en *Samples\/Common\/SampleChart*. 
+Abra el menú de precios en la parte superior de la barra de herramientas izquierda y elija el gráfico Box. En el código, añada primero una serie de velas y después establezca `ChartPanel.SelectedCandleStyle`. Esta propiedad afecta a todas las series de velas del panel. Para cambiar una sola serie, utilice `IChartCandleElement.DrawStyle`.
 
-> [!TIP]
-> Para cambiar entre los tipos de gráfico, use el botón de configuración (engranaje), situado en la esquina superior izquierda del gráfico.
+```cs
+using StockSharp.Charting;
+using StockSharp.Xaml.Charting.Controls;
+
+namespace Guide;
+
+public static class BoxChartExample
+{
+    public static void Configure(ChartPanel panel, IChartCandleElement candles)
+    {
+        panel.SelectedCandleStyle = ChartCandleDrawStyles.BoxVolume;
+        panel.Chart.VisibleCandleCount = 12;
+        candles.ShowHorizontalVolumes = true;
+        candles.LocalHorizontalVolumes = true;
+    }
+}
+```
+
+Las configuraciones `FontColor` y `MaxVolumeColor` definen el color de las etiquetas y el resaltado del volumen máximo. `Timeframe2Multiplier` y `Timeframe3Multiplier` especifican el tamaño de los grupos en relación con el tiempo original. Por ejemplo, un multiplicador de `3` para velas de cinco minutos corresponde a un grupo de 15 minutos. Los colores de los grupos se definen mediante `Timeframe2Color`, `Timeframe2FrameColor` y `Timeframe3Color`.
+
+Con `ShowHorizontalVolumes` habilitado, active `LocalHorizontalVolumes` para calcular el perfil por lados a partir de las velas visibles solo. Desactive esta última configuración para incluir todas las velas cargadas.
+
+## Datos necesarios
+
+El gráfico lee [CandleMessage.PriceLevels](xref:StockSharp.Messages.CandleMessage.PriceLevels). Cada nivel tiene un precio `Price`, un volumen total `TotalVolume`, y volúmenes de compra y venta `BuyVolume` y `SellVolume`. Por ejemplo, si las órdenes iniciadas por compradores resultaron en 400 unidades y las órdenes iniciadas por vendedores resultaron en 228 unidades, el volumen total del nivel es de 628.
+
+Al construir velas a partir de operaciones, establezca `subscription.MarketData.IsCalcVolumeProfile = true` **antes** de llamar a `Subscribe`. Si la fuente proporciona velas ya elaboradas, verifique que complete `PriceLevels`. Los precios OHLC y el volumen total solamente no permiten reconstruir el perfil de volumen de una vela.
+
+Si el etiquete "sin datos" está visible, primero verifique los niveles de vela de entrada. Si las celdas están presentes pero los números no encajan, aumente la escala o disminuya `VisibleCandleCount`.
+
+Véase también [transmisión de vela al gráfico](candle_chart.md) y [representación agrupada](cluster_chart.md).

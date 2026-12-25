@@ -10,5 +10,8 @@ O cubo é usado para obter todos os negócios da estratégia.
 
 ## Conectores de saída
 
-- **Negócios** - negócios provenientes do instrumento passado. Podem ser usados tanto para apresentação no gráfico usando o elemento **Painel do gráfico**, como para proteção de posição usando o elemento **Proteção de posição**.
+- **Negócios** – negociações ocorrendo no instrumento especificado. Eles podem ser exibidos usando o elemento **Painel de gráfico**.
 
+## Abertura e fechamento de operações
+
+Mostre o fluxo no gráfico e associe os números de ordem com a tabela **Negócios**. Para [proteção de posição](../positions/protect.md), utilize a saída especificamente na ordem de abertura. Se todas as execuções da estratégia forem direcionadas para a proteção, suas próprias operações de fechamento retornarão ao input.

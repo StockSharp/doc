@@ -27,3 +27,21 @@ ThemeExtensions.ApplyDefaultTheme();
 A mudança de tema tem efeito imediato: não é preciso reiniciar a aplicação, todos os painéis e gráficos abertos são redesenhados nas novas cores.
 
 As cores próprias dos componentes de negociação \- subida e descida, compra e venda, níveis do livro de ofertas, grelha das tabelas \- vivem num conjunto de recursos separado e mudam juntamente com o tema. Por isso um componente próprio que retire as cores desse conjunto, em vez de as definir por si, ficará igualmente bem nos dois temas.
+
+## Paleta personalizada no Avalonia
+
+Inclua `StockSharpTheme.axaml` em `Application.Styles`. Em `App.Initialize`, defina as cores de cada tema após `AvaloniaXamlLoader.Load(this)`. O exemplo usa `Avalonia.Media`, `Avalonia.Styling` e `StockSharp.Xaml`.
+
+```cs
+var palette = new StockSharpPalette(
+    Window: Color.Parse("#121D1C"),
+    Panel:  Color.Parse("#1F3934"),
+    Header: Color.Parse("#32544F"),
+    Text:   Color.Parse("#F0FAF8"),
+    Border: Color.Parse("#4A6B64"),
+    Accent: Color.Parse("#5FE4B8"));
+
+palette.Apply(this, ThemeVariant.Dark);
+```
+
+`Panel` define o fundo dos gráficos, das barras de ferramentas dos gráficos e das linhas das tabelas. `Header` define o fundo dos cabeçalhos e `Border` define a cor das bordas e das linhas da grade. Para o modo claro, aplique uma segunda paleta a `ThemeVariant.Light`. Cada gráfico mantém o tema atribuído a ele explicitamente.

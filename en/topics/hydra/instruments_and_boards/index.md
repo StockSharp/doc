@@ -37,3 +37,11 @@ As an example, consider the instrument ratio index AAPL@NYSE\/GOOG@NYSE.
 The generated data can be exported to Excel, XML or TXT formats. Export is done using the drop-down list.
 
 ![hydra export](../../../images/hydra-export.png)
+
+## Verify the formula for a single candle
+
+To create a relationship between two spot prices, enter `BTCUSDT@BNB / ETHUSDT@BNB`. After the division sign, start typing the second code and select the required trading venue from the suggestions. Click **Verify**. In case of an error, first verify that both entries exist in the reference list.
+
+![Validated index formula using two instruments](../../../images/hydra-ratio-index.png)
+
+Open both series with the same interval and time zone. Align the rows by the opening time. Divide the closing price of BTCUSDT by the closing price of ETHUSDT for the same interval. If one candle is missing, adjacent rows in order may correspond to different times.

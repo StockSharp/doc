@@ -26,6 +26,12 @@ A particular strategy appears on the website not by itself, but only if this is 
 
 The channels are taken from the account, so the list appears after signing in. Setting up a channel in [Telegram](../telegram_services.md) is described in the [Authorization](../telegram_services/authorization.md) section.
 
+![Notification settings for one strategy instance](../../images/shell-remote-strategy-00.png)
+
+There are two fields named **Logging level** in the settings. To send events to the channel, change the lower one in the **Remotely** group. For example, a volume rule trigger in [the backtest](user_interface/emulation.md) is logged as a warning. It will not pass at the **Errors** level. Set **Warnings** if you want to receive such events.
+
+To verify, select the adjacent row in the table and check the state of its checkbox. Then return to the first row. Two instances may have different permissions and channels. The local checkbox setting alone does not confirm a connection to the site.
+
 ## Commands
 
 Two kinds of commands come from the website or the bot: about the program as a whole and about a particular strategy.
@@ -46,6 +52,12 @@ A command addressed to a strategy that is not allowed remote control is ignored.
 - The state of the program itself: started while the window is open, and stopped when it is closed.
 - The state of each allowed strategy — on every change.
 - The strategy messages, starting from the selected level, to the selected channel. Identical messages are not repeated.
+
+## How to check permissions and delivery
+
+Allow remote control of one of two sample instances. During verification, compare the name and status of both rows. Send the command to the authorized instance and check the change in its status directly in Shell. After disabling access, repeat the check on the stopped strategy in the emulation.
+
+Check the notification channel separately. Select the recipient and message level, create one new message with a distinct text, and locate it on the recipient's side. If the Shell is registered but notifications are missing, verify the recipient binding, threshold level, and message repetition. Registering the application and sending a message to the service do not themselves confirm delivery to Telegram.
 
 ## See also
 

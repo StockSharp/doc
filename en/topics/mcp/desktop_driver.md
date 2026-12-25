@@ -257,6 +257,24 @@ Terminal is built with automation, and the catalog is as in the example above. T
 7. `ui_screenshot` with the same `node` — the path to the file with a snapshot of the editor, to show it to the user.
 8. `ui_release_application` — Terminal closes.
 
+## Verify the result in the user interface
+
+For an already open test copy, pass to `ui_attach_application` the file containing the address recorded by this copy. Save the returned name `instance`. If you switched strategies or reopened the panel, find the element again through `ui_find`. Before comparison, ensure you are reading the correct tab.
+
+### Designer — from a candle to a signal
+
+1. Open the diagram with two averages. Find the diagram editor via `ui_find`. Use its address in `ui_diagram_nodes` and `ui_diagram_connections`.
+2. In the list of blocks, find the source block for candles. Check which connections originate from it. In the example, one goes to the chart, and two others lead to averages with different periods.
+3. Trace both paths until they intersect. The outputs from moving averages should arrive at **different inputs** of the same block. In the checked diagram there are 16 blocks and 22 connections. The numbers for another strategy will differ. Line turns do not increase the number of connections.
+
+### Shell — the counter on the strategy panel
+
+In the [custom panel example](../shell/create_strategy_panel.md), the counter has an identifier `LessonTrades`. After stopping the calculation, read `state.text.value` via `ui_snapshot`. Using `ui_grid_rows`, find the row by name and instrument of the same instance and compare `TradesCount`. In the tutorial calculation, both values are equal to 564. Create a new instance and verify that it shows 0 before starting the calculation. The standard strategy may not include such a panel.
+
+### Hydra and Terminal — a candle in the table and on the chart
+
+Select a closed candle by opening time. Ensure that the instrument, interval, and time zone match. Verify the four prices and volume. Sorting the table by volume will change the row number, but the opening time will remain unchanged. For the current order book, record the time of each read. While a snapshot is being taken, the best price or volume may already have changed.
+
 ## See also
 
 [Connecting AI agents (MCP)](../mcp.md)

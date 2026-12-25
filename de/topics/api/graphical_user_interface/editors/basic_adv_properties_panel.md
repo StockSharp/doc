@@ -1,43 +1,62 @@
 # Basis- und erweiterte Eigenschaften
 
-![Bildschirmfoto: Eigenschaftenpanel im Basismodus](../../../../images/gui-basic-advanced-properties-basic.png)
+In Avalonia ermöglicht `BasicAdvPropertiesPanel` es, mit einer kompakten Form zu beginnen und alle Eigenschaften des gleichen Objekts bei Bedarf zu öffnen. Der Wechsel zwischen Ansichten behält die Bearbeitungen des Objekts bei.
 
-![Bildschirmfoto: Eigenschaftenpanel im erweiterten Modus](../../../../images/gui-basic-advanced-properties-advanced.png)
+Der Screenshot zeigt AAPL im Grundmodus. Das Formular enthält das Symbol, den Handelsplatz, die Tickgröße und den Volumenschritt. Einige Felder sind leer. Sie wählen unabhängig davon, welche Felder erforderlich sind, welche Felder im Grundmodus angezeigt werden.
 
-[BasicAdvPropertiesPanel](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel) - ein Eigenschaftenpanel mit zwei Modi. Der Basismodus zeigt eine kurze Liste der Pflichtfelder, der erweiterte Modus alle nach Kategorien gruppierten Eigenschaften des Objekts.
+![Basisansicht für AAPL mit Preisschritt 0,01 und Volumenschritt 1](../../../../images/gui-basic-advanced-properties-basic.png)
 
-**Haupteigenschaften**
+Aktivieren Sie **Erweiterte Einstellungen**. Nun können Sie den Firmenname und die Währung finden sowie die Gruppe **Externe ID** erweitern. Um zum kompakten Ansicht zurückzukehren, deaktivieren Sie den Schalter.
 
-- [BasicAdvPropertiesPanel.SelectedObject](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel.SelectedObject) - bearbeitetes Objekt.
-- [BasicAdvPropertiesPanel.IsAdvancedMode](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel.IsAdvancedMode) - Kennzeichen des erweiterten Modus.
-- [BasicAdvPropertiesPanel.PlainMaxDepth](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel.PlainMaxDepth) - Aufklapptiefe verschachtelter Eigenschaften im Basismodus.
-- [BasicAdvPropertiesPanel.PostImmediately](xref:StockSharp.Xaml.PropertyGrid.BasicAdvPropertiesPanel.PostImmediately) - Wert sofort bei der Eingabe übernehmen, ohne den Feldwechsel abzuwarten.
+![Erweiterte Ansicht mit Suche sowie Kennungen von Bloomberg, ISIN und weiteren Systemen](../../../../images/gui-basic-advanced-properties-advanced.png)
 
-Die zwei Modi lösen das übliche Problem der Connector-Einstellungen: Pflichtfelder gibt es drei oder vier, Eigenschaften insgesamt mehrere Dutzend. Der Basismodus zeigt nur das, ohne das die Verbindung nicht zustande kommt; alles Weitere bleibt im erweiterten Modus erreichbar.
+## Felder für die Basisansicht auswählen
 
-Nachfolgend Codeausschnitte zur Verwendung:
+Markt häufig verwendete Eigenschaften mit dem `[BasicSetting]`-Attribut aus `Ecng.ComponentModel`. Das Panel erkennt auch das `[BasicProperty]`-Attribut aus `StockSharp.Xaml.PropertyGrid`. Das `[Required]`-Attribut bestimmt den Pflichtstatus eines Feldes und führt nicht allein dazu, dass das Feld im kompakten Formular nicht angezeigt wird.
+
+In diesem Beispiel ist die Periode des gleitenden Mittelwerts die Einstellung, die die meisten Benutzer ändern. Sie können in den fortgeschrittenen Modus wechseln, wenn sie eine höhere Genauigkeit einstellen müssen.
 
 ```xaml
-<Window x:Class="Sample.SettingsWindow"
-	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-	xmlns:pg="clr-namespace:StockSharp.Xaml.PropertyGrid;assembly=StockSharp.Xaml"
-	Height="500" Width="400">
-	<pg:BasicAdvPropertiesPanel x:Name="PropertiesPanel" />
-</Window>
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:pg="using:StockSharp.Xaml.PropertyGrid"
+             x:Class="Guide.SettingsView">
+    <pg:BasicAdvPropertiesPanel x:Name="Settings" ShowSearchBox="True" />
+</UserControl>
 ```
 
 ```cs
-// Eigenschaften des Adapters anzeigen
-PropertiesPanel.SelectedObject = _adapter;
+using System.ComponentModel.DataAnnotations;
+using Avalonia.Controls;
+using Ecng.ComponentModel;
 
-// In den erweiterten Modus wechseln
-PropertiesPanel.IsAdvancedMode = true;
+namespace Guide;
 
-// Änderung der Einstellungen vermerken
-PropertiesPanel.CellValueChanged += (sender, e) => _isModified = true;
+public sealed class AverageSettings
+{
+    [BasicSetting]
+    [Display(Name = "Zeitraum")]
+    public int Period { get; set; } = 20;
+
+    [Display(Name = "Nachkommastellen")]
+    public int Decimals { get; set; } = 2;
+}
+
+public partial class SettingsView : UserControl
+{
+    public SettingsView()
+    {
+        InitializeComponent();
+        Settings.SelectedObject = new AverageSettings();
+    }
+}
 ```
 
-## Siehe auch
+## Zwischen den Ansichten wechseln
 
-[Werteditoren](../editors.md)
+- Nach der Festlegung von `SelectedObject` prüfen Sie `IsBasicModeAvailable`. Wenn das Objekt keine sichtbaren grundlegenden Eigenschaften besitzt, öffnet sich das Panel eine erweiterte Form.
+- Setzen Sie `IsAdvancedMode = true`, um alle Eigenschaften anzuzeigen, oder `IsBasicMode = true`, um zur kompakten Form zurückzukehren, wenn verfügbar.
+- `PlainMaxDepth` legt die Tiefe der Ausdehnung für verschachtelte Basis-Eigenschaften fest. Wenn der Wert `0` ist, wird das Panel diese nicht in separate Zeilen aufgeteilt.
+- `PostImmediately` steuert die Übertragung des eingegebenen Werts an das Objekt. Ereignisse `PropertyValueChanged` und `CellValueChanged` melden einen gleichnamigen Änderungszustand eines Eigenschaftswertes. Abonnieren Sie eines dieser Ereignisse, um die Einstellungen als geändert zu kennzeichnen. Verwenden Sie einen separaten Befehl der Anwendung zum Speichern in eine Datei.
+
+Wenn benutzerdefinierte Editor, Instrumentquellen oder Portfolios benötigt werden, oder Wertvalidierung erforderlich ist, siehe [Tabelle der Eigenschaften](../object_properties_editing_table.md) und [Werteditor](../editors.md).

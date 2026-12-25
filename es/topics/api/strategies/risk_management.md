@@ -89,7 +89,9 @@ new RiskOrderFreqRule
 
 ### RiskOrderVolumeRule -- control de volumen de órdenes
 
-Se activa cuando se supera el volumen de una sola orden.
+Se activa cuando el volumen de una orden individual es igual al umbral positivo `Volume` o supera dicho umbral. Cuando `Volume = 0`, la comprobación está desactivada.
+
+Cuando `StopTrading` está activo, el orden que desencadena el evento es rechazado antes de enviarse al broker. Un ejemplo de comprobación en la frontera se proporciona en la [Guía del Terminal](../../terminal/user_interface/risk_management.md).
 
 ### RiskOrderPriceRule -- control de precio de órdenes
 

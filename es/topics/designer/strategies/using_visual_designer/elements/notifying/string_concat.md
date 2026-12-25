@@ -2,26 +2,17 @@
 
 ![Captura de Concatenación de cadenas](../../../../../../images/designer-string-concat-00.png)
 
-El cubo concatena varios valores entrantes en una sola cadena de texto según
-una plantilla con marcadores de posición entre llaves. Cada nombre de marcador añade un conector de entrada
-con el mismo nombre. Puede referirse a propiedades anidadas mediante puntos y
-especificar formato después de dos puntos.
+Bloque combina varios valores de entrada en una cadena de texto única según un modelo con marcadores en llaves curvas. Se crea un conector de entrada para cada nombre único hasta el primer punto. Las propiedades anidadas pueden accederse mediante un punto, y se puede especificar un formato después de una coma.
 
 ### Conectores de entrada
-
-Conectores de entrada
 
 - Se crean dinámicamente a partir de nombres de marcadores. Cada conector acepta datos de cualquier tipo.
 
 ### Conectores de salida
 
-Conectores de salida
-
 - **Texto** – cadena concatenada y formateada.
 
 ### Parámetros
-
-Parámetros
 
 - **Plantilla** – plantilla de concatenación y formateo de cadenas. Editar la plantilla
   actualiza la lista de conectores de entrada.
@@ -35,8 +26,15 @@ Parámetros
 - La plantilla `{side} {volume} @ {trade.Price}` con conectores `side = Buy`,
   `volume = 1`, `trade.Price = 100` produce `Buy 1 @ 100`.
 
+## Dos propiedades de una entrada
+
+Empiece con `{t.Price} × {t.Volume}`. Ambas referencias empiezan por `t`, por lo que el bloque tiene una sola entrada. Conecte el tick a esa entrada. Añada `{s}` a la plantilla para crear una segunda entrada para una cadena ya preparada. Use nombres breves con letras latinas.
+
+Si todos los campos provienen de un objeto, un [formateador de cadena](string_format.md) será suficiente. En la salida, compara el número con la marca original, especialmente si el volumen es fraccionario.
+
+![Ajustes de concatenación y plantilla de mensaje](../../../../../../images/designer-message-template.png)
+
 ## Contenido recomendado
 
 [Formato de cadena](string_format.md)
 [Notificación](notification.md)
-

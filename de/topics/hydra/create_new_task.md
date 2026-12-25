@@ -247,3 +247,10 @@ Ein wichtiger Schritt beim Erstellen des Hilfsprogramms ist die Implementierung 
 	}
 ```
 
+## Ein Tag auf fehlende Intervalle prüfen
+
+Das Tool kann Daten lesen, die bereits von Hydra gespeichert wurden. In den Hydra-Einstellungen wählen Sie die Festplatte, die Formatierung, das Instrument und die fünfminütigen Kerzen aus. Für ein Instrument, das rund um die Uhr ohne Pausen handelt, prüfen Sie alle 288 Öffnungszeiten in einem UTC-Tag. Die Anzahl der Kerzen allein verpasst einen Lücke, wenn ein anderes Intervall zweimal auftaucht.
+
+Prüfen Sie das Utility auf zwei Tage. Zuerst wählen Sie einen Tag mit keinem Datenbestand aus, dann einen vollständigen Tag. Untersuchen Sie die Uhrzeit des letzten Nachrichten und den Namen der Aufgabe. Die vorherige Warnung bleibt im Log erhalten, nachdem eine erfolgreiche Startung erfolgt ist.
+
+![Das Protokoll bestätigt alle 288 Fünf-Minuten-Kerzen des Tages](../../images/hydra-utility-check.png)

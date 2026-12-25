@@ -17,13 +17,20 @@ Das Beispiel prüft je zwei Werte für die beiden SMA-Zeiträume. Im Fortschritt
 
 ## Parametertabelle und Schaltflächen des Panels
 
-In der Parametertabelle ist für jede Zeile zu sehen, wie viele Werte sie bei den angegebenen Werten **Von**, **Bis** und **Schritt** ergibt (Spalte **Anzahl**) und was in der Zeile nicht stimmt (Spalte **Fehler**) — zum Beispiel ein Schritt, bei dem die Iteration die obere Grenze nicht erreicht. Unter der Tabelle steht, wie viele Durchläufe die Iteration aller Parameter zusammen ergibt, und der erste Fehler, falls es einen gibt.
+In der Parameter-Tabelle zeigt jede Zeile an, wie viele Werte sie erzeugt, wenn die angegebenen **Von**, **Bis** und **Schritt** (Spalte **Anzahl**) verwendet werden, sowie was an der Zeile falsch ist (Spalte **Fehler**) – beispielsweise ein Nullschritt. Unten zeigt es an, wie viele Rücktests die vollständige Parameterkombination erzeugt, und den ersten Fehler, falls vorhanden.
 
 Die Schaltflächen **Start**, **Stoppen** und **Zurücksetzen** befinden sich direkt im Panel des Optimierers, darunter der Fortschrittsbalken des aktuellen Durchlaufs. Die Ergebnistabelle hat die Spalte **Instrument**: das Instrument, auf dem der Durchlauf stattfand.
 
 ![Designer Optimierung 04](../../../images/designer-optimization-04.png)
 
+## Die Prüfung von neun Kombinationen
+
+Aktivieren Sie die Perioden für schnelle und langsame gleitende Mittelwerte. Legen Sie die Werte auf 5, 10, 15 und 20, 25, 30 fest. Dadurch entstehen 3 × 3 = 9 Kombinationen. Beibehalten Sie alle anderen Parameter, das Instrument und die Historie unverändert.
+
+Nach Abschluss sortieren Sie die Tabelle nach Nettoertrag. Wiederholen Sie eine Zeile als regulären Rücktest. Für `SBER@MICEX` am 1. April 2025 mit den Perioden 15 und 30 wurde ein Kauf bei 305,28 erfolgt. Der Endpreis von 305,64 mit einer Position von +1 ergibt 0,36. Das Maximum von 0,51 bezieht sich auf einen anderen Zeitpunkt.
+
+![Gewinnkurven für Kombinationen zweier Perioden](../../../images/designer-optimization-results.png)
+
 ## Siehe auch
 
 [Rücktestbeispiel](../backtesting/getting_started.md)
-

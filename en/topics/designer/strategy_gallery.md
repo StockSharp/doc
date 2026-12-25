@@ -1,19 +1,13 @@
 # Strategy Gallery
 
-The **Strategy Gallery** provides the opportunity to download ready-made trading strategies to your computer. You can open the **Strategy Gallery** by clicking on the **Strategy Gallery** button in the **Common** tab.
+Open **Common → Strategies gallery**. If login is required, log in to StockSharp.com and click **Update**. A login message differs from a blank result after filtering.
 
-Strategy cards appear as the catalog is read from the website, and while it is being read, the panel shows the **Loading gallery strategies...** label. If the catalog cannot be read, the panel shows the reason and the **Refresh** button, which repeats the loading.
+1. Select the required group. Strategies, custom elements, and indicators are loaded separately.
+2. Set part of the name and content formats. The filter state is applied to already loaded cards on the current page. Go to the next page if the required record is not found among the first 50.
+3. To remove the restrictions, click **Clear filter**. To reload, use **Update**.
 
-To download a strategy to your computer, you need to:
+![Strategy gallery and format filters](../../images/designer-gallery-filters.png)
 
-- select the strategy of interest and click the Download button:
+Open the card, verify the author, version, and dependencies. Install only verified materials. When adding a strategy with the same name, save it under a different name if you wish to retain the original. Find the result in [the diagram tree](user_interface/schemas.md) and start with a local backtest.
 
-  ![Designer The gallery of strategies 00](../../images/designer-gallery-of-strategies-00.png)
-
-- the strategy will be added to the strategy tree in the **Backtest** section:
-
-  ![Designer The gallery of strategies 01](../../images/designer-gallery-of-strategies-01.png)
-
-## See Also
-
-[Publishing Your Strategy](strategy_gallery/publish_own_strategy.md)
+See also [Publishing your strategy](strategy_gallery/publish_own_strategy.md).

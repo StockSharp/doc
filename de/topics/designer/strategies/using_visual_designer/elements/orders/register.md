@@ -18,7 +18,7 @@ Die Komponente „Orderregistrierung“ wird verwendet, um Handelsorders für ei
 - **Fehler** - Informationen über Fehler bei der Orderregistrierung.
 - **Transaktion** - Informationen über die für die Order ausgeführte Transaktion.
 - **Stornierung** - Signal, dass die Order storniert wurde.
-- **Ausgeführt** - Signal, dass die Order vollständig ausgeführt wurde.
+- **Vollständig ausgeführt** – Hinweis darauf, dass die Order vollständig ausgeführt wurde.
 - **Abgeschlossen** - Signal, das die Ereignisse Fehler, Stornierung oder vollständige Ausführung der Order zusammenfasst.
 
 ## Parameter
@@ -58,7 +58,14 @@ Die Komponente „Orderregistrierung“ wird verwendet, um Handelsorders für ei
 
 Die Arbeit mit Orders ist eine Methode auf niedriger Ebene zur Positionsverwaltung. Für eine Verwaltung auf höherer Ebene wird empfohlen, die Komponente „Position ändern“ zu verwenden, die unter [Position ändern](../positions/modify.md) beschrieben ist.
 
+## Von der Einreichung bis zur Ausführung
+
+Setzen Sie Haltepunkte an den Ausgängen für die Order und die eigene Ausführung. Notieren Sie nach der ersten Antwort die Ordernummer, den Status und die Restmenge. Vergleichen Sie bei einer Ausführung deren Menge mit der Änderung der Restmenge. Die Order kann durch vollständige Ausführung, Stornierung oder einen Fehler enden.
+
+Um die Ablehnung im lokalen Emulator zu überprüfen, stellen Sie **Fehlerprozentsatz** vorübergehend auf 100 ein. Stellen Sie sicher, dass eine Fehlerantwort keine Handelsaktion erzeugt. Setzen Sie den Wert wieder auf null und wiederholen Sie dies mit den gleichen Daten.
+
+![Preis und Volumen für einen neuen Auftrag](../../../../../../images/designer-order-response.png)
+
 ## Siehe auch
 
 [Position ändern](../positions/modify.md)
-

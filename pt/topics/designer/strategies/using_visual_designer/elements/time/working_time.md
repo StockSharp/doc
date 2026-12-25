@@ -18,6 +18,10 @@ O bloco pode ser utilizado para determinar quando a negociação é realizada pa
 
 ![Designer tempo de trabalho 01](../../../../../../images/designer-working-time-01.png)
 
+## Limites de agenda
+
+Para verificar, defina **De** para 07:05 e **Até** para 07:10 UTC. Compare os eventos no início, no final e após o intervalo. Ambas as fronteiras são inclusivas. Durante a pausa, quando nenhum dado de entrada chega, também não há nova resposta lógica. Verifique isso colocando um ponto de interrupção no código [horário](current_time.md).
+
 ## Ver também
 
 [A negociação é permitida](trade_allow.md)

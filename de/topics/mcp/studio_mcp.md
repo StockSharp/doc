@@ -122,6 +122,15 @@ Der Benutzer bittet: „Starte im Designer den Test der Strategie für Januar un
 4. `designer_list_strategies` — der Zustand der Strategie hat sich geändert.
 5. `designer_stop_backtest` mit derselben `strategyId`, wenn der Test abgebrochen werden soll.
 
+## Überprüfen, ob ein Befehl ausgeführt wurde
+
+Nach Absendung des Befehls wird der Status erneut abgefragt. Falls die Verbindung verloren geht, wird zuerst die vorherige Operation anhand ihrer Identifikator gefunden. Eine Wiederabgabe kann eine weitere Aufgabe oder Order erzeugen.
+
+- **Hydra.** In `hydra_list_sources` suchen Sie die Quelle nach der ID aus `hydra_add_source`. Aktivieren und starten Sie die Quelle getrennt über `hydra_enable_source` und `hydra_start_source`. Nach `hydra_stop_source` kann die Quelle weiterhin aktiviert bleiben. Stellen Sie sicher, dass die Daten des gewählten Typs und Intervalls im Speicher vorhanden sind.
+- **Designer.** In `designer_list_strategies` finden Sie eine Instanz vom Typ `Backtest`. Wenn die Namen übereinstimmen, vergleichen Sie die Identifikatoren. Übergeben Sie den erforderlichen Zeitraum in UTC und überprüfen Sie, ob der Zustand dieser spezifischen Strategie geändert wurde. Eine kurze Berechnung kann vor dem Versenden eines neuen Anfrages abgeschlossen sein. In diesem Fall prüfen Sie die Rücktest-Ergebnisse.
+- **Shell.** Legen Sie die Periode direkt innerhalb der Strategie fest. In `shell_start_backtest` geben Sie die `StrategyId` aus `shell_list_strategies` und `null` für beide Datumsangaben weiter. Vergleichen Sie einen manuell beendeten Rücktest mit einem abgeschlossenen. In beiden Fällen ist der Roboter nicht mehr aktiv. Überprüfen Sie die letzte verarbeitete Kerze und die Tabelle mit Handelsvorgängen.
+- **Terminal.** Um auf dem Demo-Konto zu überprüfen, finden Sie Ihre Testorder in `terminal_list_orders`. Übergeben Sie die Transaktionsnummer an `terminal_cancel_order`. Nach der Kündigung prüfen Sie den verbleibenden Volumen und die Ausführungen auf dem Handelsplatz. Im Beispiel ist die Order abgeschlossen, das verbleibende Volumen entspricht dem Anfangsvolumen und es gibt keine Handelsvolumina. Ein einziger „Abgeschlossen“-Status reicht nicht aus, um eine teilweise Ausführung auszuschließen.
+
 ## Siehe auch
 
 [KI-Agenten anbinden (MCP)](../mcp.md)

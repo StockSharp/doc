@@ -1,5 +1,13 @@
 # Pruebas en la nube
 
+## Antes de enviar un trabajo en la nube
+
+Ejecute un ensayo histórico breve localmente en primer lugar. Active la ejecución en la nube. La ruta local y el formato de almacenamiento ya no determinan la fuente de datos. Inicie sesión, introduzca al menos tres caracteres, como `SBER`, en el catálogo de la nube y verifique el mercado. Un instrumento en su base de datos local puede no tener datos en la nube.
+
+Si el programa le pide que se inicie sesión o confirme el instrumento, el cálculo aún no ha sido enviado. Antes de confirmar, verifique las fechas, los parámetros y las condiciones del servicio. El estado de la tarea aceptada puede encontrarse en la pestaña **Nube**.
+
+![Opción de simulación histórica en la nube en la cinta](../../../images/designer-cloud-toggle.png)
+
 Para probar estrategias en la nube, primero es necesario encontrar todos los instrumentos de interés. Para ello, en **Designer** debe abrir el panel de búsqueda de instrumentos disponibles para pruebas en la pestaña **Nube**:
 
 ![Pruebas en la nube 01](../../../images/designer-backtest-cloud-01.png)

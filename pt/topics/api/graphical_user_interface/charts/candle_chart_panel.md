@@ -1,59 +1,21 @@
-# Painel de gráfico de velas
+# Painel do gráfico
 
-[ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel) é um componente avançado para criar gráficos de bolsa, que tem uma barra de ferramentas e funcionalidade adicional. A técnica de construção de gráficos com [ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel) não difere significativamente da técnica com [Chart](candle_chart.md).
+`StockSharp.Xaml.Charting.Controls.ChartPanel`
 
-As figuras seguintes mostram a aparência do componente, bem como as funções dos botões da barra de ferramentas.
+No Avalonia, a barra de ferramentas fica à esquerda do gráfico. Se a janela for baixa, coloque o ponteiro sobre a barra e use a roda do rato. O último botão mostra todo o período carregado.
 
-![Captura de ecrã de Painel de gráfico de velas 1](../../../../images/gui-chart-panel.png)
+![Painel do gráfico](../../../../images/gui-chart-panel.png)
 
-1 - Linha horizontal;
+## Barra e ferramentas de desenho
 
-2 - Linha vertical;
+Escolha no topo a representação do preço e o intervalo das velas. **ƒx** abre o menu para adicionar elementos. O ícone com duas áreas e um sinal de mais acrescenta uma área abaixo do gráfico, por exemplo para um indicador.
 
-3 - Dica;
+No centro ficam a linha de tendência, a retração de Fibonacci, o lápis e o marcador. Clique no ícone das figuras abaixo do marcador para escolher outra ferramenta de desenho.
 
-4 - Linha de tendência;
+![Os quatro pontos de ABCD com a borracha ativa à esquerda](../../../../images/gui-chart-panel-tools.png)
 
-5 - Área;
+Clique em **…** na parte inferior para mostrar a legenda e a mira, alterar a escala, copiar a imagem ou guardá-la em PNG. Os comandos de negociação dependem da aplicação.
 
-6 - Isto é um texto.
+Clique com o botão direito na barra para ocultar ou repor botões. O gráfico guarda a seleção.
 
-**Funcionalidade da barra de ferramentas**
-
-![Captura de ecrã de Painel de gráfico de velas 2](../../../../images/gui-chart-panel-tools.png)
-
-1 - Adicionar painel;
-
-2 - Ativar deslocamento automático;
-
-3 - Ativar escalonamento automático;
-
-4 - Ativar legenda;
-
-5 - Ativar área de pré-visualização;
-
-6 - Ativar cruz de mira;
-
-7 - Ativar dica para barra;
-
-8 - Mostrar valores no eixo;
-
-9 - Desenhar linha de tendência;
-
-10 - Desenhar ponteiro;
-
-11 - Desenhar linha vertical;
-
-12 - Desenhar linha horizontal;
-
-13 - Selecionar área;
-
-14 - Etiqueta de texto;
-
-15 - Mostrar estatísticas de FPS;
-
-16 - Registo de ordens;
-
-17 - Guardar dados;
-
-18 - Publicação;
+[Gráfico de velas](candle_chart.md) · [Anotações](annotations.md) · [Marcar movimentos de preço no Terminal](../../../terminal/user_interface/components/chart.md)

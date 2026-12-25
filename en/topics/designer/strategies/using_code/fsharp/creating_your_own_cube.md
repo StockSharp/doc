@@ -123,6 +123,16 @@ To add the resulting cube to the diagram, you need to select the created cube in
 > [!WARNING] 
 > Cubes from F# code cannot be used in strategies created in F# code. They can only be used in strategies created [from cubes](../../using_visual_designer.md).
 
+## Distinguish a missing event from a zero result
+
+Use the template to create a `BodyF` block with one candle input. Declare an `Event<decimal>` event for the decimal result. Keep the `[<CLIEvent>]` and `[<DiagramExternal>]` attributes on the public event property. Emit the absolute difference between the closing and opening prices only when it reaches the threshold.
+
+Connect the five-minute candle source to `BodyF`. In the block properties, set `Limit` to 0.20. Set a breakpoint on the output with both bounds set to 0.20.
+
+![Candle input for BodyF with a threshold of 0.20](../../../../../images/designer-fsharp-body-limit.png)
+
+In the example with the history of Sberbank stock from December 1 to 6, 2021, the debugger stops. Increase the threshold to 0.30, keeping the previous breakpoint boundaries. The value of 0.20 is now excluded from triggering the event. The next block for it receives nothing. If passed zero, the handler is still called.
+
 ## See Also
 
 [Creating an Indicator](create_own_indicator.md)

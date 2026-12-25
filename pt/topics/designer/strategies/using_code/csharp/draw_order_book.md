@@ -21,7 +21,7 @@ Assim, a estratégia indicará ao código externo (neste caso, o painel [Livro d
 
 ```cs
 var bookSubscription = new Subscription(DataType.MarketDepth, Security);
-			
+
 bookSubscription
 	.WhenOrderBookReceived(this)
 	.Do(book =>
@@ -30,7 +30,7 @@ bookSubscription
 			DrawOrderBook(bookSubscription, _bookSource, book);
 	})
 	.Apply(this);
-			
+
 Subscribe(bookSubscription);
 ```
 
@@ -43,3 +43,11 @@ No manipulador Do, é feita uma chamada ao método [DrawOrderBook](xref:StockSha
 5. Depois de lançar a estratégia para teste, o livro de ordens será preenchido com dados:
 
   ![Designer livro de ordens com código-fonte 01](../../../../../images/designer-source-code-order-book-01.png)
+
+## Verifique a assinatura e o gráfico
+
+Inscreva-se no livro de ofertas do instrumento selecionado. No manipulador, passe a mesma assinatura, a fonte do painel e o retrato obtido para `DrawOrderBook`. No componente gráfico, selecione o nome da fonte correspondente. Defina um ponto de interrupção no manipulador e compare os níveis iniciais com a tabela após resumir.
+
+Na história do tutorial em 1 de abril de 2025, havia 828 capturas de tela. Verifique o início rápido e completo, em seguida, repita o teste. Uma assinatura não deve se transformar em múltiplos manipuladores após um reinício.
+
+![Tratamento de atualizações do livro de ofertas no código da estratégia](../../../../../images/designer-depth-handler.png)

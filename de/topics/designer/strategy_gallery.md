@@ -1,20 +1,13 @@
 # Strategiegalerie
 
-Die **Strategiegalerie** bietet die Möglichkeit, fertige Handelsstrategien auf Ihren Computer herunterzuladen. Sie können die **Strategiegalerie** öffnen, indem Sie auf der Registerkarte **Allgemein** auf die Schaltfläche **Strategiegalerie** klicken.
+Öffnen Sie **Allgemein → Strategie-Galerie**. Falls ein Login erforderlich ist, melden Sie sich bei StockSharp.com an und klicken Sie auf **Aktualisieren**. Eine Anmeldemeldung unterscheidet sich von einem leeren Ergebnis nach Filterung.
 
-Die Karten der Strategien erscheinen nach und nach, während der Katalog von der Website gelesen wird; solange das Lesen läuft, zeigt das Panel den Hinweis **Strategien aus der Galerie laden...**. Wenn der Katalog nicht gelesen werden konnte, zeigt das Panel den Grund und die Schaltfläche **Aktualisieren**, die das Laden wiederholt.
+1. Wählen Sie die erforderliche Gruppe. Strategien, benutzerdefinierte Elemente und Indikatoren werden getrennt geladen.
+2. Setzen Sie einen Teil des Namens und der Inhaltsformate. Der Filterzustand wird auf bereits geladene Karten der aktuellen Seite angewendet. Geht zu der nächsten Seite, wenn das erforderliche Element nicht unter den ersten 50 gefunden wird.
+3. Um die Beschränkungen zu entfernen, klicken Sie auf **Filter löschen**. Um neu zu laden, verwenden Sie **Aktualisieren**.
 
-Um eine Strategie auf Ihren Computer herunterzuladen, müssen Sie:
+![Strategiegalerie mit Formatfiltern](../../images/designer-gallery-filters.png)
 
-- die gewünschte Strategie auswählen und auf die Schaltfläche Herunterladen klicken:
+Öffnen Sie die Karte, überprüfen Sie den Autor, die Version und die Abhängigkeiten. Installieren Sie nur bestätigte Materialien. Wenn eine Strategie mit dem gleichen Namen hinzugefügt wird, speichern Sie sie unter einem anderen Namen, wenn Sie das ursprüngliche Element beibehalten möchten. Finden Sie das Ergebnis im [Diagrammbaum](user_interface/schemas.md) und beginnen Sie mit einem lokalen Rücktest.
 
-  ![Designer Strategiegalerie 00](../../images/designer-gallery-of-strategies-00.png)
-
-- die Strategie wird dem Strategiebaum im Abschnitt **Rücktest** hinzugefügt:
-
-  ![Designer Strategiegalerie 01](../../images/designer-gallery-of-strategies-01.png)
-
-## Siehe auch
-
-[Eigene Strategie veröffentlichen](strategy_gallery/publish_own_strategy.md)
-
+Siehe auch [Publizieren Ihrer Strategie](strategy_gallery/publish_own_strategy.md).

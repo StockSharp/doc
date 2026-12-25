@@ -22,7 +22,12 @@ Die Zeilen für die horizontale und die vertikale Richtung zeigen die Anzahl der
 
 Das Panel [Chart](../../../../user_interface/components/chart.md) zeigt alle Daten an, die in den Würfeln **Diagrammbereich** empfangen wurden. Für unterschiedliche Kerzenserien müssen unterschiedliche Würfel **Diagrammbereich** verwendet werden. Dabei werden die Charts untereinander platziert, aber auf jedem Chart werden nur die entsprechenden grafischen Elemente (Kerzenserie, Indikator, Trades usw.) angezeigt. Das Beispiel zeigt, dass im oberen Chart Kerzen, zwei Indikatoren und Trades angezeigt werden, die vier Eingabeparametern des oberen Würfels entsprechen. Im unteren Chart werden nur Kerzen angezeigt. Weitere Informationen zum Panel [Chart](../../../../user_interface/components/chart.md) finden Sie im Abschnitt [Chart](../../../../user_interface/components/chart.md).
 
+## Wie man die erste Serie verbindet
+
+Im **Chartpanel** fügen Sie eine Kerzenreihe hinzu. Verbinden Sie die Ausgabe **Kerzen** mit dem neu erscheinenden Eingang und öffnen Sie das **Chart**-Komponente. Nach dem Start der Anwendung bewegen Sie den Mauszeiger über eine bestimmte Kerze. In der Legende überprüfen Sie die Werte für Offen, Hoch, Tief, Schließen und Volume gegenüber [den Daten dieses Intervalls](../../schema_samples/display_candles_on_chart.md).
+
+![Zeit, Preise und Volumen in der Kerzenlegende](../../../../../../images/designer-candle-legend.png)
+
 ## Empfohlene Inhalte
 
 [Kreuzung](crossing.md)
-

@@ -1,5 +1,7 @@
 # Designer de estratégias
 
+No canvas, selecione um bloco. À direita, abrirá **Parâmetros de elemento**. Primeiro, altere o nome para diferenciar instâncias do mesmo tipo. Em seguida, selecione os grupos desejados e defina seus valores. O botão de alternância **Configurações avançadas** abre um conjunto completo de propriedades, incluindo publicação de parâmetros do conector e do elemento composto [elemento composto](composite_elements.md).
+
 O principal processo de conceção de uma estratégia e dos seus elementos componentes decorre no painel **Esquema**, através da combinação de blocos e linhas de ligação. O painel Esquema é composto pelos painéis: **Paleta**, **Designer** e **Parâmetros de elemento**.
 
 ![Designer Esquemas, estratégias e elementos de componentes do Designer 00](../../../../images/designer-designer-schemes-strategies-and-component-elements-00.png)

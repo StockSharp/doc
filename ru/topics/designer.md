@@ -7,6 +7,10 @@
 
 ![Снимок экрана: Designer](../images/stocksharp-overview.png)
 
+## Первый запуск без подключения
+
+Для знакомства с Дизайнером откройте [готовую схему](designer/videos/beginning.md) и запустите её на [локальной истории](designer/market_data_storage.md). Если хотите изменить правила входа, сначала [сделайте копию](designer/user_interface/schemas.md). Так исходная стратегия останется доступна для сравнения.
+
 ## См. также
 
 [Установка Designer](designer/installing_designer.md)

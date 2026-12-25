@@ -26,3 +26,6 @@ Jede Verbindung hat ihre eigenen Besonderheiten. Der Link [Liste der Connectors]
 
 **Sehen Sie sich das [Video-Tutorial](../videos/sources_samples.md) an**
 
+## Zwei Instanzen derselben Quelle
+
+Weisen Sie den Instanzen unterschiedliche Namen nach ihrem Zweck zu, beispielsweise „Archive 5 Minuten“ und „Heutiger Tag“. Für jede Instanz überprüfen Sie die Liste der Instrumente, den Zeitraum und die Abfrage von Echtzeitdaten. Bevor Sie beginnen, aktivieren Sie nur die erforderliche Aufgabe. Der Name im Header des geöffneten Panels und die Kontrollkästchen in der Aufgabensammlung beziehen sich auf unterschiedliche Aktionen.

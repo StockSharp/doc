@@ -19,6 +19,10 @@ Este componente é usado para atrasar a transmissão de um valor durante um núm
 
 ![Designer atraso 01](../../../../../../images/designer-delay-01.png)
 
+## Como contar eventos
+
+Na paleta, encontre **Atraso do sinal**. Defina o disparador como verdadeiro e conecte a entrada às velas completas. Para um atraso de 2, verifique a segunda vela. Para um atraso de 3, verifique a terceira vela. Após o disparador ativar, um disparador persistente verdadeiro pode iniciar um novo contador. No exemplo com um atraso de 2, o próximo stop ocorre na quarta vela. Quando o disparador é falso, os dados fluem, mas o contador não inicia.
+
 ## Ver também
 
 - [Comparação](comparison.md)

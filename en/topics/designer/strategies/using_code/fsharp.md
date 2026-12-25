@@ -20,6 +20,8 @@ But instead of a diagram, an F# code editor will be displayed:
 
 ![Designer_Creation_of_element_containing_source_code_01](../../../../images/designer-fsharp-create-strategy-01.png)
 
+Follow the [code editor and debugger guide](editor.md) to step through a strategy on historical data and inspect its variables.
+
 The code editor tab consists of **Source Code** and **Error List** panels. The **Source Code** panel contains the F# code editor itself. At the top, there is a toolbar where highlighting such things as **Current Line**, **Line Number**, etc., can be turned on or off. To increase the font size, you can use the CTRL+MouseWheel combination.
 
 The **Error List** panel is a table with a list of errors in the code, double-clicking on a line will automatically move the cursor in the **Source Code** panel to the error location. In addition, build errors and warnings are underlined with a wavy line right in the code text.

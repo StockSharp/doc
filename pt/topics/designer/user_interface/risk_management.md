@@ -25,3 +25,11 @@ Lista de regras de risco
 - **Negócio (volume)** - uma regra de risco que monitoriza o volume de um negócio.
 - **Negócio (frequência)** - uma regra de risco que monitoriza a frequência de realização de negócios.
 - **Erro** - uma regra de risco que monitoriza o número de quaisquer erros.
+
+## Testar a fronteira de um limite de risco
+
+Em **Teste histórico → Riscos**, adicione uma regra **Volume da ordem** com ação **Parar de negociar**. Para uma ordem de 3 unidades, realize três testes independentes com limiares de 4, 3 e 2. Substitua a mesma regra.
+
+No primeiro caso, a ordem é executada. Nos outros dois casos, o mecanismo de proteção é ativado. A igualdade ao limite já é suficiente. Verifique o valor na advertência em relação ao volume da ordem, depois abra **Negócios** e confira se a execução real ocorreu.
+
+![Regra de risco por volume da ordem](../../../images/designer-volume-risk.png)

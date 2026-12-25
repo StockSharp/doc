@@ -2,6 +2,39 @@
 
 [S#](../../../api.md) provides the ability to add annotations to the chart in the form of text, lines, etc.
 
+[Interactive drawing tools in Terminal](../../../terminal/user_interface/components/chart.md)
+
+## Avalonia
+
+In Avalonia, set `ChartControl.DrawingTool` to select an interactive tool. To draw from code, set the first two points in `ChartAnnotationData` and pass the other anchors in order through `AdditionalPoints`. This example adds ABCD to an existing pane with a time axis.
+
+```cs
+var element = chart.CreateAnnotation();
+element.Type = ChartAnnotationTypes.LineAnnotation;
+element.IsLegend = false;
+chart.AddElement(area, element);
+
+var time = new DateTimeOffset(2026, 3, 10, 10, 0, 0, TimeSpan.Zero);
+var data = chart.CreateData();
+data.Add(element, new ChartAnnotationData
+{
+    Tool = ChartDrawingTool.HarmonicABCD,
+    X1 = time,
+    Y1 = 101m,
+    X2 = time.AddMinutes(15),
+    Y2 = 106m,
+    AdditionalPoints = [(time.AddMinutes(25), 103m), (time.AddMinutes(40), 108m)],
+    IsEditable = true,
+});
+chart.Draw(data);
+```
+
+![Four ABCD points with the eraser active on the left](../../../../images/gui-chart-panel-tools.png)
+
+[Toolbar and drawing tools](candle_chart_panel.md)
+
+## WPF example
+
 ![ChartAnnotations](../../../../images/chart-annotations.png)
 
 Adding annotations is the same as adding any other information to the chart. First you need to create [ChartAnnotation](xref:StockSharp.Xaml.Charting.ChartAnnotation) and add it to the chart area:

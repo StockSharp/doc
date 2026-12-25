@@ -122,6 +122,15 @@ El usuario pide: «Inicia en Designer la prueba de la estrategia para enero y co
 4. `designer_list_strategies`: el estado de la estrategia ha cambiado.
 5. `designer_stop_backtest` con el mismo `strategyId`, si hay que interrumpir la prueba.
 
+## Verifique que un comando se ejecutó
+
+Después de enviar el comando, solicite nuevamente el estado. Si la conexión se pierde, busque primero la operación anterior mediante su identificador. Reenviar puede crear otra tarea u orden.
+
+- **Hydra.** En `hydra_list_sources` busque la fuente mediante el identificador proporcionado por `hydra_add_source`. Active y arranque la fuente por separado mediante `hydra_enable_source` y `hydra_start_source`. Después de `hydra_stop_source`, la fuente puede seguir activa. Asegúrese de que los datos del tipo y del intervalo seleccionados aparezcan en el almacenamiento.
+- **Designer.** En `designer_list_strategies` encuentre una instancia de tipo `Backtest`. Si los nombres coinciden, compárese los identificadores. Proporcione el periodo requerido en UTC y verifique si el estado de esta estrategia específica ha cambiado. Un cálculo breve puede finalizar antes de que se emita una nueva solicitud. En este caso, revise los resultados del ensayo histórico.
+- **Shell.** Establezca el período directamente dentro de la estrategia. En `shell_start_backtest`, pase el `StrategyId` obtenido en `shell_list_strategies` y `null` para ambas fechas. Compare un ensayo histórico detenido manualmente con uno completado. En ambos casos, el robot ya no está activo. Verifique la última vela procesada y la tabla de operaciones.
+- **Terminal.** Para verificar en la cuenta de demostración, localice su orden de prueba en `terminal_list_orders`. Pase el número de transacción a `terminal_cancel_order`. Después de la cancelación, verifique el volumen restante y las ejecuciones en el centro de negociación. En el ejemplo, la orden se completa, el volumen restante es igual al volumen inicial y no hay operaciones. Un solo estado "Completed" no es suficiente para excluir una ejecución parcial.
+
 ## Véase también
 
 [Conexión de agentes de IA (MCP)](../mcp.md)

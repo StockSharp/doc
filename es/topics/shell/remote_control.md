@@ -26,6 +26,12 @@ Una estrategia no aparece en el sitio web por sí sola, sino solo si su configur
 
 Los canales se toman de la cuenta, por lo que la lista aparece después de iniciar sesión. La configuración de un canal en [Telegram](../telegram_services.md) se describe en la sección [Autorización](../telegram_services/authorization.md).
 
+![Notificaciones de una instancia de estrategia](../../images/shell-remote-strategy-00.png)
+
+Hay dos campos denominados **Nivel de registro** en las configuraciones. Para enviar eventos al canal, cambie el inferior en el grupo **Remotamente**. Por ejemplo, un disparador de regla de volumen en [el ensayo histórico](user_interface/emulation.md) se registra como una advertencia. No pasará al nivel **Errores**. Establezca **Advertencias** si desea recibir dichos eventos.
+
+Para verificar, seleccione la fila adyacente en la tabla y compruebe el estado de su casilla de verificación. Luego vuelva a la primera fila. Dos instancias pueden tener permisos y canales diferentes. La configuración local de la casilla de verificación sola no confirma la conexión al sitio.
+
 ## Comandos
 
 Desde el sitio web o desde el bot llegan comandos de dos tipos: sobre el programa en su conjunto y sobre una estrategia concreta.
@@ -46,6 +52,12 @@ Un comando dirigido a una estrategia que no tiene permitido el control remoto se
 - El estado del propio programa: en ejecución mientras la ventana está abierta y detenido cuando se cierra.
 - El estado de cada estrategia permitida, en cada cambio.
 - Los mensajes de la estrategia, a partir del nivel elegido, al canal elegido. Los mensajes iguales no se repiten.
+
+## Cómo verificar permisos y entrega
+
+Permita el control remoto de una de las dos instancias de ejemplo. Durante la verificación, compara el nombre y el estado de ambas filas. Envíe el comando a la instancia autorizada y verifique el cambio en su estado directamente en Shell. Después de deshabilitar el acceso, repita la verificación en la estrategia detenida en la simulación.
+
+Revise el canal de notificaciones por separado. Seleccione el destinatario y el nivel de mensaje, cree un nuevo mensaje con un texto distinto y localícelo desde el lado del destinatario. Si la Shell está registrada pero las notificaciones están ausentes, verifique la asignación del destinatario, el umbral de nivel y la repetición del mensaje. El registro de la aplicación y el envío de un mensaje al servicio no garantizan por sí mismos la entrega a Telegram.
 
 ## Contenido recomendado
 

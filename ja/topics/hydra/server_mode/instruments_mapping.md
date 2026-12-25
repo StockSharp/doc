@@ -1,3 +1,11 @@
 # 銘柄マッピング
 
-[銘柄と接続の照合](../instruments_and_boards/matching_instruments_connections.md)セクションを参照してください。 
+[銘柄と接続の照合](../instruments_and_boards/matching_instruments_connections.md)セクションを参照してください。
+
+## クライアントに異なる取引所コードを送信する
+
+**銘柄と接続**パネルで、**Hydra** をサーバーとして選択します。最初の2列はクライアントのコードと取引所を定義し、右側の2列はアダプタにおける銘柄コードと取引所を指定します。銘柄コードが同じであっても、どちらのペアのフィールドもすべて入力してください。
+
+![クライアントの BTCUSDT@DEMO とアダプターの BTCUSDT@BNB の対応付け](../../../images/hydra-server-symbol-map.png)
+
+参照データをクライアントの要求から取得し、コード `BTCUSDT@DEMO` で指定された既知の日付のデータを比較する。オリジナルシリーズ `BTCUSDT@BNB` とのローソク足を比較する。確認のため、テーブルに追加されていない銘柄を要求する。その取引所は変更されないでなければならない。

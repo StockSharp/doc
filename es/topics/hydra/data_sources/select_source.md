@@ -25,3 +25,7 @@ La configuración común para todas las fuentes se encuentra en la sección [Con
 Cada conexión tiene sus propias características. El enlace [Lista de conectores](../data_sources.md) contiene una lista de conectores y sus ajustes.
 
 **Ver [tutorial en video](../videos/sources_samples.md)**
+
+## Dos instancias de la misma fuente
+
+Asignar nombres diferentes a las instancias según su propósito, por ejemplo "Archivo 5 minutos" y "Día actual". Para cada instancia, verifique la lista de instrumentos, el periodo de tiempo y la recuperación de datos en tiempo real. Antes de comenzar, active solo la tarea requerida. El nombre en la cabecera del panel abierto y la casilla de verificación en la lista de tareas corresponden a acciones diferentes.

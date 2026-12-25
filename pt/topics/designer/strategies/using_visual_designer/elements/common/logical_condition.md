@@ -17,6 +17,10 @@ Este elemento é usado para calcular uma fórmula lógica com dois argumentos.
 
 - **Operador** - um conjunto predefinido de fórmulas lógicas AND, OR, Exclusive OR.
 
+## Verificando duas condições
+
+Conecte um sinal a um entrada e o resultado da verificação da [posição atual](../positions/current.md) ao outro. **E** exige que ambos os valores sejam verdadeiros. Se um valor ainda não chegou, use o depurador para verificar se o segundo entrada recebeu um evento. Um conector extra não utilizado não impõe condição adicional.
+
 ## Ver também
 
 [Fórmula](formula.md)

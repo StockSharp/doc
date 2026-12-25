@@ -8,6 +8,12 @@ En el ejemplo, el cubo [Libro de órdenes](elements/market_depths/order_book.md)
 
 ![Designer modelo de eventos 00](../../../../images/designer-event-model-00.png)
 
+## Dos eventos dentro de una vela
+
+Conecte **Velas** con SMA 3 y SMA 7. Una vez que ambos promedios estén listos, una actualización de una vela puede activar el bloque [Combinación](elements/common/combination.md) dos veces. Coloque un punto de interrupción en su salida. En cada pausa, registre la marca de tiempo de la vela de origen y el valor resultante. Dos llamadas con la misma marca de tiempo no significan que hayan llegado dos velas.
+
+![Dos ramas de medias móviles unidas en una salida](../../../../images/designer-branch-events.png)
+
 ## Contenido recomendado
 
 [Primera estrategia](first_strategy.md)

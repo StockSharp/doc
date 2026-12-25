@@ -10,6 +10,10 @@ O painel **Carteiras** é uma tabela que mostra os dados básicos das carteiras 
 
 Um clique direito numa linha abre um menu com as opções **Editar**, **Fechar posição**, **Reverter posição**, **Retirar** e **Ocultar saldos zero**; são descritas na página [Portefólios](../../terminal/user_interface/portfolios.md) do Terminal.
 
+## Portfólio para teste histórico
+
+Crie um portfólio nomeado **Treino**, defina seu valor atual em 10 000 e selecione este portfólio nas propriedades da estratégia. Verifique seu nome na ordem gerada. Para comparação [regras de comissão](commissions.md), inicie cada teste histórico com um saldo único e sem posição aberta.
+
 ## Conteúdo recomendado
 
 [Galeria de estratégias](../strategy_gallery.md)

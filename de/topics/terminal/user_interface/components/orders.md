@@ -18,6 +18,12 @@ Wenn Sie auf die Schaltfläche **Order ändern** klicken, erscheint ein Fenster.
 
 ![Terminal Auftragsfenster 02](../../../../images/terminal-order-panel-02.png)
 
+## Wohin ist die Order gegangen?
+
+Nach dem Entfernen der Order wechseln Sie den Filter von aktiven Orders auf alle und finden die Zeile nach Nummer. Prüfen Sie den Status, die ursprüngliche Menge und den verbleibenden Betrag. Öffnen Sie [Ausführungen](trades.md) und suchen Sie die Ausführungen für die gleiche Order. Eine vollständig ausgeführte Order und die gekündigte Order verschwinden beide aus der Liste der aktiven Orders, aber sie verändern ihre Position unterschiedlich.
+
+Für eine Massenabbreitung werden Instrument und Portfolio vorausgefixt. Nach Erhalt der Antwort werden alle ursprünglichen Zeilen, einschließlich der Orders, die teilweise ausgeführt wurden, überprüft.
+
 ## Empfohlene Inhalte
 
 [Ausführungen](../../../designer/user_interface/components/trades.md)

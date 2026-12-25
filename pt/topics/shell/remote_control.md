@@ -26,6 +26,12 @@ Uma estratégia não aparece no site por si só, mas apenas se as suas definiç�
 
 Os canais são obtidos da conta, pelo que a lista aparece depois de iniciar sessão. A configuração de um canal no [Telegram](../telegram_services.md) está descrita na secção [Autorização](../telegram_services/authorization.md).
 
+![Notificações de uma instância da estratégia](../../images/shell-remote-strategy-00.png)
+
+Existem dois campos chamados **Nível de registro** nas configurações. Para enviar eventos para o canal, altere o inferior no grupo **Remotamente**. Por exemplo, um acionamento de regra de volume em [o teste histórico](user_interface/emulation.md) é registrado como aviso. Ele não passará no nível **Erros**. Defina **Avisos** se desejar receber tais eventos.
+
+Para verificar, selecione a linha adjacente na tabela e verifique o estado do seu checkbox. Em seguida, retorne à primeira linha. Duas instâncias podem ter permissões e canais diferentes. A configuração local do checkbox sozinha não confirma a conexão com o site.
+
 ## Comandos
 
 Do site ou do bot chegam comandos de dois tipos: sobre o programa como um todo e sobre uma estratégia concreta.
@@ -46,6 +52,12 @@ Um comando dirigido a uma estratégia que não tem o controlo remoto permitido �
 - O estado do próprio programa: em execução enquanto a janela está aberta e parado quando é fechada.
 - O estado de cada estratégia permitida, a cada alteração.
 - As mensagens da estratégia, a partir do nível escolhido, para o canal escolhido. As mensagens iguais não se repetem.
+
+## Como verificar permissões e entrega
+
+Habilite o controle remoto em apenas uma das duas instâncias de teste. Confira o nome e o estado das duas linhas. Envie o comando à instância autorizada e verifique diretamente no Shell se o estado mudou. Depois de desativar o acesso, repita a verificação na emulação com a estratégia parada.
+
+Verifique o canal de notificação separadamente. Selecione o destinatário e o nível de mensagem, crie uma nova mensagem com texto distinto e localize-a no lado do destinatário. Se a Shell estiver registrada mas as notificações estiverem ausentes, verifique a associação do destinatário, o nível de limite e a repetição da mensagem. O registro da aplicação e o envio de uma mensagem ao serviço não confirmam automaticamente a entrega ao Telegram.
 
 ## Conteúdo recomendado
 

@@ -4,6 +4,14 @@ Designer は StockSharp Installer を使って更新します。更新ガイド�
 
 [アプリの更新](../installer/update_apps.md)
 
+## 更新結果を確認する方法
+
+更新する前に、Designerを閉じて[プロファイルを保存](settings/settings_directory.md)してください。バージョン、戦略パラメータ、履歴ソース、および最初の取引の特徴を記録してください。インストーラーのカードからインストール済みのインスタンスを更新してください。
+
+起動後、同じプロファイルを開きます。以前の手数料、遅延、価格ステップを使用してテストを繰り返します。最初の取引の時間、方向、数量、価格を比較します。取引履歴が変更された場合、まずコントロールデータセットを復元します。
+
+![インストール済みの Designer に表示された更新](../../images/designer-installer-update.png)
+
 ## 推奨コンテンツ
 
 [Designer のインストール](installing_designer.md)

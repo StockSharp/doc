@@ -1,51 +1,57 @@
-# Tabela
+# Tabela de instrumentos
 
-O componente [SecurityGrid](xref:StockSharp.Xaml.SecurityGrid) foi concebido para apresentar informação financeira (campos Level1) e as respetivas alterações relacionadas com instrumentos em formato tabular. O componente permite selecionar um ou mais instrumentos.
+O componente `SecurityGrid` no Avalonia exibe instrumentos e os dados de mercado mais recentes no Nível 1. Em uma linha, é possível ver o código, a bolsa, o preço da última negociação e os preços de oferta e demanda melhores.
 
-![GUI seletor de instrumentos](../../../../images/gui-security-picker.png)
+![Tabela do seletor de instrumentos com preços e volumes das melhores ofertas de compra e venda](../../../../images/gui-security-picker.png)
 
-**Propriedades principais**
+Na imagem, a tabela é parte do [SecurityPicker](picker.md). A busca e a lista de tipos acima da tabela pertencem ao painel de seleção. Se o aplicativo já selecionou os instrumentos necessários, inclua apenas `SecurityGrid`.
 
-- [SecurityGrid.Securities](xref:StockSharp.Xaml.SecurityGrid.Securities) - a lista de instrumentos.
-- [SecurityGrid.SelectedSecurity](xref:StockSharp.Xaml.SecurityGrid.SelectedSecurity) - o instrumento selecionado.
-- [SecurityGrid.SelectedSecurities](xref:StockSharp.Xaml.SecurityGrid.SelectedSecurities) - a lista de instrumentos selecionados.
-- [SecurityGrid.MarketDataProvider](xref:StockSharp.Xaml.SecurityGrid.MarketDataProvider) - o fornecedor de dados de mercado.
-
-Tenha em atenção que, para apresentar alterações na informação de mercado, deve especificar um fornecedor de dados de mercado.
-
-Abaixo está um excerto de código com a sua utilização.
-
-Na figura, o componente [SecurityGrid](xref:StockSharp.Xaml.SecurityGrid) é mostrado no componente gráfico [SecurityPicker](picker.md).
+## Preencher a tabela
 
 ```xaml
-<Window x:Class="SecurityGridSample.MainWindow"
-		xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-		xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-		xmlns:sx="clr-namespace:StockSharp.Xaml;assembly=StockSharp.Xaml"
-		Title="MainWindow" Height="350" Width="525">
-	<Grid>
-		<sx:SecurityGrid x:Name="SecurityGrid"/>
-	</Grid>
-</Window>
-	  				
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="using:StockSharp.Xaml"
+             x:Class="Guide.QuotesView">
+    <ui:SecurityGrid x:Name="Cotacoes" />
+</UserControl>
 ```
+
+Preencha primeiro `Securities` e exiba as colunas desejadas usando suas chaves fixas. As chaves são as mesmas em todos os idiomas da interface. A lista de instrumentos basta para exibir os dados cadastrais. Preços e volumes chegam separadamente.
+
 ```cs
-private readonly Connector _connector = new Connector();
-SecurityGrid.MarketDataProvider = _connector;
-..........................
-_connector.SecurityReceived += (sub, security) =>
+using System.Collections.Generic;
+using Avalonia.Controls;
+using StockSharp.BusinessEntities;
+using StockSharp.Messages;
+
+namespace Guide;
+
+public partial class QuotesView : UserControl
 {
-	SecurityGrid.Securities.Add(security);
-};
-..........................
-private void ColumnsFilter()
-{
-	string[]  columns = { "Board", "BestAsk.Price", "BestAsk.Volume" };
-	
-	foreach (var column in SecurityGrid.Columns)
-	{
-		column.Visibility = columns.Contains(column.SortMemberPath) ? Visibility.Visible : Visibility.Collapsed;
-	}
+    public QuotesView()
+    {
+        InitializeComponent();
+        foreach (var key in new[] { "LastTradePrice", "BestBidPrice",
+            "BestBidVolume", "BestAskPrice", "BestAskVolume", "Volume" })
+            Cotacoes.ShowColumn(key);
+    }
+
+    public void LoadInstruments(IEnumerable<Security> instruments)
+    {
+        Cotacoes.Securities.Clear();
+        Cotacoes.Securities.AddRange(instruments);
+    }
+
+    public void UpdateQuotes(IDictionary<Security, Level1ChangeMessage> changes)
+        => Cotacoes.ProcessLevel1(changes);
 }
-				
 ```
+
+Chame `LoadInstruments` na thread da interface. No `UpdateQuotes`, passe as mudanças de cotação agrupadas por instrumento da tabela. Por exemplo, `Level1Fields.LastTradePrice` atualizará o preço da última negociação, e `Level1Fields.BestBidVolume` atualizará o volume na melhor oferta.
+
+## Dados do conector
+
+Se a aplicação recebe cotações através do [Conector](xref:StockSharp.Algo.Connector), pode atribuí-las à propriedade `Cotacoes.MarketDataProvider` em vez de chamar manualmente `ProcessLevel1`. A tabela lê os valores disponíveis e acompanha suas mudanças. A aplicação se inscreve nos dados de mercado.
+
+Se o código e a bolsa estão preenchidos mas os preços estão faltando, verifique a assinatura especificamente para essa bolsa, garantindo a recepção dos campos Level 1 relevantes e a visibilidade das colunas correspondentes. Por exemplo, `Cotacoes.HideColumn("Volume")` oculta o volume total enquanto preserva os volumes das melhores ofertas. A linha atual é acessível via `SelectedSecurity`, e todas as linhas selecionadas via `SelectedSecurities`.

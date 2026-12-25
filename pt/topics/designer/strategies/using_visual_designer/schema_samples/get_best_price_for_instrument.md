@@ -8,6 +8,10 @@ O cubo [Livro de ofertas](../elements/market_depths/order_book.md) recebe atuali
 
 Defina o tipo como **Livro de ofertas**. Abra **Propriedade**, digite `BestBid.Price` e clique em **Aplicar**. Cada atualização com ofertas de compra fornece o melhor preço de compra.
 
+## Par de dados incompleto e tempo limite
+
+Reproduza uma gravação em que a primeira oferta de venda chegue sem uma oferta de compra. Defina o [tempo limite de sincronização](../elements/common/sync.md) como um segundo. No exemplo, a próxima atualização chega após 23 segundos e não deve completar o par expirado. Os próximos preços válidos são 305,26 e 305,22, com spread de 0,04.
+
 ## Conteúdo recomendado
 
 [Obter posição atual](get_current_position.md)

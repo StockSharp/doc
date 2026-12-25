@@ -21,3 +21,17 @@ List of commission types
 - **Security (type)** – the instrument type commission.
 - **Turnover** – the commission for turnover.
 - **Board** – the board commission.
+
+## Per trade or per volume unit
+
+In advanced emulator settings, open **Commission**. Perform three backtests with a single buy order of volume 3. First, remove commissions, then select **Trade**, then replace this rule with **Trade (volume)**. Set both rules to an absolute rate of 2 and a minimum of 0.
+
+| Rule | Commission | Net result at 2.94 P/L |
+|---|---:|---:|
+| No | 0 | 2.94 |
+| Per trade | 2 | 0.94 |
+| Per unit | 6 | -3.06 |
+
+In this example, the position remains open. If the result differs, check whether both rules are active simultaneously, and compare the number of fills.
+
+![Selecting the simulator commission rule](../../../images/designer-trade-fee.png)

@@ -246,3 +246,11 @@ An important step in creating the utility is the implementation of the [BaseHydr
 		}
 	}
 ```
+
+## Check a day for missing intervals
+
+The utility can read data already saved by Hydra. In the Hydra settings, select the drive, format, instrument and five-minute candles. For an instrument that trades around the clock without breaks, check all 288 opening timestamps in a UTC day. Counting the candles alone will miss a gap if another interval appears twice.
+
+Check the utility on two dates. First, select a day with no data, then a full day. Look at the time of the last message and the task name. The previous warning remains in the log after a successful launch.
+
+![All 288 five-minute candles for the day verified in the log](../../images/hydra-utility-check.png)

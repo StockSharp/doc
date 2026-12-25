@@ -20,6 +20,8 @@ But instead of a scheme, a Python code editor will be shown:
 
 ![Designer_Creation_of_element_containing_source_code_01](../../../../images/designer-python-create-strategy-01.png)
 
+Follow the [code editor and debugger guide](editor.md) to step through a strategy on historical data and inspect its variables.
+
 The code editor tab consists of **Source Code** and **Error List** panels. The **Source Code** panel contains the Python code editor itself. At the top is a toolbar where you can enable or disable highlighting of things like **Current Line**, **Line Number**, etc. To increase the font size, you can use the CTRL+MouseWheel combination.
 
 The **Error List** panel is a table with a list of code errors; double-clicking on a line will automatically move the cursor in the **Source Code** panel to the error location. In addition, build errors and warnings are underlined with a wavy line right in the code text.

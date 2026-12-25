@@ -19,6 +19,14 @@ Encima de la tabla están los botones **Iniciar todo** y **Detener todo**, que i
 
 Al hacer doble clic en una fila seleccionada, se abrirá el panel con la estrategia.
 
+## Verificar duplicados de inicio
+
+Conéctese al entorno de demostración y seleccione la fila `Sample candles`. Ejecute solo esta instancia. Una vez que se actualice el primer gráfico, deténgalo, espere el cambio de estado y reinícielo. Compara el tiempo de la última vela, la composición del área y el número de ejecuciones. La segunda intento debería funcionar sin necesidad de volver a abrir la pestaña.
+
+Los comandos **Iniciar todo** y **Detener todo** se aplican a varias filas. Para comprobar una instancia individual, utilice sus acciones específicas. Una vez finalizado, verifique **Órdenes**, **Operaciones** y **Posiciones**.
+
+![Estrategia de demostración en ejecución en el panel](../../../images/designer-demo-strategy.png)
+
 ## Contenido recomendado
 
 [Ejemplo de ejecución en vivo](live_execution_sample.md)

@@ -8,6 +8,10 @@ The **Positions** component is a table of positions for the strategy instruments
 
 ![Designer Table Position 00](../../../../images/designer-table-position-00.png)
 
+## How to check the position sign
+
+Start with a zero position. Sum the volumes of purchases with a plus sign and sales with a minus sign for one instrument and portfolio. After [three partial sales](trades.md) at 0.612, the position equals −0.612. Removing the unexecuted remainder does not change this result.
+
 ## Recommended content
 
 [Statistics](statistics.md)

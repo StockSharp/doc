@@ -89,7 +89,9 @@ new RiskOrderFreqRule
 
 ### RiskOrderVolumeRule -- 注文数量管理
 
-単一注文の数量が上限を超えるとトリガーされます。
+単一注文の数量が正のしきい値 `Volume` に等しく、またはそれ以上の場合にトリガー。`Volume = 0` の場合、チェックは無効になる。
+
+`StopTrading` が有効な場合、イベントを引き起こした注文はブローカーへ送信される前に拒否されます。境界でのチェックの例は、[Terminal ガイド](../../terminal/user_interface/risk_management.md) に示されています。
 
 ### RiskOrderPriceRule -- 注文価格管理
 

@@ -19,6 +19,14 @@ Por cima da tabela estão os botões **Iniciar tudo** e **Parar tudo**, que inic
 
 Fazer duplo clique numa linha selecionada abrirá o painel com a estratégia.
 
+## Verificar por início duplicado
+
+Conecte-se ao ambiente de demonstração e selecione a linha `Sample candles`. Execute apenas esta instância. Após a primeira atualização do gráfico, pare a execução, aguarde a mudança de estado e reinicie. Compreenda o tempo da última vela, a composição da área e o número de execuções. A segunda tentativa deve funcionar sem a necessidade de reabrir a aba.
+
+Os comandos **Iniciar tudo** e **Parar tudo** aplicam-se a múltiplas linhas. Para verificar uma instância individual, utilize suas ações específicas. Após a conclusão, verifique **Ordens**, **Negócios** e **Posições**.
+
+![Estratégia de demonstração em execução no painel](../../../images/designer-demo-strategy.png)
+
 ## Conteúdo recomendado
 
 [Exemplo de execução ao vivo](live_execution_sample.md)

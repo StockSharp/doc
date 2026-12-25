@@ -1,5 +1,7 @@
 # Componentes
 
+A janela do programa e o documento da estratégia possuem seus próprios painéis. Por exemplo, o painel **Registros** na aba **Comum** exibe mensagens da aplicação, enquanto o painel **Negócios** na aba **Teste histórico** está relacionado à estratégia selecionada. Antes de mover um painel, verifique o cabeçalho do grupo ao qual pertence. Para informações sobre como fixá-lo a uma borda desejada, veja [Área de trabalho](workspace.md).
+
 Durante testes ou negociação, surge a necessidade de controlar totalmente o processo. Para controlo e análise completos, o [Designer](../../designer.md) inclui componentes gráficos que podem ser adicionados selecionando-os no **Friso**, no grupo **Componentes**:
 
 ![Designer componentes](../../../images/designer-components.png)

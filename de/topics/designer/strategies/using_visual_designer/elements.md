@@ -1,5 +1,7 @@
 # Elemente
 
+Prüfen Sie im Tooltip, welche Eingabe erwartet wird. Der Ausgang **Kerzen** liefert ein Kerzenobjekt. Der Anschluss für numerische Werte benötigt eine Zahl. Lesen Sie den Preis mit dem [Konverter](elements/converters/converter.md) aus. Um dieselbe Serie an zwei Indikatoren zu senden, ziehen Sie vom selben Ausgang zwei [getrennte Linien](lines.md).
+
 In jedem Würfel wird ein Symbol angezeigt, das ihn charakterisiert, sowie ein Name, der im Panel **Elementparameter** in einen benutzerdefinierten Namen geändert werden kann. Ein Tooltip für den Würfel zeigt eine Beschreibung, wofür dieser Würfel vorgesehen ist. Wenn Sie einen Würfel mit der Maus auswählen, können Sie seine Eigenschaften im Panel **Elementparameter** anzeigen und bei Bedarf einige Parameter ändern.
 
 ![Designer Beschreibung der Würfel 00](../../../../images/designer-description-of-elements-00.png)
@@ -51,4 +53,3 @@ Würfel zum Erstellen von Schemas sind in mehrere Kategorien unterteilt; jede Ka
 ## Empfohlene Inhalte
 
 [Chart](elements/common/chart.md)
-

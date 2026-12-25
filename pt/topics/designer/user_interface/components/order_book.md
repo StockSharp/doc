@@ -8,6 +8,10 @@ Na estratégia, pode utilizar vários tipos diferentes de livros de ordens (ou d
 
 A imagem mostra a fonte `Raw book` num teste histórico com os dados de BTCUSDT. O seletor também disponibiliza o livro agrupado e o livro com os níveis de preço em falta preenchidos para a mesma estratégia.
 
+## Como alinhar o livro de ofertas com uma operação
+
+Confira o código e a praça de negociação. Para uma compra, identifique a melhor oferta de venda anterior ao negócio e o primeiro retrato do livro depois dele. Compare os horários com precisão de milissegundos. O retrato mostra as ordens restantes em cada nível. Confira o volume negociado na [fita de negócios](tick_trades.md) e a execução própria nos [negócios da estratégia](trades.md).
+
 ## Conteúdo recomendado
 
 [Posições](positions.md)

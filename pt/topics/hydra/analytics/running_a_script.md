@@ -1,5 +1,7 @@
 # Executar um Script
 
+No Hydra (Avalonia), selecione o armazenamento local, os instrumentos, o tipo de dados e o período. Clique no script, pressione **F9** para marcar um ponto de interrupção e **F5** para iniciar. Durante a pausa, use os mesmos [comandos de depuração e inspeção](../../designer/strategies/using_code/editor.md) do Designer.
+
 Para criar um novo script analítico, abra o separador **Análise** do painel esquerdo, escolha a linguagem do script e o modelo para um arranque rápido e prima **Adicionar**. O script abre-se num separador à parte:
 
 ![Executar um Script 00](../../../images/hydra-analytics-main-00.png)

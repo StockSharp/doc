@@ -1,4 +1,4 @@
-## Sincronización
+# Sincronización
 
 ![Designer sincronización 00](../../../../../../images/designer-sync-00.png)
 
@@ -21,3 +21,13 @@ El bloque Synchronization está diseñado para acumular y sincronizar datos de v
 En este ejemplo, el bloque sincroniza las velas de cinco minutos de `ETHUSDT@BNBFT` y `BTCUSDT@BNBFT`. Los convertidores extraen luego los precios de cierre y `a / b` envía al gráfico la relación entre ETH y BTC. Si falta una vela en un intervalo, no se genera un punto para ese intervalo.
 
 ![Designer sincronización 01](../../../../../../images/designer-sync-01.png)
+
+## ¿Cómo esperar por ambas series?
+
+Conecte las velas de cinco minutos al primer entrada, las velas de minutos al segundo entrada. Establezca el intervalo de sincronización en un minuto y active la eliminación de la lista. Utilice las salidas con los números correspondientes.
+
+Después del primer minuto, el precio solo se conoce durante un intervalo breve. Espere a que finalice la vela de cinco minutos. En el ejemplo, ambas velas emitidas tienen un tiempo de apertura de 10:00. El valor para cinco minutos se conoce posteriormente que el primer minuto.
+
+**Tiempo de espera** limita el periodo de espera para un conjunto incompleto tras la expiración de la ventana. Cero deja el periodo de espera sin restricción. El tiempo de espera se verifica basándose en la hora de llegada de los datos. Si falta un lado, la ventana expirada puede ser descartada en la próxima actualización. Véase [ejemplo para cotizaciones](../../schema_samples/get_best_price_for_instrument.md).
+
+![Velas de uno y cinco minutos antes de sincronizar](../../../../../../images/designer-sync-timeframes.png)

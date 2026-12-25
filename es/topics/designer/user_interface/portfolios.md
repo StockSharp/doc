@@ -10,6 +10,10 @@ El panel **Carteras** es una tabla que muestra los datos básicos de la cartera 
 
 Un clic derecho en una fila abre un menú con las opciones **Editar**, **Cerrar posición**, **Invertir posición**, **Retirar** y **Ocultar saldos cero**; se describen en la página [Carteras](../../terminal/user_interface/portfolios.md) de Terminal.
 
+## Portafolio para ensayo histórico
+
+Cree una cartera llamada **Práctica**, establezca su valor actual en 10 000 y selecciónela en las propiedades de la estrategia. Compruebe su nombre en la orden generada. Para comparar [reglas de comisión](commissions.md), inicie cada prueba con el mismo saldo y sin posiciones abiertas.
+
 ## Contenido recomendado
 
 [Galería de estrategias](../strategy_gallery.md)

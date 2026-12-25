@@ -19,7 +19,10 @@ Diese Komponente wird verwendet, um die Übertragung eines Werts um eine angegeb
 
 ![Designer Verzögerung 01](../../../../../../images/designer-delay-01.png)
 
+## Wie Ereignisse gezählt werden
+
+In der Palette finden Sie **Signalverzögerung**. Legen Sie den Auslöser auf wahr fest und verbinden Sie die Eingabe mit abgeschlossenen Kerzen. Bei einer Verzögerung von 2 prüfen Sie die zweite Kerze. Bei einer Verzögerung von 3 prüfen Sie die dritte Kerze. Nach Aktivierung des Auslösers kann ein persistenter wahrer Auslöser einen neuen Zähler starten. Im Beispiel mit einer Verzögerung von 2 tritt der nächste Stop auf der vierten Kerze auf. Wenn der Auslöser falsch ist, fließt die Datenströmung durch, jedoch beginnt kein Zähler.
+
 ## Siehe auch
 
 - [Vergleich](comparison.md)
-

@@ -266,6 +266,8 @@
     - name: Linguagens de programação
       href: designer/strategies/using_code.md
       items:
+      - name: Editor de código e depurador
+        href: designer/strategies/using_code/editor.md
       - name: Usar C#
         href: designer/strategies/using_code/csharp.md
         items:

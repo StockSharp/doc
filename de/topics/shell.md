@@ -4,13 +4,13 @@
 
 Sie müssen keine Zeit mit der Erstellung einer GUI (grafische Benutzeroberfläche) verbringen: die Verbindung zu Datenquellen, Tabellen für Portfolios, Instrumente, Orders und Trades, Charts, Tests auf historischen Daten, die Optimierung von Parametern und das Arbeitsprotokoll sind bereits enthalten. Es bleibt nur, die Strategie selbst zu schreiben.
 
-![Shell Bildschirmfoto](../images/shell-title-00.png)
+![Kerzen und Ausführungen an den Kreuzungspunkten](../images/shell-backtest-chart-00.png)
 
 ## Hauptfunktionen
 
 1. Vollständiger Quellcode, geeignet für eigene Handelsroboter und individuelle Lösungen.
 2. **Unterstützung für mehr als 70 Verbindungen** zu Börsen und Brokern über [Konnektoren](api/connectors.md).
-3. Vier Arbeitsbereiche, zwischen denen die Seitenleiste umschaltet: [Allgemein](shell/user_interface/common.md), [Echtzeit](shell/user_interface/real_time.md), [Emulation](shell/user_interface/emulation.md) und [Protokolle](shell/user_interface/log.md).
+3. Wechseln Sie oben zwischen [Allgemein](shell/user_interface/common.md), [Echtzeit](shell/user_interface/real_time.md) und [Emulation](shell/user_interface/emulation.md). Unter [Protokolle](shell/user_interface/log.md) finden Sie unten die Meldungen der Strategie.
 4. Eine flexible Oberfläche: Alle Panels innerhalb eines Arbeitsbereichs können verschoben, geteilt, in ein eigenes Fenster abgekoppelt und wieder angedockt werden. Die Anordnung wird zwischen den Starts gespeichert.
 5. Tests von Strategien auf historischen Daten mit Statistik, Trade-Chart und Equity-Kurve.
 6. [Optimierung](shell/user_interface/optimization.md) - Durchlaufen der Strategieparameter auf derselben Historie.
@@ -30,8 +30,12 @@ Shell wird mit vier Strategien ausgeliefert, die direkt nach dem Start ausgefüh
 | **StairsTrend-Strategie** | Einstieg mit dem Trend nach mehreren Kerzen in Folge in eine Richtung |
 | **StairsCountertrend-Strategie** | Einstieg gegen den Trend in derselben Situation |
 
+Im Paket mit Designer befinden sich am Ende der Liste der **Vorlagen** auch **C#**, **F#** und **Python**. Wählen Sie eine Sprache aus, um eine Strategie direkt in Shell zu schreiben. Für den ersten Rücktest ohne Änderung des Codes wählen Sie **SMA-Strategie** und öffnen [Emulation](shell/user_interface/emulation.md).
+
 ## Empfohlene Inhalte
 
 [Shell installieren](shell/installing_shell.md)
 
 [Schnellstart](shell/quick_start.md)
+
+[Strategien in Shell debuggen](shell/create_strategy.md)

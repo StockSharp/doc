@@ -21,7 +21,7 @@ public override IEnumerable<IOrderBookSource> OrderBookSources
 
 ```cs
 var bookSubscription = new Subscription(DataType.MarketDepth, Security);
-			
+
 bookSubscription
 	.WhenOrderBookReceived(this)
 	.Do(book =>
@@ -30,7 +30,7 @@ bookSubscription
 			DrawOrderBook(bookSubscription, _bookSource, book);
 	})
 	.Apply(this);
-			
+
 Subscribe(bookSubscription);
 ```
 
@@ -43,3 +43,11 @@ Subscribe(bookSubscription);
 5. 启动策略测试后，订单簿中会显示数据：
 
   ![Designer 源代码订单簿 01](../../../../../images/designer-source-code-order-book-01.png)
+
+## 验证订阅和图表
+
+订阅所选交易品种的订单簿。在处理程序中，传递相同的订阅、面板源以及获取到的快照到 `DrawOrderBook`。在图形组件中选择相应的源名称。在处理程序中设置断点，并在恢复执行后将第一层级与表格进行对比。
+
+在2025年4月1日的教程历史记录中，共有828张截图。请检查启动的简要和完整流程，然后重复测试。重启后，一个订阅不应转换为多个处理器。
+
+![策略代码中的订单簿更新处理程序](../../../../../images/designer-depth-handler.png)

@@ -71,6 +71,19 @@
 
 ![Designer 算法创建方块 12](../../../../images/designer-algorithm-creation-of-elements-12.png)
 
+## 用一个信号平仓或反向开仓
+
+保持信号源不变，进行两次初始仓位为零的回测。开仓一个单位的多头头寸。当下一个反向信号出现时，比较两个条件下的[修改仓位](elements/positions/modify.md)模块。
+
+| 条件 | 销售量 | 新仓位 |
+|---|---:|---:|
+| 平仓 | 1 | 0 |
+| 反向 | 2 | −1 |
+
+当从+2反转到-2时，卖方成交量为4。为了验证，查看实际成交的头寸。在重新进入之前，检查[活跃订单](elements/positions/current.md)。
+
+![交易指令设置中的持仓变更条件](../../../../images/designer-exit-condition.png)
+
 ## 推荐内容
 
 [复合元素](composite_elements.md)

@@ -17,3 +17,11 @@ La opción **Instrumentos y conexiones** de la lista desplegable del botón **Co
 La opción **Carteras y conexiones** de la misma lista abre una ventana igual para las carteras: en la columna **Cartera** se indica la cartera y en la columna **Conexión**, la conexión a través de la cual se envían sus órdenes.
 
 En [Terminal](../../terminal.md) ambas ventanas se abren desde el menú **Configuraciones** del [menú principal](../../terminal/user_interface/ribbon.md).
+
+## Usear un símbolo local para dos proveedores de datos
+
+Establezca un código local, por ejemplo `BTCLOCAL@BNB`, y mapee separadamente dicho código al código de cada fuente. Incluya la asignación requerida. Para la verificación, seleccione un día y un intervalo de vela. Cargue los datos de cada proveedor en su propio almacén de datos.
+
+Verifique que ambas series coincidan con un mismo código local. Para un día completo de datos continuos de cinco minutos, se esperan 288 horarios de apertura desde las 00:00 hasta las 23:55 UTC. El número de entradas coincidentes no demuestra alineación de precios. Compare las velas por hora. La ruta de envío de órdenes se establece de forma independiente.
+
+![Correspondencia del código local BTCLOCAL con BTCUSDT en Binance](../../../images/designer-instrument-mapping.png)

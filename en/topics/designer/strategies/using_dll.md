@@ -1,5 +1,13 @@
 # Using DLL
 
+## How to install and update the assembly
+
+In **Common → Import → Strategy**, select **DLL**. Specify the file and the specific strategy type from the list. Verify the path and modification time. Add required libraries of compatible versions. Only load assemblies whose origin you know.
+
+Stop the run and replace the DLL at the same path. In the `DepthLab` example, rebuilding changes the source name from `Book A` to `Book B`. Check the result using the same order book snapshot before and after restarting Designer. To keep an editable copy, save the diagram or source code when [exporting](../export_import/export.md).
+
+![Strategy library path, version and selected type](../../../images/designer-dll-metadata.png)
+
 Using ready-made DLLs is familiar to those who want to work continuously in **Visual Studio** and **JetBrains Rider** environments. This approach offers several advantages over writing [code](using_code.md) inside **Designer**:
 
 - Enhanced code editor compared to the built-in editor inside **Designer**.

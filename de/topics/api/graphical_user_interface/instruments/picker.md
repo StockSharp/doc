@@ -1,60 +1,70 @@
 # Instrumentenauswahl
 
-Die Komponente [SecurityPicker](xref:StockSharp.Xaml.SecurityPicker) dient zum Suchen und Auswählen von Instrumenten. Sie unterstützt sowohl Einzel- als auch Mehrfachauswahl. Die Komponente ermöglicht das Filtern der Instrumentenliste nach Typ. Sie kann außerdem zur Anzeige von Finanzinformationen (Level1-Felder) verwendet werden, wie im Abschnitt [SecurityGrid](table.md) gezeigt.
+Fügen Sie `SecurityPicker` hinzu, falls der Benutzer ein Instrument nach Code suchen und ein oder mehrere Zeilen auswählen muss. In Avalonia kombiniert dieses Komponenten eine Suchleiste, Filter und [die Tabelle mit Instrumenten](table.md).
 
-![GUI Instrumentenauswahl](../../../../images/gui-security-picker.png)
+![Suche oberhalb der Aktienliste mit letztem Kurs, Geld- und Briefkurs](../../../../images/gui-security-picker.png)
 
-[SecurityPicker](xref:StockSharp.Xaml.SecurityPicker) besteht aus:
+Der Screenshot zeigt **Alle** im Typfilter. Geben Sie `AAPL` ein und prüfen Sie den Handelsplatz in den Ergebnissen. Instrumente auf verschiedenen Handelsplätzen können denselben Symbolnamen teilen. Um nach Handelsplatz zu filtern, aktivieren Sie `ShowBoardFilter` und setzen Sie `BoardFilter`.
 
-1. Einem Textfeld zur Eingabe des Codes (oder der Id) des Instruments. Während der Eingabe wird die Liste nach der eingegebenen Teilzeichenfolge gefiltert.
-2. Der speziellen ComboBox [SecurityTypeComboBox](xref:StockSharp.Xaml.SecurityTypeComboBox) zum Filtern von Instrumenten nach Typ.
-3. Der Tabelle [SecurityGrid](xref:StockSharp.Xaml.SecurityGrid) zur Anzeige der Instrumentenliste.
+## Eine einzelne Zeile auswählen
 
-**Haupteigenschaften**
-
-- [SecurityPicker.SelectionMode](xref:StockSharp.Xaml.SecurityPicker.SelectionMode) - Auswahlmodus für Instrumente: einzeln, mehrfach.
-- [SecurityPicker.ShowCommonStatColumns](xref:StockSharp.Xaml.SecurityPicker.ShowCommonStatColumns) - Anzeige der Hauptspalten.
-- [SecurityPicker.ShowCommonOptionColumns](xref:StockSharp.Xaml.SecurityPicker.ShowCommonOptionColumns) - Anzeige der Hauptspalten für Optionen.
-- [SecurityPicker.Title](xref:StockSharp.Xaml.SecurityPicker.Title) - Titel, der oben in der Komponente angezeigt wird.
-- [SecurityPicker.Securities](xref:StockSharp.Xaml.SecurityPicker.Securities) - Liste der Instrumente.
-- [SecurityPicker.SelectedSecurity](xref:StockSharp.Xaml.SecurityPicker.SelectedSecurity) - ausgewähltes Instrument.
-- [SecurityPicker.SelectedSecurities](xref:StockSharp.Xaml.SecurityPicker.SelectedSecurities) - Liste der ausgewählten Instrumente.
-- [SecurityPicker.FilteredSecurities](xref:StockSharp.Xaml.SecurityPicker.FilteredSecurities) - Liste der gefilterten Instrumente.
-- [SecurityPicker.ExcludeSecurities](xref:StockSharp.Xaml.SecurityPicker.ExcludeSecurities) - Liste der ausgeblendeten Instrumente.
-- [SecurityPicker.SelectedType](xref:StockSharp.Xaml.SecurityPicker.SelectedType) - ausgewählter Instrumententyp.
-- [SecurityPicker.SecurityProvider](xref:StockSharp.Xaml.SecurityPicker.SecurityProvider) - Anbieter von Informationen über Instrumente.
-- [SecurityPicker.MarketDataProvider](xref:StockSharp.Xaml.SecurityPicker.MarketDataProvider) - Marktdatenanbieter.
-
-Unten sehen Sie ein Codefragment zur Verwendung, entnommen aus dem Beispiel *Samples/InteractiveBrokers/SampleIB*.
+Im `None`-Modus ist die Mehrfachauswahl deaktiviert. Der Benutzer kann weiterhin ein einzelnes Instrument auswählen. Der Parameter `ShowCommonStatColumns` zeigt ebenfalls die Spalten für den letzten Handel und die besten Angebote an.
 
 ```xaml
-<Window x:Class="Sample.SecuritiesWindow"
-	xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
-	xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-	xmlns:loc="clr-namespace:StockSharp.Localization;assembly=StockSharp.Localization"
-	xmlns:xaml="http://schemas.stocksharp.com/xaml"
-	Title="{x:Static loc:LocalizedStrings.Securities}" Height="415" Width="1081">
-	<Grid>
-		<Grid.RowDefinitions>
-			<RowDefinition Height="*" />
-			<RowDefinition Height="Auto" />
-		</Grid.RowDefinitions>
-		<xaml:SecurityPicker x:Name="SecurityPicker" x:FieldModifier="public" SecuritySelected="SecurityPicker_OnSecuritySelected" ShowCommonStatColumns="True" />
-	</Grid>
-</Window>
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:ui="using:StockSharp.Xaml"
+             x:Class="Guide.InstrumentPicker">
+    <DockPanel>
+        <TextBlock x:Name="CurrentCode" DockPanel.Dock="Bottom" />
+        <ui:SecurityPicker x:Name="Picker" SelectionMode="None"
+                           ShowTypeFilter="True" ShowCommonStatColumns="True" />
+    </DockPanel>
+</UserControl>
+```
 
-```
+Übergeben Sie die Liste mit Ready mit einem einzigen `SetSecurities`-Aufruf. Wenn der Benutzer eine Zeile auswählt, zeigt der `SecuritySelected`-Handler die Kennung unter der Tabelle an. Wenn die Auswahl entfernt wird, leert er das Feld.
+
 ```cs
-private void ConnectClick(object sender, RoutedEventArgs e)
+using System;
+using System.Collections.Generic;
+using Avalonia.Controls;
+using StockSharp.BusinessEntities;
+
+namespace Guide;
+
+public partial class InstrumentPicker : UserControl, IDisposable
 {
-	......................................
-	_connector.SecurityReceived += (sub, security) => _securitiesWindow.SecurityPicker.Securities.Add(security);
-	_securitiesWindow.SecurityPicker.MarketDataProvider = _connector;
-	......................................
-}
-private void SecurityPicker_OnSecuritySelected(Security security)
-{
-	NewStopOrder.IsEnabled = NewOrder.IsEnabled =
-	Level1.IsEnabled = Depth.IsEnabled = security != null;
+    public InstrumentPicker()
+    {
+        InitializeComponent();
+        Picker.SecuritySelected += OnSelected;
+    }
+
+    public Security Selected => Picker.SelectedSecurity;
+
+    public void LoadInstruments(IEnumerable<Security> instruments)
+        => Picker.SetSecurities(instruments);
+
+    private void OnSelected(Security instrument)
+        => CurrentCode.Text = instrument?.Id ?? string.Empty;
+
+    public void Dispose()
+    {
+        Picker.SecuritySelected -= OnSelected;
+        Picker.Dispose();
+    }
 }
 ```
+
+Rufen Sie `Dispose` auf, wenn die Ansicht dauerhaft geschlossen wird. Lesen Sie `Picker.SelectedSecurity`, um die aktuelle Auswahl abzurufen. Eine Zuweisung der Eigenschaft im Code kann den Handler für Benutzerauswahlen umgehen.
+
+## Liste durchsuchen und aktualisieren
+
+- `SearchText` legt die Suchabfrage fest und `SecurityTypeFilter` legt die Instrumentart fest. `FilteredSecurities` enthält die Zeilen, die beiden Filter erfüllen.
+- Um mehrere Zeilen auszuwählen, muss `SelectionMode="Row"` festgelegt werden und `SelectedSecurities` gelesen werden. Die Auswahl mehrerer Zellen ist im `Cell`-Modus verfügbar.
+- `AddSecurity` und `RemoveSecurity` ändern die lokale Liste der Instrumente einzeln. Um bestimmte Instrumente aus den Ergebnissen auszuschließen, verwenden Sie `ExcludeSecurities`.
+- Wenn die Anwendung die Referenzdaten verwalten kann, können Sie einen `SecurityProvider` zuweisen. Marktdaten werden von einem separaten `MarketDataProvider` verwaltet. Um Daten anzuzeigen, die bereits von der Anwendung empfangen wurden, verwenden Sie `ProcessLevel1`.
+- `ShowCommonOptionColumns` öffnet Optionsfelder, einschließlich Strike und Volatilität. Um auf die verschachtelte Tabelle zuzugreifen, verwenden Sie `UnderlyingGrid`.
+
+Für WPF befindet sich ein Beispiel für die Laden von Instrumenten in das [SecurityPicker](xref:StockSharp.Xaml.SecurityPicker) im `Samples/01_Basic/01_ConnectAndDownloadInstruments`.

@@ -10,6 +10,10 @@ Para o cubo [Gráfico](../elements/common/chart.md), foi adicionado um elemento 
 
 Depois de adicionar os elementos gráficos necessários ao painel do gráfico, é adicionada a ligação dos elementos [Velas](../elements/data_sources/candles.md) e [Gráfico](../elements/common/chart.md), através da qual as velas construídas serão passadas para apresentação no gráfico.
 
+## Verificação de intervalo
+
+Para reconstruir uma vela de cinco minutos, use cinco velas consecutivas de um minuto a partir do início do intervalo. Use a abertura da primeira, o fechamento da última, a máxima e a mínima de todo o intervalo. Some os volumes. Se houver divergência, confira o fuso horário, o horário de abertura e o estado da [vela](../elements/data_sources/candles.md).
+
 ## Conteúdo recomendado
 
 [Obter o melhor preço para o instrumento](get_best_price_for_instrument.md)

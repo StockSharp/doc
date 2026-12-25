@@ -25,3 +25,7 @@ As definições comuns a todas as fontes encontram-se no item [Definições comu
 Cada ligação tem as suas próprias características. A ligação [Lista de conectores](../data_sources.md) fornece uma lista de conectores e respetivas definições.
 
 **Ver [tutorial em vídeo](../videos/sources_samples.md)**
+
+## Duas instâncias da mesma fonte
+
+Atribua nomes diferentes às instâncias com base em seu propósito, por exemplo, "Arquivo de 5 minutos" e "Dia Atual". Para cada instância, verifique a lista de instrumentos, o período de tempo e a recuperação de dados em tempo real. Antes de iniciar, desative apenas a tarefa necessária. O nome na barra de título do painel aberto e a caixa de seleção na lista de tarefas correspondem a ações diferentes.

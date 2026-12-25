@@ -8,6 +8,10 @@ O componente **Posições** é uma tabela de posições para os instrumentos da 
 
 ![Designer Tabela de posições 00](../../../../images/designer-table-position-00.png)
 
+## Como verificar o sinal da posição
+
+Comece com uma posição nula. Some os volumes de compras com sinal positivo e vendas com sinal negativo para um instrumento e portfólio. Após [três vendas parciais](trades.md) no valor de 0,612, a posição é igual a −0,612. Remover o restante não executado não altera este resultado.
+
 ## Conteúdo recomendado
 
 [Estatísticas](statistics.md)

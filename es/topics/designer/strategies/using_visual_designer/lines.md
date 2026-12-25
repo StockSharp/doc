@@ -11,6 +11,12 @@ Puede conectar entre sí parámetros de los mismos colores (los mismos tipos de 
 - El parámetro **negro** puede aceptar cualquier dato. Con mayor frecuencia, estos parámetros se usan para pasar señales para cualquier acción dentro del elemento. Por ejemplo, el elemento [Variable](elements/data_sources/variable.md) almacena algún valor y, cuando recibe una señal, pasa el valor a la salida.
 - El parámetro **verde** puede aceptar distintos tipos de datos comparados. Por ejemplo, numéricos, valores de indicadores, cadenas, etc.
 
+## Cómo reemplazar la fuente de una rama
+
+Asegúrese de que puede ver ambos extremos de la línea seleccionada. Mueva su extremo a un conector compatible en la segunda fuente. Verifique el inicio de la línea en otro indicador: su inicio debe permanecer en la fuente original. Para verificar la eliminación, seleccione una línea y elimínela, luego restablezca la conexión. Las intersecciones de líneas en el lienzo no crean un conector compartido.
+
+![Dos conexiones de una fuente a indicadores distintos](../../../../images/designer-independent-links.png)
+
 ## Contenido recomendado
 
 [Modelo de eventos](event_model.md)

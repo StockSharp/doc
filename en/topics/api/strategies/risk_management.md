@@ -89,7 +89,9 @@ new RiskOrderFreqRule
 
 ### RiskOrderVolumeRule -- order volume control
 
-Triggers when the volume of a single order is exceeded.
+Triggers when the volume of a single order equals the positive threshold `Volume` or exceeds it. When `Volume = 0`, the check is disabled.
+
+When `StopTrading` is active, the order that triggered the event is rejected before being sent to the broker. An example of checking at the boundary is provided in the [Terminal Guide](../../terminal/user_interface/risk_management.md).
 
 ### RiskOrderPriceRule -- order price control
 

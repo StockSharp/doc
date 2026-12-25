@@ -1,17 +1,44 @@
 ﻿# Cluster chart
 
-ClusterChart - is the special type of chart to display the volumes in the form of clusters with the bar charts. To use this type of the chart you need to set the special style [IChartCandleElement.DrawStyle](xref:StockSharp.Charting.IChartCandleElement.DrawStyle) \= [ChartCandleDrawStyles.ClusterProfile](xref:StockSharp.Charting.ChartCandleDrawStyles.ClusterProfile). This chart uses the information from the [PriceLevels](xref:StockSharp.Messages.CandleMessage.PriceLevels) property as source data.
+The `ClusterProfile` mode shows the volume profile within each candle. The wider the band, the higher the volume of trades at a given price level. By examining the positions of the widest bands across adjacent candles, one can track how the price of maximum volume has changed.
 
-![Gui ClasterChart](../../../../images/gui-cluster-chart.png)
+![Five-minute candle profiles with a blue outline around the highest-volume level](../../../../images/gui-cluster-chart.png)
 
-**Main properties**
+The blue outline marks the highest-volume price level in each candle. In the 14:15 column it surrounds the value 628. The [Box chart](box_chart.md) highlights the same level with a solid fill. Both views use the same data.
 
-- [ChartCandleElement.ClusterLineColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.ClusterLineColor) - the basic cluster line color. 
-- [ChartCandleElement.ClusterTextColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.ClusterTextColor) - the volumes values color on the chart. 
-- [ChartCandleElement.ClusterColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.ClusterColor) - the main bars color in the clusters histograms. 
-- [ChartCandleElement.ClusterMaxColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.ClusterMaxColor) - the maximum volume bar color in the clusters histograms. 
+## Switch to clusters in Avalonia
 
-An example of using this type of chart is in *Samples\/Common\/SampleChart*. 
+Choose the cluster view at the top of the left toolbar. In code, set `SelectedCandleStyle` after adding the candle series. The screenshot shows 12 candles so that the numbers are easy to read.
 
-> [!TIP]
-> To switch between the chart types, use the settings button (gear), located in the upper left corner of the chart.
+```cs
+using StockSharp.Charting;
+using StockSharp.Xaml.Charting.Controls;
+
+namespace Guide;
+
+public static class ClusterChartExample
+{
+    public static void Configure(ChartPanel panel)
+    {
+        panel.SelectedCandleStyle = ChartCandleDrawStyles.ClusterProfile;
+        panel.Chart.VisibleCandleCount = 12;
+    }
+}
+```
+
+To change just one of several series in the panel, set its `DrawStyle = ChartCandleDrawStyles.ClusterProfile`. Customize the appearance on the [IChartCandleElement](xref:StockSharp.Charting.IChartCandleElement).
+
+| Property | What changes |
+|---|---|
+| `ClusterLineColor` | Line color of the cluster boundary |
+| `ClusterTextColor` | Volume label color |
+| `ClusterColor` | Color of the neutral part of the profile |
+| `ClusterMaxColor` | Highlighting the level with maximum volume |
+
+## Check the input data
+
+Each candle needs [price levels](xref:StockSharp.Messages.CandleMessage.PriceLevels). Pass the candle message with its levels to the chart. Prices and total volume for the interval alone do not provide enough information to draw the bands.
+
+To see the distribution by direction, check `BuyVolume` and `SellVolume` at each level. If the source provides only the total volume, it is impossible to split it into buy and sell volumes.
+
+[How to request volume by levels](box_chart.md) · [How to add a candlestick series](candle_chart.md)

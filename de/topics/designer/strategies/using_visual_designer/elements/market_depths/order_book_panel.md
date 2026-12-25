@@ -12,7 +12,10 @@ Die Komponente [Orderbuch](../../../../user_interface/components/order_book.md) 
 - **Auftrag** - eine Order, deren Volumen in der Spalte *Eigenes Volumen* angezeigt werden soll.
 - **Auftragsfehler** - ein Fehler bei der Registrierung oder Stornierung einer Order, für den eine Animation angezeigt werden soll.
 
+## Warum ist die Tabelle leer?
+
+Prüfen Sie nacheinander das Ausgabe-[Orderbuch](order_book.md), die Verbindung zum Panel und die ausgewählte Quelle des grafischen Elements. Falls mehrere Strategien offen sind, stellen Sie sicher, dass die Tabelle dem richtigen Dokument zugeordnet ist. Nach Abschluss der Prüfung wechseln Sie auf die benachbarte Registerkarte und zurück. Der letzte erhaltene Screenshot sollte weiterhin sichtbar sein.
+
 ## Siehe auch
 
 [Gruppiertes Orderbuch](grouped_order_book.md)
-

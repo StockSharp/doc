@@ -4,6 +4,10 @@ The P\/L component is a chart of the Profit\/Loss (unrealized), Profit\/Loss (re
 
 ![Designer Schedule PU 00](../../../../images/designer-schedule-pu-00.png)
 
+## Last point on the chart
+
+Pause at the end of the calculation. When a position is closed, the unrealized portion should become zero. Compare the realized result and commission with [net profit](statistics.md). To check for drawdown, find the previous maximum and the subsequent minimum. The final value itself does not indicate the depth of drawdown.
+
 ## Recommended content
 
 [Live execution sample](../../live_execution/live_execution_sample.md)

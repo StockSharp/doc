@@ -1,5 +1,13 @@
 # Indikator erstellen
 
+## Berechnen Sie ein rutschendes Maximum in Python
+
+Unter **Indikatoren**, fügen Sie einen **Python**-Indikator hinzu. In diesem Beispiel speichert `RollingTop` die letzten drei Schlusskurse. Verwenden Sie das gleiche Fenster, um das Maximum zu bestimmen und die Bereitschaft zu überprüfen. In `Reset` werden die gespeicherten Preise gelöscht und der Zustand der Basisklasse zurückgesetzt.
+
+Bei den ersten drei Schließungen 305,22, 305,24 und 305,32 ergibt sich der Wert 305,32. Das Maximum kann sogar bei einem steigenden Kerzenabschnitt abnehmen, wenn der alte Höchstwert aus dem Fenster geraten ist. Ändern Sie die Länge auf 4, kompilieren Sie die Klasse unter dem gleichen Namen und wiederholen Sie den Test. Stellen Sie sicher, dass der erstmals erzeugte Punkt auf die vierte Kerze verschoben wurde.
+
+![Python-Methoden für Bereitschaftsprüfung und Zurücksetzen des Indikators](../../../../../images/designer-rolling-top.png)
+
 Das Erstellen eines eigenen Indikators in der [API](../../../../api.md) wird im Abschnitt [Benutzerdefinierter Indikator](../../../../api/indicators/custom_indicator.md) beschrieben. Solche Indikatoren sind vollständig mit **Designer** kompatibel.
 
 Um einen Indikator zu erstellen, wählen Sie im Panel **Schemata** den Ordner **Indikatoren** aus, klicken mit der rechten Maustaste und wählen im Kontextmenü **Hinzufügen**:
@@ -114,4 +122,3 @@ Der Parameter **Änderung**, der zuvor im Indikatorcode festgelegt wurde, wird i
 
 > [!WARNING]
 > Indikatoren aus Python-Code können nicht in Strategien verwendet werden, die in Python-Code erstellt wurden. Sie können nur in Strategien verwendet werden, die [aus Würfeln](../../using_visual_designer.md) erstellt wurden.
-

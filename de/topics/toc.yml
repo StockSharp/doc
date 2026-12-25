@@ -266,6 +266,8 @@
     - name: Programmiersprachen
       href: designer/strategies/using_code.md
       items:
+      - name: Code-Editor und Debugger
+        href: designer/strategies/using_code/editor.md
       - name: "C# verwenden"
         href: designer/strategies/using_code/csharp.md
         items:

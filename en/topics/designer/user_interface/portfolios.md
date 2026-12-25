@@ -10,6 +10,10 @@ The **Portfolios** panel is a table that shows the basic data on the portfolio, 
 
 A right-click on a row opens a menu with the **Edit**, **Close position**, **Reverse position**, **Withdraw** and **Hide zero balances** items; they are described on the Terminal [Portfolios](../../terminal/user_interface/portfolios.md) page.
 
+## Portfolio for backtest
+
+Create a portfolio named **Practice**, set its current value to 10,000, and select this portfolio in the strategy properties. Verify its name in the generated order. For comparison [commission rules](commissions.md), start each backtest with a single balance and without an open position.
+
 ## Recommended content
 
 [Strategy gallery](../strategy_gallery.md)

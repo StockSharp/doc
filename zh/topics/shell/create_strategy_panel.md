@@ -29,16 +29,57 @@
 public Control Build(object data)
 	=> data switch
 	{
-		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKind.Backtest, TemplateKind: StrategyTemplateKind.Sma } => new SmaTestingView(),
-		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKind.Realtime, TemplateKind: StrategyTemplateKind.Sma } => new SmaMonitoringView(),
-		...
-		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKind.Backtest } => new TestingView(),
-		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKind.Realtime } => new MonitoringView(),
+		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKinds.Backtest, TemplateKind: StrategyTemplateKinds.Sma } => new SmaTestingView(),
+		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKinds.Realtime, TemplateKind: StrategyTemplateKinds.Sma } => new SmaMonitoringView(),
+		// 在此处理其他模板类型。
+		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKinds.Backtest } => new TestingView(),
+		StrategyDraftViewModel { WorkspaceKind: StrategyWorkspaceKinds.Realtime } => new MonitoringView(),
 		_ => null,
 	};
 ```
 
 最后两行就是默认面板：没有添加任何对应关系的策略会使用这两个面板。
+
+## 自动更新计数器
+
+对于[突破策略](create_strategy.md)，在通用的`Backtest`之前添加一个单独的选项。验证两个模型属性，以确保该面板仅用于此模板的仿真。
+
+```cs
+StrategyDraftViewModel
+{
+    WorkspaceKind: StrategyWorkspaceKinds.Backtest,
+    TemplateTypeId: BuiltInStrategyTemplates.BreakoutTypeId,
+} => new BreakoutTestingView(),
+```
+
+在网格的第一行，将文本块连接到 `Name` 和 `Performance.Trades`。在第二行放置 `TestingView`。停止后，将计数与**交易数量**列进行比较。计算过程中更新可能在不同时间到达。点击常规SMA旁边的齿轮。参数上方没有额外行。返回策略并点击其旁边的齿轮。计数器再次显示该实例的结果。
+
+![Range Breakout 和 SMA 的独立结果](../../images/shell-breakout-repeat.png)
+
+通过 [DesktopDriver](../mcp/desktop_driver.md) 验证时，将 `AutomationProperties.AutomationId="LessonTrades"` 分配给一个文本块。使用 `ui_find` 查找该元素，在 `ui_snapshot` 的响应中读取 `state.text.value`。将其数值与 `ui_grid_rows` 中指定行的 `TradesCount` 进行比对，停止后即可验证。对于在启动前新创建的实例，该值为零。
+
+## 显示K线和移动平均线
+
+一个策略类可以实现 `IShellStrategyChartSource`。`PrepareChart` 方法接收来自 Shell 的图表。通过 `AddCandles()` 向一个K线区域添加K线，通过 `AddIndicator(average)` 添加平均值。
+
+在K线处理器中，将数据形成并以单次调用发送到图表中。使用K线和指标点相同的时间。
+
+```cs
+var value = average.Process(candle);
+var data = chart.CreateData();
+var group = data.Group(candle.OpenTime).Add(candles, candle);
+
+if (average.IsFormed)
+    group.Add(line, value);
+
+chart.Draw(data);
+```
+
+启动时，重置指标的状态。在 `ReleaseChart` 中，释放对元素和图表的引用。在示例中，移动平均线仅用于显示。在示例中，对 BTCUSDT 3 月历史数据以 15 分钟间隔进行分析，SMA(20) 的第一个值为 61,310.105。将前 20 个收盘价相加并除以 20。该点对应于 UTC 时间 04:45 3 月 1 日的 K线，其值在 K线收盘后才能确定。
+
+重启**同一实例**。在图例中应仍保留一个K线系列和一条线。两次计算均生成了2,879根K线、2,860个平均值和564次成交。交易执行验证确认了每次操作的时间、方向、价格和成交量均匹配。
+
+![同一区域内的K线和橙色 SMA 20](../../images/shell-custom-chart-00.png)
 
 ## 无需显示的内容
 

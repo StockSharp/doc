@@ -71,7 +71,19 @@ Zur Verarbeitung der aktuellen Position können Sie das fertige Schema verwenden
 
 ![Designer Algorithmische Erstellung von Würfeln 12](../../../../images/designer-algorithm-creation-of-elements-12.png)
 
+## Eine Position mit einem Signal schließen oder umkehren
+
+Beibehalten Sie die Signalquelle unverändert und führen Sie zwei Rücktests mit einer null Anfangsposition durch. Öffnen Sie eine lange Position von einem Einheit. Wenn das nächste umgekehrte Signal auftritt, vergleichen Sie die beiden Bedingungen des Blocks [Modifiziere Position](elements/positions/modify.md).
+
+| Bedingung | Verkaufsvolume | Neue Position |
+|---|---:|---:|
+| Schließen | 1 | 0 |
+| Umkehren | 2 | −1 |
+
+Beim Umkehrverlauf von +2 auf -2 beträgt der Verkaufsvolume 4. Um dies zu überprüfen, nehmen Sie die tatsächlich ausgeführte Position. Vor dem Wiedereintritt prüfen Sie [aktive Orders](elements/positions/current.md).
+
+![Bedingung für die Positionsänderung in den Ordereinstellungen](../../../../images/designer-exit-condition.png)
+
 ## Empfohlene Inhalte
 
 [Zusammengesetzte Elemente](composite_elements.md)
-

@@ -122,6 +122,15 @@ The user asks: "Start testing the strategy for January in Designer and check tha
 4. `designer_list_strategies` — the strategy state has changed.
 5. `designer_stop_backtest` with the same `strategyId`, if the testing needs to be interrupted.
 
+## Verify that a command ran
+
+After sending the command, request the status again. If the connection is lost, first find the previous operation by its identifier. Resending may create another task or order.
+
+- **Hydra.** In `hydra_list_sources` find the source by the identifier from `hydra_add_source`. Enable and start the source separately via `hydra_enable_source` and `hydra_start_source`. After `hydra_stop_source`, the source may remain enabled. Ensure that data of the selected type and interval appears in the storage.
+- **Designer.** In `designer_list_strategies` find an instance of type `Backtest`. If the names match, compare the identifiers. Pass the required period in UTC and verify whether the state of this specific strategy has changed. A short calculation may complete before a new request is issued. In this case, check the backtest results.
+- **Shell.** Set the period directly within the strategy. In `shell_start_backtest`, pass the `StrategyId` from `shell_list_strategies` and `null` for both dates. Compare a manually stopped backtest with a completed one. In both cases, the robot is no longer active. Verify the last processed candle and the trades table.
+- **Terminal.** To verify on the demo account, locate your test order in `terminal_list_orders`. Pass the transaction number to `terminal_cancel_order`. After cancellation, check the remaining volume and fills on the trading venue. In the example, the order is completed, the remaining volume equals the initial volume, and there are no trades. A single "Completed" status is not sufficient to exclude partial execution.
+
 ## See also
 
 [Connecting AI agents (MCP)](../mcp.md)

@@ -103,3 +103,10 @@ Durch die Implementierung von [IAnalyticsScript](xref:StockSharp.Algo.Analytics.
 
 ![Skript erstellen](../../../images/hydra-analytics-chart.png)
 
+## Vergleichen Sie Skriptversionen über verschiedene Sprachen
+
+Klicken Sie auf das **+** im **Analytik**-Panel. Im Fenster zur Skripterstellung wählen Sie die Registerkarte „Sprache“ und das gleiche Vorlagendokument aus. Im Beispiel **Intraday-Volumen** sind die Optionen in C#, F# und Python verfügbar.
+
+![Sprache und Vorlage für ein Analyseskript](../../../images/hydra-script-languages.png)
+
+Wählen Sie für alle Varianten dasselbe Instrument, Intervall, denselben Zeitraum und dasselbe Speicherlaufwerk. Prüfen Sie die aktive Registerkarte, da die drei Instanzen gleich heißen können. Vergleichen Sie die Ergebnisse zunächst nach Zeit und sortieren Sie dann nach Volumen. Addieren Sie für eine volle Stunde die Volumina von zwölf Fünf-Minuten-Kerzen. Startet nur die Python-Variante nicht, prüfen Sie die Python-Umgebung und die Verfügbarkeit der referenzierten Assemblys.

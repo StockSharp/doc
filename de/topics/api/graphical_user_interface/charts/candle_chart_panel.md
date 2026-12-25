@@ -1,59 +1,21 @@
-# Kerzendiagramm-Panel
+# Chartleiste
 
-[ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel) ist eine erweiterte Komponente zum Erstellen von Börsendiagrammen. Sie verfügt über eine Symbolleiste und zusätzliche Funktionen. Die Diagrammerstellung mit [ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel) unterscheidet sich nicht wesentlich von der Arbeit mit [Chart](candle_chart.md).
+`StockSharp.Xaml.Charting.Controls.ChartPanel`
 
-Die folgenden Abbildungen zeigen das Aussehen der Komponente sowie die Funktionen der Schaltflächen in der Symbolleiste.
+In Avalonia befindet sich die Werkzeugleiste links vom Chart. Bei geringer Fensterhöhe scrollen Sie mit dem Mausrad über der Leiste. Die unterste Schaltfläche zeigt den gesamten geladenen Zeitraum an.
 
-![Kerzendiagramm-Panel Bildschirmfoto 1](../../../../images/gui-chart-panel.png)
+![Chartleiste](../../../../images/gui-chart-panel.png)
 
-1 - Horizontale Linie;
+## Werkzeugleiste und Zeichenwerkzeuge
 
-2 - Vertikale Linie;
+Wählen Sie oben die Kursdarstellung und das Kerzenintervall. **ƒx** öffnet das Menü zum Hinzufügen von Chartelementen. Das Symbol mit zwei Bereichen und einem Plus fügt unter dem Chart einen Bereich hinzu, etwa für einen Indikator.
 
-3 - Hinweis;
+In der Mitte finden Sie Trendlinie, Fibonacci-Retracement, Stift und Textmarker. Das Symbol mit den geometrischen Formen unter dem Marker öffnet die weiteren Zeichenwerkzeuge.
 
-4 - Trendlinie;
+![Vier Punkte des ABCD-Musters mit aktivem Radierer links](../../../../images/gui-chart-panel-tools.png)
 
-5 - Bereich;
+Unter **…** am unteren Rand können Sie Legende und Fadenkreuz einblenden, die Skalierung ändern und das Bild kopieren oder als PNG speichern. Die Handelsfunktionen hängen von der Anwendung ab.
 
-6 - Dies ist ein Text.
+Klicken Sie mit der rechten Maustaste auf die Leiste, um einzelne Schaltflächen aus- oder einzublenden. Die Auswahl wird im Chart gespeichert.
 
-**Funktionen der Symbolleiste**
-
-![Kerzendiagramm-Panel Bildschirmfoto 2](../../../../images/gui-chart-panel-tools.png)
-
-1 - Panel hinzufügen;
-
-2 - Autoscrolling aktivieren;
-
-3 - Autoskalierung aktivieren;
-
-4 - Legende aktivieren;
-
-5 - Vorschaubereich aktivieren;
-
-6 - Fadenkreuz aktivieren;
-
-7 - Hinweis für Balken aktivieren;
-
-8 - Werte auf der Achse anzeigen;
-
-9 - Trendlinie zeichnen;
-
-10 - Zeiger zeichnen;
-
-11 - Vertikale Linie zeichnen;
-
-12 - Horizontale Linie zeichnen;
-
-13 - Bereich auswählen;
-
-14 - Textbeschriftung;
-
-15 - FPS-Statistik anzeigen;
-
-16 - Orders registrieren;
-
-17 - Daten speichern;
-
-18 - Veröffentlichen;
+[Kerzendiagramm](candle_chart.md) · [Annotationen](annotations.md) · [Kursbewegungen in Terminal markieren](../../../terminal/user_interface/components/chart.md)

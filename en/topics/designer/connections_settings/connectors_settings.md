@@ -1,5 +1,7 @@
 # Connectors settings
 
+First, determine the required mode. In [general connection settings](../connections_settings.md), verify support for market data and transactions. For a learning connection, select the demonstration environment in the adapter settings, if available. For a specific provider, check the section on account requirements and possible need for an external terminal, as indicated in the list.
+
 Some connectors require pre-configuration. Below are links to pages with their settings.
 
 ## Stock, Futures and Options

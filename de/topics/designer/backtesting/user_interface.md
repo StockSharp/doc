@@ -1,5 +1,7 @@
 # Benutzeroberfläche
 
+Geben Sie die Speicherung, die Formatierung, das Instrument mit Handelsplatz sowie beide Grenzen des Zeitraums an. Für lokale Tests deaktivieren Sie die Cloud-Berechnung. Öffnen Sie den **Emulator** und protokollieren Sie die Ausführungsbedingungen von Orders. Nach dem Start vergleichen Sie [Aufträge](../user_interface/components/orders.md) und [Ausführungen](../user_interface/components/trades.md). Die Zeit der Befehlsübermittlung im Diagramm kann von der Registrierungszeit abweichen aufgrund eines [Verzögerungszeitraums](../user_interface/components/backtesting_settings.md).
+
 Um den Test auf historischen Daten auszuführen, wählen Sie eine Strategie aus, deren Schema auf der Historie getestet werden soll. Die Strategie wird im Panel [Schemata](../user_interface/schemas.md) im Strategieordner durch Doppelklick auf die gewünschte Strategie ausgewählt. Wenn Sie eine Strategie für den Arbeitsbereich auswählen, erscheint ein neuer Tab mit der Strategie. Beim Wechsel in diesen Tab wird im Menüband automatisch der Tab **Backtest** geöffnet.
 
 ![Designer Rücktest-Oberfläche 00](../../../images/designer-interface-backtesting-00.png)
@@ -26,4 +28,3 @@ Der ausgewählte Strategietab enthält standardmäßig die folgenden Panels:
 ## Empfohlene Inhalte
 
 [Rücktest-Einstellungen](../user_interface/components/backtesting_settings.md)
-

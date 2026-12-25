@@ -35,6 +35,10 @@
 - **Preisverschiebung** - Preisverschiebung vom letzten Trade, die Grenzen der maximalen und minimalen Preise für die nächste Sitzung bestimmt.
 - **Zusätzliches Volumen hinzufügen** - Zusätzliches Volumen zur Order im Orderbuch hinzufügen, wenn Orders mit großem Volumen registriert werden.
 
+## Prüfen Sie die Handelszeit
+
+Suchen Sie den **Zustand der Handelssitzung** in den erweiterten Einstellungen. Verwenden Sie eine Aufzeichnung, die einen Wechsel des Sitzungszustands enthält. Vergleichen Sie die Bearbeitung von Orders während einer Handelspause im Fall, dass der Status-Check aktiviert und deaktiviert ist. Wiederholen Sie dies, wenn Handel wieder erlaubt ist. Halten Sie die Menge, den Preis, die Latenz und die [Matching Regel](../user_interface/components/backtesting_settings.md) konstant. Stellen Sie sicher, dass die Aufzeichnung eine Nachricht zum Handelsstatus enthält.
+
 ## Empfohlene Inhalte
 
 [Chart](../user_interface/components/chart.md)

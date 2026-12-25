@@ -6,6 +6,14 @@ Al hacer clic en el botón **Descargar instrumentos** ![Descargar instrumentos](
 
 Al hacer clic en el botón **Añadir conexión**, se abre la ventana [Configuración de conexiones](../connections_settings.md).
 
+## Verifique que los detalles del instrumento hayan sido guardados
+
+En **Datos del mercado**, seleccione la conexión y establezca el código del instrumento, por ejemplo `BTCUSDT`. Verifique el diagrama y el centro de negociación. Para un par de spot en el ejemplo, se utiliza `BTCUSDT@BNB`. Guarde el instrumento encontrado y registre el paso de precio, paso y volumen mínimo.
+
+Desconecte la fuente de datos, reinicie la aplicación desactivando la conexión automática y busque el ID completo del instrumento en la lista local. Una segunda búsqueda puede no devolver nuevos elementos si el instrumento ya está en la lista.
+
+![Instrumentos encontrados mediante la conexión](../../../images/designer-lookup-result.png)
+
 ## Véase también
 
 [Crear instrumento](create_instrument.md)

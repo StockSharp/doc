@@ -21,3 +21,10 @@ Um die **Genetisch**-Optimierung zu aktivieren, müssen Sie:
 > [!TIP]
 > Optimierung über Genetik ist nicht deterministisch. Daher ist es anders als bei der [Brute-Force-Suche](brute_force.md) unmöglich, die genaue Anzahl der Iterationen und damit die erforderliche Gesamtzeit zu bestimmen.
 
+## Vergleich mit der umfassenden Suche
+
+Für die gleichen neun Paare wird eine Bewertung als Nettoertrag nach Abzug des absoluten maximalen Drawdowns zugewiesen. Für das Paar 10 und 30 ergibt sich ein Ergebnis von 0,16 mit einem Drawdown von 0,25, was eine Bewertung von −0,09 ergibt. Bei der Vergleich von zwei Rücktests werden beide Koordinaten des Paares berücksichtigt.
+
+Die Suche prüft eine Teilmenge der Kombinationen. Die Kombination 15 und 30 kam in beiden Übungsläufen nicht vor, obwohl sie bei der [vollständigen Suche](brute_force.md) den höchsten Nettogewinn erzielte. Prüfen Sie bei einem kleinen Raster alle Kombinationen. Reservieren Sie einen eigenen Zeitraum für den Test mit anderen Daten.
+
+![Einstellungen der genetischen Suche und Bewertungsformel](../../../images/designer-genetic-score.png)

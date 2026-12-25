@@ -19,6 +19,12 @@ Este bloco é usado para gerar um valor aleatório.
 
 ![Designer aleatório 01](../../../../../../images/designer-random-01.png)
 
+## Teste ambas as ramificações com entradas determinísticas
+
+Conecte a saída à comparação `> 2`. Defina ambas as fronteiras para 2. Verifique o resultado falso. Em seguida, defina o intervalo de 3 a 4 para verificar a ramificação verdadeira. Apenas depois disso, amplie o intervalo em ambas as laterais do limiar. Os resultados de cada execução podem variar. Para verificação de rentabilidade, utilize dados de entrada reprodutíveis.
+
+![Limites inferior e superior do gerador de números aleatórios](../../../../../../images/designer-random-bounds.png)
+
 ## Ver também
 
 [Estratégia de P&L](pnl_strategy.md)

@@ -1,5 +1,7 @@
 # Components
 
+The program window and strategy document have their own panels. For example, the **Logs** panel on the **Common** tab displays application messages, while the **Trades** panel on the **Backtest** tab relates to the selected strategy. Before moving a panel, check the header of its group. For information on how to fix it to a desired edge, see [Work Area](workspace.md).
+
 During testing or trading, there arises a need to fully control the process. For complete control and analysis, [Designer](../../designer.md) includes graphical components that can be added by selecting them in the **Ribbon** under the **Components** group:
 
 ![Designer Components](../../../images/designer-components.png)

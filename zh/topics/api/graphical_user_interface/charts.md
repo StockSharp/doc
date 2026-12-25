@@ -1,71 +1,64 @@
 # 图表
 
-[S#](../../api.md) 提供了便于绘制图表的组件。这些组件集合在命名空间 [StockSharp.Xaml.Charting](xref:StockSharp.Xaml.Charting) 中。
+使用 `StockSharp.Xaml.Charting.Controls.ChartPanel` 在 Avalonia 桌面应用程序中显示 K线、指标和绘图工具。该面板结合了一个图表和左侧的垂直工具栏。通过 [IChart](xref:StockSharp.Charting.IChart) 接口在代码中操作图表区域和系列。
 
-图形库的关键概念是 *图表* 的概念。*图表* 是用于构建图表的其他元素的容器。在 [S#](../../api.md) 中有几种类型的 *图表*：
+![上方为 AAPL 五分钟 K 线和 SMA 20，下方为成交量](../../../images/gui-chart-elements.png)
 
-- [图表](xref:StockSharp.Xaml.Charting.Chart) - 一个用于显示股票图表的图形组件。
-- [ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel) - 一个用于显示股票图表的高级图形组件。
-- [EquityCurveChart](xref:StockSharp.Xaml.Charting.EquityCurveChart) - 一个用于显示权益曲线的图形组件。
-- [箱形图](charts/box_chart.md) - 一种将数量表示为数字网格的图表。
-- [簇状图](charts/cluster_chart.md) - 一种以集群和直方图显示数量的图表。
-- [OptionPositionChart](xref:StockSharp.Xaml.Charting.OptionPositionChart) - 一个图形组件，显示相对于标的资产的期权持仓和“希腊字母”。参见[持仓图表](options/position_chart.md)。
+截图显示了两个图表区域中的三个系列。价格和移动平均线共享一个坐标轴，而成交量使用不同的单位，因此拥有独立的区域和垂直坐标轴。拖动区域之间的分隔线以调整它们的大小。使用图例中的复选框来显示或隐藏某个系列。
 
-此外，[S#](../../api.md) 包含两种用于成交量分析的图表类型：[箱形图](charts/box_chart.md)和[簇状图](charts/cluster_chart.md)。
+## 选择显示方式
 
-下图显示了图形组件的主要元素。
+| 任务 | 使用什么 |
+|---|---|
+| 显示区间内的开盘价、最高价、最低价和收盘价 | [K线图](charts/candle_chart.md) |
+| 在图表上叠加指标、添加区域或更改价格显示方式 | [图表面板](charts/candle_chart_panel.md) |
+| 高亮一个范围或绘制趋势线 | [注释](charts/annotations.md) |
+| 读取K线每个价格水平的成交量 | [箱线图](charts/box_chart.md) |
+| 比较相邻K线中价格水平上的成交量分布情况 | [簇状图](charts/cluster_chart.md) |
+| 跟踪策略随时间的表现 | [收益曲线](charts/equity_curve_chart.md) |
+| 比较期权头寸在不同标的物价格下的价值 | [头寸图表](options/position_chart.md) |
 
-![图表 截图](../../../images/gui-chart-elements.png)
+## 图表区域和数据序列
 
-## 图形组件元素
+一个[IChartArea](xref:StockSharp.Charting.IChartArea)定义了图表的区域及其坐标轴。一个[IChartElement](xref:StockSharp.Charting.IChartElement)决定了如何显示一个系列。调用`CreateArea`创建区域，`AddArea`将其添加到图表中，`AddElement`用于附加每个元素。
 
-## 图表
+要显示在现有价格区域下方的成交量，请为这两个区域赋予相同的 `GroupId`。使用带有 `Histogram` 风格的线元素来表示成交量。
 
-[IChart](xref:StockSharp.Charting.IChart) 是所有类型图表的基本接口。它包含用于添加和删除“子”元素的方法、自定义组件外观和绘制方法的属性，以及绘制图表本身的方法。一个*图表*可以包含多个用于绘图的区域 ([IChartArea](xref:StockSharp.Charting.IChartArea))（见图）。[Chart](xref:StockSharp.Xaml.Charting.Chart) 还包括一个*预览*区域（见图）。在该区域中，您可以使用滑块选择图表查看区域。此外，您可以通过拖动 [IChartArea](xref:StockSharp.Charting.IChartArea)、X 轴及鼠标滚轮来滚动和缩放图表。
+```cs
+using Ecng.Drawing;
+using StockSharp.Charting;
 
-**[IChart](xref:StockSharp.Charting.IChart) 的主要属性和方法**
+namespace Guide;
 
-- [IChart.Areas](xref:StockSharp.Charting.IChart.Areas) - [IChartArea](xref:StockSharp.Charting.IChartArea) 区域列表。
-- [IThemeableChart.ChartTheme](xref:StockSharp.Charting.IThemeableChart.ChartTheme) - 组件的主题。
-- [IChart.IndicatorTypes](xref:StockSharp.Charting.IChart.IndicatorTypes) - 可以在图表上显示的指标列表。
-- [IChart.CrossHair](xref:StockSharp.Charting.IChart.CrossHair) - 启用/禁用十字线显示。
-- [IChart.CrossHairAxisLabels](xref:StockSharp.Charting.IChart.CrossHairAxisLabels) - 启用/禁用在十字线处显示坐标轴标签。
-- [IChart.IsAutoRange](xref:StockSharp.Charting.IChart.IsAutoRange) - 启用/禁用自动 X 轴缩放。
-- [IChart.IsAutoScroll](xref:StockSharp.Charting.IChart.IsAutoScroll) - 在X轴上启用/禁用自动滚动。
-- [IChart.ShowLegend](xref:StockSharp.Charting.IChart.ShowLegend) - 启用/禁用图例的显示。
-- [IChart.ShowOverview](xref:StockSharp.Charting.IChart.ShowOverview) - 启用/禁用*概览*预览区域的显示。
-- [IChart.AddArea](xref:StockSharp.Charting.IChart.AddArea(StockSharp.Charting.IChartArea)) - 添加一个 [IChartArea](xref:StockSharp.Charting.IChartArea)。
-- [IChart.AddElement](xref:StockSharp.Charting.IChart.AddElement(StockSharp.Charting.IChartArea, StockSharp.Charting.IChartElement)) - 添加一个数据序列元素。具有多个重载。
-- [IChart.Reset](xref:StockSharp.Charting.IChart.Reset(System.Collections.Generic.IEnumerable{StockSharp.Charting.IChartElement})) - “重置”先前绘制的值。
-- [IChart.Draw](xref:StockSharp.Charting.IThemeableChart.Draw(StockSharp.Charting.IChartDrawData)) - 在图表上绘制一个数值。
-- [IChart.OrderCreationMode](xref:StockSharp.Charting.IChart.OrderCreationMode) - 订单创建模式，启用后允许从图表创建订单。默认关闭。
+public static class VolumeSeries
+{
+    public static IChartLineElement Add(IChart chart, IChartArea priceArea)
+    {
+        priceArea.GroupId = "instrument";
+        priceArea.Height = 3;
 
-## 图表区域
+        var area = chart.CreateArea();
+        area.GroupId = priceArea.GroupId;
+        area.Height = 1;
+        area.Title = "量";
+        chart.AddArea(area);
 
-[IChartArea](xref:StockSharp.Charting.IChartArea) - 一个绘制图表的区域，作为 [IChartElement](xref:StockSharp.Charting.IChartElement)（指标、K线等）在图表上渲染的容器，以及图表坐标轴 ([IChartAxis](xref:StockSharp.Charting.IChartAxis))。
+        var volume = chart.CreateLineElement();
+        volume.FullTitle = "量";
+        volume.Style = DrawStyles.Histogram;
+        chart.AddElement(area, volume);
+        return volume;
+    }
+}
+```
 
-**[IChartArea](xref:StockSharp.Charting.IChartArea) 的关键属性**
+区域和元素只需创建一次。每收到一根 K线，就通过 `chart.CreateData()` 创建一个批次。在同一组 `data.Group(candle.OpenTime)` 中加入 K线及 `volume` 元素的值 `(double)candle.TotalVolume`。将批次传给 `chart.Draw(data)`。绘制历史数据时可在一个批次中包含多个组，这样价格与成交量柱就会对齐到同一时间点。
 
-- [IChartArea.Elements](xref:StockSharp.Charting.IChartArea.Elements) - [IChartElement](xref:StockSharp.Charting.IChartElement) 列表。
-- [IChartArea.XAxises](xref:StockSharp.Charting.IChartArea.XAxises) - 水平轴列表。
-- [IChartArea.YAxises](xref:StockSharp.Charting.IChartArea.YAxises) - 垂直轴列表。
+## 调整显示设置
 
-## 图表元素
+- `ShowLegend` 控制图例。`CrossHair` 启用十字线，`CrossHairAxisLabels` 显示其在坐标轴上的坐标。
+- `IsAutoScroll` 会随着新数据的到达自动滚动窗口。`IsAutoRange` 控制时间轴上的自动范围选择。若想查看已加载的历史数据，可以禁用自动滚动。
+- `ShowOverview` 显示概览条。在截图中它是关闭的。
+- `Reset` 接收一个需要清除数据的元素集合。在切换交易品种时，清除相关的系列数据，并重置计算指标的状态。
 
-图表上显示的所有元素都必须实现 [IChartElement](xref:StockSharp.Charting.IChartElement) 接口。在 [S#](../../api.md) 中，以下类实现了该接口：
-
-- [ChartCandleElement](xref:StockSharp.Xaml.Charting.ChartCandleElement) - 用于显示K线的元素。
-- [ChartIndicatorElement](xref:StockSharp.Xaml.Charting.ChartIndicatorElement) - 一个用于显示指示器的元素。
-- [ChartOrderElement](xref:StockSharp.Xaml.Charting.ChartOrderElement) - 一个用于显示订单的元素。
-- [ChartTradeElement](xref:StockSharp.Xaml.Charting.ChartTradeElement) - 一个用于显示交易的元素。
-
-视觉元素的类具有多个用于调整图表外观的属性。您可以调整元素的颜色、线条粗细和样式。例如，使用属性 [IChartCandleElement.DrawStyle](xref:StockSharp.Charting.IChartCandleElement.DrawStyle)，您可以更改K线的外观（K线或条形）。使用属性 [ChartIndicatorElement.DrawStyle](xref:StockSharp.Xaml.Charting.ChartIndicatorElement.DrawStyle)，您可以设置指标线的样式。要将指标显示为柱状图，请使用值 [DrawStyles.Histogram](xref:Ecng.Drawing.DrawStyles.Histogram)。属性 [ChartCandleElement.ShowAxisMarker](xref:StockSharp.Xaml.Charting.ChartCandleElement.ShowAxisMarker) 和 [ChartIndicatorElement.ShowAxisMarker](xref:StockSharp.Xaml.Charting.ChartIndicatorElement.ShowAxisMarker) 允许开/关图表坐标轴上的标记显示（见图）。
-
-## 另请参阅
-
-- [JavaScript 图表](../javascript_ui/charts.md)
-- [K线](charts/candle_chart.md)
-- [图表面板](charts/candle_chart_panel.md)
-- [权益曲线图](charts/equity_curve_chart.md)
-- [箱形图](charts/box_chart.md)
-- [集群](charts/cluster_chart.md)
+参见 `Samples/Avalonia/ChartingSample.Avalonia/TradingChartScenario.cs`，了解如何配置坐标轴、指标、委托和交易。WPF 提供了 [Chart](xref:StockSharp.Xaml.Charting.Chart) 和 [ChartPanel](xref:StockSharp.Xaml.Charting.ChartPanel)。对于 Web 应用程序，请参见 [JavaScript 图表](../javascript_ui/charts.md)。

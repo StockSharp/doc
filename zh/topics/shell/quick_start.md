@@ -1,22 +1,27 @@
 # 快速入门
 
-[Shell](../shell.md) 是 [C\#](https://en.wikipedia.org/wiki/C_Sharp_(programming_language)) 源代码，可以在 Visual Studio、Rider 或任何其他开发环境中打开，并像普通应用程序一样运行：
-
-```
-dotnet run --project Shell.Avalonia/Shell.Avalonia/Shell.Avalonia.csproj
-```
-
-无需预先配置：项目可以直接运行，并立即使用自带的策略工作。
+启动已安装的应用程序或[从源代码构建 Shell](installing_shell.md)。首次回测时，本地历史数据和分布中的策略已足够。
 
 ## 主窗口
 
-启动后会打开类似以下内容的窗口：
+在窗口顶部，可在 [常规](user_interface/common.md)、[实时](user_interface/real_time.md) 和 [模拟](user_interface/emulation.md) 之间切换标签页。在底部，打开 [日志](user_interface/log.md) 查看策略消息。
 
-![Shell 快速入门 01](../../images/shell-quick-start-01.png)
-
-左侧是工作区列表，应用程序在这些工作区之间切换。顶部是命令栏：连接设置按钮、**连接** 按钮以及保存当前面板布局的按钮。底部是显示当前连接状态的状态栏。
+![策略列表、所选实例设置和结果面板](../../images/shell-run-workspace.png)
 
 Shell 写入的所有内容（连接设置、窗口布局、策略列表、导入的 Designer 方案以及本地行情存储）都保存在可执行文件旁边的 `Data` 文件夹中。
+
+## 在历史数据上运行策略
+
+1. 打开 **模拟**，点击顶部面板上的绿色 **+**。
+2. 选择 **SMA 策略** 并单击 **OK**。每次选择都会添加一个独立的实例。
+
+![选中 C# 和 Strategy.cs 的 Shell 模板](../../images/shell-code-templates.png)
+
+3. 在新的策略行中点击齿轮图标。在**设置**面板中，打开**参数**。检查交易品种、`backtest`组合、成交量、K线间隔和移动平均周期。
+4. 在**历史**选项卡中，指定保存数据的时间段、文件夹和格式。返回策略线并点击左侧的绿色三角形。
+5. 等待计算完成。在右侧打开 **我的成交**，并验证图表上的标签与第一次操作是否一致。如果列表为空，请检查 [历史数据可用性](user_interface/emulation.md)。
+
+要测试自己的逻辑，[选择一个代码模板并开始调试](create_strategy.md)。
 
 ## 连接
 
@@ -32,23 +37,7 @@ Shell 写入的所有内容（连接设置、窗口布局、策略列表、导�
 
 打开[实盘](user_interface/real_time.md)选项卡。
 
-![Shell 快速入门 03](../../images/shell-quick-start-03.png)
-
-单击 **添加**，然后在打开的窗口中选择策略。
-
-![Shell 选择策略](../../images/shell-add-strategy-00.png)
-
-策略会显示在 **策略** 表格中，其参数显示在左侧的 **策略** 面板中。填写 **交易品种**、**组合**、数量以及策略本身的参数，然后单击 **开始**。
-
-在建立连接之前，该区域中的添加和启动按钮不可用，表格下方的提示会说明这一点。
-
-## 历史数据上的策略
-
-在[模拟](user_interface/emulation.md)选项卡上执行同样的操作，策略将在历史数据上运行，而不是用于交易。
-
-![Shell 快速入门 05](../../images/shell-quick-start-05.png)
-
-这不需要连接：每次运行都通过自己的模拟连接器从磁盘读取历史数据。
+首次运行时，请使用演示账户。通过 **+** 添加策略，选择该连接对应的交易品种和组合。检查已打开的委托和持仓情况。仅运行所需的代码行。关闭流程及账户对账在 [实时](user_interface/real_time.md) 部分中有说明。
 
 ## 推荐内容
 

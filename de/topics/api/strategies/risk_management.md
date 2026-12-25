@@ -89,7 +89,9 @@ new RiskOrderFreqRule
 
 ### RiskOrderVolumeRule -- Kontrolle des Ordervolumens
 
-Wird ausgelöst, wenn das Volumen einer einzelnen Order überschritten wird.
+Aktiviert sich, wenn das Volumen einer einzelnen Order dem positiven Schwellwert `Volume` entspricht oder diesen überschreitet. Wenn `Volume = 0`, wird die Prüfung deaktiviert.
+
+Wenn `StopTrading` aktiv ist, wird die Order, die das Ereignis ausgelöst hat, vor dem Versenden an den Broker abgelehnt. Ein Beispiel für eine Prüfung an der Grenze wird im [Terminal-Handbuch](../../terminal/user_interface/risk_management.md) bereitgestellt.
 
 ### RiskOrderPriceRule -- Kontrolle des Orderpreises
 
@@ -197,4 +199,3 @@ public class RiskAwareStrategy : Strategy
 ```
 
 In diesem Beispiel werden Risikomanagementregeln beim Start der Strategie gesetzt. Wenn ein Verlust von 10000 erreicht wird, werden Positionen automatisch geschlossen. Wenn die Positionsgröße 500 Kontrakte überschreitet, wird der Handel blockiert. Wenn Orders zu häufig platziert werden, werden aktive Orders storniert. Alle diese Prüfungen werden automatisch ausgeführt, ohne zusätzlichen Code in der Methode `ProcessCandle`.
-

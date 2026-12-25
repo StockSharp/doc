@@ -1,19 +1,13 @@
 # Galería de estrategias
 
-La **Galería de estrategias** ofrece la posibilidad de descargar estrategias de negociación listas para usar en su ordenador. Puede abrir la **Galería de estrategias** haciendo clic en el botón **Galería de estrategias** de la pestaña **Común**.
+Abra **Común → Galería de Estrategias**. Si es necesario iniciar sesión, inicie sesión en StockSharp.com y haga clic en **Actualizar**. Un mensaje de inicio de sesión difiere de un resultado en blanco tras filtrar.
 
-Las tarjetas de estrategias aparecen a medida que el catálogo se lee desde el sitio web y, mientras dura la lectura, el panel muestra el texto **Cargando estrategias desde la galería...**. Si no se pudo leer el catálogo, el panel muestra la causa y el botón **Actualizar**, que repite la carga.
+1. Seleccione el grupo requerido. Las estrategias, elementos personalizados y indicadores se cargan de forma separada.
+2. Establezca parte del formato de nombre y contenido. El estado de filtrado se aplica a las tarjetas ya cargadas en la página actual. Vaya a la siguiente página si el registro requerido no se encuentra entre los primeros 50.
+3. Para quitar las restricciones, haga clic en **Limpiar filtro**. Para recargar, use **Actualizar**.
 
-Para descargar una estrategia a su ordenador, debe:
+![Galería de estrategias y filtros de formato](../../images/designer-gallery-filters.png)
 
-- seleccionar la estrategia de interés y hacer clic en el botón Descargar:
+Abra la tarjeta, verifique el autor, la versión y las dependencias. Instale solo materiales verificados. Cuando se agregue una estrategia con el mismo nombre, guarde la nueva bajo un nombre diferente si desea conservar la original. Busque el resultado en [el árbol de diagramas](user_interface/schemas.md) y comience con un ensayo histórico local.
 
-  ![Designer Galería de estrategias 00](../../images/designer-gallery-of-strategies-00.png)
-
-- la estrategia se añadirá al árbol de estrategias en la sección **Backtest**:
-
-  ![Designer Galería de estrategias 01](../../images/designer-gallery-of-strategies-01.png)
-
-## Véase también
-
-[Publicar su estrategia](strategy_gallery/publish_own_strategy.md)
+Véase también [Publicación de su estrategia](strategy_gallery/publish_own_strategy.md).

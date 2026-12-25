@@ -1,20 +1,43 @@
 # Box-график
 
-BoxChart \- специальный тип графика, предназначенный для отображения объемов в виде сетки цифр. Для использования этого типа графика необходимо задать специальный стиль [ChartCandleElement.DrawStyle](xref:StockSharp.Xaml.Charting.ChartCandleElement.DrawStyle) \= [ChartCandleDrawStyles.BoxVolume](xref:StockSharp.Charting.ChartCandleDrawStyles.BoxVolume) В качестве исходных данных этот график использует информацию из свойства [PriceLevels](xref:StockSharp.Messages.CandleMessage.PriceLevels). 
+В режиме `BoxVolume` вместо тела свечи видна вертикальная колонка ячеек. Каждая ячейка соответствует ценовому уровню внутри интервала. Число показывает объём сделок по этой цене. В отличие от обычной гистограммы объёма под графиком, здесь видно, на каких ценах прошли сделки.
 
-![Снимок экрана: Box-график](../../../../images/gui-box-chart.png)
+![Объёмы по ценам внутри пятиминутных свечей и выделенные синим максимумы](../../../../images/gui-box-chart.png)
 
-**Основные свойства**
+На снимке у свечи на отметке 14:15 синим выделен уровень с объёмом 628. Это максимум внутри этой свечи. Слева от колонок показано распределение объёма по ценам сразу для нескольких свечей.
 
-- [ChartCandleElement.Timeframe2Multiplier](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2Multiplier) \- множитель, который применяется к основному таймфрейму, заданному в конструкторе, чтобы получить второй таймфрейм. Отображаемые свечи объединяются в группы размером, соответствующим второму таймфрейму. Группы рисуются на графике сеткой и рамкой соответствующих цветов. 
-- [ChartCandleElement.Timeframe3Multiplier](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe3Multiplier) \- аналогично [ChartCandleElement.Timeframe2Multiplier](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2Multiplier), но для третьего таймфрейма. На графике 3\-й таймфрейм рисуется сеткой соответствующего цвета. 
-- [ChartCandleElement.FontColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.FontColor) \- цвет цифр объемов на графике. 
-- [ChartCandleElement.MaxVolumeColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.MaxVolumeColor) \- цвет цифр объемов на графике для максимального объема в данной свече. 
-- [ChartCandleElement.Timeframe2Color](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2Color) \- цвет сетки 2\-го таймфрейма. 
-- [ChartCandleElement.Timeframe2FrameColor](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe2FrameColor) \- цвет рамки 2-го таймфрейма. 
-- [ChartCandleElement.Timeframe3Color](xref:StockSharp.Xaml.Charting.ChartCandleElement.Timeframe3Color) \- цвет сетки 3-го таймфрейма. 
+## Как включить режим в Avalonia
 
-Пример использования этого типа графика расположен в Samples\/Common\/SampleChart. 
+В верхней части левой панели откройте список видов цены и выберите Box-график. В коде сначала добавьте свечную серию, затем установите `ChartPanel.SelectedCandleStyle`. Это свойство меняет вид всех свечных серий панели. Для отдельной серии используйте `IChartCandleElement.DrawStyle`.
 
-> [!TIP]
-> Для переключения между типами графиков используйте кнопку настроек (шестерёнка), расположенную в левом верхнем углу графика.
+```cs
+using StockSharp.Charting;
+using StockSharp.Xaml.Charting.Controls;
+
+namespace Guide;
+
+public static class BoxChartExample
+{
+    public static void Configure(ChartPanel panel, IChartCandleElement candles)
+    {
+        panel.SelectedCandleStyle = ChartCandleDrawStyles.BoxVolume;
+        panel.Chart.VisibleCandleCount = 12;
+        candles.ShowHorizontalVolumes = true;
+        candles.LocalHorizontalVolumes = true;
+    }
+}
+```
+
+Настройки `FontColor` и `MaxVolumeColor` задают цвет подписей и выделения максимума. `Timeframe2Multiplier` и `Timeframe3Multiplier` задают размер групп относительно исходного интервала. Например, для пятиминутных свечей множитель `3` соответствует группе в 15 минут. Цвета групп задаются через `Timeframe2Color`, `Timeframe2FrameColor` и `Timeframe3Color`.
+
+При включённом `ShowHorizontalVolumes` свойство `LocalHorizontalVolumes` ограничивает расчёт бокового профиля видимыми свечами. Если его выключить, для профиля используются все загруженные свечи.
+
+## Какие данные нужны
+
+График читает [CandleMessage.PriceLevels](xref:StockSharp.Messages.CandleMessage.PriceLevels). У каждого уровня есть цена `Price`, общий объём `TotalVolume` и объёмы покупок и продаж `BuyVolume` и `SellVolume`. Например, если на сделки по инициативе покупателей пришлось 400 единиц, а по инициативе продавцов — 228, общий объём уровня равен 628.
+
+При построении свечей из сделок включите `subscription.MarketData.IsCalcVolumeProfile = true` **до** вызова `Subscribe`. Если источник возвращает готовые свечи, проверьте, заполнил ли он `PriceLevels`. По четырём ценам и суммарному объёму свечи восстановить распределение по уровням нельзя.
+
+Если видна надпись об отсутствии данных, сначала проверьте уровни входной свечи. Если ячейки есть, а числа не помещаются, увеличьте масштаб или уменьшите `VisibleCandleCount`.
+
+См. также [передачу свечей на график](candle_chart.md) и [кластерное представление](cluster_chart.md).

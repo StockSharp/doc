@@ -1,5 +1,13 @@
 # Uso de DLL
 
+## Cómo instalar y actualizar el ensamblado
+
+En **Común → Importar → Estrategia**, seleccione **DLL**. Especifique el archivo y el tipo específico de estrategia desde la lista. Verifique la ruta y la hora de modificación. Añada las bibliotecas requeridas de versiones compatibles. Cargue únicamente ensamblados cuyo origen conozca.
+
+Detenga la prueba y sustituya la DLL en la misma ruta. En el ejemplo `DepthLab`, el nombre de la fuente cambia de `Book A` a `Book B` al recompilar. Compare los resultados con la misma instantánea del libro de órdenes antes y después de reiniciar Designer. Para conservar una copia editable, guarde también el diagrama o el código fuente al [exportar](../export_import/export.md).
+
+![Ruta, versión y tipo seleccionado en la biblioteca de estrategias](../../../images/designer-dll-metadata.png)
+
 El uso de DLL listas resulta familiar para quienes desean trabajar continuamente en entornos **Visual Studio** y **JetBrains Rider**. Este enfoque ofrece varias ventajas frente a escribir [código](using_code.md) dentro de **Designer**:
 
 - Editor de código mejorado en comparación con el editor integrado dentro de **Designer**.

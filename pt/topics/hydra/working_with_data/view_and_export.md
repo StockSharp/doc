@@ -2,7 +2,7 @@
 
 Os dados recebidos pelo [Hydra](../../hydra.md) podem ser visualizados em painéis especiais.
 
-Para isso, no menu **Dados de mercado** selecione uma das seguintes opções: [Ticks](view_and_export/ticks.md), [Livros de ordens](view_and_export/order_books.md), [Geração de velas](candles_generation.md), [Registo de ordens](view_and_export/order_log.md), [Level 1](view_and_export/level_1_.md), [Notícias](view_and_export/news.md), [Transações](view_and_export/transactions.md), [Painel de opções](view_and_export/option_desk.md), [Indicadores](view_and_export/indicators.md), [Posições](view_and_export/positions.md).
+Para isso, no menu **Dados de mercado** selecione uma das seguintes opções: [Ticks](view_and_export/ticks.md), [Livros de ordens](view_and_export/order_books.md), [Geração de velas](view_and_export/candles.md), [Registo de ordens](view_and_export/order_log.md), [Level 1](view_and_export/level_1_.md), [Notícias](view_and_export/news.md), [Transações](view_and_export/transactions.md), [Painel de opções](view_and_export/option_desk.md), [Indicadores](view_and_export/indicators.md), [Posições](view_and_export/positions.md).
 
 O painel com os dados de uma tarefa também se abre a partir da sua tabela de instrumentos: com um duplo clique no tipo de dados ou com a opção **Abrir dados** do menu de contexto, como mostrado na figura.
 
@@ -22,3 +22,9 @@ Cada painel contém uma interface geral das definições, como se segue:
 O menu de contexto da tabela de valores permite ativar o deslocamento automático, copiar as linhas selecionadas para a área de transferência, procurar um valor, filtrar as linhas com uma expressão, exportar a tabela para um ficheiro, para a área de transferência ou para impressão, escolher as colunas apresentadas e repor a sua disposição.
 
 ![Hydra contexto de exportação](../../../images/hydra-export-context.png)
+
+## Se a tabela estiver vazia
+
+Verifique o código completo com a bolsa, limites de período, disco e formato de armazenamento. Se os dados forem salvos no formato binário, a seleção de CSV na mesma pasta produzirá um resultado diferente. Mudar o formato de leitura não converte os arquivos.
+
+Ao ler [velas pré-construídas](view_and_export/candles.md), especifique o intervalo original e **Construir a partir → Não construir**. Após cada alteração, clique em **Procurar**. Compare os timestamps do primeiro e do último registro levando em consideração a zona horária.

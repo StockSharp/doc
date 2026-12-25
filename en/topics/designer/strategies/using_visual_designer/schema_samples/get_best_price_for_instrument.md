@@ -8,6 +8,10 @@ The [Order book](../elements/market_depths/order_book.md) cube receives updates 
 
 Set the converter type to **Market depth**. Open **Property**, enter `BestBid.Price`, and click **Apply**. Each update with a bid produces its best bid price.
 
+## Incomplete pair and timeout
+
+Replay a recording in which the first ask arrives without a bid. Set the [synchronization timeout](../elements/common/sync.md) to one second. In the sample, the next update arrives after 23 seconds. It must not complete the expired pair. The next valid quotes are 305.26 and 305.22, giving a spread of 0.04.
+
 ## Recommended content
 
 [Get current position](get_current_position.md)

@@ -1,27 +1,15 @@
 # Publicar a sua estratégia
 
-Pode publicar a sua estratégia clicando na estratégia com o botão esquerdo do rato no painel [Painel de esquemas](../user_interface/schemas.md) e selecionando **Publicar**:
+Selecione uma cópia verificada no [Diagrama](../user_interface/schemas.md). Na descrição, especifique o propósito, o intervalo, os parâmetros e as dependências. Verifique os direitos de distribuição de código. Remova das chaves de lançamento, senhas e dados de conta. Abra **Publicar** no menu de contexto.
 
-![Publicar a sua estratégia 00](../../../images/designer-publish-00.png)
+Selecione [formato de exportação](../export_import/export.md). Para exportar um diagrama com elementos personalizados, ative **Independente**. Verifique a importação em um perfil limpo. Se desejar apenas revisar os parâmetros, feche a janela sem confirmação.
 
-Depois de clicar no botão **Publicar**, será aberta uma janela com a escolha do tipo de exportação. Para mais detalhes, consulte a secção [Exportar estratégias](../export_import/export.md).
+![Esquema independente selecionado para o instalador](../../../images/designer-publish-format.png)
 
-Depois de escolher o tipo de exportação, o programa [Installer](../../installer.md) é ativado com os parâmetros de publicação ([Installer](../../installer.md) deve ser iniciado antecipadamente):
+## Cartão de produto
 
-![Publicar a sua estratégia 01](../../../images/designer-publish-01.png)
+Ao passar para o [Instalador](../../installer.md), verifique o nome, a descrição, a categoria e o identificador do pacote. O identificador inclui o prefixo atribuído pelo autor e o componente do nome inserido. Trata-se de um campo separado. Ele não muda junto com o nome exibido.
 
-Campos que devem ser preenchidos:
+As opções disponíveis dependem das permissões do autor. Se a publicação pública não estiver disponível, será selecionado o acesso privado. Verifique a lista de destinatários e verifique separadamente os direitos de gestão. Para uma nova carta, o salvamento inicia a próxima etapa de publicação. Confirme a ação apenas após verificar a composição e o acesso.
 
-- Nome
-- Descrição
-- Identificador do pacote NuGet. Este parâmetro é necessário para definir a ligação para o produto na loja. Por exemplo, no endereço https://stocksharp.com/pt/store/runner/, a palavra **runner** é especificada através deste parâmetro.
-
-O acesso ao nível **Gratuito** ou **Pago** só é concedido após contacto por email [info@stocksharp.com](mailto:info@stocksharp.com). Por predefinição, está disponível o nível **Privado**, que permite publicar estratégias apenas em formato privado (para utilizadores selecionados):
-
-Depois de clicar no botão **Guardar**, a estratégia será enviada para o servidor StockSharp.
-
-Ao publicar atualizações, não é necessário introduzir novamente todos os parâmetros. Em vez de introduzir os parâmetros do produto, aparecerá uma janela para introduzir uma nota para a atualização:
-
-![Publicar a sua estratégia 02](../../../images/designer-publish-02.png)
-
-Depois de clicar no botão **Confirmar**, aparecerá uma janela a indicar uma atualização bem-sucedida.
+Ao atualizar, verifique o produto existente contra a nova versão. Nas observações, liste as alterações específicas, por exemplo, um novo parâmetro de volume, e indique se os valores salvos precisam ser reverificados.
