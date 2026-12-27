@@ -20,11 +20,16 @@ O código do indicador terá o seguinte aspeto:
 import clr
 import random
 
+clr.AddReference("Ecng.Serialization")
 clr.AddReference("StockSharp.BusinessEntities")
 clr.AddReference("StockSharp.Algo")
+clr.AddReference("StockSharp.Algo.Indicators")
 
+from Ecng.Serialization import SettingsStorageExtensions
 from StockSharp.Algo.Indicators import BaseIndicator, DecimalIndicatorValue
 from indicator_extensions import *
+
+clr.ImportExtensions(SettingsStorageExtensions)
 
 class empty_indicator(BaseIndicator):
 	"""
@@ -85,23 +90,25 @@ class empty_indicator(BaseIndicator):
 		result.IsFinal = bool(random.getrandbits(1))
 		return result
 
-	def Load(self, storage):
+	def LoadAsync(self, storage, cancellationToken):
 		"""
 		Carrega os parâmetros do indicador a partir do armazenamento persistente.
 
 		:param storage: O armazenamento de definições a partir do qual carregar.
 		"""
-		super(empty_indicator, self).Load(storage)
+		task = super(empty_indicator, self).LoadAsync(storage, cancellationToken)
 		self.Change = storage.GetValue("Change", self.Change)
+		return task
 
-	def Save(self, storage):
+	def SaveAsync(self, storage, cancellationToken):
 		"""
 		Guarda os parâmetros do indicador no armazenamento persistente.
 
 		:param storage: O armazenamento de definições onde guardar.
 		"""
-		super(empty_indicator, self).Save(storage)
+		task = super(empty_indicator, self).SaveAsync(storage, cancellationToken)
 		storage.SetValue("Change", self.Change)
+		return task
 
 	def __str__(self):
 		return f"Alteração: {self.Change}"
