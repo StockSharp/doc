@@ -8,9 +8,9 @@ The server starts nothing and stores nothing. A command reaches a program only w
 
 | Program | Which commands it accepts |
 |---|---|
-| [Terminal](../terminal.md) | the list of orders, placing and cancelling an order |
+| [Terminal](../terminal.md) | instrument search, quotes, order listing, placement and cancellation |
 | [Hydra](../hydra.md) | source types, the list of sources, adding, enabling, starting, stopping and removing a source |
-| [Designer](../designer.md) | the list of strategies, starting and stopping backtesting |
+| [Designer](../designer.md) | strategy list, backtest settings and results, starting and stopping tests |
 | [Shell](../shell.md) | the list of strategies of the [Emulation](../shell/user_interface/emulation.md) area, starting and stopping their runs |
 
 Only the Avalonia versions of these programs accept the commands, and in the regular build: no special build is needed. A program opens the command channel together with its main window and closes it when the window closes. The WPF versions of Terminal, Hydra and Designer do not accept these commands.
@@ -55,6 +55,8 @@ The identifiers of sources, strategies and orders are taken from the responses o
 | `describe_product` | the commands of one program; `product` — `Terminal`, `Hydra`, `Designer` or `Shell` |
 | `close_product` | asks the program to close |
 
+Open the application before connecting the agent. If you open it later, call `list_products` and refresh the tool list in the client. For instrument lookup and quotes, allow only `terminal_find_securities` and `terminal_get_quote`. This task requires no order placement tools.
+
 ### Hydra
 
 | Tool | What it does |
@@ -74,6 +76,8 @@ To download data with a new source, three calls are needed: `hydra_add_source`, 
 | Tool | What it does |
 |---|---|
 | `designer_list_strategies` | the Designer strategies: the kind (`Backtest`, `Optimization`, `Live`, `Remote`, `Other`) and the current state |
+| `designer_get_backtest_settings` (`StrategyId`) | reads the instrument, UTC period and cloud setting of a `Backtest` configuration |
+| `designer_get_backtest_result` (`StrategyId`) | reports state and failure status. When a stopped test has a report, returns trade count, position, commission, gross and net profit or loss. Figures are empty during a run |
 | `designer_start_backtest` (`strategyId`, `startTime`, `stopTime`) | starts a strategy of the `Backtest` or `Optimization` kind on history; the period is set in UTC in the ISO 8601 format and replaces the period in the strategy settings; without it, the period from the settings is used |
 | `designer_stop_backtest` (`strategyId`) | stops a running strategy |
 
@@ -81,6 +85,8 @@ To download data with a new source, three calls are needed: `hydra_add_source`, 
 
 | Tool | What it does |
 |---|---|
+| `terminal_find_securities` (`Query`) | searches the local catalogue by part of a code. Returns up to 20 IDs including the board. Narrow the query when `IsTruncated` is `true` |
+| `terminal_get_quote` (`SecurityId`) | reads price and volume increments and the last known bid, ask and trade price without subscribing. `null` means unavailable. Cached quotes may be stale |
 | `terminal_list_orders` | the Terminal orders with the transaction number of each |
 | `terminal_register_order` (`securityId`, `portfolioName`, `side`, `volume`, `price`, `orderType`) | places an order and returns its transaction number |
 | `terminal_cancel_order` (`orderTransactionId`) | cancels an order by its transaction number |
@@ -110,7 +116,7 @@ Shell always tests a strategy on the period from its settings: if `StartTime` or
 - **The program must be running.** Otherwise the command returns the `<program> is not running.` error. Waiting for a response from a program that is not running takes about 5 seconds, so `list_products` does not respond at once when the programs are closed. A refusal of a running program reaches the agent as text: `<program> refused the command: <reason>`.
 - **No password.** The channel is open to any program started under the same user account: there is no separate check of who sent the command.
 - **Copies of programs are not distinguished.** If several copies of Terminal or Designer are running, or a Hydra on a test profile works next to the regular Hydra, the command goes to one of them, and which one is not known in advance.
-- **No testing results.** The server returns only the strategy state, but neither statistics nor trades. [DesktopDriver](desktop_driver.md) can read them from the program panels.
+- **Backtest results.** Use `designer_get_backtest_result` for a summary in Designer. Shell reports only the strategy state. Open the application that ran the test to inspect individual trades and detailed statistics.
 
 ## Example session
 
@@ -134,7 +140,5 @@ After sending the command, request the status again. If the connection is lost, 
 ## See also
 
 [Connecting AI agents (MCP)](../mcp.md)
-
-[Interface control (DesktopDriver)](desktop_driver.md)
 
 [Remote control](../shell/remote_control.md)

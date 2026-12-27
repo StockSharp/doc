@@ -5134,8 +5134,6 @@
 - name: Conexión de agentes de IA (MCP)
   href: mcp.md
   items:
-  - name: Control de la interfaz (DesktopDriver)
-    href: mcp/desktop_driver.md
   - name: Comandos de los programas (Studio.Mcp)
     href: mcp/studio_mcp.md
 - name: Común

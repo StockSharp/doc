@@ -56,7 +56,7 @@ In der ersten Zeile des Grids werden Textblöcke an `Name` und `Performance.Trad
 
 ![Getrennte Ergebnisse für Range Breakout und SMA](../../images/shell-breakout-repeat.png)
 
-Um dies über [DesktopDriver](../mcp/desktop_driver.md) zu überprüfen, weisen Sie dem Textblock die Eigenschaft `AutomationProperties.AutomationId="LessonTrades"` zu. Finden Sie ihn mithilfe von `ui_find`. Lesen Sie im Antworttext von `ui_snapshot` den Wert von `state.text.value`. Vergleichen Sie diese Zahl mit `TradesCount` in der erforderlichen Zeile von `ui_grid_rows` nach Beendigung. Für eine neu erstellte Instanz vor dem Start ist der Wert null.
+Erstellen Sie eine weitere Instanz der Ausbruchsstrategie und öffnen Sie ihre Einstellungen. Vor dem ersten Start sollte der Zähler null anzeigen. Wechseln Sie zur vorherigen Instanz zurück und prüfen Sie, ob ihr Ergebnis erhalten geblieben ist.
 
 ## Kerzen und einen Moving Average anzeigen
 

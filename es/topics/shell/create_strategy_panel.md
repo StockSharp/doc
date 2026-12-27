@@ -56,7 +56,7 @@ En la primera fila de la cuadrícula, vincule los bloques de texto a `Name` y `P
 
 ![Resultados independientes de Range Breakout y SMA](../../images/shell-breakout-repeat.png)
 
-Para verificar mediante [DesktopDriver](../mcp/desktop_driver.md), asigne `AutomationProperties.AutomationId="LessonTrades"` a un bloque de texto. Busquélo utilizando `ui_find`. En la respuesta de `ui_snapshot`, lea `state.text.value`. Compare el número con `TradesCount` en la fila requerida de `ui_grid_rows` tras detenerse. Para una instancia recién creada antes del inicio, el valor es cero.
+Cree otra instancia de la estrategia de ruptura y abra sus parámetros. Antes de la primera ejecución, el contador debe indicar cero. Vuelva a la instancia anterior y compruebe que conserva su resultado.
 
 ## Mostrar velas y una media móvil
 

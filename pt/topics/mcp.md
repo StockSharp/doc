@@ -2,30 +2,24 @@
 
 O **MCP** (Model Context Protocol) é um protocolo aberto através do qual um agente de IA (Claude Code, Claude Desktop ou qualquer outro cliente MCP) chama as ferramentas de um programa externo, o servidor MCP. O próprio cliente inicia o servidor como processo filho e troca mensagens com ele através da entrada e da saída padrão. O servidor comunica que ferramentas tem, o que faz cada uma e que parâmetros aceita, e o agente decide que ferramenta chamar e recebe a resposta.
 
-Para os programas StockSharp existem dois servidores MCP. Ambos funcionam apenas no mesmo computador que os programas e comunicam apenas com os programas da mesma conta de utilizador.
+Com o [Studio.Mcp](mcp/studio_mcp.md), um agente de IA pode interagir com as aplicações StockSharp que já estão em execução. O cliente MCP inicia o servidor no mesmo computador e com a mesma conta de utilizador que a aplicação.
 
-| | [DesktopDriver](mcp/desktop_driver.md) | [Studio.Mcp](mcp/studio_mcp.md) |
-|---|---|---|
-| O que faz | lê a interface do programa, prime botões, escreve texto, desloca e faz capturas | envia comandos ao programa: registar ou cancelar uma ordem, iniciar uma fonte do Hydra, iniciar o teste de uma estratégia |
-| Com que programas | Terminal, Hydra, Designer e Installer (versões Avalonia e WPF), Shell e UDP Dumper, apenas numa compilação com a automatização ativada | versões Avalonia do Terminal, Hydra, Designer e Shell, numa compilação normal |
-| O que o agente vê | janelas, painéis, tabelas, gráficos, livros de ordens, editores de propriedades, esquemas de estratégias | apenas o que os comandos devolvem: listas de fontes, estratégias e ordens |
-| Limite de ações | os cliques e a escrita só são aceites por um programa iniciado com um perfil de teste (exceto o UDP Dumper, que os aceita sempre) | não há limite por perfil: a ordem vai para onde o Terminal estiver ligado |
-| Onde obter o servidor | pacote NuGet `StockSharp.DesktopDriver.Mcp`, extensão para o Claude Desktop | compila-se a partir do código-fonte |
+## Verificar a ligação
 
-## Que servidor escolher
+1. Abra a versão da aplicação para Avalonia e ligue o [Studio.Mcp](mcp/studio_mcp.md) ao cliente do agente.
+2. Peça ao agente que execute `list_products`. Procure a sua aplicação na resposta e verifique os comandos disponíveis.
+3. Experimente primeiro um comando de consulta. O estado da aplicação mantém-se inalterado.
 
-- Se for preciso verificar o que uma janela mostra, percorrer um cenário com botões tal como faria uma pessoa ou obter uma captura de um painel: [DesktopDriver](mcp/desktop_driver.md).
-- Se for preciso que o programa execute uma ação por comando, sem cliques (registar uma ordem, iniciar a transferência com uma fonte do Hydra, iniciar o teste de uma estratégia): [Studio.Mcp](mcp/studio_mcp.md).
-- Se o programa estiver compilado da forma habitual, sem automatização, só serve o Studio.Mcp, e apenas para as versões Avalonia dos programas.
-- Para a versão WPF de um programa, só o DesktopDriver, e apenas numa compilação com automatização.
+| Aplicação | Comando | Resultado |
+|---|---|
+| [Terminal](terminal.md) | `terminal_list_orders` | Lista de ordens |
+| [Hydra](hydra.md) | `hydra_list_sources` | Fontes de dados e respetivos estados |
+| [Designer](designer.md) | `designer_list_strategies` | Estratégias e respetivos estados |
+| [Shell](shell.md) | `shell_list_strategies` | Estratégias da área de trabalho «Emulação» |
 
-Ambos os servidores podem ser ligados ao agente ao mesmo tempo. Por exemplo, o Studio.Mcp inicia o teste de uma estratégia no Designer, mas não devolve os resultados; o agente pode lê-los nos painéis do Designer através do DesktopDriver, se o Designer estiver compilado com automatização.
-
-O MCP não é o mesmo que o [controlo remoto](shell/remote_control.md) a partir do site e do [bot do Telegram](telegram_services/control_panel.md). O controlo remoto funciona através da conta StockSharp e não precisa nem de agente nem de servidor MCP.
+Para utilizar o [controlo remoto](shell/remote_control.md) através do site ou do [Telegram](telegram_services/control_panel.md), inicie sessão com a sua conta StockSharp. Esta opção funciona sem um agente de IA.
 
 ## Ver também
-
-[Controlo da interface (DesktopDriver)](mcp/desktop_driver.md)
 
 [Comandos dos programas (Studio.Mcp)](mcp/studio_mcp.md)
 

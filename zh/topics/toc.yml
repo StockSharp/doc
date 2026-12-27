@@ -5134,8 +5134,6 @@
 - name: 连接 AI 代理 (MCP)
   href: mcp.md
   items:
-  - name: 界面控制 (DesktopDriver)
-    href: mcp/desktop_driver.md
   - name: 程序命令 (Studio.Mcp)
     href: mcp/studio_mcp.md
 - name: 通用

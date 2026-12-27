@@ -56,7 +56,7 @@ In the first row of the grid, attach text blocks to `Name` and `Performance.Trad
 
 ![Separate results for Range Breakout and SMA](../../images/shell-breakout-repeat.png)
 
-To verify via [DesktopDriver](../mcp/desktop_driver.md), assign `AutomationProperties.AutomationId="LessonTrades"` to a text block. Find it using `ui_find`. In the response from `ui_snapshot`, read `state.text.value`. Match the number against `TradesCount` in the required row of `ui_grid_rows` after stopping. For a newly created instance before startup, the value is zero.
+Create another instance of the breakout strategy and open its settings. The counter should read zero before the first run. Switch back to the previous instance and check that its result is still there.
 
 ## Display candles and a moving average
 

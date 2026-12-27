@@ -8,9 +8,9 @@
 
 | 程序 | 接受哪些命令 |
 |---|---|
-| [Terminal](../terminal.md) | 订单列表、提交和撤销订单 |
+| [Terminal](../terminal.md) | 查询交易品种和行情、查看订单、下单和撤单 |
 | [Hydra](../hydra.md) | 数据源类型、数据源列表，以及添加、启用、启动、停止和删除数据源 |
-| [Designer](../designer.md) | 策略列表、启动和停止历史测试 |
+| [Designer](../designer.md) | 查看策略列表、回测设置与结果、启动和停止测试 |
 | [Shell](../shell.md) | [模拟](../shell/user_interface/emulation.md)区域的策略列表，以及启动和停止这些策略的运行 |
 
 只有这些程序的 Avalonia 版本接受命令，而且使用普通版本即可，不需要单独编译。程序在打开主窗口时打开命令通道，并在窗口关闭时将其关闭。Terminal、Hydra 和 Designer 的 WPF 版本不接受这些命令。
@@ -55,6 +55,8 @@ Claude Code — 项目的 `.mcp.json` 文件：
 | `describe_product` | 单个程序的命令；`product` 为 `Terminal`、`Hydra`、`Designer` 或 `Shell` |
 | `close_product` | 请求程序关闭 |
 
+请在连接智能体前打开应用。如果稍后才打开，请调用 `list_products` 并刷新客户端的工具列表。查询交易品种和行情只需允许 `terminal_find_securities` 和 `terminal_get_quote`，无需开放下单工具。
+
 ### Hydra
 
 | 工具 | 作用 |
@@ -74,6 +76,8 @@ Claude Code — 项目的 `.mcp.json` 文件：
 | 工具 | 作用 |
 |---|---|
 | `designer_list_strategies` | Designer 的策略：类型（`Backtest`、`Optimization`、`Live`、`Remote`、`Other`）和当前状态 |
+| `designer_get_backtest_settings` (`StrategyId`) | 读取 `Backtest` 配置中的交易品种、UTC 时间范围和云端选项 |
+| `designer_get_backtest_result` (`StrategyId`) | 返回状态及是否发生错误。若测试已停止且有报告，还会返回成交笔数、持仓、手续费及扣除手续费前后的盈亏。运行期间这些数值为空 |
 | `designer_start_backtest` (`strategyId`, `startTime`, `stopTime`) | 在历史数据上启动 `Backtest` 或 `Optimization` 类型的策略；时间段以 ISO 8601 格式的 UTC 时间指定，并替换策略设置中的时间段；未指定时使用设置中的时间段 |
 | `designer_stop_backtest` (`strategyId`) | 停止正在运行的策略 |
 
@@ -81,6 +85,8 @@ Claude Code — 项目的 `.mcp.json` 文件：
 
 | 工具 | 作用 |
 |---|---|
+| `terminal_find_securities` (`Query`) | 按部分代码搜索本地交易品种，最多返回 20 个含交易板块的标识符。若 `IsTruncated` 为 `true`，请缩小搜索范围 |
+| `terminal_get_quote` (`SecurityId`) | 读取价格步长、数量步长和最近已知的买价、卖价与成交价，不发起订阅。`null` 表示暂无数据。缓存的价格可能已过时 |
 | `terminal_list_orders` | Terminal 中的订单及其事务编号 |
 | `terminal_register_order` (`securityId`, `portfolioName`, `side`, `volume`, `price`, `orderType`) | 提交订单并返回其事务编号 |
 | `terminal_cancel_order` (`orderTransactionId`) | 按事务编号撤销订单 |
@@ -110,7 +116,7 @@ Shell 始终使用策略设置中的时间段测试策略：如果传入 `StartT
 - **程序必须正在运行。** 否则命令会返回错误 `<程序> is not running.`。等待未运行程序的响应大约需要 5 秒，因此在程序关闭时，`list_products` 不会立即响应。正在运行的程序拒绝命令时，代理会收到文本：`<程序> refused the command: <原因>`。
 - **没有密码。** 同一用户账户下运行的任何程序都可以使用该通道：不会单独检查命令的发送者。
 - **不区分程序副本。** 如果运行了多个 Terminal 或 Designer 副本，或者在普通 Hydra 旁边运行着使用测试配置文件的 Hydra，命令会发送到其中一个副本，而且事先无法知道是哪一个。
-- **不返回测试结果。** 服务器只返回策略的状态，不返回统计信息和成交。可以使用 [DesktopDriver](desktop_driver.md) 从程序面板中读取这些内容。
+- **回测结果。** 在 Designer 中，用 `designer_get_backtest_result` 获取回测摘要。Shell 只返回策略状态。请在运行回测的应用程序中查看逐笔成交记录和详细统计数据。
 
 ## 会话示例
 
@@ -134,7 +140,5 @@ Shell 始终使用策略设置中的时间段测试策略：如果传入 `StartT
 ## 另请参阅
 
 [连接 AI 代理 (MCP)](../mcp.md)
-
-[界面控制 (DesktopDriver)](desktop_driver.md)
 
 [远程控制](../shell/remote_control.md)

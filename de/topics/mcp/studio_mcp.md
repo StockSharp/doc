@@ -8,9 +8,9 @@ Der Server startet nichts und speichert nichts. Ein Befehl erreicht ein Programm
 
 | Programm | Welche Befehle es annimmt |
 |---|---|
-| [Terminal](../terminal.md) | Liste der Orders, Platzieren und Stornieren einer Order |
+| [Terminal](../terminal.md) | Instrumentsuche, Kurse, Orders anzeigen, platzieren und stornieren |
 | [Hydra](../hydra.md) | Arten von Quellen, Liste der Quellen, Hinzufügen, Aktivieren, Starten, Stoppen und Löschen einer Quelle |
-| [Designer](../designer.md) | Liste der Strategien, Starten und Stoppen des Tests auf historischen Daten |
+| [Designer](../designer.md) | Strategieliste, Rücktest-Einstellungen und Ergebnisse, Tests starten und stoppen |
 | [Shell](../shell.md) | Liste der Strategien des Bereichs [Emulation](../shell/user_interface/emulation.md), Starten und Stoppen ihrer Durchläufe |
 
 Die Befehle nehmen nur die Avalonia-Versionen dieser Programme an, und zwar im normalen Build: Ein eigener Build ist nicht nötig. Ein Programm öffnet den Kanal für Befehle zusammen mit seinem Hauptfenster und schließt ihn, wenn das Fenster geschlossen wird. Die WPF-Versionen von Terminal, Hydra und Designer nehmen diese Befehle nicht an.
@@ -55,6 +55,8 @@ Die Kennungen von Quellen, Strategien und Orders werden aus den Antworten der Li
 | `describe_product` | die Befehle eines Programms; `product` — `Terminal`, `Hydra`, `Designer` oder `Shell` |
 | `close_product` | bittet das Programm, sich zu schließen |
 
+Öffnen Sie die Anwendung vor dem Verbinden des Agenten. Bei späterem Start rufen Sie `list_products` auf und aktualisieren die Werkzeugliste im Client. Für Suche und Kurse genügen `terminal_find_securities` und `terminal_get_quote`. Werkzeuge zur Orderaufgabe werden dafür nicht benötigt.
+
 ### Hydra
 
 | Werkzeug | Was es tut |
@@ -74,6 +76,8 @@ Um Daten mit einer neuen Quelle herunterzuladen, sind drei Aufrufe nötig: `hydr
 | Werkzeug | Was es tut |
 |---|---|
 | `designer_list_strategies` | die Strategien des Designers: die Art (`Backtest`, `Optimization`, `Live`, `Remote`, `Other`) und der aktuelle Zustand |
+| `designer_get_backtest_settings` (`StrategyId`) | liefert Instrument, UTC-Zeitraum und Cloud-Einstellung einer Konfiguration vom Typ `Backtest` |
+| `designer_get_backtest_result` (`StrategyId`) | zeigt Status und Fehlerkennzeichen. Liegt nach dem Stopp ein Bericht vor, liefert er Anzahl der Abschlüsse, Position, Provision sowie Brutto- und Nettoergebnis. Während des Tests bleiben die Kennzahlen leer |
 | `designer_start_backtest` (`strategyId`, `startTime`, `stopTime`) | startet eine Strategie der Art `Backtest` oder `Optimization` auf historischen Daten; der Zeitraum wird in UTC im Format ISO 8601 angegeben und ersetzt den Zeitraum in den Einstellungen der Strategie, ohne ihn wird der Zeitraum aus den Einstellungen genommen |
 | `designer_stop_backtest` (`strategyId`) | stoppt eine laufende Strategie |
 
@@ -81,6 +85,8 @@ Um Daten mit einer neuen Quelle herunterzuladen, sind drei Aufrufe nötig: `hydr
 
 | Werkzeug | Was es tut |
 |---|---|
+| `terminal_find_securities` (`Query`) | sucht lokal nach Teilen des Codes. Liefert bis zu 20 IDs samt Handelsplatz. Bei `IsTruncated` gleich `true` die Suche eingrenzen |
+| `terminal_get_quote` (`SecurityId`) | liest Preis- und Mengenschritt sowie die letzten bekannten Geld-, Brief- und Handelspreise ohne Abonnement. `null` bedeutet fehlende Daten. Gespeicherte Kurse können veraltet sein |
 | `terminal_list_orders` | die Orders des Terminals mit der Transaktionsnummer jeder Order |
 | `terminal_register_order` (`securityId`, `portfolioName`, `side`, `volume`, `price`, `orderType`) | platziert eine Order und gibt ihre Transaktionsnummer zurück |
 | `terminal_cancel_order` (`orderTransactionId`) | storniert eine Order anhand der Transaktionsnummer |
@@ -110,7 +116,7 @@ Shell testet eine Strategie immer auf dem Zeitraum aus ihren Einstellungen: Wenn
 - **Das Programm muss laufen.** Andernfalls gibt der Befehl den Fehler `<Programm> is not running.` zurück. Das Warten auf eine Antwort von einem nicht laufenden Programm dauert etwa 5 Sekunden, deshalb antwortet `list_products` bei geschlossenen Programmen nicht sofort. Die Ablehnung durch ein laufendes Programm erreicht den Agenten als Text: `<Programm> refused the command: <Grund>`.
 - **Ohne Passwort.** Der Kanal ist für jedes Programm offen, das unter demselben Benutzerkonto gestartet wurde: Eine eigene Prüfung, wer den Befehl gesendet hat, gibt es nicht.
 - **Kopien von Programmen werden nicht unterschieden.** Wenn mehrere Kopien von Terminal oder Designer laufen oder neben dem normalen Hydra ein Hydra mit Testprofil arbeitet, gelangt der Befehl in eine von ihnen, und in welche, ist vorher nicht bekannt.
-- **Keine Testergebnisse.** Der Server gibt nur den Zustand der Strategie zurück, aber weder Statistik noch Trades. Lesen kann sie [DesktopDriver](desktop_driver.md) aus den Panels des Programms.
+- **Testergebnisse.** In Designer liefert `designer_get_backtest_result` eine Zusammenfassung. Shell meldet nur den Status der Strategie. Einzelne Trades und die vollständige Statistik finden Sie in der Anwendung, in der Sie den Test gestartet haben.
 
 ## Beispielsitzung
 
@@ -134,7 +140,5 @@ Nach Absendung des Befehls wird der Status erneut abgefragt. Falls die Verbindun
 ## Siehe auch
 
 [KI-Agenten anbinden (MCP)](../mcp.md)
-
-[Steuerung der Oberfläche (DesktopDriver)](desktop_driver.md)
 
 [Fernsteuerung](../shell/remote_control.md)

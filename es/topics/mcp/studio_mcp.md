@@ -8,9 +8,9 @@ El servidor no inicia nada ni guarda nada. El comando solo llega al programa cua
 
 | Programa | Qué comandos acepta |
 |---|---|
-| [Terminal](../terminal.md) | lista de órdenes, registro y cancelación de una orden |
+| [Terminal](../terminal.md) | búsqueda de instrumentos, cotizaciones, consulta, envío y cancelación de órdenes |
 | [Hydra](../hydra.md) | tipos de fuentes, lista de fuentes, adición, habilitación, inicio, detención y eliminación de una fuente |
-| [Designer](../designer.md) | lista de estrategias, inicio y detención de la prueba sobre historial |
+| [Designer](../designer.md) | lista de estrategias, configuración y resultados de pruebas, inicio y parada |
 | [Shell](../shell.md) | lista de estrategias del área [Emulación](../shell/user_interface/emulation.md), inicio y detención de su ejecución |
 
 Solo aceptan comandos las versiones Avalonia de estos programas, y en una compilación normal: no hace falta una compilación aparte. El programa abre el canal de comandos junto con la ventana principal y lo cierra cuando se cierra la ventana. Las versiones WPF de Terminal, Hydra y Designer no aceptan estos comandos.
@@ -55,6 +55,8 @@ Los identificadores de fuentes, estrategias y órdenes se toman de las respuesta
 | `describe_product` | comandos de un programa; `product` es `Terminal`, `Hydra`, `Designer` o `Shell` |
 | `close_product` | pide al programa que se cierre |
 
+Abra la aplicación antes de conectar al agente. Si la abre después, llame a `list_products` y actualice la lista de herramientas del cliente. Para búsquedas y cotizaciones basta con permitir `terminal_find_securities` y `terminal_get_quote`. No se necesitan herramientas de envío de órdenes.
+
 ### Hydra
 
 | Herramienta | Qué hace |
@@ -74,6 +76,8 @@ Para descargar datos con una fuente nueva se necesitan tres llamadas: `hydra_add
 | Herramienta | Qué hace |
 |---|---|
 | `designer_list_strategies` | estrategias de Designer: tipo (`Backtest`, `Optimization`, `Live`, `Remote`, `Other`) y estado actual |
+| `designer_get_backtest_settings` (`StrategyId`) | devuelve el instrumento, el periodo en UTC y el uso de la nube para una configuración `Backtest` |
+| `designer_get_backtest_result` (`StrategyId`) | indica el estado y si hubo errores. Si la prueba detenida tiene informe, devuelve el número de operaciones, la posición, la comisión y el resultado bruto y neto. Durante la prueba las cifras quedan vacías |
 | `designer_start_backtest` (`strategyId`, `startTime`, `stopTime`) | inicia sobre historial una estrategia del tipo `Backtest` u `Optimization`; el período se indica en UTC en formato ISO 8601 y sustituye al período de la configuración de la estrategia; sin él se toma el período de la configuración |
 | `designer_stop_backtest` (`strategyId`) | detiene una estrategia en funcionamiento |
 
@@ -81,6 +85,8 @@ Para descargar datos con una fuente nueva se necesitan tres llamadas: `hydra_add
 
 | Herramienta | Qué hace |
 |---|---|
+| `terminal_find_securities` (`Query`) | busca por parte del código en el catálogo local. Devuelve hasta 20 identificadores con su mercado. Si `IsTruncated` es `true`, acote la búsqueda |
+| `terminal_get_quote` (`SecurityId`) | lee los incrementos de precio y volumen y los últimos precios conocidos de compra, venta y negociación sin abrir una suscripción. `null` indica que no hay datos. Los precios guardados pueden estar desactualizados |
 | `terminal_list_orders` | órdenes de Terminal con el número de transacción de cada una |
 | `terminal_register_order` (`securityId`, `portfolioName`, `side`, `volume`, `price`, `orderType`) | registra una orden y devuelve su número de transacción |
 | `terminal_cancel_order` (`orderTransactionId`) | cancela una orden por su número de transacción |
@@ -110,7 +116,7 @@ Shell siempre prueba la estrategia con el período de su configuración: si se p
 - **El programa debe estar en ejecución.** Si no, el comando devuelve el error `<programa> is not running.` La espera de respuesta de un programa que no está en ejecución es de unos 5 segundos, por lo que `list_products` con los programas cerrados no responde de inmediato. El rechazo de un programa en ejecución llega al agente como texto: `<programa> refused the command: <causa>`.
 - **Sin contraseña.** El canal está abierto a cualquier programa iniciado con la misma cuenta de usuario: no hay una comprobación aparte de quién ha enviado el comando.
 - **Las copias de los programas no se distinguen.** Si hay varias copias de Terminal o de Designer en ejecución, o si junto a la Hydra normal funciona una Hydra con perfil de prueba, el comando llegará a una de ellas, y no se sabe de antemano a cuál.
-- **No hay resultados de la prueba.** El servidor solo devuelve el estado de la estrategia, no las estadísticas ni las operaciones. Las puede leer en los paneles del programa [DesktopDriver](desktop_driver.md).
+- **Resultados de las pruebas.** En Designer, use `designer_get_backtest_result` para obtener un resumen. Shell solo indica el estado de la estrategia. Consulte cada operación y las estadísticas detalladas en la aplicación donde inició la prueba.
 
 ## Ejemplo de sesión
 
@@ -134,7 +140,5 @@ Después de enviar el comando, solicite nuevamente el estado. Si la conexión se
 ## Véase también
 
 [Conexión de agentes de IA (MCP)](../mcp.md)
-
-[Control de la interfaz (DesktopDriver)](desktop_driver.md)
 
 [Control remoto](../shell/remote_control.md)

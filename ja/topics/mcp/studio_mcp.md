@@ -8,9 +8,9 @@
 
 | プログラム | 受け付けるコマンド |
 |---|---|
-| [Terminal](../terminal.md) | 注文の一覧、注文の発注と取消 |
+| [Terminal](../terminal.md) | 銘柄検索、相場情報の取得、注文の一覧・発注・取消 |
 | [Hydra](../hydra.md) | ソースの種類、ソースの一覧、ソースの追加、有効化、開始、停止、削除 |
-| [Designer](../designer.md) | ストラテジーの一覧、履歴でのテストの開始と停止 |
+| [Designer](../designer.md) | 戦略一覧、バックテストの設定・結果、テストの開始と停止 |
 | [Shell](../shell.md) | [エミュレーション](../shell/user_interface/emulation.md) 領域のストラテジーの一覧、その実行の開始と停止 |
 
 コマンドを受け付けるのは、これらのプログラムの Avalonia 版だけで、しかも通常のビルドです。別のビルドは必要ありません。プログラムはメインウィンドウとともにコマンド用のチャネルを開き、ウィンドウを閉じるとチャネルも閉じます。Terminal、Hydra、Designer の WPF 版は、これらのコマンドを受け付けません。
@@ -55,6 +55,8 @@ Claude Desktop を含むほかの MCP クライアントでも、サーバーは
 | `describe_product` | 1 つのプログラムのコマンド。`product` は `Terminal`、`Hydra`、`Designer`、または `Shell` |
 | `close_product` | プログラムに終了を要求します |
 
+エージェントの接続前にアプリを起動してください。後から起動した場合は `list_products` を呼び出し、クライアントのツール一覧を更新してください。銘柄検索と相場情報の取得には `terminal_find_securities` と `terminal_get_quote` だけを許可します。発注ツールは不要です。
+
 ### Hydra
 
 | ツール | 動作 |
@@ -74,6 +76,8 @@ Claude Desktop を含むほかの MCP クライアントでも、サーバーは
 | ツール | 動作 |
 |---|---|
 | `designer_list_strategies` | Designer のストラテジー: 種類（`Backtest`、`Optimization`、`Live`、`Remote`、`Other`）と現在の状態 |
+| `designer_get_backtest_settings` (`StrategyId`) | `Backtest` の銘柄、期間（UTC）、クラウドの使用設定を返します |
+| `designer_get_backtest_result` (`StrategyId`) | 状態とエラーの有無を表示します。停止したテストのレポートがある場合、約定件数、ポジション、手数料、手数料控除前後の損益を返します。実行中は数値が空になります |
 | `designer_start_backtest` (`strategyId`, `startTime`, `stopTime`) | 種類が `Backtest` または `Optimization` のストラテジーを履歴で開始します。期間は UTC で ISO 8601 形式で指定し、ストラテジーの設定にある期間を置き換えます。指定しない場合は設定の期間が使われます |
 | `designer_stop_backtest` (`strategyId`) | 動作中のストラテジーを停止します |
 
@@ -81,6 +85,8 @@ Claude Desktop を含むほかの MCP クライアントでも、サーバーは
 
 | ツール | 動作 |
 |---|---|
+| `terminal_find_securities` (`Query`) | コードの一部でローカルの銘柄を検索し、市場を含む ID を最大 20 件返します。`IsTruncated` が `true` の場合は条件を絞り込んでください |
+| `terminal_get_quote` (`SecurityId`) | 購読せずに価格と数量の刻み幅、直近の買値・売値・約定価格を取得します。`null` はデータがないことを示します。保存された価格は古い場合があります |
 | `terminal_list_orders` | Terminal の注文と、それぞれのトランザクション番号 |
 | `terminal_register_order` (`securityId`, `portfolioName`, `side`, `volume`, `price`, `orderType`) | 注文を発注し、そのトランザクション番号を返します |
 | `terminal_cancel_order` (`orderTransactionId`) | トランザクション番号で注文を取り消します |
@@ -110,7 +116,7 @@ Shell は常に、ストラテジーの設定にある期間でテストしま�
 - **プログラムが起動している必要があります。** 起動していない場合、コマンドは `<プログラム> is not running.` というエラーを返します。起動していないプログラムからの応答の待ち時間は約 5 秒のため、プログラムが閉じていると `list_products` の応答には時間がかかります。起動しているプログラムがコマンドを拒否した場合、エージェントには `<プログラム> refused the command: <理由>` というテキストが届きます。
 - **パスワードはありません。** チャネルは、同じユーザーアカウントで起動したどのプログラムにも開かれています。誰がコマンドを送ったかを別途確認する仕組みはありません。
 - **プログラムのコピーは区別されません。** Terminal や Designer のコピーが複数起動している場合や、通常の Hydra の横でテストプロファイルの Hydra が動作している場合、コマンドはそのいずれかに届き、どれに届くかは事前にはわかりません。
-- **テストの結果は返されません。** サーバーが返すのはストラテジーの状態だけで、統計や約定は返しません。それらは [DesktopDriver](desktop_driver.md) を使ってプログラムのパネルから読み取れます。
+- **テスト結果。** Designer では `designer_get_backtest_result` で結果の概要を取得できます。Shell が返すのはストラテジーの状態のみです。個別の約定と詳しい統計は、テストを実行したアプリで確認してください。
 
 ## セッションの例
 
@@ -134,7 +140,5 @@ Shell は常に、ストラテジーの設定にある期間でテストしま�
 ## 推奨コンテンツ
 
 [AI エージェントの接続（MCP）](../mcp.md)
-
-[インターフェイスの操作（DesktopDriver）](desktop_driver.md)
 
 [リモート管理](../shell/remote_control.md)

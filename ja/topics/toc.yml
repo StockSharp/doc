@@ -5134,8 +5134,6 @@
 - name: AI エージェントの接続（MCP）
   href: mcp.md
   items:
-  - name: インターフェイスの操作（DesktopDriver）
-    href: mcp/desktop_driver.md
   - name: プログラムのコマンド（Studio.Mcp）
     href: mcp/studio_mcp.md
 - name: 共通

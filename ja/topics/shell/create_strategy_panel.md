@@ -56,7 +56,7 @@ StrategyDraftViewModel
 
 ![Range Breakout と SMA の個別の結果](../../images/shell-breakout-repeat.png)
 
-[DesktopDriver](../mcp/desktop_driver.md) を使用して確認する場合、テキストブロックに `AutomationProperties.AutomationId="LessonTrades"` を割り当てます。`ui_find` でその要素を検索し、`ui_snapshot` の応答から `state.text.value` を読み取ります。その後、起動を停止した後、`ui_grid_rows` の必要な行の `TradesCount` と値を比較します。新しいインスタンスで起動前に設定された場合、値はゼロです。
+ブレイクアウト戦略のインスタンスをもう一つ作成し、パラメーターを開きます。初回実行前のカウンターがゼロになっていることを確認します。元のインスタンスに戻り、前回の結果が保持されていることを確認してください。
 
 ## ローソク足と移動平均を表示
 

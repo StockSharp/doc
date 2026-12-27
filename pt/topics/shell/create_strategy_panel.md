@@ -56,7 +56,7 @@ Na primeira linha da grade, anexe blocos de texto aos campos `Name` e `Performan
 
 ![Resultados separados de Range Breakout e SMA](../../images/shell-breakout-repeat.png)
 
-Para verificar via [DesktopDriver](../mcp/desktop_driver.md), atribua `AutomationProperties.AutomationId="LessonTrades"` a um bloco de texto. Encontre-o usando `ui_find`. Na resposta de `ui_snapshot`, leia `state.text.value`. Compare o valor com `TradesCount` na linha exigida de `ui_grid_rows` após o encerramento. Para uma instância recém-criada antes do início, o valor é zero.
+Crie outra instância da estratégia de rutura e abra os respetivos parâmetros. Antes da primeira execução, o contador deve indicar zero. Volte à instância anterior e confirme que o resultado se mantém.
 
 ## Exibir velas e uma média móvel
 

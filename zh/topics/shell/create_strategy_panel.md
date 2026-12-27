@@ -56,7 +56,7 @@ StrategyDraftViewModel
 
 ![Range Breakout 和 SMA 的独立结果](../../images/shell-breakout-repeat.png)
 
-通过 [DesktopDriver](../mcp/desktop_driver.md) 验证时，将 `AutomationProperties.AutomationId="LessonTrades"` 分配给一个文本块。使用 `ui_find` 查找该元素，在 `ui_snapshot` 的响应中读取 `state.text.value`。将其数值与 `ui_grid_rows` 中指定行的 `TradesCount` 进行比对，停止后即可验证。对于在启动前新创建的实例，该值为零。
+再创建一个突破策略实例并打开其参数。首次运行前，计数器应显示为零。切换回原来的实例，确认之前的结果仍然保留。
 
 ## 显示K线和移动平均线
 

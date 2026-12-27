@@ -5280,8 +5280,6 @@
 - name: Подключение ИИ-агентов (MCP)
   href: mcp.md
   items:
-  - name: Управление интерфейсом (DesktopDriver)
-    href: mcp/desktop_driver.md
   - name: Команды программ (Studio.Mcp)
     href: mcp/studio_mcp.md
 - name: Общее
