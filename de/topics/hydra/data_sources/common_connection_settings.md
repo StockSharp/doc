@@ -1,12 +1,12 @@
 # Allgemeine Verbindungseinstellungen
 
-Verbindungseigenschaften, die für alle Quellen gemeinsam gelten.
+Aktivieren Sie in den Aufgabeneinstellungen **Verbindung** und **Allgemein**, um die Einstellungen für Quelle und Aufgabe gleichzeitig zu sehen.
 
-![Hydra Verbindungsparameter-Einstellungen](../../../images/hydra-settings-connectionparams.png)
+![ByBit A • Verbindung, Allgemein](../../../images/hydra-settings-connectionparams.png)
 
 **Allgemein**
 
-Die eigenen Einstellungen jeder Quelle stehen an erster Stelle: Schlüssel, Adressen, Wiederverbindung. Danach folgen die Einstellungen, die für alle Quellen gemeinsam sind:
+Unter **Allgemein** finden Sie **Fortfahren**, **Arbeitsintervall** und **Überschrift**. Aktivieren Sie **Erweiterte Einstellungen**, um Datenordner, Speicherformat oder Zeitplan auszuwählen.
 
 - **Nachrichten** - Nachrichten herunterladen.
 - **Instrumente aktualisieren** - Instrumente beim Verbinden aktualisieren.
@@ -24,4 +24,3 @@ Die eigenen Einstellungen jeder Quelle stehen an erster Stelle: Schlüssel, Adre
 - **Aktiviert** - die Aufgabe fernsteuern.
 - **Benachrichtigung** - der Kanal, in den die Benachrichtigungen über die Aufgabe gelangen.
 - **Protokollierebene** - welche Meldungen der Aufgabe an den Kanal gesendet werden.
-

@@ -2,7 +2,7 @@
 
 No primeiro arranque, o Hydra propõe escolher as fontes de dados. Mais tarde, esta mesma janela abre-se com o botão **Fontes** da barra de ferramentas ou a partir do menu **Arquivo**.
 
-![Hydra adicionar fonte](../../images/hydra-source-add.png)
+![Fontes • ByBit](../../images/hydra-source-add.png)
 
 Assinale as fontes necessárias: pode clicar tanto na caixa como no nome. Os filtros à esquerda reduzem a lista: mercado eletrónico, tipo de dados, custo; o campo **Procurar** pesquisa pelo nome. Como exemplo, assinalemos **ByBit** e premimos **Adicionar selecionados**.
 
@@ -14,7 +14,7 @@ Para cada fonte adicionada, o Hydra pergunta se a deve ativar já. Uma fonte ati
 
 A fonte aparece no painel **Tarefas** à esquerda e, no centro, abre-se o seu painel: a tabela de instrumentos; por baixo, as definições dos dados recebidos, e à direita, as definições de ligação.
 
-![Hydra Início rápido 01](../../images/hydra-quick-start-01.png)
+![ByBit • Instrumentos, Conexão](../../images/hydra-quick-start-01.png)
 
 ## Instrumentos
 
@@ -25,61 +25,61 @@ Logo após ser adicionada, a fonte só tem o instrumento auxiliar **ALL@ALL**, �
 
 1. Prima o botão **Adicionar instrumentos** ![Hydra botão Adicionar](../../images/hydra-add.png) por cima da tabela de instrumentos. Abre-se a janela de seleção: à esquerda, os instrumentos que o Hydra conhece; à direita, os selecionados para a fonte.
 
-   ![Captura de ecrã de Primeiro arranque 2](../../images/hydra-securities.png)
+   ![Selecionar instrumentos](../../images/hydra-securities.png)
 
-2. Da primeira vez, a lista à esquerda está vazia: o Hydra ainda não conhece nenhum instrumento. Prima **Baixar instrumentos**. Na janela que se abre definem-se as condições de pesquisa; a caixa **Todos** pede à fonte a lista completa.
+2. Se o instrumento não aparecer na lista à esquerda, clique em **Baixar**. Desmarque **Todos** e digite **BTCUSDT** em **Código** para solicitar apenas os instrumentos correspondentes.
 
-   ![Hydra selecionar todos os instrumentos](../../images/hydra-securities-choose-all.png)
+   ![Baixar instrumentos • Código BTCUSDT](../../images/hydra-securities-choose-all.png)
 
    Para algumas fontes, em vez da lista completa, é possível [indicar](prepare_for_download/instruments_list.md) os instrumentos necessários.
 
-3. Prima **OK**. Quando a fonte responder, o Hydra informa quantos instrumentos novos foram adicionados, e estes aparecem na lista à esquerda. O contador por cima da lista mostra quantos instrumentos estão visíveis e quantos são conhecidos no total; a caixa **Apenas ByBit** oculta os instrumentos que já são transferidos por outras fontes.
+3. Clique em **OK**. Ao concluir a pesquisa, o Hydra informa quantos instrumentos foram adicionados. O contador mostra a quantidade visível com os filtros atuais e o total. Use o filtro do ByBit para exibir somente os instrumentos obtidos por esta tarefa.
 
-   ![Hydra lista completa de instrumentos](../../images/hydra-security-full-list.png)
+   ![ByBit • Instrumentos](../../images/hydra-security-full-list.png)
 
-4. Comece a escrever o código do instrumento no campo **Pesquisa** por cima da lista.
+4. Digite **BTCUSDT** em **Pesquisa**. O par à vista e um contrato futuro podem ter o mesmo código. Neste exemplo, selecione **BTCUSDT** no mercado **BBIT**, do tipo criptomoeda.
 
-   ![Hydra lista completa de instrumentos 00](../../images/hydra-security-full-list-00.png)
+   ![Pesquisa • BTCUSDT / BBIT](../../images/hydra-security-full-list-00.png)
 
 5. Passe o instrumento para a direita com um duplo clique ou com o botão da seta e prima **OK**.
 
-   ![Hydra lista completa de instrumentos 01](../../images/hydra-security-full-list-01.png)
+   ![Selecionado • BTCUSDT / BBIT](../../images/hydra-security-full-list-01.png)
 
 ## Tipos de dados e período
 
-Depois de selecionar os instrumentos, o Hydra pergunta que dados transferir para eles. Assinalemos **Ticks** e as velas de cinco minutos **TF: 00:05:00**; cada clique acrescenta mais um tipo à seleção.
+Na lista de tipos de dados, clique em **Ticks** e **m5**. Assim você recebe tanto os negócios individuais do par quanto as velas de cinco minutos.
 
-![Hydra escolher tipo de dados de mercado](../../images/hydra-type-market-data-choose.png)
+![Selecione os tipos de dados • Ticks, m5](../../images/hydra-type-market-data-choose.png)
 
-A data **De** é o início do histórico. A caixa **Continuar em tempo real** faz com que a fonte continue a receber dados depois de transferido o histórico; com ela, a data **Até** não é necessária. Quanto histórico a fonte fornece depende da própria fonte.
+Para baixar um período fixo, preencha **De** e **Até**. Deixe **Até** em branco para continuar recebendo dados após baixar o histórico. A fonte e a licença precisam oferecer suporte a dados em tempo real. Se a verificação da licença falhar, o Hydra restaurará a data final.
 
 Depois de **OK**, o instrumento aparece na tabela da fonte. A tabela é hierárquica: na linha do instrumento está o seu código e, por baixo, os tipos de dados selecionados com as datas de início e de fim.
 
-![Hydra escolher dados de mercado](../../images/hydra-choose-market-data.png)
+![BTCUSDT@BBIT • Ticks, m5](../../images/hydra-choose-market-data.png)
 
 Se para um instrumento não tiver sido selecionado nenhum tipo de dados ou se não tiver definidos o passo de preço, o passo de volume ou o número de casas decimais, aparece o ícone ⚠ à esquerda da sua linha. A dica do ícone explica o que falta.
 
-Por baixo da tabela estão as definições das linhas selecionadas nela. Selecione uma ou várias linhas, e as definições aplicam-se a todas de uma só vez:
+Selecione a linha do tipo de dado e edite as configurações abaixo da tabela. Você pode aplicar as alterações a várias linhas de uma vez.
 
 - **Tipos de dados**: que dados receber. O conjunto depende da fonte.
 
-  ![Hydra Início rápido 02 00](../../images/hydra-quick-start-02-00.png)
+  ![Tipos de dados • Velas m5](../../images/hydra-quick-start-02-00.png)
 
-- **Períodos das velas**: que velas transferir. A lista de períodos também depende da fonte; **Personalizado** abre uma janela na qual se define um [tipo de vela próprio](prepare_for_download/custom_candles.md).
+- Abra a lista de velas ao lado dos botões de tipos de dados. Selecione um ou mais períodos. Use **Personalizado** para [definir suas próprias velas](prepare_for_download/custom_candles.md).
 
-  ![Hydra Início rápido 02](../../images/hydra-quick-start-02.png)
+  ![Períodos das velas • m5](../../images/hydra-quick-start-02.png)
 
-- **De** e **Até**: período de transferência. Sem data de fim, a fonte transfere tudo o que existe até hoje e, se conseguir trabalhar em tempo real e a caixa **Tempo real** estiver assinalada, continua a receber dados depois disso.
+- Ajuste **De** e **Até**. Por exemplo, selecione apenas **m5** para mudar as datas das velas sem alterar as datas dos ticks.
 
-  **Construção de velas**: de onde vêm as velas: **Carregar**, já prontas a partir da fonte; **Construção**, construídas pelo próprio Hydra; **Carregar e construir**, carregadas e as que faltam são construídas. **Campo de construção**: a partir de que se constroem: do preço do último negócio, do ponto médio do spread, do melhor preço, etc. Construir velas é útil quando a fonte não as fornece no período necessário.
+  Clique em **Configurações** abaixo da tabela. Você pode baixar velas prontas, gerar velas a partir de outros dados ou gerar apenas as que faltam. Para gerar velas, escolha os dados de origem e o campo de preço.
 
-  ![Hydra Início rápido 02 01](../../images/hydra-quick-start-02-01.png)
+  ![Velas • De, Até, Configurações](../../images/hydra-quick-start-02-01.png)
 
 ## Transferência
 
-Prima **Iniciar** na barra de ferramentas. A fonte liga-se e começa a transferência. O progresso vê-se no painel **Registros** na parte inferior da janela, e a barra de estado conta os dados recebidos: **C**, velas; **T**, ticks, etc. Os registos também são guardados em ficheiros na pasta do Hydra.
+Para conferir os dados recebidos, escolha um dia inteiro. No exemplo, as duas datas de **m5** são 18 de dezembro de 2026 e os ticks estão desativados. Clique em **Iniciar** e acompanhe o progresso na linha **m5**. O Hydra recebeu do ByBit 288 velas de cinco minutos de BTCUSDT referentes a esse dia. Na barra de status, **C** indica as velas recebidas e **T**, os ticks.
 
-![Hydra ecrã principal após o arranque](../../images/hydra-main-start.png)
+![ByBit • BTCUSDT, m5 • 288 / 288](../../images/hydra-main-start.png)
 
 Também é possível adicionar [outras fontes](data_sources/select_source.md).
 
@@ -87,7 +87,7 @@ Os dados transferidos podem ser [visualizados](working_with_data/view_and_export
 
 ## Por que o contador é maior que o número de velas?
 
-Primeiro, verifique quais tarefas estão listadas à esquerda. O interruptor na fonte habilita o início. O processo de carregamento começa ao clicar no botão **Iniciar**. Na barra de ferramentas, verifique o intervalo de tempo, as duas datas e a caixa de seleção **Desligado**. Para desativar os dados em tempo real para um dia fechado, desmarque a recepção de dados em tempo real.
+O botão à esquerda habilita a tarefa. A transferência começa quando você clica em **Iniciar**. Se não receber dados, confira as datas e verifique se o tipo de dado está habilitado. O registro na parte inferior da janela mostra os detalhes da conexão.
 
 ![Dois pares à vista com velas de cinco minutos na tarefa da fonte](../../images/hydra-source-two-pairs.png)
 

@@ -1,12 +1,12 @@
 # Definições comuns de ligação
 
-Propriedades de ligação comuns a todas as fontes.
+Marque **Conexão** e **Geral** no painel de configurações da tarefa para ver ao mesmo tempo as opções da fonte e da tarefa.
 
-![Hydra configurações de parâmetros de ligação](../../../images/hydra-settings-connectionparams.png)
+![ByBit A • Conexão, Geral](../../../images/hydra-settings-connectionparams.png)
 
 **Geral**
 
-As definições próprias de cada fonte vêm primeiro: chaves, endereços, religação. Seguem-se as comuns a todas as fontes:
+Em **Geral** estão **Continuar**, **Intervalo de trabalho** e **Cabeçalho**. Ative **Configurações avançadas** para escolher a pasta de dados, o formato de armazenamento ou o horário de execução.
 
 - **Notícias** - transferir notícias.
 - **Atualizar instrumentos** - atualizar instrumentos ao estabelecer ligação.

@@ -1,20 +1,30 @@
 # Gráfico
 
-El panel **Gráfico** muestra las velas de cualquier instrumento que haya en el almacenamiento. Se abre con la opción **Datos del mercado → Gráfico** o con el botón **Gráfico** de la barra de comandos.
+Abra **Datos del mercado → Gráfico**. Seleccione el instrumento y las fechas de inicio y fin. En la barra vertical de la izquierda, elija un intervalo para el que ya tenga velas almacenadas. Pulse **Buscar**. Si quiere interrumpir la carga, pulse **Detener**.
 
-En la línea situada encima del gráfico se eligen el **Instrumento** y el período (la fecha de inicio y la de fin) y después se pulsa **Buscar**. Las velas se leen del almacenamiento y se dibujan a medida que se leen; **Detener** interrumpe la lectura, y la línea junto a los botones muestra cómo avanza el trabajo.
+![Velas de cinco minutos de BTCUSDT en Binance el 18 de diciembre de 2026](../../../images/hydra-chart-pane-00.png)
 
-![Hydra gráfico 00](../../../images/hydra-chart-pane-00.png)
+## Precio y volumen
 
-Debajo hay un gráfico completo, igual que en [Terminal](../../terminal/user_interface/components/chart.md): con barra de botones, estilos de velas, indicadores y dibujo. Al gráfico se le puede añadir un [indicador](view_and_export/indicators.md), y el botón **Detener dibujo** detiene el dibujo prolongado de un período grande.
+Arrastre hacia abajo el tirador central del separador para dar más espacio al precio. La casilla junto al nombre de la serie en la leyenda permite mostrarla u ocultarla sin cambiar la altura del panel.
 
-## Compare el gráfico con la tabla
+![Los paneles de precio y volumen comparten el eje temporal tras el ajuste](../../../images/hydra-intraday-chart-volume.png)
 
-Seleccione el mismo código, fecha y intervalo que al ver [velas](view_and_export/candles.md). Pase el cursor sobre una vela y compárese el tiempo de apertura, los cuatro precios y el volumen con una fila en la tabla. Si el orden de la tabla ha sido modificado, busque la fila por tiempo.
+Para comparar una vela con la [tabla](view_and_export/candles.md), seleccione allí el mismo instrumento, fecha e intervalo. Sitúe el puntero sobre la vela y busque la fila con la misma hora de apertura. Compare los precios de apertura, máximo, mínimo y cierre, además del volumen.
 
-![Velas y volumen de BTCUSDT con un eje temporal común](../../../images/hydra-intraday-chart-volume.png)
+## Añadir el ADX
 
-Para dar más espacio al precio, arrastre el divisor entre las áreas más allá de la línea corta en el centro. La casilla de verificación en la leyenda oculta una serie, pero no modifica la altura del área.
+1. Pulse **ƒx** en la barra izquierda y elija **Añadir panel**. Debajo del volumen aparecerá un panel con su propia escala.
+2. Haga clic con el botón derecho dentro del panel nuevo y seleccione **Indicador…**.
+3. Busque **ADX**, seleccione el resultado y deje **Período** en 14. Si solo hay una serie, mantenga marcada la casilla **Selección automática de velas**. Si hay varias, desmárquela y elija las velas al pulsar **OK**.
+
+![ADX con período 14 y selección automática de velas](../../../images/hydra-chart-adx-picker.png)
+
+Hydra calcula el [ADX](../../api/indicators/list_of_indicators/adx.md) a partir de las velas seleccionadas. En el panel inferior verá tres líneas. El ADX mide la fuerza de la tendencia y las líneas DI+ y DI− permiten comparar el movimiento alcista con el bajista. Arrastre hacia arriba el separador situado sobre el indicador para ver las líneas con más detalle.
+
+![Velas de BTCUSDT, volumen y líneas ADX, DI+ y DI− en un mismo eje temporal](../../../images/hydra-chart-adx.png)
+
+Para [calcular y exportar los valores](view_and_export/indicators.md), abra la tabla de indicadores. Las herramientas de dibujo se describen en [Gráfico del Terminal](../../terminal/user_interface/components/chart.md).
 
 ## Véase también
 

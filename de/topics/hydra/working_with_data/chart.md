@@ -1,20 +1,30 @@
 # Chart
 
-Das Panel **Chart** zeigt die Kerzen jedes Instruments, das im Speicher vorhanden ist. Es wird mit dem Eintrag **Marktdaten → Chart** oder mit der Schaltfläche **Chart** in der Befehlsleiste geöffnet.
+Öffnen Sie **Marktdaten → Chart**. Wählen Sie den gewünschten Wert sowie Anfangs- und Enddatum aus. Stellen Sie links in der vertikalen Werkzeugleiste ein Zeitintervall ein, für das Kerzen gespeichert sind. Klicken Sie auf **Suchen**. Mit **Stoppen** brechen Sie den Ladevorgang ab.
 
-In der Zeile über dem Chart werden das **Instrument** und der Zeitraum — Anfangs- und Enddatum — gewählt, danach wird auf **Suchen** geklickt. Die Kerzen werden aus dem Speicher gelesen und während des Lesens gezeichnet; **Stoppen** bricht das Lesen ab, und die Zeile neben den Schaltflächen zeigt, wie die Arbeit vorankommt.
+![Fünf-Minuten-Kerzen für BTCUSDT auf Binance am 18. Dezember 2026](../../../images/hydra-chart-pane-00.png)
 
-![Hydra-Panel Chart mit Kerzen](../../../images/hydra-chart-pane-00.png)
+## Kurs und Volumen
 
-Darunter befindet sich ein vollwertiges Chart, genau wie im [Terminal](../../terminal/user_interface/components/chart.md): mit Schaltflächenleiste, Kerzenstilen, Indikatoren und Zeichenwerkzeugen. Dem Chart kann ein [Indikator](view_and_export/indicators.md) hinzugefügt werden, und die Schaltfläche **Zeichnen beenden** stoppt das lange Zeichnen eines großen Zeitraums.
+Ziehen Sie den kurzen Griff in der Mitte der Trennlinie nach unten, um dem Kurs mehr Platz zu geben. Mit dem Kontrollkästchen neben dem Namen einer Reihe in der Legende blenden Sie die Reihe ein oder aus. Die Höhe des Bereichs bleibt dabei erhalten.
 
-## Vergleichen Sie das Diagramm mit der Tabelle
+![Kurs und Volumen nach der Größenänderung mit gemeinsamer Zeitachse](../../../images/hydra-intraday-chart-volume.png)
 
-Wählen Sie den gleichen Code, Datum und Intervall wie beim Anzeigen [Kerzen](view_and_export/candles.md). Bewegen Sie den Mauszeiger über eine Kerze und vergleichen Sie die Öffnungszeit, die vier Preise und das Volumen mit einer Zeile in der Tabelle. Wenn die Sortierung der Tabelle geändert wurde, finden Sie die Zeile anhand der Zeit.
+Wählen Sie zum Abgleich in der [Tabelle](view_and_export/candles.md) dasselbe Instrument, Datum und Zeitintervall aus. Zeigen Sie auf eine Kerze und suchen Sie die Zeile mit der entsprechenden Eröffnungszeit. Vergleichen Sie Eröffnungs-, Höchst-, Tiefst- und Schlusskurs sowie das Volumen.
 
-![BTCUSDT-Kerzen und Volumen mit gemeinsamer Zeitachse](../../../images/hydra-intraday-chart-volume.png)
+## ADX hinzufügen
 
-Um dem Preis mehr Platz zu geben, ziehen Sie den Trenner zwischen den Bereichen über die kurze Linie in der Mitte. Die Kontrollkästchen in der Legende versteckt eine Serie, aber verändert die Höhe des Bereichs nicht.
+1. Klicken Sie in der linken Werkzeugleiste auf **ƒx** und wählen Sie **Panel hinzufügen**. Unter dem Volumen entsteht ein Bereich mit eigener Skala.
+2. Klicken Sie mit der rechten Maustaste in den neuen Bereich und wählen Sie **Indikator…**.
+3. Suchen Sie nach **ADX**, wählen Sie den Treffer und belassen Sie den **Zeitraum** bei 14. Bei einer einzigen Reihe lassen Sie die automatische Auswahl der Kerzen aktiviert. Bei mehreren Reihen deaktivieren Sie die Option und wählen nach dem Klick auf **OK** die gewünschten Kerzen aus.
+
+![ADX mit der Periode 14 und automatischer Kerzenauswahl](../../../images/hydra-chart-adx-picker.png)
+
+Hydra berechnet den [ADX](../../api/indicators/list_of_indicators/adx.md) aus den gewählten Kerzen. Im unteren Bereich sehen Sie drei Linien. Der ADX misst die Trendstärke. Mit DI+ und DI− vergleichen Sie die Aufwärts- und Abwärtsbewegung. Ziehen Sie die Trennlinie über dem Indikator nach oben, um die Linien genauer zu betrachten.
+
+![BTCUSDT-Kerzen, Volumen und die Linien ADX, DI+ und DI− auf derselben Zeitachse](../../../images/hydra-chart-adx.png)
+
+Zum [Berechnen und Exportieren der Werte](view_and_export/indicators.md) öffnen Sie die separate Indikatortabelle. Die Zeichenwerkzeuge sind im Abschnitt [Chart im Terminal](../../terminal/user_interface/components/chart.md) beschrieben.
 
 ## Siehe auch
 

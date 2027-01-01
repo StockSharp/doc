@@ -1,20 +1,30 @@
 # Chart
 
-The **Chart** panel shows the candles of any instrument that is in the storage. It is opened with the **Market Data → Chart** item or with the **Chart** button on the command bar.
+Open **Market Data → Chart**. Select a security and the start and end dates. On the vertical toolbar on the left, choose a time frame for which you have stored candles. Click **Find**. To interrupt loading, click **Stop**.
 
-In the row above the chart, you select the **Security** and the period — the start date and the end date — and then click **Find**. The candles are read from the storage and drawn as they are read; **Stop** interrupts the reading, and the line next to the buttons shows how the work is going.
+![Five-minute BTCUSDT candles on Binance for December 18, 2026](../../../images/hydra-chart-pane-00.png)
 
-![Hydra chart panel with candles](../../../images/hydra-chart-pane-00.png)
+## Price and volume
 
-Below is a full-featured chart, the same as in [Terminal](../../terminal/user_interface/components/chart.md): with a button bar, candle styles, indicators and drawing. You can add an [indicator](view_and_export/indicators.md) to the chart, and the **Stop drawing** button stops a long drawing of a large period.
+Drag the short handle in the middle of the divider down to give the price chart more room. Use the checkbox next to a series in the legend to show or hide it. The pane keeps its height.
 
-## Compare the chart with the table
+![The resized price and volume panes share a time axis](../../../images/hydra-intraday-chart-volume.png)
 
-Select the same code, date, and interval as when viewing [candles](view_and_export/candles.md). Hover over a candle and match the open time, four prices, and volume with a row in the table. If the table sorting has been changed, find the row by time.
+To check a candle against the [table](view_and_export/candles.md), select the same security, date and time frame in the table. Point to a candle and find the row with the same opening time. Compare the open, high, low, close and volume.
 
-![BTCUSDT candles and volume sharing one time axis](../../../images/hydra-intraday-chart-volume.png)
+## Add ADX
 
-To give price more space, drag the divider between the areas past the short line in the center. The checkbox in the legend hides a series but does not alter the height of the area.
+1. Click **ƒx** on the left toolbar and choose **Add panel**. A pane with its own scale appears below volume.
+2. Right-click inside the new pane and choose **Indicator…**.
+3. Search for **ADX**, select the result and leave **Period** at 14. For a single series, keep **Auto select candles** checked. If the chart has several series, clear the checkbox and select the candles you want after clicking **OK**.
+
+![ADX with a period of 14 and automatic candle selection](../../../images/hydra-chart-adx-picker.png)
+
+Hydra calculates [ADX](../../api/indicators/list_of_indicators/adx.md) from the selected candles. The lower pane shows three lines. ADX measures trend strength, while DI+ and DI− let you compare upward and downward movement. Drag the divider above the indicator up to see the lines in more detail.
+
+![BTCUSDT candles, volume and the ADX, DI+ and DI− lines on the same time axis](../../../images/hydra-chart-adx.png)
+
+To [calculate and export indicator values](view_and_export/indicators.md), open the separate indicator table. For drawing tools, see the [Terminal chart](../../terminal/user_interface/components/chart.md).
 
 ## See also
 

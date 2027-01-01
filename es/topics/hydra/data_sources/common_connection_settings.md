@@ -1,12 +1,12 @@
 # Configuración común de conexión
 
-Propiedades de conexión comunes a todas las fuentes.
+Marque **Conexión** y **General** en el panel de la tarea para ver a la vez los ajustes de la fuente y de la tarea.
 
-![Hydra configuración de parámetros de conexión](../../../images/hydra-settings-connectionparams.png)
+![ByBit A • Conexión, General](../../../images/hydra-settings-connectionparams.png)
 
 **General**
 
-Los ajustes propios de cada fuente van primero: claves, direcciones, reconexión. Les siguen los comunes a todas las fuentes:
+En **General** encontrará **Continuar**, **Intervalo de trabajo** y **Encabezado**. Active **Configuraciones avanzadas** para elegir la carpeta de datos, el formato de almacenamiento o el horario.
 
 - **Noticias** - descargar noticias.
 - **Actualizar instrumentos** - actualizar instrumentos al conectarse.

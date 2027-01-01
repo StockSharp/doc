@@ -2,7 +2,7 @@
 
 At the first start, Hydra offers to select data sources. Later, the same window is opened with the **Sources** button on the toolbar or from the **File** menu.
 
-![hydra source add](../../images/hydra-source-add.png)
+![Sources • ByBit](../../images/hydra-source-add.png)
 
 Mark the required sources — you can click both the check box and the name. The filters on the left narrow the list: board, data type, price; the **Find** field searches by name. For example, mark **ByBit** and click **Add selected**.
 
@@ -14,7 +14,7 @@ For each added source, Hydra asks whether to enable it now. An enabled source do
 
 The source appears on the **Tasks** panel on the left, and its panel opens in the center: the instruments table, below it the settings of the received data, and on the right the connection settings.
 
-![hydra Quick start 01](../../images/hydra-quick-start-01.png)
+![ByBit • Securities, Connection](../../images/hydra-quick-start-01.png)
 
 ## Instruments
 
@@ -25,61 +25,61 @@ Right after the source is added, it has only the service instrument **ALL@ALL** 
 
 1. Click the **Add securities** ![hydra add](../../images/hydra-add.png) button above the instruments table. A selection window opens: on the left are the instruments Hydra knows, on the right are the ones selected for the source.
 
-   ![hydra securities](../../images/hydra-securities.png)
+   ![Select securities](../../images/hydra-securities.png)
 
-2. The first time, the list on the left is empty: Hydra does not know any instruments yet. Click **Download securities**. The window that opens sets the search conditions; the **All** check box requests the whole list from the source.
+2. If the security is missing from the list on the left, click **Download**. To request matching securities, clear **All** and enter **BTCUSDT** in **Code**.
 
-   ![hydra securities choose all](../../images/hydra-securities-choose-all.png)
+   ![Download securities • Code BTCUSDT](../../images/hydra-securities-choose-all.png)
 
    For a number of sources, instead of the whole list, you can [specify](prepare_for_download/instruments_list.md) the instruments you need.
 
-3. Click **OK**. When the source responds, Hydra reports how many new instruments have been added, and they appear in the list on the left. The counter above the list shows how many instruments are visible and how many are known in total; the **ByBit only** check box hides the instruments that other sources already download.
+3. Click **OK**. When the search finishes, Hydra reports how many securities it added. The counter shows the number visible with the current filters and the total known to Hydra. Select **ByBit only** to show securities obtained by this task.
 
-   ![hydra security full list](../../images/hydra-security-full-list.png)
+   ![ByBit • Securities](../../images/hydra-security-full-list.png)
 
-4. Start typing the instrument code in the **Search** field above the list.
+4. Enter **BTCUSDT** in **Search**. The spot pair and a futures contract can share the same code. For this example, select **BTCUSDT** on the **BBIT** board with the **Cryptocurrency** type.
 
-   ![hydra security full list 00](../../images/hydra-security-full-list-00.png)
+   ![Search • BTCUSDT / BBIT](../../images/hydra-security-full-list-00.png)
 
 5. Move the instrument to the right with a double-click or the arrow button and click **OK**.
 
-   ![hydra security full list 01](../../images/hydra-security-full-list-01.png)
+   ![Selected • BTCUSDT / BBIT](../../images/hydra-security-full-list-01.png)
 
 ## Data types and period
 
-After the instruments are selected, Hydra asks which data to download for them. Let's mark **Ticks** and five-minute candles **TF: 00:05:00** — each click adds one more type to the selection.
+In the data type list, click **Ticks** and **m5**. This gives you both individual trades and five-minute candles for the same pair.
 
-![hydra type market data choose](../../images/hydra-type-market-data-choose.png)
+![Select data types • Ticks, m5](../../images/hydra-type-market-data-choose.png)
 
-The **From** date is the beginning of the history. The **Continue in real time** check box keeps the source receiving data after the history has been downloaded; the **To** date is not needed with it. How much history the source provides depends on the source itself.
+Set both **From** and **Until** to download a fixed period. To keep receiving new data after the history download, clear **Until**. Both the source and your license must support real-time data. If the license check fails, Hydra restores the end date.
 
 After **OK**, the instrument appears in the source table. The table is a tree: the instrument row contains its code, and below it are the selected data types with their start and end dates.
 
-![hydra choose market data](../../images/hydra-choose-market-data.png)
+![BTCUSDT@BBIT • Ticks, m5](../../images/hydra-choose-market-data.png)
 
 If no data type is selected for an instrument, or its price step, volume step or number of decimal places is not set, the ⚠ icon appears on the left of its row. The tooltip on the icon explains what is missing.
 
-Below the table are the settings of the rows selected in it. Select one or several rows, and the settings apply to all of them at once:
+Select a data type row to edit its settings below the table. You can apply the same changes to several selected rows.
 
 - **Data types** — which data to receive. The set depends on the source.
 
-  ![hydra Quick start 02 00](../../images/hydra-quick-start-02-00.png)
+  ![Data types • Candles m5](../../images/hydra-quick-start-02-00.png)
 
-- **Candle timeframes** — which candles to download. The list of timeframes also depends on the source; **Custom** opens a window where [your own candle type](prepare_for_download/custom_candles.md) is set.
+- Open the candle list next to the data type buttons. Select one or more time frames. Choose **Custom** to [define your own candles](prepare_for_download/custom_candles.md).
 
-  ![hydra Quick start 02](../../images/hydra-quick-start-02.png)
+  ![Candle timeframes • m5](../../images/hydra-quick-start-02.png)
 
-- **From** and **To** — the download period. Without an end date, the source downloads everything available as of today, and if it can work in real time and the **Real-time** check box is selected, it keeps receiving data further.
+- Adjust **From** and **Until**. For example, select only **m5** to change the candle dates without changing the tick dates.
 
-  **Candle build** — where to take candles from: **Load** — ready-made from the source, **Build** — built by Hydra itself, **Load and build** — load them and build the missing ones. **Build field** — what to build them from: the last trade price, the middle of the spread, the best price, etc. Building candles is convenient when the source does not provide them with the required timeframe.
+  Click **Settings** below the table. You can load candles from the source, build them from other data or build only the missing candles. When building candles, choose the input data and price field.
 
-  ![hydra Quick start 02 01](../../images/hydra-quick-start-02-01.png)
+  ![Candles • From, Until, Settings](../../images/hydra-quick-start-02-01.png)
 
 ## Downloading
 
-Click **Start** on the toolbar. The source connects and starts downloading. The progress is visible in the **Logs** panel at the bottom of the window, and the status bar counts the received data: **C** — candles, **T** — ticks and so on. Logs are also saved to files in the Hydra folder.
+For a quick check, choose one full day. In this example both **m5** dates are December 18, 2026, and ticks are disabled. Click **Start**. Follow the download in the **m5** row. Hydra received 288 five-minute BTCUSDT candles for that day on ByBit. In the status bar, **C** counts incoming candles and **T** counts ticks.
 
-![hydra main start](../../images/hydra-main-start.png)
+![ByBit • BTCUSDT, m5 • 288 / 288](../../images/hydra-main-start.png)
 
 You can also add [other sources](data_sources/select_source.md).
 
@@ -87,7 +87,7 @@ The downloaded data can be [viewed](working_with_data/view_and_export.md), [cand
 
 ## Why is the counter greater than the number of candles?
 
-First, check which tasks are listed on the left. The switch at the source enables startup. The loading process begins by clicking the **Start** button. In the toolbar, verify the time interval, both dates, and the **Off** checkbox. To disable real-time data for a closed day, uncheck the real-time data reception.
+The switch on the left enables a task. Click **Start** to begin downloading. If no data arrives, check the dates and make sure the required data type is not disabled. The log at the bottom of the window shows connection details.
 
 ![Two spot pairs with five-minute candles in the source task](../../images/hydra-source-two-pairs.png)
 

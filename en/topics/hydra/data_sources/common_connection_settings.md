@@ -1,12 +1,12 @@
 # Common connection settings
 
-Connection properties common to all sources.
+Select both **Connection** and **General** in the task settings pane to see the source and task settings together.
 
-![hydra settings connectionparams](../../../images/hydra-settings-connectionparams.png)
+![ByBit A • Connection, General](../../../images/hydra-settings-connectionparams.png)
 
 **General**
 
-The settings specific to each source come first: keys, addresses, reconnection. They are followed by the settings common to all sources:
+**General** shows **Continue**, **Work interval** and **Header**. Turn on **Advanced settings** to choose a data folder, storage format or schedule.
 
 - **News** - download news.
 - **Update securities** - update securities when connected.
