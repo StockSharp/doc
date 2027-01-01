@@ -1,14 +1,14 @@
-# Configuración gráfica de OSL Global
+# Configuración gráfica de OSL
 
-Para todos los productos [S#](../../../../api.md), la configuración gráfica de la conexión se realiza en la [Ventana de configuración de conexión](../../../graphical_user_interface/connection_settings_window.md):
+Para todos los productos [S#](../../../../api.md), la configuración gráfica de la conexión se realiza en la [Ventana de configuración de conexión](../../../graphical_user_interface/connection_settings_window.md).
+
+Seleccione **OSL** en la configuración de conexiones y conéctese. Busque `BTCUSD@OSL` y abra el libro de órdenes.
+
+Deje vacíos los dos campos de credenciales para consultar datos públicos. Al cargar un perfil de OSL Global se conserva su identificador y se dejan en blanco las claves.
 
 - `Key` - clave de API.
 - `Secret` - secreto de la API.
-- `Passphrase` - frase de contraseña de la API.
-- `RestEndpoint` - dirección de la API REST.
-- `PublicWsEndpoint` - dirección del servidor WebSocket.
-- `PrivateWsEndpoint` - dirección del servidor WebSocket.
-- `CandleWsEndpoint` - dirección del servidor WebSocket.
+- `IsProfessional` (PI) - Por defecto, el conector muestra los pares activos con la marca `retailAvailable`. Para una cuenta de inversor profesional, active `PI` para ver los pares con la marca `piAvailable`. Esta opción no concede permisos de negociación.
 
 ## Ver también
 

@@ -1,19 +1,18 @@
-# Настройки коннектора OSL Global
+# Настройки коннектора OSL
 
-В настройках коннектора укажите параметры подключения, выданные сервисом.
+Для публичных данных оставьте оба поля ключей пустыми. При загрузке профиля OSL Global коннектор сохраняет идентификатор профиля. Старые ключи не переносятся.
 
 ## Параметры подключения
 
 - `Key` - ключ API.
 - `Secret` - секретный ключ API.
-- `Passphrase` - кодовая фраза API.
-- `RestEndpoint` - адрес REST API.
-- `PublicWsEndpoint` - адрес сервера WebSocket.
-- `PrivateWsEndpoint` - адрес сервера WebSocket.
-- `CandleWsEndpoint` - адрес сервера WebSocket.
+- `IsProfessional` (PI) - По умолчанию коннектор показывает активные пары с признаком `retailAvailable`. Для счёта профессионального инвестора включите `PI`, чтобы выбрать пары с признаком `piAvailable`. Эта настройка не даёт прав на торговлю.
+
+Обычным розничным клиентам OSL не предоставляет торговый API. Для операций по счёту нужны ключи OSL Hong Kong. Для лимитных и рыночных заявок требуется право `SPOT_TRADE`. Объём задаётся в базовом активе.
 
 ## Официальная документация API
 
-- [Официальная документация API 1](https://docs.glb.osl.com/reference/overview-osl-global-api)
-- [Официальная документация API 2](https://docs.glb.osl.com/reference/spot-trading-module)
-- [Официальная документация API 3](https://docs.glb.osl.com/reference/spot-websocket-overview)
+- [Доступ к API](https://osl.com/reference/introduction)
+- [REST v5](https://osl.com/reference/rest-v5-open-api)
+- [Потоковые данные (WebSocket)](https://osl.com/reference/stream-subscrition-api)
+- [SPOT_TRADE](https://osl.com/reference/post_api-v5-order)

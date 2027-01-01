@@ -3478,14 +3478,14 @@
             href: api/connectors/crypto_exchanges/korbit/graphical_configuration_korbit.md
           - name: Adapter initialization Korbit
             href: api/connectors/crypto_exchanges/korbit/adapter_initialization_korbit.md
-        - name: OSL Global
+        - name: OSL
           href: api/connectors/crypto_exchanges/osl.md
           items:
-          - name: Configuration OSL Global
+          - name: Configuration OSL
             href: api/connectors/crypto_exchanges/osl/configuration_osl.md
-          - name: Graphical configuration OSL Global
+          - name: Graphical configuration OSL
             href: api/connectors/crypto_exchanges/osl/graphical_configuration_osl.md
-          - name: Adapter initialization OSL Global
+          - name: Adapter initialization OSL
             href: api/connectors/crypto_exchanges/osl/adapter_initialization_osl.md
         - name: Pintu Pro
           href: api/connectors/crypto_exchanges/pintu_pro.md

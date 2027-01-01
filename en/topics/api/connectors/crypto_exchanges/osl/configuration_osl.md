@@ -1,19 +1,18 @@
-# OSL Global Connector Settings
+# OSL Connector Settings
 
-Specify the connection parameters issued by the service in the connector settings.
+Leave both credential fields blank for public data. Loading an OSL Global profile preserves its ID and leaves the credentials blank.
 
 ## Connection parameters
 
 - `Key` - API key.
 - `Secret` - API secret.
-- `Passphrase` - API passphrase.
-- `RestEndpoint` - REST API address.
-- `PublicWsEndpoint` - WebSocket server address.
-- `PrivateWsEndpoint` - WebSocket server address.
-- `CandleWsEndpoint` - WebSocket server address.
+- `IsProfessional` (PI) - By default, the connector lists active pairs marked `retailAvailable`. Enable `PI` for a professional investor account to list pairs marked `piAvailable`. This setting grants no trading permissions.
+
+OSL does not grant trading API access to general retail clients. Account operations require credentials from OSL Hong Kong. Limit and market orders require `SPOT_TRADE`. Enter the quantity in units of the base asset.
 
 ## Official API documentation
 
-- [Official API documentation 1](https://docs.glb.osl.com/reference/overview-osl-global-api)
-- [Official API documentation 2](https://docs.glb.osl.com/reference/spot-trading-module)
-- [Official API documentation 3](https://docs.glb.osl.com/reference/spot-websocket-overview)
+- [API access](https://osl.com/reference/introduction)
+- [REST v5](https://osl.com/reference/rest-v5-open-api)
+- [Streaming data (WebSocket)](https://osl.com/reference/stream-subscrition-api)
+- [SPOT_TRADE](https://osl.com/reference/post_api-v5-order)

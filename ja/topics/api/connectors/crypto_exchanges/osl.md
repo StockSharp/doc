@@ -1,8 +1,10 @@
-# OSL Global
+# OSL
 
-**OSL Global** - 暗号資産取引所に接続するためのコネクター。
+**OSL** コネクタは OSL Hong Kong ProTrade の現物市場に接続します。`BTCUSD@OSL` または `BTCHKD@OSL` を選択すると、API キーなしで公開データを確認できます。
 
-この取引プラットフォーム向けの取引ロボットを書き始める前に、[コネクタ](../../connectors.md) セクションのリンクを読むことをお勧めします。
+気配値、約定履歴、売買それぞれ最大 15 本の板のスナップショットは WebSocket で受信します。銘柄とローソク足の取得、発注、注文の取消には REST を使用します。残高の変動、注文状況、口座の約定情報は WebSocket で配信されます。
+
+OSL は一般の個人投資家に取引 API を提供していません。口座の操作には OSL Hong Kong 発行の認証情報が必要です。指値注文と成行注文には `SPOT_TRADE` 権限が必要です。数量は基軸資産の単位で指定します。
 
 ## 関連項目
 
@@ -17,5 +19,3 @@
 [注文](../../orders_management.md)
 
 [新規注文の作成](../../orders_management/create_new_order.md)
-
-[新規ストップ注文の作成](../../orders_management/create_new_stop_order.md)

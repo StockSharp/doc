@@ -1,8 +1,10 @@
-# OSL Global
+# OSL
 
-**OSL Global** - um conector para uma bolsa de criptomoedas.
+O conector **OSL** dá acesso ao mercado à vista da OSL Hong Kong ProTrade. Selecione `BTCUSD@OSL` ou `BTCHKD@OSL` para consultar dados públicos sem chaves de API.
 
-Antes de começar a escrever robôs de negociação para esta plataforma de negociação, recomendamos ler os links na seção [Conectores](../../connectors.md).
+As cotações, os negócios e os instantâneos do livro de ofertas com até 15 níveis de cada lado chegam por WebSocket. O conector usa REST para consultar instrumentos e velas, enviar ordens e cancelá-las. As alterações de saldo, as atualizações de ordens e as execuções da conta chegam por WebSocket.
+
+A OSL não oferece acesso à API de negociação aos clientes de varejo comuns. As operações de conta exigem credenciais da OSL Hong Kong. Ordens limitadas e a mercado exigem a permissão `SPOT_TRADE`. Informe a quantidade em unidades do ativo base.
 
 ## Veja também
 
@@ -17,5 +19,3 @@ Antes de começar a escrever robôs de negociação para esta plataforma de nego
 [Ordens](../../orders_management.md)
 
 [Criar nova ordem](../../orders_management/create_new_order.md)
-
-[Criar nova ordem stop](../../orders_management/create_new_stop_order.md)

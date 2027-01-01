@@ -1,18 +1,17 @@
-# OSL Global アダプターの初期化
+# OSL アダプターの初期化
 
 以下のコードは、[OSLMessageAdapter](xref:StockSharp.OSL.OSLMessageAdapter) を初期化し、それを [Connector](xref:StockSharp.Algo.Connector) に渡す方法を示しています。
 
+この例では OSL Hong Kong の公開データを使用します。口座にアクセスする場合は、接続前に `Key` と `Secret` に `SecureString` 型の値を設定してください。
+
 ```cs
-Connector Connector = new Connector();
-...
-var messageAdapter = new OSLMessageAdapter(Connector.TransactionIdGenerator)
+var connector = new Connector();
+var adapter = new OSLMessageAdapter(connector.TransactionIdGenerator)
 {
-	Key = "<設定値>".To<SecureString>(),
-	Secret = "<設定値>".To<SecureString>(),
-	Passphrase = "<設定値>".To<SecureString>(),
+	IsProfessional = false,
 };
-Connector.Adapter.InnerAdapters.Add(messageAdapter);
-...
+connector.Adapter.InnerAdapters.Add(adapter);
+connector.Connect();
 ```
 
 ## 推奨コンテンツ

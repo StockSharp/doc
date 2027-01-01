@@ -1,18 +1,17 @@
-# Inicialización del adaptador OSL Global
+# Inicialización del adaptador OSL
 
 El siguiente código muestra cómo inicializar [OSLMessageAdapter](xref:StockSharp.OSL.OSLMessageAdapter) y pasarlo a [Connector](xref:StockSharp.Algo.Connector).
 
+El ejemplo utiliza datos públicos de OSL Hong Kong. Para acceder a la cuenta, asigne valores de tipo `SecureString` a `Key` y `Secret` antes de conectarse.
+
 ```cs
-Connector Connector = new Connector();
-...
-var messageAdapter = new OSLMessageAdapter(Connector.TransactionIdGenerator)
+var connector = new Connector();
+var adapter = new OSLMessageAdapter(connector.TransactionIdGenerator)
 {
-	Key = "<Su valor>".To<SecureString>(),
-	Secret = "<Su valor>".To<SecureString>(),
-	Passphrase = "<Su valor>".To<SecureString>(),
+	IsProfessional = false,
 };
-Connector.Adapter.InnerAdapters.Add(messageAdapter);
-...
+connector.Adapter.InnerAdapters.Add(adapter);
+connector.Connect();
 ```
 
 ## Contenido recomendado

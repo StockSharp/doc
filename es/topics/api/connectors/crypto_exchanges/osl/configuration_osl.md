@@ -1,19 +1,18 @@
-# Configuración del conector OSL Global
+# Configuración del conector OSL
 
-Indique en la configuración del conector los parámetros de conexión proporcionados por el servicio.
+Deje vacíos los dos campos de credenciales para consultar datos públicos. Al cargar un perfil de OSL Global se conserva su identificador y se dejan en blanco las claves.
 
 ## Parámetros de conexión
 
 - `Key` - clave de API.
 - `Secret` - secreto de la API.
-- `Passphrase` - frase de contraseña de la API.
-- `RestEndpoint` - dirección de la API REST.
-- `PublicWsEndpoint` - dirección del servidor WebSocket.
-- `PrivateWsEndpoint` - dirección del servidor WebSocket.
-- `CandleWsEndpoint` - dirección del servidor WebSocket.
+- `IsProfessional` (PI) - Por defecto, el conector muestra los pares activos con la marca `retailAvailable`. Para una cuenta de inversor profesional, active `PI` para ver los pares con la marca `piAvailable`. Esta opción no concede permisos de negociación.
+
+OSL no ofrece acceso a la API de negociación a los clientes minoristas ordinarios. Las operaciones de cuenta requieren credenciales de OSL Hong Kong. Las órdenes limitadas y de mercado requieren el permiso `SPOT_TRADE`. Indique la cantidad en unidades del activo base.
 
 ## Documentación oficial de la API
 
-- [Documentación oficial de la API 1](https://docs.glb.osl.com/reference/overview-osl-global-api)
-- [Documentación oficial de la API 2](https://docs.glb.osl.com/reference/spot-trading-module)
-- [Documentación oficial de la API 3](https://docs.glb.osl.com/reference/spot-websocket-overview)
+- [Acceso a la API](https://osl.com/reference/introduction)
+- [REST v5](https://osl.com/reference/rest-v5-open-api)
+- [Datos en tiempo real (WebSocket)](https://osl.com/reference/stream-subscrition-api)
+- [SPOT_TRADE](https://osl.com/reference/post_api-v5-order)
